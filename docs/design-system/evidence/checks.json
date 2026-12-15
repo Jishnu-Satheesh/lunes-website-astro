@@ -1,0 +1,1108 @@
+{
+  "Fresh OS dark": {
+    "result": "PASS",
+    "value": [
+      "light",
+      "light",
+      "Light theme. Switch to dark theme",
+      false,
+      true
+    ]
+  },
+  "Local HTTP only": {
+    "result": "PASS",
+    "value": [
+      "http://127.0.0.1:4321/fonts/tasaorbiter-latin.woff2",
+      "http://127.0.0.1:4321/fonts/museomoderno-latin.woff2",
+      "http://127.0.0.1:4321/fonts/tasaorbiter-latin.woff2",
+      "http://127.0.0.1:4321/fonts/museomoderno-latin.woff2"
+    ]
+  },
+  "Cold load console": {
+    "result": "PASS",
+    "value": []
+  },
+  "FontFaceSet and rendered glyphs": {
+    "result": "PASS",
+    "value": {
+      "fonts": [
+        [
+          "600 100px \"MuseoModerno\"",
+          [
+            "loaded"
+          ],
+          true
+        ],
+        [
+          "700 24px \"MuseoModerno\"",
+          [
+            "loaded"
+          ],
+          true
+        ],
+        [
+          "400 17px \"TASA Orbiter\"",
+          [
+            "loaded"
+          ],
+          true
+        ],
+        [
+          "500 17px \"TASA Orbiter\"",
+          [
+            "loaded"
+          ],
+          true
+        ],
+        [
+          "600 17px \"TASA Orbiter\"",
+          [
+            "loaded"
+          ],
+          true
+        ]
+      ],
+      "rendered": {
+        "h1": [
+          "600",
+          [
+            {
+              "familyName": "MuseoModerno Thin",
+              "postScriptName": "MuseoModerno-Thin",
+              "isCustomFont": true,
+              "glyphCount": 13
+            }
+          ]
+        ],
+        ".display": [
+          "700",
+          [
+            {
+              "familyName": "MuseoModerno Thin",
+              "postScriptName": "MuseoModerno-Thin",
+              "isCustomFont": true,
+              "glyphCount": 21
+            }
+          ]
+        ],
+        ".stack p:not(.display)": [
+          "400",
+          [
+            {
+              "familyName": "TASA Orbiter",
+              "postScriptName": "TASAOrbiter-Regular",
+              "isCustomFont": true,
+              "glyphCount": 72
+            }
+          ]
+        ],
+        ".medium": [
+          "500",
+          [
+            {
+              "familyName": "TASA Orbiter",
+              "postScriptName": "TASAOrbiter-Regular",
+              "isCustomFont": true,
+              "glyphCount": 27
+            }
+          ]
+        ],
+        ".stack strong": [
+          "600",
+          [
+            {
+              "familyName": "TASA Orbiter",
+              "postScriptName": "TASAOrbiter-Regular",
+              "isCustomFont": true,
+              "glyphCount": 19
+            }
+          ]
+        ]
+      }
+    }
+  },
+  "light tokens": {
+    "result": "PASS",
+    "value": []
+  },
+  "light 320": {
+    "result": "PASS",
+    "value": {
+      "width": 320,
+      "available": 305,
+      "scroll": 305,
+      "fluid": {
+        "gutter": 20,
+        "gap": 16,
+        "section": 64,
+        "hero": 64,
+        "hero-gap": 48,
+        "card-pad": 20
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 4,
+      "containers": {
+        "main": 265,
+        "reading": 265,
+        "product": 265,
+        "wide": 265
+      },
+      "wraps": [],
+      "type": [
+        "36.8px",
+        "30px",
+        "16px"
+      ]
+    }
+  },
+  "light 390": {
+    "result": "PASS",
+    "value": {
+      "width": 390,
+      "available": 375,
+      "scroll": 375,
+      "fluid": {
+        "gutter": 20,
+        "gap": 16,
+        "section": 64,
+        "hero": 64,
+        "hero-gap": 48,
+        "card-pad": 20
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 4,
+      "containers": {
+        "main": 335,
+        "reading": 335,
+        "product": 335,
+        "wide": 335
+      },
+      "wraps": [],
+      "type": [
+        "44.85px",
+        "30px",
+        "16px"
+      ]
+    }
+  },
+  "light 640": {
+    "result": "PASS",
+    "value": {
+      "width": 640,
+      "available": 625,
+      "scroll": 625,
+      "fluid": {
+        "gutter": 30.46875,
+        "gap": 19.796875,
+        "section": 83.046875,
+        "hero": 75.421875,
+        "hero-gap": 59.421875,
+        "card-pad": 22.84375
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 4,
+      "containers": {
+        "main": 564.046875,
+        "reading": 564.046875,
+        "product": 564.046875,
+        "wide": 564.046875
+      },
+      "wraps": [],
+      "type": [
+        "64px",
+        "30px",
+        "16px"
+      ]
+    }
+  },
+  "light 641": {
+    "result": "PASS",
+    "value": {
+      "width": 641,
+      "available": 626,
+      "scroll": 626,
+      "fluid": {
+        "gutter": 30.515625,
+        "gap": 19.8125,
+        "section": 83.109375,
+        "hero": 75.46875,
+        "hero-gap": 59.46875,
+        "card-pad": 22.859375
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 8,
+      "containers": {
+        "main": 564.953125,
+        "reading": 564.953125,
+        "product": 564.953125,
+        "wide": 564.953125
+      },
+      "wraps": [],
+      "type": [
+        "45.511px",
+        "30px",
+        "17px"
+      ]
+    }
+  },
+  "light 768": {
+    "result": "PASS",
+    "value": {
+      "width": 768,
+      "available": 753,
+      "scroll": 753,
+      "fluid": {
+        "gutter": 35.828125,
+        "gap": 21.75,
+        "section": 92.796875,
+        "hero": 81.265625,
+        "hero-gap": 65.265625,
+        "card-pad": 24.3125
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 8,
+      "containers": {
+        "main": 681.3125,
+        "reading": 681.3125,
+        "product": 681.3125,
+        "wide": 681.3125
+      },
+      "wraps": [],
+      "type": [
+        "54.528px",
+        "32.256px",
+        "17px"
+      ]
+    }
+  },
+  "light 1000": {
+    "result": "PASS",
+    "value": {
+      "width": 1000,
+      "available": 985,
+      "scroll": 985,
+      "fluid": {
+        "gutter": 45.546875,
+        "gap": 25.28125,
+        "section": 110.46875,
+        "hero": 91.875,
+        "hero-gap": 75.875,
+        "card-pad": 26.96875
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 8,
+      "containers": {
+        "main": 893.875,
+        "reading": 760,
+        "product": 893.875,
+        "wide": 893.875
+      },
+      "wraps": [],
+      "type": [
+        "71px",
+        "42px",
+        "17px"
+      ]
+    }
+  },
+  "light 1001": {
+    "result": "PASS",
+    "value": {
+      "width": 1001,
+      "available": 986,
+      "scroll": 986,
+      "fluid": {
+        "gutter": 45.59375,
+        "gap": 25.296875,
+        "section": 110.546875,
+        "hero": 91.921875,
+        "hero-gap": 75.921875,
+        "card-pad": 26.96875
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 12,
+      "containers": {
+        "main": 894.78125,
+        "reading": 760,
+        "product": 894.78125,
+        "wide": 894.78125
+      },
+      "wraps": [],
+      "type": [
+        "71.071px",
+        "42.042px",
+        "17px"
+      ]
+    }
+  },
+  "light 1024": {
+    "result": "PASS",
+    "value": {
+      "width": 1024,
+      "available": 1009,
+      "scroll": 1009,
+      "fluid": {
+        "gutter": 46.5625,
+        "gap": 25.65625,
+        "section": 112.296875,
+        "hero": 92.96875,
+        "hero-gap": 76.96875,
+        "card-pad": 27.234375
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 12,
+      "containers": {
+        "main": 915.859375,
+        "reading": 760,
+        "product": 915.859375,
+        "wide": 915.859375
+      },
+      "wraps": [],
+      "type": [
+        "72.704px",
+        "43.008px",
+        "17px"
+      ]
+    }
+  },
+  "light 1440": {
+    "result": "PASS",
+    "value": {
+      "width": 1440,
+      "available": 1425,
+      "scroll": 1425,
+      "fluid": {
+        "gutter": 64,
+        "gap": 32,
+        "section": 144,
+        "hero": 112,
+        "hero-gap": 96,
+        "card-pad": 32
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 12,
+      "containers": {
+        "main": 1297,
+        "reading": 760,
+        "product": 1240,
+        "wide": 1297
+      },
+      "wraps": [],
+      "type": [
+        "100px",
+        "60.48px",
+        "17px"
+      ]
+    }
+  },
+  "light 1920": {
+    "result": "PASS",
+    "value": {
+      "width": 1920,
+      "available": 1905,
+      "scroll": 1905,
+      "fluid": {
+        "gutter": 64,
+        "gap": 32,
+        "section": 144,
+        "hero": 112,
+        "hero-gap": 96,
+        "card-pad": 32
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 12,
+      "containers": {
+        "main": 1320,
+        "reading": 760,
+        "product": 1240,
+        "wide": 1520
+      },
+      "wraps": [],
+      "type": [
+        "100px",
+        "62px",
+        "17px"
+      ]
+    }
+  },
+  "light 720 @2x equivalent": {
+    "result": "PASS",
+    "value": {
+      "width": 720,
+      "available": 705,
+      "scroll": 705,
+      "fluid": {
+        "gutter": 33.828125,
+        "gap": 21.015625,
+        "section": 89.140625,
+        "hero": 79.078125,
+        "hero-gap": 63.078125,
+        "card-pad": 23.765625
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 8,
+      "containers": {
+        "main": 637.328125,
+        "reading": 637.328125,
+        "product": 637.328125,
+        "wide": 637.328125
+      },
+      "wraps": [],
+      "type": [
+        "51.12px",
+        "30.24px",
+        "17px"
+      ]
+    }
+  },
+  "dark tokens": {
+    "result": "PASS",
+    "value": []
+  },
+  "dark 320": {
+    "result": "PASS",
+    "value": {
+      "width": 320,
+      "available": 305,
+      "scroll": 305,
+      "fluid": {
+        "gutter": 20,
+        "gap": 16,
+        "section": 64,
+        "hero": 64,
+        "hero-gap": 48,
+        "card-pad": 20
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 4,
+      "containers": {
+        "main": 265,
+        "reading": 265,
+        "product": 265,
+        "wide": 265
+      },
+      "wraps": [],
+      "type": [
+        "36.8px",
+        "30px",
+        "16px"
+      ]
+    }
+  },
+  "dark 390": {
+    "result": "PASS",
+    "value": {
+      "width": 390,
+      "available": 375,
+      "scroll": 375,
+      "fluid": {
+        "gutter": 20,
+        "gap": 16,
+        "section": 64,
+        "hero": 64,
+        "hero-gap": 48,
+        "card-pad": 20
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 4,
+      "containers": {
+        "main": 335,
+        "reading": 335,
+        "product": 335,
+        "wide": 335
+      },
+      "wraps": [],
+      "type": [
+        "44.85px",
+        "30px",
+        "16px"
+      ]
+    }
+  },
+  "dark 640": {
+    "result": "PASS",
+    "value": {
+      "width": 640,
+      "available": 625,
+      "scroll": 625,
+      "fluid": {
+        "gutter": 30.46875,
+        "gap": 19.796875,
+        "section": 83.046875,
+        "hero": 75.421875,
+        "hero-gap": 59.421875,
+        "card-pad": 22.84375
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 4,
+      "containers": {
+        "main": 564.046875,
+        "reading": 564.046875,
+        "product": 564.046875,
+        "wide": 564.046875
+      },
+      "wraps": [],
+      "type": [
+        "64px",
+        "30px",
+        "16px"
+      ]
+    }
+  },
+  "dark 641": {
+    "result": "PASS",
+    "value": {
+      "width": 641,
+      "available": 626,
+      "scroll": 626,
+      "fluid": {
+        "gutter": 30.515625,
+        "gap": 19.8125,
+        "section": 83.109375,
+        "hero": 75.46875,
+        "hero-gap": 59.46875,
+        "card-pad": 22.859375
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 8,
+      "containers": {
+        "main": 564.953125,
+        "reading": 564.953125,
+        "product": 564.953125,
+        "wide": 564.953125
+      },
+      "wraps": [],
+      "type": [
+        "45.511px",
+        "30px",
+        "17px"
+      ]
+    }
+  },
+  "dark 768": {
+    "result": "PASS",
+    "value": {
+      "width": 768,
+      "available": 753,
+      "scroll": 753,
+      "fluid": {
+        "gutter": 35.828125,
+        "gap": 21.75,
+        "section": 92.796875,
+        "hero": 81.265625,
+        "hero-gap": 65.265625,
+        "card-pad": 24.3125
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 8,
+      "containers": {
+        "main": 681.3125,
+        "reading": 681.3125,
+        "product": 681.3125,
+        "wide": 681.3125
+      },
+      "wraps": [],
+      "type": [
+        "54.528px",
+        "32.256px",
+        "17px"
+      ]
+    }
+  },
+  "dark 1000": {
+    "result": "PASS",
+    "value": {
+      "width": 1000,
+      "available": 985,
+      "scroll": 985,
+      "fluid": {
+        "gutter": 45.546875,
+        "gap": 25.28125,
+        "section": 110.46875,
+        "hero": 91.875,
+        "hero-gap": 75.875,
+        "card-pad": 26.96875
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 8,
+      "containers": {
+        "main": 893.875,
+        "reading": 760,
+        "product": 893.875,
+        "wide": 893.875
+      },
+      "wraps": [],
+      "type": [
+        "71px",
+        "42px",
+        "17px"
+      ]
+    }
+  },
+  "dark 1001": {
+    "result": "PASS",
+    "value": {
+      "width": 1001,
+      "available": 986,
+      "scroll": 986,
+      "fluid": {
+        "gutter": 45.59375,
+        "gap": 25.296875,
+        "section": 110.546875,
+        "hero": 91.921875,
+        "hero-gap": 75.921875,
+        "card-pad": 26.96875
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 12,
+      "containers": {
+        "main": 894.78125,
+        "reading": 760,
+        "product": 894.78125,
+        "wide": 894.78125
+      },
+      "wraps": [],
+      "type": [
+        "71.071px",
+        "42.042px",
+        "17px"
+      ]
+    }
+  },
+  "dark 1024": {
+    "result": "PASS",
+    "value": {
+      "width": 1024,
+      "available": 1009,
+      "scroll": 1009,
+      "fluid": {
+        "gutter": 46.5625,
+        "gap": 25.65625,
+        "section": 112.296875,
+        "hero": 92.96875,
+        "hero-gap": 76.96875,
+        "card-pad": 27.234375
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 12,
+      "containers": {
+        "main": 915.859375,
+        "reading": 760,
+        "product": 915.859375,
+        "wide": 915.859375
+      },
+      "wraps": [],
+      "type": [
+        "72.704px",
+        "43.008px",
+        "17px"
+      ]
+    }
+  },
+  "dark 1440": {
+    "result": "PASS",
+    "value": {
+      "width": 1440,
+      "available": 1425,
+      "scroll": 1425,
+      "fluid": {
+        "gutter": 64,
+        "gap": 32,
+        "section": 144,
+        "hero": 112,
+        "hero-gap": 96,
+        "card-pad": 32
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 12,
+      "containers": {
+        "main": 1297,
+        "reading": 760,
+        "product": 1240,
+        "wide": 1297
+      },
+      "wraps": [],
+      "type": [
+        "100px",
+        "60.48px",
+        "17px"
+      ]
+    }
+  },
+  "dark 1920": {
+    "result": "PASS",
+    "value": {
+      "width": 1920,
+      "available": 1905,
+      "scroll": 1905,
+      "fluid": {
+        "gutter": 64,
+        "gap": 32,
+        "section": 144,
+        "hero": 112,
+        "hero-gap": 96,
+        "card-pad": 32
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 12,
+      "containers": {
+        "main": 1320,
+        "reading": 760,
+        "product": 1240,
+        "wide": 1520
+      },
+      "wraps": [],
+      "type": [
+        "100px",
+        "62px",
+        "17px"
+      ]
+    }
+  },
+  "dark 720 @2x equivalent": {
+    "result": "PASS",
+    "value": {
+      "width": 720,
+      "available": 705,
+      "scroll": 705,
+      "fluid": {
+        "gutter": 33.828125,
+        "gap": 21.015625,
+        "section": 89.140625,
+        "hero": 79.078125,
+        "hero-gap": 63.078125,
+        "card-pad": 23.765625
+      },
+      "controls": [],
+      "overflow": [],
+      "columns": 8,
+      "containers": {
+        "main": 637.328125,
+        "reading": 637.328125,
+        "product": 637.328125,
+        "wide": 637.328125
+      },
+      "wraps": [],
+      "type": [
+        "51.12px",
+        "30.24px",
+        "17px"
+      ]
+    }
+  },
+  "Reload light": {
+    "result": "PASS",
+    "value": [
+      "light",
+      "light",
+      "Light theme. Switch to dark theme",
+      false,
+      true
+    ]
+  },
+  "Skip link first": {
+    "result": "PASS",
+    "value": "skip"
+  },
+  "Toggle keyboard focus": {
+    "result": "PASS",
+    "value": "button icon"
+  },
+  "Enter dark": {
+    "result": "PASS",
+    "value": [
+      "dark",
+      "dark",
+      "Dark theme. Switch to light theme",
+      false,
+      true
+    ]
+  },
+  "Reload dark": {
+    "result": "PASS",
+    "value": [
+      "dark",
+      "dark",
+      "Dark theme. Switch to light theme",
+      false,
+      true
+    ]
+  },
+  "Saved theme before body paint": {
+    "result": "PASS"
+  },
+  "Invalid preference": {
+    "result": "PASS",
+    "value": [
+      "light",
+      "light",
+      "Light theme. Switch to dark theme",
+      false,
+      true
+    ]
+  },
+  "Denied storage": {
+    "result": "PASS",
+    "value": [
+      "light",
+      "light",
+      "Light theme. Switch to dark theme",
+      false,
+      true
+    ]
+  },
+  "deniedConsole": {
+    "developerToolbarExceptions": 1,
+    "source": "astro/runtime/client/dev-toolbar/entrypoint.js getSettings (line 207) during simulated SecurityError"
+  },
+  "Denied switch": {
+    "result": "PASS",
+    "value": [
+      "dark",
+      "dark",
+      "Dark theme. Switch to light theme",
+      false,
+      true
+    ]
+  },
+  "Denied switch back": {
+    "result": "PASS",
+    "value": [
+      "light",
+      "light",
+      "Light theme. Switch to dark theme",
+      false,
+      true
+    ]
+  },
+  "Tab ArrowLeft": {
+    "result": "PASS",
+    "value": [
+      "tone-tab-muted",
+      2,
+      "true"
+    ]
+  },
+  "Tab ArrowRight": {
+    "result": "PASS",
+    "value": [
+      "tone-tab-muted",
+      2,
+      "true"
+    ]
+  },
+  "Tab End": {
+    "result": "PASS",
+    "value": [
+      "tone-tab-muted",
+      2,
+      "true"
+    ]
+  },
+  "Tab Home": {
+    "result": "PASS",
+    "value": [
+      "tone-tab-ink",
+      2,
+      "true"
+    ]
+  },
+  "Tab Enter": {
+    "result": "PASS",
+    "value": [
+      "tone-tab-muted",
+      2,
+      "true"
+    ]
+  },
+  "Tab Space": {
+    "result": "PASS",
+    "value": [
+      "tone-tab-muted",
+      2,
+      "true"
+    ]
+  },
+  "Selected panel stop": {
+    "result": "PASS",
+    "value": "tone-panel-muted"
+  },
+  "Second group": {
+    "result": "PASS",
+    "value": "weight-tab-bold"
+  },
+  "Native Space open": {
+    "result": "PASS"
+  },
+  "Native Enter close": {
+    "result": "PASS"
+  },
+  "Switch state": {
+    "result": "PASS",
+    "value": {
+      "before": [
+        2300,
+        true,
+        true,
+        [
+          "tone-tab-muted",
+          "weight-tab-bold"
+        ],
+        5026
+      ],
+      "after": [
+        2300,
+        true,
+        true,
+        [
+          "tone-tab-muted",
+          "weight-tab-bold"
+        ],
+        5026
+      ]
+    }
+  },
+  "Resize tabs": {
+    "result": "PASS"
+  },
+  "Local busy and live status": {
+    "result": "PASS",
+    "value": {
+      "loading": [
+        "true",
+        "true",
+        "Loading locally…",
+        "load"
+      ],
+      "loaded": [
+        null,
+        null,
+        "Complete. No data sent.",
+        "load"
+      ]
+    }
+  },
+  "Fine hover": {
+    "result": "PASS",
+    "value": [
+      "matrix(1, 0, 0, 1, 0, -4)",
+      "0.15",
+      "0.22s, 0.22s",
+      "0.3s",
+      true
+    ]
+  },
+  "Quiet": {
+    "result": "PASS",
+    "value": [
+      "none",
+      "0",
+      "0.12s, 0.12s",
+      "0.16s",
+      true
+    ]
+  },
+  "Off": {
+    "result": "PASS",
+    "value": [
+      "none",
+      "0",
+      "0s, 0s",
+      "0s",
+      true
+    ]
+  },
+  "OS reduce": {
+    "result": "PASS",
+    "value": [
+      "none",
+      "0",
+      "0s, 0s",
+      "0s",
+      true
+    ]
+  },
+  "Touch switch": {
+    "result": "PASS",
+    "value": [
+      "light",
+      "light",
+      "Light theme. Switch to dark theme",
+      false,
+      true
+    ]
+  },
+  "Touch tab": {
+    "result": "PASS"
+  },
+  "Touch no hover": {
+    "result": "PASS",
+    "value": [
+      "none",
+      "0",
+      "0.22s, 0.22s",
+      "0.3s",
+      false
+    ]
+  },
+  "Interaction console": {
+    "result": "PASS",
+    "value": []
+  },
+  "Glass without supports rules": {
+    "result": "PASS",
+    "value": {
+      "supported": [
+        [
+          "color(srgb 0.992157 0.984314 0.972549 / 0.86)",
+          "blur(16px)"
+        ],
+        [
+          "color(srgb 0.992157 0.984314 0.972549 / 0.68)",
+          "blur(24px)"
+        ]
+      ],
+      "fallback": [
+        [
+          "rgb(253, 251, 248)",
+          "none"
+        ],
+        [
+          "rgb(253, 251, 248)",
+          "none"
+        ]
+      ]
+    }
+  },
+  "JS off": {
+    "result": "PASS",
+    "value": [
+      "light",
+      5,
+      0,
+      44,
+      "Design system"
+    ]
+  }
+}

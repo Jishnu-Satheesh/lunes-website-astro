@@ -1,0 +1,46 @@
+---
+import '../styles/global.scss';
+
+interface Props {
+  title: string;
+  description?: string;
+  lang?: string;
+  noindex?: boolean;
+}
+
+const { title, description, lang = 'en', noindex } = Astro.props;
+---
+<!doctype html>
+<html lang={lang} data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script is:inline>
+      try {
+        if (localStorage.getItem('lunes-theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      } catch {}
+    </script>
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    {noindex && <meta name="robots" content="noindex" />}
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <main id="main" tabindex="-1"><slot /></main>
+  </body>
+</html>
+
+<style lang="scss">
+  .skip {
+    position: absolute;
+    inset: var(--space-8) auto auto var(--space-8);
+    z-index: 1;
+    padding: var(--space-12);
+    background: var(--surface);
+    transform: translateY(-150%);
+
+    &:focus { transform: none; }
+  }
+</style>

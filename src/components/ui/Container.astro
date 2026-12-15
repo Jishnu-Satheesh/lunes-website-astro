@@ -1,0 +1,15 @@
+---
+const widths = { reading: '--reading', main: '--max', wide: '--wide', product: '--preview' };
+interface Props { size?: keyof typeof widths }
+const { size = 'main' } = Astro.props;
+---
+<div class="container" data-size={size} style={{ '--limit': `var(${widths[size]})` }}>
+  <slot />
+</div>
+
+<style lang="scss">
+  .container {
+    width: min(var(--limit), 100% - 2 * var(--gutter));
+    margin-inline: auto;
+  }
+</style>

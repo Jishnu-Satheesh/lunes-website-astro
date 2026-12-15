@@ -1,0 +1,105 @@
+---
+interface Props {
+  id: string;
+  label: string;
+  tabs: { key: string; label: string }[];
+}
+
+const { id, label, tabs } = Astro.props;
+---
+<div data-tabs>
+  <div role="tablist" aria-label={label} hidden>
+    {tabs.map(({ key, label }, index) => (
+      <button type="button" role="tab" id={`${id}-tab-${key}`} aria-controls={`${id}-panel-${key}`}
+        aria-selected={index === 0} tabindex={index === 0 ? 0 : -1}>{label}</button>
+    ))}
+  </div>
+  {tabs.map(({ key, label }) => (
+    <div id={`${id}-panel-${key}`} class="panel">
+      <strong>{label}</strong>
+      <slot name={key} />
+    </div>
+  ))}
+</div>
+
+<script>
+  for (const group of document.querySelectorAll('[data-tabs]')) {
+    const list = group.querySelector<HTMLElement>(':scope > [role="tablist"]')!;
+    const tabs = [...list.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+    const panels = group.querySelectorAll<HTMLElement>(':scope > .panel');
+
+    function select(current: number) {
+      tabs.forEach((tab, index) => {
+        const active = current === index;
+        tab.tabIndex = active ? 0 : -1;
+        tab.setAttribute('aria-selected', String(active));
+        panels[index].hidden = !active;
+      });
+    }
+
+    tabs.forEach((tab, index) => {
+      const panel = panels[index];
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', tab.id);
+      panel.tabIndex = 0;
+
+      tab.addEventListener('click', () => select(index));
+      tab.addEventListener('keydown', (event) => {
+        let next: number;
+        switch (event.key) {
+          case 'ArrowLeft': next = (index + tabs.length - 1) % tabs.length; break;
+          case 'ArrowRight': next = (index + 1) % tabs.length; break;
+          case 'Home': next = 0; break;
+          case 'End': next = tabs.length - 1; break;
+          default: return;
+        }
+        event.preventDefault();
+        select(next);
+        tabs[next].focus();
+      });
+    });
+    select(0);
+    list.hidden = false;
+  }
+</script>
+
+<style lang="scss">
+  @use '../../styles/abstracts' as a;
+
+  [role="tablist"] {
+    display: flex;
+    flex-wrap: wrap;
+    width: fit-content;
+    max-width: 100%;
+    padding: var(--space-4);
+    border: 1px solid var(--control-line);
+    background: var(--surface);
+    border-radius: var(--button-radius);
+  }
+
+  button {
+    flex: auto;
+    min-height: 44px;
+    min-width: 44px;
+    border: 0;
+    border-radius: var(--button-radius);
+    padding: 9px 19px;
+    font-size: .875rem;
+    background: transparent;
+
+    &:focus-visible { outline-offset: 1px; }
+    &:hover, &:active { background: var(--stone); }
+    &[aria-selected="true"] {
+      background: var(--action);
+      color: var(--on-action);
+      @media (forced-colors: active) { outline: 2px solid Highlight; }
+    }
+  }
+
+  .panel { margin-top: var(--space-16); }
+  [role="tabpanel"] > strong { display: none; }
+
+  @media (max-width: a.$mobile) {
+    button { font-size: .8125rem; padding: 8px 12px; }
+  }
+</style>

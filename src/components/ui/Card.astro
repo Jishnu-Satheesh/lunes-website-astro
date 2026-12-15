@@ -1,0 +1,94 @@
+---
+type Props =
+  | { variant?: 'tactile'; href?: string }
+  | { variant: 'quiet' | 'glass' | 'shell'; href?: never };
+
+const { variant = 'tactile', href } = Astro.props;
+const Tag = href === undefined ? 'div' : 'a';
+---
+<Tag class:list={['card', variant]} href={href}><slot /></Tag>
+
+<style lang="scss">
+  @use '../../styles/abstracts' as a;
+
+  .card {
+    position: relative;
+    isolation: isolate;
+    padding: var(--card-pad);
+    border-radius: var(--radius);
+    color: var(--ink);
+  }
+
+  .card::before, a::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    pointer-events: none;
+  }
+
+  .card::before {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+  }
+
+  .quiet::before { box-shadow: none; }
+
+  .glass, .shell {
+    --opacity: var(--glass-cta);
+    --blur: var(--glass-blur);
+    border-radius: var(--glass-radius);
+
+    &::before {
+      transition: background-color var(--glass-speed) var(--ease);
+      @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+        background: color-mix(in srgb, var(--surface) calc(var(--opacity) * 100%), transparent);
+        -webkit-backdrop-filter: blur(var(--blur));
+        backdrop-filter: blur(var(--blur));
+      }
+    }
+  }
+
+  .shell {
+    --opacity: var(--nav-glass);
+    --blur: var(--nav-blur);
+    border-radius: var(--button-radius);
+    padding: 16px 32px;
+  }
+
+  a {
+    display: block;
+    text-underline-offset: .2em;
+    &:active::before { background: var(--active-bg); }
+
+    &::before, &::after {
+      transition: transform var(--speed) var(--ease), opacity var(--speed) var(--ease);
+    }
+
+    &::after {
+      background: radial-gradient(260px circle at var(--x, 50%) var(--y, 0%), var(--brand), transparent 78%);
+      opacity: 0;
+    }
+
+    @include a.expressive-hover {
+      &::before, &::after { transform: translateY(calc(-1 * var(--lift))); }
+      &::before { border-color: var(--brand); }
+      &::after { opacity: var(--spot); }
+    }
+  }
+</style>
+
+<script>
+  const fine = matchMedia('(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+  for (const card of document.querySelectorAll<HTMLElement>('a.card.tactile')) {
+    card.addEventListener('pointermove', (event) => {
+      if (!fine.matches || event.pointerType === 'touch' ||
+          (document.documentElement.dataset.motion ?? 'expressive') !== 'expressive') return;
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty('--x', event.clientX - rect.left + 'px');
+      card.style.setProperty('--y', event.clientY - rect.top + 'px');
+    });
+  }
+</script>

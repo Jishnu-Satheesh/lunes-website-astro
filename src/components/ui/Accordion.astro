@@ -1,0 +1,47 @@
+---
+interface Props { summary: string; open?: boolean }
+const { summary, open } = Astro.props;
+---
+<details open={open}>
+  <summary>
+    {summary}
+    <span aria-hidden="true">
+      <svg width="16" height="16" viewBox="0 0 16 16">
+        <path d="M2 8h12M8 2v12" stroke="currentColor" stroke-width="2" />
+      </svg>
+    </span>
+  </summary>
+  <div><slot /></div>
+</details>
+
+<style lang="scss">
+  details {
+    border-bottom: 1px solid var(--line);
+    padding: 19px var(--space-4);
+    &[open] { border-color: var(--control-line); }
+  }
+
+  summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-16);
+    min-height: 44px;
+    list-style: none;
+    font-weight: 600;
+    &::-webkit-details-marker { display: none; }
+  }
+
+  span {
+    display: grid;
+    place-items: center;
+    flex: 0 0 36px;
+    height: 36px;
+    border: 1px solid var(--control-line);
+    border-radius: 50%;
+  }
+
+  summary:hover span, details[open] span { background: var(--stone); }
+  details[open] svg { transform: rotate(45deg); }
+  div { margin-top: var(--space-12); color: var(--muted); }
+</style>

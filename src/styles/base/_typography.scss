@@ -1,0 +1,22 @@
+@use '../abstracts' as a;
+
+body {
+  font: 400 var(--body-size)/1.55 var(--ui);
+  overflow-wrap: anywhere;
+}
+
+h1, h2, h3 {
+  font-family: var(--display);
+  font-weight: var(--display-weight);
+  letter-spacing: var(--display-track);
+  line-height: 1.12;
+}
+
+h1 { font-size: clamp(2.625rem, 7.1vw, var(--hero-font)); line-height: 1.02; }
+h2 { font-size: clamp(1.875rem, 4.2vw, var(--section-font)); }
+h3 { font-size: clamp(1.3125rem, 2vw, 1.75rem); }
+
+@media (max-width: a.$mobile) {
+  body { font-size: 1rem; }
+  h1 { font-size: clamp(2.25rem, 11.5vw, var(--hero-mobile)); }
+}

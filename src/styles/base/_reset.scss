@@ -1,0 +1,6 @@
+*, *::before, *::after { box-sizing: border-box; }
+body, h1, h2, h3, p, dl, dd { margin: 0; }
+button, select { color: inherit; font: inherit; }
+button:enabled, summary, select { cursor: pointer; }
+a { color: inherit; }
+[hidden] { display: none !important; }

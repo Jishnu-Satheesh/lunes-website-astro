@@ -1,0 +1,25 @@
+public/fonts/museomoderno-latin-ext.woff2 MuseoModerno Thin Regular 324 glyphs
+Weig 77676874 min 100 def 100 max 900
+Copyright 2020 The MuseoModerno Project Authors (https://github.com/Omnibus-Type/MuseoModerno)
+public/fonts/museomoderno-latin.woff2 MuseoModerno Thin Regular 278 glyphs
+Weig 77676874 min 100 def 100 max 900
+Copyright 2020 The MuseoModerno Project Authors (https://github.com/Omnibus-Type/MuseoModerno)
+public/fonts/museomoderno-vietnamese.woff2 MuseoModerno Thin Regular 142 glyphs
+Weig 77676874 min 100 def 100 max 900
+Copyright 2020 The MuseoModerno Project Authors (https://github.com/Omnibus-Type/MuseoModerno)
+public/fonts/tasaorbiter-latin-ext.woff2 TASA Orbiter Regular 251 glyphs
+Weig 77676874 min 400 def 400 max 800
+Copyright 2022-2025 The TASA Typeface Collection Project Authors (https://github.com/localremotetw/TASA-Typeface-Collection)
+public/fonts/tasaorbiter-latin.woff2 TASA Orbiter Regular 306 glyphs
+Weig 77676874 min 400 def 400 max 800
+Copyright 2022-2025 The TASA Typeface Collection Project Authors (https://github.com/localremotetw/TASA-Typeface-Collection)
+public/fonts/museomoderno-latin-ext.woff2
+20 41 a0 c1 100-130 132-151 154-17f 18f 192 1a0-1a1 1af-1b0 1c4-1dc 1e6-1e7 1ea-1eb 1fa-21b 22a-22d 230-233 237 259 2b9-2ba 2bc 2c7 2c9 2dd 300-301 303-304 308-309 323 1e80-1e85 1e9e 1ef2-1ef9 2020 20a1 20a3-20a4 20a6-20a7 20a9 20ab 20ad 20b1-20b2 20b5 20b9-20ba 20bc-20bd 2113
+public/fonts/museomoderno-latin.woff2
+20-7e a0-ff 102 131 152-153 2bc 2c6 2da 2dc 300-301 303-304 308-309 323 2013-2014 2018-201a 201c-201e 2022 2026 2032-2033 2039-203a 2044 20ac 2122 2191 2193 2212 2215
+public/fonts/museomoderno-vietnamese.woff2
+20 41 a0 c1 102-103 110-111 128-129 168-169 1a0-1a1 1af-1b0 300-301 303-304 308-309 323 1ea0-1ef9 20ab
+public/fonts/tasaorbiter-latin-ext.woff2
+20 41 a0 c1 100-127 12a-130 132-137 139-148 14a-151 154-17e 18f 197 1cd-1d4 1f8-1f9 1fc-1ff 218-21b 237 244 259 268 289 2c7 2ca-2cb 2dd 300-301 303-304 308 1d3a 1e3e-1e3f 1e5e-1e5f 1e80-1e85 1e9e 1ef2-1ef3 2020
+public/fonts/tasaorbiter-latin.woff2
+20-7e a0-ac ae-ff 102 131 152-153 2c6 2da 2dc 300-301 303-304 308 2002 2009 2013-2014 2018-201a 201c-201e 2022 2026 2032-2033 2039-203a 2044 20ac 2122 2191 2193 2212

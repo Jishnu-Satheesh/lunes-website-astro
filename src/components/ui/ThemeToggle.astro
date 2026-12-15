@@ -1,0 +1,48 @@
+---
+import Button from './Button.astro';
+---
+<Button variant="icon" aria-label="Light theme. Switch to dark theme" data-theme-toggle hidden>
+  <svg width="21" height="21" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true">
+    <path class="moon" d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z" />
+    <g class="sun">
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2" />
+    </g>
+  </svg>
+</Button>
+
+<style lang="scss">
+  .sun, :global(html[data-theme="dark"]) .moon { display: none; }
+  :global(html[data-theme="dark"]) .sun { display: inline; }
+</style>
+
+<script>
+  const root = document.documentElement;
+  const toggles = document.querySelectorAll<HTMLButtonElement>('[data-theme-toggle]');
+
+  function sync() {
+    const label = root.dataset.theme === 'dark'
+      ? 'Dark theme. Switch to light theme'
+      : 'Light theme. Switch to dark theme';
+    for (const toggle of toggles) {
+      toggle.setAttribute('aria-label', label);
+      toggle.title = label;
+      toggle.hidden = false;
+    }
+  }
+
+  sync();
+  for (const toggle of toggles) {
+    toggle.addEventListener('click', () => {
+      const theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      // Switch contrasting foregrounds and surfaces in the same paint.
+      root.dataset.switching = '';
+      root.dataset.theme = theme;
+      requestAnimationFrame(() => requestAnimationFrame(() => delete root.dataset.switching));
+      sync();
+      try {
+        localStorage.setItem('lunes-theme', theme);
+      } catch { /* Keep the selection for this document. */ }
+    });
+  }
+</script>

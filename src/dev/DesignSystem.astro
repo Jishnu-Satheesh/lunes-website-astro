@@ -1,0 +1,269 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Accordion from '../components/ui/Accordion.astro';
+import Button from '../components/ui/Button.astro';
+import Card from '../components/ui/Card.astro';
+import Container from '../components/ui/Container.astro';
+import Tabs from '../components/ui/Tabs.astro';
+import ThemeToggle from '../components/ui/ThemeToggle.astro';
+import baseline from '../../docs/handoff/task-002/lunes-unified-design-tokens-proposed.json';
+
+const { themes, fixedAtmosphere, tokens, units, shared } = baseline;
+const sizes = { reading: tokens.reading, product: tokens.preview, main: tokens.max, wide: tokens.wide };
+const keys = Object.keys(tokens) as (keyof typeof tokens)[];
+---
+<BaseLayout title="Private · Lunes design system" noindex>
+  <Container>
+    <header class="row">
+      <span class="label">Private workbench · 002</span>
+      <div class="row">
+        <label hidden>Motion
+          <select id="motion">
+            <option value="expressive">Expressive</option>
+            <option value="quiet">Quiet</option>
+            <option value="off">Off</option>
+          </select>
+        </label>
+        <ThemeToggle />
+      </div>
+    </header>
+
+    <section>
+      <h1>Design system</h1>
+      <div class="pair">
+        <div class="stack">
+          <span class="label">MuseoModerno · 600</span>
+          <h2>Display type</h2>
+          <h3>Heading 03 · Aa 0123</h3>
+          <p class="display">Aa Bb Cc — 0123456789</p>
+        </div>
+        <div class="stack">
+          <span class="label">TASA Orbiter · 400 / 500 / 600</span>
+          <p>“Quartz, ivory &amp; graphite.” The quick brown fox jumps over the lazy dog.</p>
+          <p class="medium">Interface text · 0123456789</p>
+          <strong>Labels and controls</strong>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Graphite Flare</h2>
+      <div class="pair swatches">
+        {Object.entries({ ...themes, fixed: fixedAtmosphere }).map(([name, roles]) => (
+          <div class="stack">
+            <h3>{name === 'fixed' ? 'Fixed atmosphere' : name === 'light' ? 'Light' : 'Dark'}</h3>
+            <dl class="palette">
+              {Object.entries(roles).map(([key, value]) => (
+                <div>
+                  <dt><i data-theme={name} style={{ background: `var(--${key})` }}></i>{key}</dt>
+                  <dd>{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        ))}
+        <div class="stack">
+          <h3>Gradient stops</h3>
+          <div class="radial sample">Flare · 0 / 34 / 76%</div>
+          <div class="bridge sample" aria-label="Canvas to shift-top" role="img"></div>
+          <p>Bridge · canvas to shift-top</p>
+        </div>
+      </div>
+      <div class="pair">
+        {(['shift', 'dark'] as const).map(scope => (
+          <div data-atmosphere={scope} class="sample stack">
+            <h3>{scope === 'shift' ? 'Shift · 160°' : 'Fixed dark'}</h3>
+            <p class="muted">Secondary text on a fixed surface.</p>
+            <div><Button href="#controls">Controls</Button></div>
+          </div>
+        ))}
+      </div>
+    </section>
+
+    <section id="controls">
+      <h2>Controls</h2>
+      <Card>
+        <div class="stack">
+          <h3>Button states</h3>
+          <div class="row">
+            <Button href="#materials">Materials</Button>
+            <Button variant="secondary" href="#layout">Layout</Button>
+            <Button disabled>Disabled</Button>
+            <Button id="load" hidden>Simulate loading</Button>
+          </div>
+          <p role="status" class="muted">Use Tab to inspect focus. Hold a button to inspect press feedback.</p>
+        </div>
+      </Card>
+      <div class="pair">
+        <Card variant="quiet">
+          <Tabs id="tone" label="Text tone" tabs={[{ key: 'ink', label: 'Ink' }, { key: 'muted', label: 'Muted' }]}>
+            <p slot="ink">Primary body text.</p>
+            <p slot="muted" class="muted">Secondary body text.</p>
+          </Tabs>
+        </Card>
+        <Card variant="quiet">
+          <Tabs id="weight" label="Text weight" tabs={[{ key: 'normal', label: '400' }, { key: 'medium', label: '500' }, { key: 'bold', label: '600' }]}>
+            <p slot="normal">Regular interface sample.</p>
+            <p slot="medium" class="medium">Medium interface sample.</p>
+            <p slot="bold"><strong>Semibold interface sample.</strong></p>
+          </Tabs>
+        </Card>
+      </div>
+      <Accordion summary="Keyboard interactions">
+        <p>Use Left, Right, Home and End in each tab group. Enter or Space toggles this disclosure.</p>
+      </Accordion>
+      <Accordion summary="Contrast checks">
+        <p>Check normal text at 4.5:1 and large text, focus rings and essential control boundaries at 3:1. The bridge is decorative. Check glass against its actual backdrop.</p>
+      </Accordion>
+    </section>
+
+    <section id="materials">
+      <h2>Materials</h2>
+      <div class="pair">
+        <Card href="#layout">Tactile Orbit · inspect layout</Card>
+        <Card variant="quiet">Quiet Tactile · reading surface</Card>
+      </div>
+      <div class="radial stack sample">
+        <Card variant="shell">Glass shell</Card>
+        <Card variant="glass">
+          <div class="stack">
+            <h3>Luminous Glass</h3>
+            <p class="muted">Secondary text over the radial gradient.</p>
+            <div class="blank"></div>
+          </div>
+        </Card>
+      </div>
+    </section>
+  </Container>
+
+  <section id="layout">
+    <Container><h2>Layout guides</h2></Container>
+    {Object.entries(sizes).map(([size, width]) => (
+      <Container size={size as keyof typeof sizes}>
+        <p class="medium">{size} · {width}px</p>
+        <div class="guide" aria-hidden="true">{Array.from({ length: 12 }, () => <i />)}</div>
+      </Container>
+    ))}
+    <Container>
+      <div class="stack">
+        <h3>Spacing · px</h3>
+        <div class="row">
+          {shared.spacingScale.map(size => (
+            <div class="space">{size}<i style={{ width: `var(--space-${size})` }}></i></div>
+          ))}
+        </div>
+        <Accordion summary="Token values">
+          <dl class="values">
+            {keys.map(key => <div><dt>{key}</dt><dd>{tokens[key]}{units[key]}</dd></div>)}
+          </dl>
+          <p>Capsule · {shared.buttonRadius} · {shared.easing} · {shared.fluidRange}</p>
+        </Accordion>
+      </div>
+    </Container>
+  </section>
+</BaseLayout>
+
+<script>
+  const motion = document.querySelector<HTMLSelectElement>('#motion')!;
+  motion.closest('label')!.hidden = false;
+  motion.addEventListener('change', () => {
+    document.documentElement.dataset.motion = motion.value;
+  });
+
+  const load = document.querySelector<HTMLButtonElement>('#load')!;
+  const status = document.querySelector<HTMLElement>('[role="status"]')!;
+  load.hidden = false;
+  load.addEventListener('click', () => {
+    if (load.ariaBusy === 'true') return;
+    load.ariaBusy = 'true';
+    load.ariaDisabled = 'true';
+    status.textContent = 'Loading locally…';
+    setTimeout(() => {
+      load.ariaBusy = null;
+      load.ariaDisabled = null;
+      status.textContent = 'Complete. No data sent.';
+    }, 650);
+  });
+</script>
+
+<style lang="scss">
+  @use '../styles/abstracts' as a;
+
+  header.row {
+    justify-content: space-between;
+    padding-block: var(--space-24);
+    border-bottom: 1px solid var(--line);
+  }
+
+  .row, label, dt {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-12);
+  }
+
+  select {
+    padding-inline: var(--space-12);
+    min-height: 44px;
+    border: 1px solid var(--control-line);
+    background: var(--surface);
+    border-radius: var(--button-radius);
+  }
+
+  section, .stack {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--gap);
+  }
+
+  section { padding-block: calc(var(--section) / 2); }
+  section + section { border-top: 1px solid var(--line); }
+  .stack { gap: var(--space-16); align-content: start; }
+  .label, .muted, dd { color: var(--muted); }
+  .label { font-size: .75rem; font-weight: 600; letter-spacing: .11em; text-transform: uppercase; }
+  .display { font: 700 1.5rem/1.12 var(--display); }
+  .medium { font-weight: 500; }
+  strong { font-weight: 600; }
+
+  .pair, .values {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+    gap: var(--gap);
+  }
+
+  .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: a.$mobile) {
+    .swatches { grid-template-columns: minmax(0, 1fr); }
+  }
+
+  dl > div {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-8);
+    border-bottom: 1px solid var(--line);
+    padding-block: var(--space-8);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .values { row-gap: 0; margin-bottom: var(--space-16); }
+  i { display: block; background: var(--stone); }
+  dt i { width: 32px; height: 32px; border-radius: 50%; border: 1px solid var(--line); }
+  .sample { padding: var(--card-pad); border-radius: var(--frame-radius); }
+  .radial { background: radial-gradient(ellipse at 91% 1%, var(--flare) 0%, var(--hero-mid) 34%, var(--canvas) 76%); }
+  .radial, .bridge { min-height: var(--section); }
+  .bridge { background: linear-gradient(var(--canvas), var(--shift-top)); }
+  .blank { height: var(--hero); border-radius: var(--glass-frame-radius); background: var(--stone); }
+  .space i { height: 12px; background: var(--control-line); }
+  .guide {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+    gap: var(--gap);
+    i { height: var(--hero-gap); }
+
+    @media (max-width: a.$tablet) { i:nth-child(n+9) { display: none; } }
+    @media (max-width: a.$mobile) { i:nth-child(n+5) { display: none; } }
+  }
+</style>

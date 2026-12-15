@@ -1,0 +1,6 @@
+@use 'sass:math';
+
+@function fluid($mobile, $desktop) {
+  $slope: math.div($desktop - $mobile, 1050px) * 100;
+  @return clamp($mobile, $mobile - $slope * 3.9px + $slope * 1vw, $desktop);
+}

@@ -1,0 +1,97 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+
+type Props = (
+  | ({ href: string; disabled?: never } & Omit<HTMLAttributes<'a'>, 'type'>)
+  | ({ href?: never } & HTMLAttributes<'button'>)
+) & (
+  | { variant?: 'primary' | 'secondary' }
+  | { variant: 'icon'; 'aria-label': string }
+);
+
+const { variant = 'primary', class: className, ...attrs } = Astro.props;
+const Tag = attrs.href === undefined ? 'button' : 'a';
+---
+<Tag type={Tag === 'button' ? 'button' : undefined} class:list={['button', variant, className]} {...attrs}>
+  <slot />
+  {variant === 'primary' && (
+    <svg aria-hidden="true" width="22" height="22" viewBox="0 0 22 22">
+      <path d="M7 15 15 7M7 7h8v8" fill="none" stroke="currentColor" stroke-width="1.5" />
+    </svg>
+  )}
+</Tag>
+
+<style lang="scss">
+  @use '../../styles/abstracts' as a;
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    max-width: 100%;
+    min-height: 48px;
+    padding: 12px 22px;
+    border: 1px solid var(--control-line);
+    border-radius: var(--button-radius);
+    background: transparent;
+    color: var(--ink);
+    font-size: .9375rem;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color var(--speed) var(--ease), box-shadow var(--speed) var(--ease);
+
+    &:disabled { opacity: .48; cursor: not-allowed; }
+    &[aria-busy="true"] { cursor: progress; }
+
+    &:not(:disabled, [aria-busy="true"]) {
+      @media (hover: hover) {
+        &:hover { background-color: var(--secondary-hover, var(--stone)); }
+        &.primary:hover { background-color: var(--action-hover); }
+      }
+
+      &:active {
+        background-color: var(--active-bg);
+        &.primary { background-color: var(--action-hover); }
+      }
+    }
+  }
+
+  .primary {
+    background: var(--action);
+    color: var(--on-action);
+    border-color: transparent;
+
+    svg {
+      flex: none;
+      background: var(--icon-bg);
+      color: var(--icon-ink);
+      border-radius: 50%;
+      transition: transform var(--speed) var(--ease);
+    }
+
+    &:not(:disabled, [aria-busy="true"]) {
+      @include a.expressive-hover {
+        box-shadow: var(--shadow);
+        svg { transform: rotate(12deg); }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        :global(html:not([data-motion="quiet"], [data-motion="off"])) &:active svg {
+          transform: translateY(1px) scale(.98);
+        }
+      }
+    }
+  }
+
+  .icon {
+    width: 44px;
+    min-height: 44px;
+    padding: 0;
+    background: var(--surface);
+  }
+
+  @media (max-width: a.$mobile) {
+    .button:not(.icon) { font-size: .875rem; padding: 10px 16px; }
+  }
+</style>
