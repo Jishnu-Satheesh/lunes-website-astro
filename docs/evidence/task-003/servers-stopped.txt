@@ -1,0 +1,2 @@
+Preview server stopped with `pnpm exec astro preview stop` (pid 86081).
+Final check: no listeners on 127.0.0.1:4321, 4322 or 4323; no task Chrome or Astro server processes remain.

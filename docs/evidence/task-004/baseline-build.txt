@@ -1,0 +1,19 @@
+$ astro build
+17:24:34 [types] Generated 162ms
+17:24:34 [build] output: "static"
+17:24:34 [build] mode: "static"
+17:24:34 [build] directory: /home/matrix/Documents/lunes-website/dist/
+17:24:34 [build] Collecting build info...
+17:24:34 [build] ✓ Completed in 217ms.
+17:24:34 [build] Building static entrypoints...
+17:24:40 [vite] ✓ built in 6.38s
+17:24:40 [vite] ✓ built in 154ms
+17:24:40 [build] Rearranging server assets...
+
+ generating static routes 
+17:24:41   ├─ /index.html (+72ms) 
+17:24:41 ✓ Completed in 128ms.
+
+17:24:41 [build] ✓ Completed in 6.78s.
+17:24:41 [build] 1 page(s) built in 7.00s
+17:24:41 [build] Complete!

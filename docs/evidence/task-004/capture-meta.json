@@ -1,0 +1,1213 @@
+{
+  "capturedAt": "2026-12-16T14:17:16.728Z",
+  "screenshots": {
+    "desktop-light-hero.png": {
+      "width": 1440,
+      "height": 900,
+      "state": {
+        "bgState": "webgl",
+        "listenerSummary": {
+          "active": {
+            "window:scroll": 2,
+            "window:pageshow": 1,
+            "document:keydown": 1,
+            "document:pointerdown": 1,
+            "hero:pointermove": 1,
+            "hero:pointerleave": 1,
+            "hero:pointercancel": 1,
+            "hero:pointerdown": 1,
+            "window:resize": 1,
+            "document:visibilitychange": 1
+          },
+          "passive": {
+            "window:scroll": true,
+            "hero:pointermove": true,
+            "hero:pointerleave": true,
+            "hero:pointercancel": true,
+            "hero:pointerdown": true,
+            "window:resize": true
+          },
+          "added": 11,
+          "removed": 0,
+          "pointerCaptureCalls": 0,
+          "pointerPreventDefault": 0
+        },
+        "bgRunning": "true",
+        "heroState": "webgl",
+        "heroRunning": "true",
+        "motionMode": "expressive",
+        "theme": "light",
+        "htmlMotion": null,
+        "rafActive": 1,
+        "rafFrames": 109,
+        "rafScheduled": 110,
+        "draws": 110,
+        "fallbackFills": 0,
+        "compiles": 2,
+        "links": 1,
+        "uniforms": {
+          "u_time": 0.6791749999999994,
+          "u_dark": 0,
+          "u_influence": 0,
+          "u_strength": 0.4
+        },
+        "uniform2": {
+          "u_resolution": [
+            766,
+            851
+          ],
+          "u_size": [
+            1425,
+            1584.640625
+          ],
+          "u_pointer": [
+            0,
+            0
+          ]
+        },
+        "wake": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pulse": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ring": {
+          "opacity": "0",
+          "computedOpacity": "0",
+          "display": "block",
+          "transform": "",
+          "active": "false",
+          "pointerEvents": "none",
+          "width": "28px",
+          "height": "28px",
+          "borderWidth": "1px"
+        },
+        "btn": {
+          "hidden": false,
+          "display": "flex",
+          "pressed": "false",
+          "text": "Pause motion",
+          "rect": {
+            "x": 1253.515625,
+            "y": 1528.640625,
+            "w": 107.484375,
+            "h": 44,
+            "bottom": 1572.640625
+          },
+          "bg": "rgb(253, 251, 248)",
+          "color": "rgb(34, 33, 32)"
+        },
+        "canvases": [
+          {
+            "kind": "webgl",
+            "visible": "true",
+            "opacity": "1",
+            "w": 766,
+            "h": 851,
+            "pixels": 651866,
+            "rect": {
+              "w": 1425,
+              "h": 1584.640625
+            }
+          }
+        ],
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1425,
+          "h": 1584.640625
+        },
+        "scroll": {
+          "y": 0,
+          "width": 1425,
+          "client": 1425
+        },
+        "visibility": "visible"
+      }
+    },
+    "desktop-light-hero-full.png": {
+      "width": 1425,
+      "height": 1586,
+      "state": {
+        "bgState": "webgl",
+        "listenerSummary": {
+          "active": {
+            "window:scroll": 2,
+            "window:pageshow": 1,
+            "document:keydown": 1,
+            "document:pointerdown": 1,
+            "hero:pointermove": 1,
+            "hero:pointerleave": 1,
+            "hero:pointercancel": 1,
+            "hero:pointerdown": 1,
+            "window:resize": 1,
+            "document:visibilitychange": 1
+          },
+          "passive": {
+            "window:scroll": true,
+            "hero:pointermove": true,
+            "hero:pointerleave": true,
+            "hero:pointercancel": true,
+            "hero:pointerdown": true,
+            "window:resize": true
+          },
+          "added": 11,
+          "removed": 0,
+          "pointerCaptureCalls": 0,
+          "pointerPreventDefault": 0
+        },
+        "bgRunning": "true",
+        "heroState": "webgl",
+        "heroRunning": "true",
+        "motionMode": "expressive",
+        "theme": "light",
+        "htmlMotion": null,
+        "rafActive": 1,
+        "rafFrames": 126,
+        "rafScheduled": 127,
+        "draws": 127,
+        "fallbackFills": 0,
+        "compiles": 2,
+        "links": 1,
+        "uniforms": {
+          "u_time": 0.7832999999999991,
+          "u_dark": 0,
+          "u_influence": 0,
+          "u_strength": 0.4
+        },
+        "uniform2": {
+          "u_resolution": [
+            1065,
+            1172
+          ],
+          "u_size": [
+            1440,
+            1584.640625
+          ],
+          "u_pointer": [
+            0,
+            0
+          ]
+        },
+        "wake": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pulse": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ring": {
+          "opacity": "0",
+          "computedOpacity": "0",
+          "display": "block",
+          "transform": "",
+          "active": "false",
+          "pointerEvents": "none",
+          "width": "28px",
+          "height": "28px",
+          "borderWidth": "1px"
+        },
+        "btn": {
+          "hidden": false,
+          "display": "flex",
+          "pressed": "false",
+          "text": "Pause motion",
+          "rect": {
+            "x": 1268.515625,
+            "y": 1528.640625,
+            "w": 107.484375,
+            "h": 44,
+            "bottom": 1572.640625
+          },
+          "bg": "rgb(253, 251, 248)",
+          "color": "rgb(34, 33, 32)"
+        },
+        "canvases": [
+          {
+            "kind": "webgl",
+            "visible": "true",
+            "opacity": "1",
+            "w": 1065,
+            "h": 1172,
+            "pixels": 1248180,
+            "rect": {
+              "w": 1440,
+              "h": 1584.640625
+            }
+          }
+        ],
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 1584.640625
+        },
+        "scroll": {
+          "y": 0,
+          "width": 1440,
+          "client": 1440
+        },
+        "visibility": "visible"
+      }
+    },
+    "desktop-light-cursor-active.png": {
+      "width": 1440,
+      "height": 900,
+      "state": {
+        "bgState": "webgl",
+        "listenerSummary": {
+          "active": {
+            "window:scroll": 2,
+            "window:pageshow": 1,
+            "document:keydown": 1,
+            "document:pointerdown": 1,
+            "hero:pointermove": 1,
+            "hero:pointerleave": 1,
+            "hero:pointercancel": 1,
+            "hero:pointerdown": 1,
+            "window:resize": 1,
+            "document:visibilitychange": 1
+          },
+          "passive": {
+            "window:scroll": true,
+            "hero:pointermove": true,
+            "hero:pointerleave": true,
+            "hero:pointercancel": true,
+            "hero:pointerdown": true,
+            "window:resize": true
+          },
+          "added": 11,
+          "removed": 0,
+          "pointerCaptureCalls": 0,
+          "pointerPreventDefault": 0
+        },
+        "bgRunning": "true",
+        "heroState": "webgl",
+        "heroRunning": "true",
+        "motionMode": "expressive",
+        "theme": "light",
+        "htmlMotion": null,
+        "rafActive": 1,
+        "rafFrames": 175,
+        "rafScheduled": 176,
+        "draws": 176,
+        "fallbackFills": 0,
+        "compiles": 2,
+        "links": 1,
+        "uniforms": {
+          "u_time": 1.1207999999999998,
+          "u_dark": 0,
+          "u_influence": 1,
+          "u_strength": 0.4
+        },
+        "uniform2": {
+          "u_resolution": [
+            1060,
+            1178
+          ],
+          "u_size": [
+            1425,
+            1584.640625
+          ],
+          "u_pointer": [
+            90,
+            400
+          ]
+        },
+        "wake": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pulse": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ring": {
+          "opacity": "0.55",
+          "computedOpacity": "0.55",
+          "display": "block",
+          "transform": "translate3d(76px, 386px, 0px) scale(1)",
+          "active": "true",
+          "pointerEvents": "none",
+          "width": "28px",
+          "height": "28px",
+          "borderWidth": "1px"
+        },
+        "btn": {
+          "hidden": false,
+          "display": "flex",
+          "pressed": "false",
+          "text": "Pause motion",
+          "rect": {
+            "x": 1253.515625,
+            "y": 1528.640625,
+            "w": 107.484375,
+            "h": 44,
+            "bottom": 1572.640625
+          },
+          "bg": "rgb(253, 251, 248)",
+          "color": "rgb(34, 33, 32)"
+        },
+        "canvases": [
+          {
+            "kind": "webgl",
+            "visible": "true",
+            "opacity": "1",
+            "w": 1060,
+            "h": 1178,
+            "pixels": 1248680,
+            "rect": {
+              "w": 1425,
+              "h": 1584.640625
+            }
+          }
+        ],
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1425,
+          "h": 1584.640625
+        },
+        "scroll": {
+          "y": 0,
+          "width": 1425,
+          "client": 1425
+        },
+        "visibility": "visible"
+      }
+    },
+    "desktop-dark-hero.png": {
+      "width": 1440,
+      "height": 900,
+      "state": {
+        "bgState": "webgl",
+        "listenerSummary": {
+          "active": {
+            "window:scroll": 2,
+            "window:pageshow": 1,
+            "document:keydown": 1,
+            "document:pointerdown": 1,
+            "hero:pointermove": 1,
+            "hero:pointerleave": 1,
+            "hero:pointercancel": 1,
+            "hero:pointerdown": 1,
+            "window:resize": 1,
+            "document:visibilitychange": 1
+          },
+          "passive": {
+            "window:scroll": true,
+            "hero:pointermove": true,
+            "hero:pointerleave": true,
+            "hero:pointercancel": true,
+            "hero:pointerdown": true,
+            "window:resize": true
+          },
+          "added": 11,
+          "removed": 0,
+          "pointerCaptureCalls": 0,
+          "pointerPreventDefault": 0
+        },
+        "bgRunning": "true",
+        "heroState": "webgl",
+        "heroRunning": "true",
+        "motionMode": "expressive",
+        "theme": "dark",
+        "htmlMotion": null,
+        "rafActive": 1,
+        "rafFrames": 240,
+        "rafScheduled": 241,
+        "draws": 240,
+        "fallbackFills": 0,
+        "compiles": 2,
+        "links": 1,
+        "uniforms": {
+          "u_time": 1.5124250000000024,
+          "u_dark": 1,
+          "u_influence": 1,
+          "u_strength": 0.4
+        },
+        "uniform2": {
+          "u_resolution": [
+            766,
+            851
+          ],
+          "u_size": [
+            1425,
+            1584.640625
+          ],
+          "u_pointer": [
+            90,
+            400
+          ]
+        },
+        "wake": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pulse": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ring": {
+          "opacity": "0.55",
+          "computedOpacity": "0.55",
+          "display": "block",
+          "transform": "translate3d(76px, 386px, 0px) scale(1)",
+          "active": "true",
+          "pointerEvents": "none",
+          "width": "28px",
+          "height": "28px",
+          "borderWidth": "1px"
+        },
+        "btn": {
+          "hidden": false,
+          "display": "flex",
+          "pressed": "false",
+          "text": "Pause motion",
+          "rect": {
+            "x": 1253.515625,
+            "y": 1528.640625,
+            "w": 107.484375,
+            "h": 44,
+            "bottom": 1572.640625
+          },
+          "bg": "rgb(41, 38, 37)",
+          "color": "rgb(251, 245, 239)"
+        },
+        "canvases": [
+          {
+            "kind": "webgl",
+            "visible": "true",
+            "opacity": "1",
+            "w": 766,
+            "h": 851,
+            "pixels": 651866,
+            "rect": {
+              "w": 1425,
+              "h": 1584.640625
+            }
+          }
+        ],
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1425,
+          "h": 1584.640625
+        },
+        "scroll": {
+          "y": 0,
+          "width": 1425,
+          "client": 1425
+        },
+        "visibility": "visible"
+      }
+    },
+    "desktop-dark-paused-full.png": {
+      "width": 1425,
+      "height": 1586,
+      "state": {
+        "bgState": "paused",
+        "listenerSummary": {
+          "active": {
+            "window:scroll": 2,
+            "window:pageshow": 1,
+            "document:keydown": 1,
+            "document:pointerdown": 1,
+            "hero:pointermove": 1,
+            "hero:pointerleave": 1,
+            "hero:pointercancel": 1,
+            "hero:pointerdown": 1,
+            "window:resize": 1,
+            "document:visibilitychange": 1
+          },
+          "passive": {
+            "window:scroll": true,
+            "hero:pointermove": true,
+            "hero:pointerleave": true,
+            "hero:pointercancel": true,
+            "hero:pointerdown": true,
+            "window:resize": true
+          },
+          "added": 11,
+          "removed": 0,
+          "pointerCaptureCalls": 0,
+          "pointerPreventDefault": 0
+        },
+        "bgRunning": "false",
+        "heroState": "paused",
+        "heroRunning": "false",
+        "motionMode": "expressive",
+        "theme": "dark",
+        "htmlMotion": null,
+        "rafActive": 0,
+        "rafFrames": 240,
+        "rafScheduled": 241,
+        "draws": 243,
+        "fallbackFills": 0,
+        "compiles": 2,
+        "links": 1,
+        "uniforms": {
+          "u_time": 1.5124250000000024,
+          "u_dark": 1,
+          "u_influence": 0,
+          "u_strength": 0.4
+        },
+        "uniform2": {
+          "u_resolution": [
+            1065,
+            1172
+          ],
+          "u_size": [
+            1440,
+            1584.640625
+          ],
+          "u_pointer": [
+            90,
+            400
+          ]
+        },
+        "wake": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pulse": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ring": {
+          "opacity": "0",
+          "computedOpacity": "0",
+          "display": "none",
+          "transform": "translate3d(76px, 386px, 0px) scale(1)",
+          "active": "false",
+          "pointerEvents": "none",
+          "width": "28px",
+          "height": "28px",
+          "borderWidth": "1px"
+        },
+        "btn": {
+          "hidden": false,
+          "display": "flex",
+          "pressed": "true",
+          "text": "Resume motion",
+          "rect": {
+            "x": 1256.4375,
+            "y": 1528.640625,
+            "w": 119.5625,
+            "h": 44,
+            "bottom": 1572.640625
+          },
+          "bg": "rgb(71, 52, 44)",
+          "color": "rgb(251, 245, 239)"
+        },
+        "canvases": [
+          {
+            "kind": "webgl",
+            "visible": "true",
+            "opacity": "1",
+            "w": 1065,
+            "h": 1172,
+            "pixels": 1248180,
+            "rect": {
+              "w": 1440,
+              "h": 1584.640625
+            }
+          }
+        ],
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 1584.640625
+        },
+        "scroll": {
+          "y": 0,
+          "width": 1440,
+          "client": 1440
+        },
+        "visibility": "visible"
+      }
+    },
+    "mobile-light-hero.png": {
+      "width": 390,
+      "height": 844,
+      "state": {
+        "bgState": "webgl",
+        "listenerSummary": {
+          "active": {
+            "window:scroll": 2,
+            "window:pageshow": 1,
+            "document:keydown": 1,
+            "document:pointerdown": 1,
+            "hero:pointermove": 1,
+            "hero:pointerleave": 1,
+            "hero:pointercancel": 1,
+            "hero:pointerdown": 1,
+            "window:resize": 1,
+            "document:visibilitychange": 1
+          },
+          "passive": {
+            "window:scroll": true,
+            "hero:pointermove": true,
+            "hero:pointerleave": true,
+            "hero:pointercancel": true,
+            "hero:pointerdown": true,
+            "window:resize": true
+          },
+          "added": 11,
+          "removed": 0,
+          "pointerCaptureCalls": 0,
+          "pointerPreventDefault": 0
+        },
+        "bgRunning": "true",
+        "heroState": "webgl",
+        "heroRunning": "true",
+        "motionMode": "expressive",
+        "theme": "light",
+        "htmlMotion": null,
+        "rafActive": 1,
+        "rafFrames": 122,
+        "rafScheduled": 123,
+        "draws": 123,
+        "fallbackFills": 0,
+        "compiles": 2,
+        "links": 1,
+        "uniforms": {
+          "u_time": 0.5124999999999993,
+          "u_dark": 0,
+          "u_influence": 0,
+          "u_strength": 0.4
+        },
+        "uniform2": {
+          "u_resolution": [
+            390,
+            810
+          ],
+          "u_size": [
+            390,
+            810.53125
+          ],
+          "u_pointer": [
+            0,
+            0
+          ]
+        },
+        "wake": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pulse": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ring": {
+          "opacity": "0",
+          "computedOpacity": "0",
+          "display": "none",
+          "transform": "",
+          "active": "false",
+          "pointerEvents": "none",
+          "width": "28px",
+          "height": "28px",
+          "borderWidth": "1px"
+        },
+        "btn": {
+          "hidden": false,
+          "display": "flex",
+          "pressed": "false",
+          "text": "Pause motion",
+          "rect": {
+            "x": 262.515625,
+            "y": 758.53125,
+            "w": 107.484375,
+            "h": 44,
+            "bottom": 802.53125
+          },
+          "bg": "rgb(253, 251, 248)",
+          "color": "rgb(34, 33, 32)"
+        },
+        "canvases": [
+          {
+            "kind": "webgl",
+            "visible": "true",
+            "opacity": "1",
+            "w": 390,
+            "h": 810,
+            "pixels": 315900,
+            "rect": {
+              "w": 390,
+              "h": 810.53125
+            }
+          }
+        ],
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 810.53125
+        },
+        "scroll": {
+          "y": 0,
+          "width": 390,
+          "client": 390
+        },
+        "visibility": "visible"
+      }
+    },
+    "mobile-dark-hero.png": {
+      "width": 390,
+      "height": 844,
+      "state": {
+        "bgState": "webgl",
+        "listenerSummary": {
+          "active": {
+            "window:scroll": 2,
+            "window:pageshow": 1,
+            "document:keydown": 1,
+            "document:pointerdown": 1,
+            "hero:pointermove": 1,
+            "hero:pointerleave": 1,
+            "hero:pointercancel": 1,
+            "hero:pointerdown": 1,
+            "window:resize": 1,
+            "document:visibilitychange": 1
+          },
+          "passive": {
+            "window:scroll": true,
+            "hero:pointermove": true,
+            "hero:pointerleave": true,
+            "hero:pointercancel": true,
+            "hero:pointerdown": true,
+            "window:resize": true
+          },
+          "added": 11,
+          "removed": 0,
+          "pointerCaptureCalls": 0,
+          "pointerPreventDefault": 0
+        },
+        "bgRunning": "true",
+        "heroState": "webgl",
+        "heroRunning": "true",
+        "motionMode": "expressive",
+        "theme": "dark",
+        "htmlMotion": null,
+        "rafActive": 1,
+        "rafFrames": 183,
+        "rafScheduled": 184,
+        "draws": 183,
+        "fallbackFills": 0,
+        "compiles": 2,
+        "links": 1,
+        "uniforms": {
+          "u_time": 0.7583249999999987,
+          "u_dark": 1,
+          "u_influence": 0,
+          "u_strength": 0.4
+        },
+        "uniform2": {
+          "u_resolution": [
+            390,
+            810
+          ],
+          "u_size": [
+            390,
+            810.53125
+          ],
+          "u_pointer": [
+            0,
+            0
+          ]
+        },
+        "wake": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "pulse": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "ring": {
+          "opacity": "0",
+          "computedOpacity": "0",
+          "display": "none",
+          "transform": "",
+          "active": "false",
+          "pointerEvents": "none",
+          "width": "28px",
+          "height": "28px",
+          "borderWidth": "1px"
+        },
+        "btn": {
+          "hidden": false,
+          "display": "flex",
+          "pressed": "false",
+          "text": "Pause motion",
+          "rect": {
+            "x": 262.515625,
+            "y": 758.53125,
+            "w": 107.484375,
+            "h": 44,
+            "bottom": 802.53125
+          },
+          "bg": "rgb(41, 38, 37)",
+          "color": "rgb(251, 245, 239)"
+        },
+        "canvases": [
+          {
+            "kind": "webgl",
+            "visible": "true",
+            "opacity": "1",
+            "w": 390,
+            "h": 810,
+            "pixels": 315900,
+            "rect": {
+              "w": 390,
+              "h": 810.53125
+            }
+          }
+        ],
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 810.53125
+        },
+        "scroll": {
+          "y": 0,
+          "width": 390,
+          "client": 390
+        },
+        "visibility": "visible"
+      }
+    },
+    "desktop-light-canvas2d-fallback.png": {
+      "width": 1440,
+      "height": 900,
+      "state": {
+        "bgState": "canvas2d",
+        "listenerSummary": {
+          "active": {
+            "window:scroll": 2,
+            "window:pageshow": 1,
+            "document:keydown": 1,
+            "document:pointerdown": 1,
+            "hero:pointermove": 1,
+            "hero:pointerleave": 1,
+            "hero:pointercancel": 1,
+            "hero:pointerdown": 1,
+            "window:resize": 1,
+            "document:visibilitychange": 1
+          },
+          "passive": {
+            "window:scroll": true,
+            "hero:pointermove": true,
+            "hero:pointerleave": true,
+            "hero:pointercancel": true,
+            "hero:pointerdown": true,
+            "window:resize": true
+          },
+          "added": 11,
+          "removed": 0,
+          "pointerCaptureCalls": 0,
+          "pointerPreventDefault": 0
+        },
+        "bgRunning": "true",
+        "heroState": "canvas2d",
+        "heroRunning": "true",
+        "motionMode": "expressive",
+        "theme": "light",
+        "htmlMotion": null,
+        "rafActive": 1,
+        "rafFrames": 148,
+        "rafScheduled": 149,
+        "draws": 0,
+        "fallbackFills": 3874,
+        "compiles": 0,
+        "links": 0,
+        "uniforms": {},
+        "uniform2": {},
+        "wake": null,
+        "pulse": null,
+        "ring": {
+          "opacity": "0",
+          "computedOpacity": "0",
+          "display": "block",
+          "transform": "",
+          "active": "false",
+          "pointerEvents": "none",
+          "width": "28px",
+          "height": "28px",
+          "borderWidth": "1px"
+        },
+        "btn": {
+          "hidden": false,
+          "display": "flex",
+          "pressed": "false",
+          "text": "Pause motion",
+          "rect": {
+            "x": 1253.515625,
+            "y": 1528.640625,
+            "w": 107.484375,
+            "h": 44,
+            "bottom": 1572.640625
+          },
+          "bg": "rgb(253, 251, 248)",
+          "color": "rgb(34, 33, 32)"
+        },
+        "canvases": [
+          {
+            "kind": "fallback",
+            "visible": "true",
+            "opacity": "1",
+            "w": 840,
+            "h": 935,
+            "pixels": 785400,
+            "rect": {
+              "w": 1425,
+              "h": 1584.640625
+            }
+          }
+        ],
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1425,
+          "h": 1584.640625
+        },
+        "scroll": {
+          "y": 0,
+          "width": 1425,
+          "client": 1425
+        },
+        "visibility": "visible"
+      }
+    }
+  }
+}

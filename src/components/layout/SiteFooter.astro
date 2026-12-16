@@ -1,0 +1,88 @@
+---
+import Container from '../ui/Container.astro';
+import ThemeToggle from '../ui/ThemeToggle.astro';
+import { HOME_HREF } from '../../lib/navigation/navigation';
+
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <Container class="footer-inner">
+    <div class="footer-brand">
+      <a class="footer-wordmark" href={HOME_HREF}>
+        Lunes<span class="footer-dot" aria-hidden="true">.</span>
+      </a>
+      <p class="footer-copy">© {year} Lunes</p>
+    </div>
+
+    <div class="footer-theme">
+      <span class="footer-theme-label" aria-hidden="true">Theme</span>
+      <ThemeToggle />
+    </div>
+  </Container>
+</footer>
+
+<style lang="scss">
+  @use '../../styles/abstracts' as a;
+
+  .site-footer {
+    background: var(--canvas);
+  }
+
+  .footer-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-16);
+    padding-block: var(--space-32);
+    border-top: 1px solid var(--line);
+  }
+
+  .footer-brand {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-16);
+    min-width: 0;
+  }
+
+  .footer-wordmark {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--ink);
+    font-family: var(--display);
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -.05em;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .footer-dot {
+    color: var(--brand);
+  }
+
+  .footer-copy {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .footer-theme {
+    display: flex;
+    align-items: center;
+    flex: none;
+    gap: 10px;
+  }
+
+  .footer-theme-label {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  :global(html:not(.js)) .footer-theme-label {
+    display: none;
+  }
+</style>

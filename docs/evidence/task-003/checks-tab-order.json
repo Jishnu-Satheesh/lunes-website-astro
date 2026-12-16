@@ -1,0 +1,79 @@
+{
+  "viewport": "desktop 1440x900",
+  "sequence": [
+    {
+      "tag": "A",
+      "cls": "skip",
+      "label": null,
+      "href": "#main",
+      "text": "Skip to content",
+      "disabled": null
+    },
+    {
+      "tag": "A",
+      "cls": "wordmark",
+      "label": null,
+      "href": "/",
+      "text": "Lunes.",
+      "disabled": null
+    },
+    {
+      "tag": "A",
+      "cls": "nav-link",
+      "label": null,
+      "href": "/#product",
+      "text": "Product",
+      "disabled": null
+    },
+    {
+      "tag": "BUTTON",
+      "cls": "theme-switch",
+      "label": "Dark theme",
+      "href": null,
+      "text": "",
+      "disabled": false
+    },
+    {
+      "tag": "A",
+      "cls": "button primary header-cta",
+      "label": null,
+      "href": "/#product",
+      "text": "Explore Lunes",
+      "disabled": null
+    },
+    {
+      "tag": "A",
+      "cls": "button primary hero-cta-primary",
+      "label": null,
+      "href": "/#product",
+      "text": "Explore Lunes",
+      "disabled": null
+    },
+    {
+      "tag": "BODY",
+      "cls": "",
+      "label": null,
+      "href": null,
+      "text": "Skip to contentLunes.ProductHow it works",
+      "disabled": null
+    },
+    {
+      "tag": "A",
+      "cls": "skip",
+      "label": null,
+      "href": "#main",
+      "text": "Skip to content",
+      "disabled": null
+    },
+    {
+      "tag": "A",
+      "cls": "wordmark",
+      "label": null,
+      "href": "/",
+      "text": "Lunes.",
+      "disabled": null
+    }
+  ],
+  "pendingTabbable": 0,
+  "secondaryDisabled": true
+}

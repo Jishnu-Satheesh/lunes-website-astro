@@ -16,6 +16,7 @@ const { title, description, lang = 'en', noindex } = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <script is:inline>
+      document.documentElement.classList.add('js');
       try {
         if (localStorage.getItem('lunes-theme') === 'dark') {
           document.documentElement.dataset.theme = 'dark';
@@ -28,7 +29,9 @@ const { title, description, lang = 'en', noindex } = Astro.props;
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
+    <slot name="header" />
     <main id="main" tabindex="-1"><slot /></main>
+    <slot name="footer" />
   </body>
 </html>
 
@@ -36,7 +39,7 @@ const { title, description, lang = 'en', noindex } = Astro.props;
   .skip {
     position: absolute;
     inset: var(--space-8) auto auto var(--space-8);
-    z-index: 1;
+    z-index: 30;
     padding: var(--space-12);
     background: var(--surface);
     transform: translateY(-150%);

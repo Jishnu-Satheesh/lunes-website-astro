@@ -1,0 +1,2777 @@
+{
+  "results": [
+    {
+      "name": "matrix light @319px",
+      "result": "PASS",
+      "value": {
+        "theme": "light",
+        "width": 319,
+        "height": 844,
+        "clientWidth": 304,
+        "scrollWidth": 304,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 304,
+          "h": 814,
+          "pixels": 247456,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 176.515625,
+          "y": 762.1875,
+          "w": 107.484375,
+          "h": 44,
+          "right": 284,
+          "bottom": 806.1875
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 12,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(253, 251, 248)",
+          "color": "rgb(34, 33, 32)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": null,
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(245, 242, 238)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 304,
+          "h": 814.1875,
+          "right": 304,
+          "bottom": 814.1875
+        },
+        "previewRect": {
+          "x": 20,
+          "y": 552.1875,
+          "w": 264,
+          "h": 198,
+          "right": 284,
+          "bottom": 750.1875
+        },
+        "copyRect": {
+          "x": 20,
+          "y": 128,
+          "w": 264,
+          "h": 376.1875,
+          "right": 284,
+          "bottom": 504.1875
+        },
+        "mascotRect": {
+          "x": 192,
+          "y": 512.1875,
+          "w": 80,
+          "h": 69.15625,
+          "right": 272,
+          "bottom": 581.34375
+        }
+      }
+    },
+    {
+      "name": "matrix light @390px",
+      "result": "PASS",
+      "value": {
+        "theme": "light",
+        "width": 390,
+        "height": 844,
+        "clientWidth": 375,
+        "scrollWidth": 375,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 375,
+          "h": 799,
+          "pixels": 299625,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 247.515625,
+          "y": 747.28125,
+          "w": 107.484375,
+          "h": 44,
+          "right": 355,
+          "bottom": 791.28125
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 12,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(253, 251, 248)",
+          "color": "rgb(34, 33, 32)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0.00002073097414845293,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": null,
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(245, 242, 238)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 375,
+          "h": 799.28125,
+          "right": 375,
+          "bottom": 799.28125
+        },
+        "previewRect": {
+          "x": 20,
+          "y": 484.046875,
+          "w": 334.984375,
+          "h": 251.234375,
+          "right": 354.984375,
+          "bottom": 735.28125
+        },
+        "copyRect": {
+          "x": 20,
+          "y": 128,
+          "w": 334.984375,
+          "h": 308.046875,
+          "right": 354.984375,
+          "bottom": 436.046875
+        },
+        "mascotRect": {
+          "x": 262.984375,
+          "y": 444.046875,
+          "w": 80,
+          "h": 69.15625,
+          "right": 342.984375,
+          "bottom": 513.203125
+        }
+      }
+    },
+    {
+      "name": "matrix light @640px",
+      "result": "PASS",
+      "value": {
+        "theme": "light",
+        "width": 640,
+        "height": 844,
+        "clientWidth": 625,
+        "scrollWidth": 625,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 625,
+          "h": 1008,
+          "pixels": 630000,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 487.046875,
+          "y": 956.1875,
+          "w": 107.484375,
+          "h": 44,
+          "right": 594.53125,
+          "bottom": 1000.1875
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 12,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(253, 251, 248)",
+          "color": "rgb(34, 33, 32)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0.000012311935190023604,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": null,
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(245, 242, 238)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 625,
+          "h": 1008.1875,
+          "right": 625,
+          "bottom": 1008.1875
+        },
+        "previewRect": {
+          "x": 30.46875,
+          "y": 521.15625,
+          "w": 564.046875,
+          "h": 423.03125,
+          "right": 594.515625,
+          "bottom": 944.1875
+        },
+        "copyRect": {
+          "x": 30.46875,
+          "y": 139.421875,
+          "w": 564.046875,
+          "h": 322.3125,
+          "right": 594.515625,
+          "bottom": 461.734375
+        },
+        "mascotRect": {
+          "x": 502.515625,
+          "y": 481.15625,
+          "w": 80,
+          "h": 69.15625,
+          "right": 582.515625,
+          "bottom": 550.3125
+        }
+      }
+    },
+    {
+      "name": "matrix light @768px",
+      "result": "PASS",
+      "value": {
+        "theme": "light",
+        "width": 768,
+        "height": 844,
+        "clientWidth": 753,
+        "scrollWidth": 753,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 753,
+          "h": 1051,
+          "pixels": 791403,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 609.6875,
+          "y": 995.46875,
+          "w": 107.484375,
+          "h": 44,
+          "right": 717.171875,
+          "bottom": 1039.46875
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 19.515625,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(253, 251, 248)",
+          "color": "rgb(34, 33, 32)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0.000029355643622386296,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": null,
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(245, 242, 238)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 753,
+          "h": 1051.46875,
+          "right": 753,
+          "bottom": 1051.46875
+        },
+        "previewRect": {
+          "x": 35.84375,
+          "y": 550.140625,
+          "w": 681.3125,
+          "h": 425.8125,
+          "right": 717.15625,
+          "bottom": 975.953125
+        },
+        "copyRect": {
+          "x": 35.84375,
+          "y": 161.265625,
+          "w": 681.3125,
+          "h": 323.609375,
+          "right": 717.15625,
+          "bottom": 484.875
+        },
+        "mascotRect": {
+          "x": 577.15625,
+          "y": 500.875,
+          "w": 110,
+          "h": 95.09375,
+          "right": 687.15625,
+          "bottom": 595.96875
+        }
+      }
+    },
+    {
+      "name": "matrix light @1000px",
+      "result": "PASS",
+      "value": {
+        "theme": "light",
+        "width": 1000,
+        "height": 900,
+        "clientWidth": 985,
+        "scrollWidth": 985,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 985,
+          "h": 1246,
+          "pixels": 1227310,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 831.96875,
+          "y": 1190.203125,
+          "w": 107.484375,
+          "h": 44,
+          "right": 939.453125,
+          "bottom": 1234.203125
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 26.578125,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(253, 251, 248)",
+          "color": "rgb(34, 33, 32)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": null,
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(245, 242, 238)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 985,
+          "h": 1246.203125,
+          "right": 985,
+          "bottom": 1246.203125
+        },
+        "previewRect": {
+          "x": 45.5625,
+          "y": 604.953125,
+          "w": 893.875,
+          "h": 558.671875,
+          "right": 939.4375,
+          "bottom": 1163.625
+        },
+        "copyRect": {
+          "x": 112.5,
+          "y": 171.875,
+          "w": 760,
+          "h": 357.203125,
+          "right": 872.5,
+          "bottom": 529.078125
+        },
+        "mascotRect": {
+          "x": 799.4375,
+          "y": 545.078125,
+          "w": 110,
+          "h": 95.09375,
+          "right": 909.4375,
+          "bottom": 640.171875
+        }
+      }
+    },
+    {
+      "name": "matrix light @1001px",
+      "result": "PASS",
+      "value": {
+        "theme": "light",
+        "width": 1001,
+        "height": 900,
+        "clientWidth": 986,
+        "scrollWidth": 986,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 986,
+          "h": 1247,
+          "pixels": 1229542,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 832.921875,
+          "y": 1191.046875,
+          "w": 107.484375,
+          "h": 44,
+          "right": 940.40625,
+          "bottom": 1235.046875
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 26.609375,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(253, 251, 248)",
+          "color": "rgb(34, 33, 32)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0.00001117599396494029,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": null,
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(245, 242, 238)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 986,
+          "h": 1247.046875,
+          "right": 986,
+          "bottom": 1247.046875
+        },
+        "previewRect": {
+          "x": 45.609375,
+          "y": 605.203125,
+          "w": 894.78125,
+          "h": 559.234375,
+          "right": 940.390625,
+          "bottom": 1164.4375
+        },
+        "copyRect": {
+          "x": 113,
+          "y": 171.921875,
+          "w": 760,
+          "h": 357.359375,
+          "right": 873,
+          "bottom": 529.28125
+        },
+        "mascotRect": {
+          "x": 800.390625,
+          "y": 545.28125,
+          "w": 110,
+          "h": 95.09375,
+          "right": 910.390625,
+          "bottom": 640.375
+        }
+      }
+    },
+    {
+      "name": "matrix light @1440px",
+      "result": "PASS",
+      "value": {
+        "theme": "light",
+        "width": 1440,
+        "height": 900,
+        "clientWidth": 1425,
+        "scrollWidth": 1425,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 1060,
+          "h": 1178,
+          "pixels": 1248680,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 1253.515625,
+          "y": 1528.640625,
+          "w": 107.484375,
+          "h": 44,
+          "right": 1361,
+          "bottom": 1572.640625
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 40,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(253, 251, 248)",
+          "color": "rgb(34, 33, 32)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": null,
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(245, 242, 238)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1425,
+          "h": 1584.640625,
+          "right": 1425,
+          "bottom": 1584.640625
+        },
+        "previewRect": {
+          "x": 92.5,
+          "y": 713.640625,
+          "w": 1240,
+          "h": 775,
+          "right": 1332.5,
+          "bottom": 1488.640625
+        },
+        "copyRect": {
+          "x": 332.5,
+          "y": 191.984375,
+          "w": 760,
+          "h": 425.671875,
+          "right": 1092.5,
+          "bottom": 617.65625
+        },
+        "mascotRect": {
+          "x": 1192.5,
+          "y": 633.65625,
+          "w": 110,
+          "h": 95.09375,
+          "right": 1302.5,
+          "bottom": 728.75
+        }
+      }
+    },
+    {
+      "name": "matrix light @1920px",
+      "result": "PASS",
+      "value": {
+        "theme": "light",
+        "width": 1920,
+        "height": 900,
+        "clientWidth": 1905,
+        "scrollWidth": 1905,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 1225,
+          "h": 1019,
+          "pixels": 1248275,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 1733.515625,
+          "y": 1528.671875,
+          "w": 107.484375,
+          "h": 44,
+          "right": 1841,
+          "bottom": 1572.671875
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 40,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(253, 251, 248)",
+          "color": "rgb(34, 33, 32)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": null,
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(245, 242, 238)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1905,
+          "h": 1584.671875,
+          "right": 1905,
+          "bottom": 1584.671875
+        },
+        "previewRect": {
+          "x": 332.5,
+          "y": 713.671875,
+          "w": 1240,
+          "h": 775,
+          "right": 1572.5,
+          "bottom": 1488.671875
+        },
+        "copyRect": {
+          "x": 572.5,
+          "y": 192,
+          "w": 760,
+          "h": 425.671875,
+          "right": 1332.5,
+          "bottom": 617.671875
+        },
+        "mascotRect": {
+          "x": 1432.5,
+          "y": 633.671875,
+          "w": 110,
+          "h": 95.09375,
+          "right": 1542.5,
+          "bottom": 728.765625
+        }
+      }
+    },
+    {
+      "name": "matrix dark @319px",
+      "result": "PASS",
+      "value": {
+        "theme": "dark",
+        "width": 319,
+        "height": 844,
+        "clientWidth": 304,
+        "scrollWidth": 304,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 304,
+          "h": 814,
+          "pixels": 247456,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 176.515625,
+          "y": 762.1875,
+          "w": 107.484375,
+          "h": 44,
+          "right": 284,
+          "bottom": 806.1875
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 12,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(41, 38, 37)",
+          "color": "rgb(251, 245, 239)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": "dark",
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(29, 29, 30)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 304,
+          "h": 814.1875,
+          "right": 304,
+          "bottom": 814.1875
+        },
+        "previewRect": {
+          "x": 20,
+          "y": 552.1875,
+          "w": 264,
+          "h": 198,
+          "right": 284,
+          "bottom": 750.1875
+        },
+        "copyRect": {
+          "x": 20,
+          "y": 128,
+          "w": 264,
+          "h": 376.1875,
+          "right": 284,
+          "bottom": 504.1875
+        },
+        "mascotRect": {
+          "x": 192,
+          "y": 512.1875,
+          "w": 80,
+          "h": 69.15625,
+          "right": 272,
+          "bottom": 581.34375
+        }
+      }
+    },
+    {
+      "name": "matrix dark @390px",
+      "result": "PASS",
+      "value": {
+        "theme": "dark",
+        "width": 390,
+        "height": 844,
+        "clientWidth": 375,
+        "scrollWidth": 375,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 375,
+          "h": 799,
+          "pixels": 299625,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 247.515625,
+          "y": 747.28125,
+          "w": 107.484375,
+          "h": 44,
+          "right": 355,
+          "bottom": 791.28125
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 12,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(41, 38, 37)",
+          "color": "rgb(251, 245, 239)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0.00002073097414845293,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": "dark",
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(29, 29, 30)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 375,
+          "h": 799.28125,
+          "right": 375,
+          "bottom": 799.28125
+        },
+        "previewRect": {
+          "x": 20,
+          "y": 484.046875,
+          "w": 334.984375,
+          "h": 251.234375,
+          "right": 354.984375,
+          "bottom": 735.28125
+        },
+        "copyRect": {
+          "x": 20,
+          "y": 128,
+          "w": 334.984375,
+          "h": 308.046875,
+          "right": 354.984375,
+          "bottom": 436.046875
+        },
+        "mascotRect": {
+          "x": 262.984375,
+          "y": 444.046875,
+          "w": 80,
+          "h": 69.15625,
+          "right": 342.984375,
+          "bottom": 513.203125
+        }
+      }
+    },
+    {
+      "name": "matrix dark @640px",
+      "result": "PASS",
+      "value": {
+        "theme": "dark",
+        "width": 640,
+        "height": 844,
+        "clientWidth": 625,
+        "scrollWidth": 625,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 625,
+          "h": 1008,
+          "pixels": 630000,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 487.046875,
+          "y": 956.1875,
+          "w": 107.484375,
+          "h": 44,
+          "right": 594.53125,
+          "bottom": 1000.1875
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 12,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(41, 38, 37)",
+          "color": "rgb(251, 245, 239)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0.000012311935190023604,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": "dark",
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(29, 29, 30)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 625,
+          "h": 1008.1875,
+          "right": 625,
+          "bottom": 1008.1875
+        },
+        "previewRect": {
+          "x": 30.46875,
+          "y": 521.15625,
+          "w": 564.046875,
+          "h": 423.03125,
+          "right": 594.515625,
+          "bottom": 944.1875
+        },
+        "copyRect": {
+          "x": 30.46875,
+          "y": 139.421875,
+          "w": 564.046875,
+          "h": 322.3125,
+          "right": 594.515625,
+          "bottom": 461.734375
+        },
+        "mascotRect": {
+          "x": 502.515625,
+          "y": 481.15625,
+          "w": 80,
+          "h": 69.15625,
+          "right": 582.515625,
+          "bottom": 550.3125
+        }
+      }
+    },
+    {
+      "name": "matrix dark @768px",
+      "result": "PASS",
+      "value": {
+        "theme": "dark",
+        "width": 768,
+        "height": 844,
+        "clientWidth": 753,
+        "scrollWidth": 753,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 753,
+          "h": 1051,
+          "pixels": 791403,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 609.6875,
+          "y": 995.46875,
+          "w": 107.484375,
+          "h": 44,
+          "right": 717.171875,
+          "bottom": 1039.46875
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 19.515625,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(41, 38, 37)",
+          "color": "rgb(251, 245, 239)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0.000029355643622386296,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": "dark",
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(29, 29, 30)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 753,
+          "h": 1051.46875,
+          "right": 753,
+          "bottom": 1051.46875
+        },
+        "previewRect": {
+          "x": 35.84375,
+          "y": 550.140625,
+          "w": 681.3125,
+          "h": 425.8125,
+          "right": 717.15625,
+          "bottom": 975.953125
+        },
+        "copyRect": {
+          "x": 35.84375,
+          "y": 161.265625,
+          "w": 681.3125,
+          "h": 323.609375,
+          "right": 717.15625,
+          "bottom": 484.875
+        },
+        "mascotRect": {
+          "x": 577.15625,
+          "y": 500.875,
+          "w": 110,
+          "h": 95.09375,
+          "right": 687.15625,
+          "bottom": 595.96875
+        }
+      }
+    },
+    {
+      "name": "matrix dark @1000px",
+      "result": "PASS",
+      "value": {
+        "theme": "dark",
+        "width": 1000,
+        "height": 900,
+        "clientWidth": 985,
+        "scrollWidth": 985,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 985,
+          "h": 1246,
+          "pixels": 1227310,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 831.96875,
+          "y": 1190.203125,
+          "w": 107.484375,
+          "h": 44,
+          "right": 939.453125,
+          "bottom": 1234.203125
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 26.578125,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(41, 38, 37)",
+          "color": "rgb(251, 245, 239)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": "dark",
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(29, 29, 30)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 985,
+          "h": 1246.203125,
+          "right": 985,
+          "bottom": 1246.203125
+        },
+        "previewRect": {
+          "x": 45.5625,
+          "y": 604.953125,
+          "w": 893.875,
+          "h": 558.671875,
+          "right": 939.4375,
+          "bottom": 1163.625
+        },
+        "copyRect": {
+          "x": 112.5,
+          "y": 171.875,
+          "w": 760,
+          "h": 357.203125,
+          "right": 872.5,
+          "bottom": 529.078125
+        },
+        "mascotRect": {
+          "x": 799.4375,
+          "y": 545.078125,
+          "w": 110,
+          "h": 95.09375,
+          "right": 909.4375,
+          "bottom": 640.171875
+        }
+      }
+    },
+    {
+      "name": "matrix dark @1001px",
+      "result": "PASS",
+      "value": {
+        "theme": "dark",
+        "width": 1001,
+        "height": 900,
+        "clientWidth": 986,
+        "scrollWidth": 986,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 986,
+          "h": 1247,
+          "pixels": 1229542,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 832.921875,
+          "y": 1191.046875,
+          "w": 107.484375,
+          "h": 44,
+          "right": 940.40625,
+          "bottom": 1235.046875
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 26.609375,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(41, 38, 37)",
+          "color": "rgb(251, 245, 239)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0.00001117599396494029,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": "dark",
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(29, 29, 30)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 986,
+          "h": 1247.046875,
+          "right": 986,
+          "bottom": 1247.046875
+        },
+        "previewRect": {
+          "x": 45.609375,
+          "y": 605.203125,
+          "w": 894.78125,
+          "h": 559.234375,
+          "right": 940.390625,
+          "bottom": 1164.4375
+        },
+        "copyRect": {
+          "x": 113,
+          "y": 171.921875,
+          "w": 760,
+          "h": 357.359375,
+          "right": 873,
+          "bottom": 529.28125
+        },
+        "mascotRect": {
+          "x": 800.390625,
+          "y": 545.28125,
+          "w": 110,
+          "h": 95.09375,
+          "right": 910.390625,
+          "bottom": 640.375
+        }
+      }
+    },
+    {
+      "name": "matrix dark @1440px",
+      "result": "PASS",
+      "value": {
+        "theme": "dark",
+        "width": 1440,
+        "height": 900,
+        "clientWidth": 1425,
+        "scrollWidth": 1425,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 1060,
+          "h": 1178,
+          "pixels": 1248680,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 1253.515625,
+          "y": 1528.640625,
+          "w": 107.484375,
+          "h": 44,
+          "right": 1361,
+          "bottom": 1572.640625
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 40,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(41, 38, 37)",
+          "color": "rgb(251, 245, 239)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": "dark",
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(29, 29, 30)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1425,
+          "h": 1584.640625,
+          "right": 1425,
+          "bottom": 1584.640625
+        },
+        "previewRect": {
+          "x": 92.5,
+          "y": 713.640625,
+          "w": 1240,
+          "h": 775,
+          "right": 1332.5,
+          "bottom": 1488.640625
+        },
+        "copyRect": {
+          "x": 332.5,
+          "y": 191.984375,
+          "w": 760,
+          "h": 425.671875,
+          "right": 1092.5,
+          "bottom": 617.65625
+        },
+        "mascotRect": {
+          "x": 1192.5,
+          "y": 633.65625,
+          "w": 110,
+          "h": 95.09375,
+          "right": 1302.5,
+          "bottom": 728.75
+        }
+      }
+    },
+    {
+      "name": "matrix dark @1920px",
+      "result": "PASS",
+      "value": {
+        "theme": "dark",
+        "width": 1920,
+        "height": 900,
+        "clientWidth": 1905,
+        "scrollWidth": 1905,
+        "overflow": true,
+        "rendererState": "webgl",
+        "running": "true",
+        "canvas": {
+          "w": 1225,
+          "h": 1019,
+          "pixels": 1248275,
+          "visible": "true"
+        },
+        "canvasRectMatchesHero": true,
+        "btn": {
+          "x": 1733.515625,
+          "y": 1528.671875,
+          "w": 107.484375,
+          "h": 44,
+          "right": 1841,
+          "bottom": 1572.671875
+        },
+        "btnText": "Pause motion",
+        "btnHidden": false,
+        "btnInside": true,
+        "btnGapAbovePreview": 40,
+        "overlap": false,
+        "btnStyle": {
+          "display": "flex",
+          "minHeight": "44px",
+          "fontSize": "13px",
+          "position": "absolute",
+          "bg": "rgb(41, 38, 37)",
+          "color": "rgb(251, 245, 239)"
+        },
+        "h1Text": "Makethemlook.",
+        "h1Inside": true,
+        "previewEmpty": true,
+        "previewRole": "img",
+        "previewLabel": "Blank reserved product preview",
+        "previewRatio": 0,
+        "mascotPointerEvents": "none",
+        "themeMatch": true,
+        "stored": "dark",
+        "heroBgNotNone": true,
+        "bodyBg": "rgb(29, 29, 30)",
+        "nativeCursor": true,
+        "heroRect": {
+          "x": 0,
+          "y": 0,
+          "w": 1905,
+          "h": 1584.671875,
+          "right": 1905,
+          "bottom": 1584.671875
+        },
+        "previewRect": {
+          "x": 332.5,
+          "y": 713.671875,
+          "w": 1240,
+          "h": 775,
+          "right": 1572.5,
+          "bottom": 1488.671875
+        },
+        "copyRect": {
+          "x": 572.5,
+          "y": 192,
+          "w": 760,
+          "h": 425.671875,
+          "right": 1332.5,
+          "bottom": 617.671875
+        },
+        "mascotRect": {
+          "x": 1432.5,
+          "y": 633.671875,
+          "w": 110,
+          "h": 95.09375,
+          "right": 1542.5,
+          "bottom": 728.765625
+        }
+      }
+    },
+    {
+      "name": "theme: light/dark visual tokens differ and persist",
+      "result": "PASS",
+      "value": {
+        "lightBg": "rgb(245, 242, 238)",
+        "darkBg": "rgb(29, 29, 30)"
+      }
+    },
+    {
+      "name": "responsive: no console/network errors",
+      "result": "PASS",
+      "value": {
+        "logs": [],
+        "failed": []
+      }
+    },
+    {
+      "name": "dpr2 mobile: backing <= ceiling and balanced scale cap applied",
+      "result": "PASS",
+      "value": {
+        "dpr": {
+          "dpr": 2,
+          "heroW": 375,
+          "heroH": 799.28125
+        },
+        "canvas": {
+          "kind": "webgl",
+          "visible": "true",
+          "opacity": "1",
+          "w": 375,
+          "h": 799,
+          "pixels": 299625,
+          "rect": {
+            "w": 375,
+            "h": 799.28125
+          }
+        }
+      }
+    },
+    {
+      "name": "dpr2 desktop: backing <= ceiling and balanced scale cap applied",
+      "result": "PASS",
+      "value": {
+        "dpr": {
+          "dpr": 2,
+          "heroW": 1425,
+          "heroH": 1584.640625
+        },
+        "canvas": {
+          "kind": "webgl",
+          "visible": "true",
+          "opacity": "1",
+          "w": 1060,
+          "h": 1178,
+          "pixels": 1248680,
+          "rect": {
+            "w": 1425,
+            "h": 1584.640625
+          }
+        }
+      }
+    },
+    {
+      "name": "no-JS: static gradient hero, no canvas/follower, control hidden, content intact",
+      "result": "PASS",
+      "value": {
+        "bgChildren": 0,
+        "cursorChildren": 0,
+        "canvases": 0,
+        "heroBg": "radial-gradient(at 91% 1%, rgb(247, 183, 143) 0%, rgb(244, 232, 223) 34%, rgb(245, 242, 238) 76%)",
+        "heroHeight": 1584.640625,
+        "btnHidden": true,
+        "btnDisplay": "none",
+        "toggleHidden": true,
+        "htmlClass": "",
+        "theme": "light",
+        "title": "Makethemlook.",
+        "previewEmpty": true,
+        "heroPrimaryHref": "/#product",
+        "overflow": true,
+        "bodyBg": "rgb(245, 242, 238)"
+      }
+    }
+  ],
+  "matrix": [
+    {
+      "theme": "light",
+      "width": 319,
+      "height": 844,
+      "clientWidth": 304,
+      "scrollWidth": 304,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 304,
+        "h": 814,
+        "pixels": 247456,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 176.515625,
+        "y": 762.1875,
+        "w": 107.484375,
+        "h": 44,
+        "right": 284,
+        "bottom": 806.1875
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 12,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(253, 251, 248)",
+        "color": "rgb(34, 33, 32)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": null,
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(245, 242, 238)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 304,
+        "h": 814.1875,
+        "right": 304,
+        "bottom": 814.1875
+      },
+      "previewRect": {
+        "x": 20,
+        "y": 552.1875,
+        "w": 264,
+        "h": 198,
+        "right": 284,
+        "bottom": 750.1875
+      },
+      "copyRect": {
+        "x": 20,
+        "y": 128,
+        "w": 264,
+        "h": 376.1875,
+        "right": 284,
+        "bottom": 504.1875
+      },
+      "mascotRect": {
+        "x": 192,
+        "y": 512.1875,
+        "w": 80,
+        "h": 69.15625,
+        "right": 272,
+        "bottom": 581.34375
+      }
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 375,
+        "h": 799,
+        "pixels": 299625,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 247.515625,
+        "y": 747.28125,
+        "w": 107.484375,
+        "h": 44,
+        "right": 355,
+        "bottom": 791.28125
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 12,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(253, 251, 248)",
+        "color": "rgb(34, 33, 32)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0.00002073097414845293,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": null,
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(245, 242, 238)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 375,
+        "h": 799.28125,
+        "right": 375,
+        "bottom": 799.28125
+      },
+      "previewRect": {
+        "x": 20,
+        "y": 484.046875,
+        "w": 334.984375,
+        "h": 251.234375,
+        "right": 354.984375,
+        "bottom": 735.28125
+      },
+      "copyRect": {
+        "x": 20,
+        "y": 128,
+        "w": 334.984375,
+        "h": 308.046875,
+        "right": 354.984375,
+        "bottom": 436.046875
+      },
+      "mascotRect": {
+        "x": 262.984375,
+        "y": 444.046875,
+        "w": 80,
+        "h": 69.15625,
+        "right": 342.984375,
+        "bottom": 513.203125
+      }
+    },
+    {
+      "theme": "light",
+      "width": 640,
+      "height": 844,
+      "clientWidth": 625,
+      "scrollWidth": 625,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 625,
+        "h": 1008,
+        "pixels": 630000,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 487.046875,
+        "y": 956.1875,
+        "w": 107.484375,
+        "h": 44,
+        "right": 594.53125,
+        "bottom": 1000.1875
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 12,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(253, 251, 248)",
+        "color": "rgb(34, 33, 32)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0.000012311935190023604,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": null,
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(245, 242, 238)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 625,
+        "h": 1008.1875,
+        "right": 625,
+        "bottom": 1008.1875
+      },
+      "previewRect": {
+        "x": 30.46875,
+        "y": 521.15625,
+        "w": 564.046875,
+        "h": 423.03125,
+        "right": 594.515625,
+        "bottom": 944.1875
+      },
+      "copyRect": {
+        "x": 30.46875,
+        "y": 139.421875,
+        "w": 564.046875,
+        "h": 322.3125,
+        "right": 594.515625,
+        "bottom": 461.734375
+      },
+      "mascotRect": {
+        "x": 502.515625,
+        "y": 481.15625,
+        "w": 80,
+        "h": 69.15625,
+        "right": 582.515625,
+        "bottom": 550.3125
+      }
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "height": 844,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 753,
+        "h": 1051,
+        "pixels": 791403,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 609.6875,
+        "y": 995.46875,
+        "w": 107.484375,
+        "h": 44,
+        "right": 717.171875,
+        "bottom": 1039.46875
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 19.515625,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(253, 251, 248)",
+        "color": "rgb(34, 33, 32)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0.000029355643622386296,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": null,
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(245, 242, 238)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 753,
+        "h": 1051.46875,
+        "right": 753,
+        "bottom": 1051.46875
+      },
+      "previewRect": {
+        "x": 35.84375,
+        "y": 550.140625,
+        "w": 681.3125,
+        "h": 425.8125,
+        "right": 717.15625,
+        "bottom": 975.953125
+      },
+      "copyRect": {
+        "x": 35.84375,
+        "y": 161.265625,
+        "w": 681.3125,
+        "h": 323.609375,
+        "right": 717.15625,
+        "bottom": 484.875
+      },
+      "mascotRect": {
+        "x": 577.15625,
+        "y": 500.875,
+        "w": 110,
+        "h": 95.09375,
+        "right": 687.15625,
+        "bottom": 595.96875
+      }
+    },
+    {
+      "theme": "light",
+      "width": 1000,
+      "height": 900,
+      "clientWidth": 985,
+      "scrollWidth": 985,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 985,
+        "h": 1246,
+        "pixels": 1227310,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 831.96875,
+        "y": 1190.203125,
+        "w": 107.484375,
+        "h": 44,
+        "right": 939.453125,
+        "bottom": 1234.203125
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 26.578125,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(253, 251, 248)",
+        "color": "rgb(34, 33, 32)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": null,
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(245, 242, 238)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 985,
+        "h": 1246.203125,
+        "right": 985,
+        "bottom": 1246.203125
+      },
+      "previewRect": {
+        "x": 45.5625,
+        "y": 604.953125,
+        "w": 893.875,
+        "h": 558.671875,
+        "right": 939.4375,
+        "bottom": 1163.625
+      },
+      "copyRect": {
+        "x": 112.5,
+        "y": 171.875,
+        "w": 760,
+        "h": 357.203125,
+        "right": 872.5,
+        "bottom": 529.078125
+      },
+      "mascotRect": {
+        "x": 799.4375,
+        "y": 545.078125,
+        "w": 110,
+        "h": 95.09375,
+        "right": 909.4375,
+        "bottom": 640.171875
+      }
+    },
+    {
+      "theme": "light",
+      "width": 1001,
+      "height": 900,
+      "clientWidth": 986,
+      "scrollWidth": 986,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 986,
+        "h": 1247,
+        "pixels": 1229542,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 832.921875,
+        "y": 1191.046875,
+        "w": 107.484375,
+        "h": 44,
+        "right": 940.40625,
+        "bottom": 1235.046875
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 26.609375,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(253, 251, 248)",
+        "color": "rgb(34, 33, 32)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0.00001117599396494029,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": null,
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(245, 242, 238)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 986,
+        "h": 1247.046875,
+        "right": 986,
+        "bottom": 1247.046875
+      },
+      "previewRect": {
+        "x": 45.609375,
+        "y": 605.203125,
+        "w": 894.78125,
+        "h": 559.234375,
+        "right": 940.390625,
+        "bottom": 1164.4375
+      },
+      "copyRect": {
+        "x": 113,
+        "y": 171.921875,
+        "w": 760,
+        "h": 357.359375,
+        "right": 873,
+        "bottom": 529.28125
+      },
+      "mascotRect": {
+        "x": 800.390625,
+        "y": 545.28125,
+        "w": 110,
+        "h": 95.09375,
+        "right": 910.390625,
+        "bottom": 640.375
+      }
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "height": 900,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 1060,
+        "h": 1178,
+        "pixels": 1248680,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 1253.515625,
+        "y": 1528.640625,
+        "w": 107.484375,
+        "h": 44,
+        "right": 1361,
+        "bottom": 1572.640625
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 40,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(253, 251, 248)",
+        "color": "rgb(34, 33, 32)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": null,
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(245, 242, 238)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 1425,
+        "h": 1584.640625,
+        "right": 1425,
+        "bottom": 1584.640625
+      },
+      "previewRect": {
+        "x": 92.5,
+        "y": 713.640625,
+        "w": 1240,
+        "h": 775,
+        "right": 1332.5,
+        "bottom": 1488.640625
+      },
+      "copyRect": {
+        "x": 332.5,
+        "y": 191.984375,
+        "w": 760,
+        "h": 425.671875,
+        "right": 1092.5,
+        "bottom": 617.65625
+      },
+      "mascotRect": {
+        "x": 1192.5,
+        "y": 633.65625,
+        "w": 110,
+        "h": 95.09375,
+        "right": 1302.5,
+        "bottom": 728.75
+      }
+    },
+    {
+      "theme": "light",
+      "width": 1920,
+      "height": 900,
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 1225,
+        "h": 1019,
+        "pixels": 1248275,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 1733.515625,
+        "y": 1528.671875,
+        "w": 107.484375,
+        "h": 44,
+        "right": 1841,
+        "bottom": 1572.671875
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 40,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(253, 251, 248)",
+        "color": "rgb(34, 33, 32)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": null,
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(245, 242, 238)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 1905,
+        "h": 1584.671875,
+        "right": 1905,
+        "bottom": 1584.671875
+      },
+      "previewRect": {
+        "x": 332.5,
+        "y": 713.671875,
+        "w": 1240,
+        "h": 775,
+        "right": 1572.5,
+        "bottom": 1488.671875
+      },
+      "copyRect": {
+        "x": 572.5,
+        "y": 192,
+        "w": 760,
+        "h": 425.671875,
+        "right": 1332.5,
+        "bottom": 617.671875
+      },
+      "mascotRect": {
+        "x": 1432.5,
+        "y": 633.671875,
+        "w": 110,
+        "h": 95.09375,
+        "right": 1542.5,
+        "bottom": 728.765625
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 319,
+      "height": 844,
+      "clientWidth": 304,
+      "scrollWidth": 304,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 304,
+        "h": 814,
+        "pixels": 247456,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 176.515625,
+        "y": 762.1875,
+        "w": 107.484375,
+        "h": 44,
+        "right": 284,
+        "bottom": 806.1875
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 12,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(41, 38, 37)",
+        "color": "rgb(251, 245, 239)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": "dark",
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(29, 29, 30)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 304,
+        "h": 814.1875,
+        "right": 304,
+        "bottom": 814.1875
+      },
+      "previewRect": {
+        "x": 20,
+        "y": 552.1875,
+        "w": 264,
+        "h": 198,
+        "right": 284,
+        "bottom": 750.1875
+      },
+      "copyRect": {
+        "x": 20,
+        "y": 128,
+        "w": 264,
+        "h": 376.1875,
+        "right": 284,
+        "bottom": 504.1875
+      },
+      "mascotRect": {
+        "x": 192,
+        "y": 512.1875,
+        "w": 80,
+        "h": 69.15625,
+        "right": 272,
+        "bottom": 581.34375
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "clientWidth": 375,
+      "scrollWidth": 375,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 375,
+        "h": 799,
+        "pixels": 299625,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 247.515625,
+        "y": 747.28125,
+        "w": 107.484375,
+        "h": 44,
+        "right": 355,
+        "bottom": 791.28125
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 12,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(41, 38, 37)",
+        "color": "rgb(251, 245, 239)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0.00002073097414845293,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": "dark",
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(29, 29, 30)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 375,
+        "h": 799.28125,
+        "right": 375,
+        "bottom": 799.28125
+      },
+      "previewRect": {
+        "x": 20,
+        "y": 484.046875,
+        "w": 334.984375,
+        "h": 251.234375,
+        "right": 354.984375,
+        "bottom": 735.28125
+      },
+      "copyRect": {
+        "x": 20,
+        "y": 128,
+        "w": 334.984375,
+        "h": 308.046875,
+        "right": 354.984375,
+        "bottom": 436.046875
+      },
+      "mascotRect": {
+        "x": 262.984375,
+        "y": 444.046875,
+        "w": 80,
+        "h": 69.15625,
+        "right": 342.984375,
+        "bottom": 513.203125
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 640,
+      "height": 844,
+      "clientWidth": 625,
+      "scrollWidth": 625,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 625,
+        "h": 1008,
+        "pixels": 630000,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 487.046875,
+        "y": 956.1875,
+        "w": 107.484375,
+        "h": 44,
+        "right": 594.53125,
+        "bottom": 1000.1875
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 12,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(41, 38, 37)",
+        "color": "rgb(251, 245, 239)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0.000012311935190023604,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": "dark",
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(29, 29, 30)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 625,
+        "h": 1008.1875,
+        "right": 625,
+        "bottom": 1008.1875
+      },
+      "previewRect": {
+        "x": 30.46875,
+        "y": 521.15625,
+        "w": 564.046875,
+        "h": 423.03125,
+        "right": 594.515625,
+        "bottom": 944.1875
+      },
+      "copyRect": {
+        "x": 30.46875,
+        "y": 139.421875,
+        "w": 564.046875,
+        "h": 322.3125,
+        "right": 594.515625,
+        "bottom": 461.734375
+      },
+      "mascotRect": {
+        "x": 502.515625,
+        "y": 481.15625,
+        "w": 80,
+        "h": 69.15625,
+        "right": 582.515625,
+        "bottom": 550.3125
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "height": 844,
+      "clientWidth": 753,
+      "scrollWidth": 753,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 753,
+        "h": 1051,
+        "pixels": 791403,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 609.6875,
+        "y": 995.46875,
+        "w": 107.484375,
+        "h": 44,
+        "right": 717.171875,
+        "bottom": 1039.46875
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 19.515625,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(41, 38, 37)",
+        "color": "rgb(251, 245, 239)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0.000029355643622386296,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": "dark",
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(29, 29, 30)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 753,
+        "h": 1051.46875,
+        "right": 753,
+        "bottom": 1051.46875
+      },
+      "previewRect": {
+        "x": 35.84375,
+        "y": 550.140625,
+        "w": 681.3125,
+        "h": 425.8125,
+        "right": 717.15625,
+        "bottom": 975.953125
+      },
+      "copyRect": {
+        "x": 35.84375,
+        "y": 161.265625,
+        "w": 681.3125,
+        "h": 323.609375,
+        "right": 717.15625,
+        "bottom": 484.875
+      },
+      "mascotRect": {
+        "x": 577.15625,
+        "y": 500.875,
+        "w": 110,
+        "h": 95.09375,
+        "right": 687.15625,
+        "bottom": 595.96875
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 1000,
+      "height": 900,
+      "clientWidth": 985,
+      "scrollWidth": 985,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 985,
+        "h": 1246,
+        "pixels": 1227310,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 831.96875,
+        "y": 1190.203125,
+        "w": 107.484375,
+        "h": 44,
+        "right": 939.453125,
+        "bottom": 1234.203125
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 26.578125,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(41, 38, 37)",
+        "color": "rgb(251, 245, 239)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": "dark",
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(29, 29, 30)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 985,
+        "h": 1246.203125,
+        "right": 985,
+        "bottom": 1246.203125
+      },
+      "previewRect": {
+        "x": 45.5625,
+        "y": 604.953125,
+        "w": 893.875,
+        "h": 558.671875,
+        "right": 939.4375,
+        "bottom": 1163.625
+      },
+      "copyRect": {
+        "x": 112.5,
+        "y": 171.875,
+        "w": 760,
+        "h": 357.203125,
+        "right": 872.5,
+        "bottom": 529.078125
+      },
+      "mascotRect": {
+        "x": 799.4375,
+        "y": 545.078125,
+        "w": 110,
+        "h": 95.09375,
+        "right": 909.4375,
+        "bottom": 640.171875
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 1001,
+      "height": 900,
+      "clientWidth": 986,
+      "scrollWidth": 986,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 986,
+        "h": 1247,
+        "pixels": 1229542,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 832.921875,
+        "y": 1191.046875,
+        "w": 107.484375,
+        "h": 44,
+        "right": 940.40625,
+        "bottom": 1235.046875
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 26.609375,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(41, 38, 37)",
+        "color": "rgb(251, 245, 239)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0.00001117599396494029,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": "dark",
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(29, 29, 30)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 986,
+        "h": 1247.046875,
+        "right": 986,
+        "bottom": 1247.046875
+      },
+      "previewRect": {
+        "x": 45.609375,
+        "y": 605.203125,
+        "w": 894.78125,
+        "h": 559.234375,
+        "right": 940.390625,
+        "bottom": 1164.4375
+      },
+      "copyRect": {
+        "x": 113,
+        "y": 171.921875,
+        "w": 760,
+        "h": 357.359375,
+        "right": 873,
+        "bottom": 529.28125
+      },
+      "mascotRect": {
+        "x": 800.390625,
+        "y": 545.28125,
+        "w": 110,
+        "h": 95.09375,
+        "right": 910.390625,
+        "bottom": 640.375
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "height": 900,
+      "clientWidth": 1425,
+      "scrollWidth": 1425,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 1060,
+        "h": 1178,
+        "pixels": 1248680,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 1253.515625,
+        "y": 1528.640625,
+        "w": 107.484375,
+        "h": 44,
+        "right": 1361,
+        "bottom": 1572.640625
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 40,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(41, 38, 37)",
+        "color": "rgb(251, 245, 239)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": "dark",
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(29, 29, 30)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 1425,
+        "h": 1584.640625,
+        "right": 1425,
+        "bottom": 1584.640625
+      },
+      "previewRect": {
+        "x": 92.5,
+        "y": 713.640625,
+        "w": 1240,
+        "h": 775,
+        "right": 1332.5,
+        "bottom": 1488.640625
+      },
+      "copyRect": {
+        "x": 332.5,
+        "y": 191.984375,
+        "w": 760,
+        "h": 425.671875,
+        "right": 1092.5,
+        "bottom": 617.65625
+      },
+      "mascotRect": {
+        "x": 1192.5,
+        "y": 633.65625,
+        "w": 110,
+        "h": 95.09375,
+        "right": 1302.5,
+        "bottom": 728.75
+      }
+    },
+    {
+      "theme": "dark",
+      "width": 1920,
+      "height": 900,
+      "clientWidth": 1905,
+      "scrollWidth": 1905,
+      "overflow": true,
+      "rendererState": "webgl",
+      "running": "true",
+      "canvas": {
+        "w": 1225,
+        "h": 1019,
+        "pixels": 1248275,
+        "visible": "true"
+      },
+      "canvasRectMatchesHero": true,
+      "btn": {
+        "x": 1733.515625,
+        "y": 1528.671875,
+        "w": 107.484375,
+        "h": 44,
+        "right": 1841,
+        "bottom": 1572.671875
+      },
+      "btnText": "Pause motion",
+      "btnHidden": false,
+      "btnInside": true,
+      "btnGapAbovePreview": 40,
+      "overlap": false,
+      "btnStyle": {
+        "display": "flex",
+        "minHeight": "44px",
+        "fontSize": "13px",
+        "position": "absolute",
+        "bg": "rgb(41, 38, 37)",
+        "color": "rgb(251, 245, 239)"
+      },
+      "h1Text": "Makethemlook.",
+      "h1Inside": true,
+      "previewEmpty": true,
+      "previewRole": "img",
+      "previewLabel": "Blank reserved product preview",
+      "previewRatio": 0,
+      "mascotPointerEvents": "none",
+      "themeMatch": true,
+      "stored": "dark",
+      "heroBgNotNone": true,
+      "bodyBg": "rgb(29, 29, 30)",
+      "nativeCursor": true,
+      "heroRect": {
+        "x": 0,
+        "y": 0,
+        "w": 1905,
+        "h": 1584.671875,
+        "right": 1905,
+        "bottom": 1584.671875
+      },
+      "previewRect": {
+        "x": 332.5,
+        "y": 713.671875,
+        "w": 1240,
+        "h": 775,
+        "right": 1572.5,
+        "bottom": 1488.671875
+      },
+      "copyRect": {
+        "x": 572.5,
+        "y": 192,
+        "w": 760,
+        "h": 425.671875,
+        "right": 1332.5,
+        "bottom": 617.671875
+      },
+      "mascotRect": {
+        "x": 1432.5,
+        "y": 633.671875,
+        "w": 110,
+        "h": 95.09375,
+        "right": 1542.5,
+        "bottom": 728.765625
+      }
+    }
+  ]
+}

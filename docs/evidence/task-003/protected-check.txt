@@ -1,0 +1,16 @@
+AGENTS.md: OK
+package.json: OK
+pnpm-lock.yaml: OK
+pnpm-workspace.yaml: OK
+astro.config.mjs: OK
+tsconfig.json: OK
+src/layouts/BaseLayout.astro: FAILED
+src/pages/index.astro: FAILED
+src/components/ui/Button.astro: OK
+src/components/ui/Container.astro: FAILED
+src/components/ui/ThemeToggle.astro: FAILED
+src/dev/DesignSystem.astro: OK
+src/styles/global.scss: OK
+src/styles/base/_tokens.scss: OK
+docs/handoff/task-003/lunes-hero-motion-lab-03-1.html: OK
+sha256sum: WARNING: 4 computed checksums did NOT match

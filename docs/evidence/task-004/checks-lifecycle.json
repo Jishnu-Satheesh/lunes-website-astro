@@ -1,0 +1,323 @@
+[
+  {
+    "name": "webgl-unavailable: backend canvas2d",
+    "result": "PASS",
+    "value": {
+      "state": "canvas2d",
+      "running": "true"
+    }
+  },
+  {
+    "name": "webgl-unavailable: only fallback canvas exists & visible",
+    "result": "PASS",
+    "value": [
+      {
+        "kind": "fallback",
+        "visible": "true",
+        "opacity": "1",
+        "w": 840,
+        "h": 935,
+        "pixels": 785400,
+        "rect": {
+          "w": 1425,
+          "h": 1584.640625
+        }
+      }
+    ]
+  },
+  {
+    "name": "webgl-unavailable: fallback pixels <= 786432",
+    "result": "PASS",
+    "value": 785400
+  },
+  {
+    "name": "webgl-unavailable: fallback renders frames",
+    "result": "PASS",
+    "value": {
+      "fills": 2132,
+      "draws": 0,
+      "raf": 1
+    }
+  },
+  {
+    "name": "webgl-unavailable: rAF single scheduler",
+    "result": "PASS",
+    "value": 1
+  },
+  {
+    "name": "webgl-unavailable: follower active",
+    "result": "PASS",
+    "value": {
+      "active": "true",
+      "opacity": "0.589"
+    }
+  },
+  {
+    "name": "webgl-unavailable: pause works",
+    "result": "PASS",
+    "value": {
+      "state": "paused",
+      "running": "false",
+      "raf": 0,
+      "text": "Resume motion"
+    }
+  },
+  {
+    "name": "webgl-unavailable: resume works",
+    "result": "PASS",
+    "value": {
+      "state": "canvas2d",
+      "running": "true",
+      "raf": 1
+    }
+  },
+  {
+    "name": "webgl-unavailable: no console/network errors",
+    "result": "PASS",
+    "value": {
+      "logs": [],
+      "failed": []
+    }
+  },
+  {
+    "name": "shader-fail: backend canvas2d",
+    "result": "PASS",
+    "value": {
+      "state": "canvas2d",
+      "compiles": 1,
+      "links": 0
+    }
+  },
+  {
+    "name": "shader-fail: compile attempted and fallback visible",
+    "result": "PASS",
+    "value": {
+      "compiles": 1,
+      "canvases": [
+        {
+          "kind": "fallback",
+          "visible": "true",
+          "opacity": "1",
+          "w": 840,
+          "h": 935,
+          "pixels": 785400,
+          "rect": {
+            "w": 1425,
+            "h": 1584.640625
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "shader-fail: no console/network errors",
+    "result": "PASS",
+    "value": {
+      "logs": [],
+      "failed": []
+    }
+  },
+  {
+    "name": "all-unavailable: renderer unavailable",
+    "result": "PASS",
+    "value": {
+      "state": "unavailable",
+      "running": "false"
+    }
+  },
+  {
+    "name": "all-unavailable: no live canvases, no rAF, button hidden",
+    "result": "PASS",
+    "value": {
+      "canvases": 0,
+      "raf": 0,
+      "btnHidden": true
+    }
+  },
+  {
+    "name": "all-unavailable: static CSS gradient fallback visible",
+    "result": "PASS",
+    "value": {
+      "image": "radial-gradient(at 91% 1%, rgb(247, 183, 143) 0%, rgb(244, 232, 223) 34%, rgb(245, 242, 238) 76%)",
+      "color": "rgba(0, 0, 0, 0)",
+      "height": 1584.640625
+    }
+  },
+  {
+    "name": "zero-size: no rAF/draw while zero sized",
+    "result": "PASS",
+    "value": {
+      "running": "false",
+      "raf": 0,
+      "draws": 0,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 0
+      }
+    }
+  },
+  {
+    "name": "zero-size: canvas not visible",
+    "result": "PASS",
+    "value": [
+      {
+        "kind": "webgl",
+        "visible": "false",
+        "opacity": "0",
+        "w": 300,
+        "h": 150,
+        "pixels": 45000,
+        "rect": {
+          "w": 1440,
+          "h": 0
+        }
+      }
+    ]
+  },
+  {
+    "name": "zero-size: resumes after mount gets size",
+    "result": "PASS",
+    "value": {
+      "state": "webgl",
+      "running": "true",
+      "raf": 1,
+      "draws": 18,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1425,
+        "h": 1584.640625
+      }
+    }
+  },
+  {
+    "name": "zero-size: canvas visible after first frame",
+    "result": "PASS",
+    "value": {
+      "kind": "webgl",
+      "visible": "true",
+      "opacity": "1",
+      "w": 1060,
+      "h": 1178,
+      "pixels": 1248680,
+      "rect": {
+        "w": 1425,
+        "h": 1584.640625
+      }
+    }
+  },
+  {
+    "name": "zero-size: no console/network errors",
+    "result": "PASS",
+    "value": {
+      "logs": [],
+      "failed": []
+    }
+  },
+  {
+    "name": "context: starts webgl",
+    "result": "PASS",
+    "value": {
+      "state": "webgl",
+      "compiles": 2,
+      "links": 1
+    }
+  },
+  {
+    "name": "context-lost: switches to Canvas2D fallback",
+    "result": "PASS",
+    "value": {
+      "state": "canvas2d",
+      "running": "true",
+      "fills": 598
+    }
+  },
+  {
+    "name": "context-lost: webgl hidden, separate fallback canvas visible",
+    "result": "PASS",
+    "value": {
+      "webglCanvas": {
+        "kind": "webgl",
+        "visible": "false",
+        "opacity": "0",
+        "w": 1060,
+        "h": 1178,
+        "pixels": 1248680,
+        "rect": {
+          "w": 1425,
+          "h": 1584.640625
+        }
+      },
+      "fallbackCanvas": {
+        "kind": "fallback",
+        "visible": "true",
+        "opacity": "1",
+        "w": 714,
+        "h": 794,
+        "pixels": 566916,
+        "rect": {
+          "w": 1425,
+          "h": 1584.640625
+        }
+      }
+    }
+  },
+  {
+    "name": "context-lost: one rAF scheduler",
+    "result": "PASS",
+    "value": 1
+  },
+  {
+    "name": "context-restored: returns to WebGL and recompiles resources",
+    "result": "PASS",
+    "value": {
+      "state": "webgl",
+      "compiles": 4,
+      "links": 2
+    }
+  },
+  {
+    "name": "context-restored: fallback removed, WebGL visible",
+    "result": "PASS",
+    "value": [
+      {
+        "kind": "webgl",
+        "visible": "true",
+        "opacity": "1",
+        "w": 901,
+        "h": 1002,
+        "pixels": 902802,
+        "rect": {
+          "w": 1425,
+          "h": 1584.640625
+        }
+      }
+    ]
+  },
+  {
+    "name": "context-restored: no simultaneous fallback rendering",
+    "result": "PASS",
+    "value": {
+      "fillsSettled": 598,
+      "fillsLater": 598,
+      "draws": [
+        58,
+        72
+      ]
+    }
+  },
+  {
+    "name": "context-restored: one rAF scheduler",
+    "result": "PASS",
+    "value": 1
+  },
+  {
+    "name": "context: only expected browser context-loss warnings (if any)",
+    "result": "PASS",
+    "value": {
+      "logs": []
+    }
+  }
+]

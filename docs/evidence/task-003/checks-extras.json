@@ -1,0 +1,521 @@
+{
+  "Theme bootstrap before stylesheet applies persisted dark": {
+    "result": "PASS",
+    "value": {
+      "paused": true,
+      "snapshotWhilePaused": {
+        "readyState": "interactive",
+        "theme": "dark",
+        "htmlClass": "js",
+        "stylesheets": [],
+        "stylesheetCount": 0
+      },
+      "afterPausedCss": {
+        "readyState": "complete",
+        "theme": "dark",
+        "checked": "true",
+        "bodyBg": "rgb(29, 29, 30)",
+        "bgDarkToken": "#1d1d1e"
+      },
+      "pausedAtMs": 473
+    }
+  },
+  "Invalid stored value falls back to light": {
+    "result": "PASS",
+    "value": {
+      "theme": "light",
+      "checked": "false",
+      "bodyBg": "rgb(245, 242, 238)",
+      "osDark": true
+    }
+  },
+  "Explicit stored light ignores OS dark": {
+    "result": "PASS",
+    "value": {
+      "theme": "light",
+      "checked": "false",
+      "bodyBg": "rgb(245, 242, 238)"
+    }
+  },
+  "Stored dark applies under OS light": {
+    "result": "PASS",
+    "value": {
+      "theme": "dark",
+      "checked": "true",
+      "bodyBg": "rgb(29, 29, 30)",
+      "schedule": 0
+    }
+  },
+  "Production resource timing all local": {
+    "result": "PASS",
+    "value": {
+      "resources": [
+        {
+          "name": "http://127.0.0.1:4322/_astro/index.8P4Rb12Q.css",
+          "type": "link",
+          "encoded": 4471,
+          "decoded": 17843,
+          "transfer": 4771
+        },
+        {
+          "name": "http://127.0.0.1:4322/fonts/tasaorbiter-latin.woff2",
+          "type": "css",
+          "encoded": 31324,
+          "decoded": 31324,
+          "transfer": 31624
+        },
+        {
+          "name": "http://127.0.0.1:4322/fonts/museomoderno-latin.woff2",
+          "type": "css",
+          "encoded": 30700,
+          "decoded": 30700,
+          "transfer": 31000
+        },
+        {
+          "name": "http://127.0.0.1:4322/favicon.ico",
+          "type": "other",
+          "encoded": 655,
+          "decoded": 655,
+          "transfer": 955
+        }
+      ],
+      "externalResources": []
+    }
+  },
+  "Production HTML references no external URLs": {
+    "result": "PASS",
+    "value": []
+  },
+  "Denied storage: page renders light and interactive": {
+    "result": "PASS",
+    "value": {
+      "theme": "light",
+      "htmlClass": "js",
+      "checked": "false",
+      "hidden": false,
+      "visible": "grid",
+      "bodyBg": "rgb(245, 242, 238)",
+      "storageThrows": "SecurityError"
+    }
+  },
+  "Denied storage: in-document theme switch works": {
+    "result": "PASS",
+    "value": {
+      "theme": "dark",
+      "checked": "true",
+      "bodyBg": "rgb(29, 29, 30)",
+      "previewBg": "rgb(41, 38, 37)",
+      "headerCtaHref": "/#product",
+      "focusKept": true
+    }
+  },
+  "Denied storage: reload falls back light, still interactive": {
+    "result": "PASS",
+    "value": {
+      "deniedAfterReload": {
+        "theme": "light",
+        "checked": "false",
+        "bodyBg": "rgb(245, 242, 238)",
+        "htmlClass": "js"
+      },
+      "deniedSecondClick": {
+        "theme": "dark",
+        "checked": "true"
+      }
+    }
+  },
+  "Denied storage: no uncaught errors": {
+    "result": "PASS",
+    "value": {
+      "consoleEvents": [],
+      "exceptions": []
+    }
+  },
+  "Normal motion transitions run over 300ms/220ms": {
+    "result": "PASS",
+    "value": {
+      "timingNormal": {
+        "header": "0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s",
+        "headerEase": "cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "track": "0.3s, 0.3s",
+        "thumb": "0.3s",
+        "icon": "0.22s"
+      },
+      "midTheme": {
+        "theme": "dark",
+        "transform": "matrix(1, 0, 0, 1, 11.0465, 0)",
+        "trackBg": "oklab(0.456822 0.0499714 0.0438119)"
+      },
+      "settledTheme": {
+        "theme": "dark",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "trackBg": "color(srgb 0.200784 0.198431 0.199608)"
+      },
+      "midHeader": {
+        "floating": true,
+        "width": 942.53125,
+        "height": 66.265625,
+        "maxWidth": "942.54px",
+        "transform": "matrix(1, 0, 0, 1, 0, 8.58201)",
+        "bg": "oklab(0.271484 0.00375266 0.00307801 / 0.738053)"
+      },
+      "settledHeader": {
+        "floating": true,
+        "width": 900,
+        "height": 64,
+        "maxWidth": "900px",
+        "transform": "matrix(1, 0, 0, 1, 0, 10)",
+        "bg": "color(srgb 0.160784 0.14902 0.145098 / 0.86)",
+        "backdrop": "blur(16px)"
+      }
+    }
+  },
+  "data-motion quiet 160/120 and off 0ms": {
+    "result": "PASS",
+    "value": {
+      "quiet": {
+        "header": "0.16s, 0.16s, 0.16s, 0.16s, 0.16s, 0.16s, 0.16s",
+        "track": "0.16s, 0.16s",
+        "thumb": "0.16s",
+        "icon": "0.12s"
+      },
+      "off": {
+        "header": "0s, 0s, 0s, 0s, 0s, 0s, 0s",
+        "track": "0s, 0s",
+        "thumb": "0s",
+        "icon": "0s"
+      },
+      "expressive": {
+        "header": "0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s",
+        "track": "0.3s, 0.3s",
+        "thumb": "0.3s",
+        "icon": "0.22s"
+      }
+    }
+  },
+  "Reduced motion removes transitions while preserving behavior": {
+    "result": "PASS",
+    "value": {
+      "reducedInitial": {
+        "matches": true,
+        "header": "0s, 0s, 0s, 0s, 0s, 0s, 0s",
+        "track": "0s, 0s",
+        "trackBg": "rgb(230, 106, 54)",
+        "thumb": "0s",
+        "icon": "0s",
+        "scaleRule": false
+      },
+      "reducedAfterTheme": {
+        "theme": "dark",
+        "checked": "true",
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "sunOpacity": "0",
+        "moonOpacity": "1",
+        "bodyBg": "rgb(29, 29, 30)"
+      },
+      "reducedAfterScroll": {
+        "y": 40,
+        "floating": true,
+        "width": 900,
+        "height": 64,
+        "transform": "matrix(1, 0, 0, 1, 0, 10)",
+        "headerTransition": "0s, 0s, 0s, 0s, 0s, 0s, 0s"
+      }
+    }
+  },
+  "No-JS desktop: nav and CTAs remain accessible, script controls hidden": {
+    "result": "PASS",
+    "value": {
+      "theme": "light",
+      "htmlClass": "",
+      "bodyBg": "rgb(245, 242, 238)",
+      "swHiddenAttr": true,
+      "swDisplay": "none",
+      "navDisplay": "flex",
+      "panelDisplay": "none",
+      "toggleHiddenAttr": true,
+      "toggleDisplay": "none",
+      "heroFloating": false,
+      "headerWidth": 1200,
+      "links": [
+        {
+          "cls": "skip",
+          "href": "#main",
+          "text": "Skip to content",
+          "visible": true
+        },
+        {
+          "cls": "wordmark",
+          "href": "/",
+          "text": "Lunes.",
+          "visible": true
+        },
+        {
+          "cls": "nav-link",
+          "href": "/#product",
+          "text": "Product",
+          "visible": true
+        },
+        {
+          "cls": "button primary header-cta",
+          "href": "/#product",
+          "text": "Explore Lunes",
+          "visible": true
+        },
+        {
+          "cls": "mobile-link",
+          "href": "/#product",
+          "text": "Product",
+          "visible": false
+        },
+        {
+          "cls": "button primary mobile-cta",
+          "href": "/#product",
+          "text": "Explore Lunes",
+          "visible": false
+        },
+        {
+          "cls": "button primary hero-cta-primary",
+          "href": "/#product",
+          "text": "Explore Lunes",
+          "visible": true
+        }
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "disabled": false,
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "text": "",
+          "disabled": false,
+          "hidden": true,
+          "display": "none"
+        },
+        {
+          "text": "See how it works",
+          "disabled": true,
+          "hidden": false,
+          "display": "flex"
+        }
+      ],
+      "pending": [
+        {
+          "tag": "SPAN",
+          "text": "How it works (coming soon)",
+          "visible": true,
+          "tabIndex": -1
+        },
+        {
+          "tag": "SPAN",
+          "text": "Pricing (coming soon)",
+          "visible": true,
+          "tabIndex": -1
+        },
+        {
+          "tag": "SPAN",
+          "text": "FAQ (coming soon)",
+          "visible": true,
+          "tabIndex": -1
+        },
+        {
+          "tag": "SPAN",
+          "text": "How it works (coming soon)",
+          "visible": false,
+          "tabIndex": -1
+        },
+        {
+          "tag": "SPAN",
+          "text": "Pricing (coming soon)",
+          "visible": false,
+          "tabIndex": -1
+        },
+        {
+          "tag": "SPAN",
+          "text": "FAQ (coming soon)",
+          "visible": false,
+          "tabIndex": -1
+        }
+      ],
+      "primaryHrefs": [
+        "#main",
+        "/",
+        "/#product",
+        "/#product",
+        "/#product",
+        "/#product",
+        "/#product"
+      ],
+      "text": "Make themlook.",
+      "overflow": true
+    }
+  },
+  "No-JS mobile: panel visible with working links, script controls hidden": {
+    "result": "PASS",
+    "value": {
+      "theme": "light",
+      "htmlClass": "",
+      "panelHiddenAttr": false,
+      "panelDisplay": "block",
+      "panelRect": {
+        "x": 21,
+        "y": 71,
+        "w": 347.984375,
+        "h": 274,
+        "right": 368.984375,
+        "bottom": 345
+      },
+      "panelInViewport": true,
+      "links": [
+        {
+          "href": "/#product",
+          "text": "Product",
+          "h": 48,
+          "x": 34,
+          "right": 355.984375,
+          "visible": true
+        },
+        {
+          "href": "/#product",
+          "text": "Explore Lunes",
+          "h": 48,
+          "x": 34,
+          "right": 355.984375,
+          "visible": true
+        }
+      ],
+      "pending": [
+        {
+          "tag": "SPAN",
+          "text": "How it works (coming soon)",
+          "h": 48,
+          "visible": true
+        },
+        {
+          "tag": "SPAN",
+          "text": "Pricing (coming soon)",
+          "h": 48,
+          "visible": true
+        },
+        {
+          "tag": "SPAN",
+          "text": "FAQ (coming soon)",
+          "h": 48,
+          "visible": true
+        }
+      ],
+      "toggleHiddenAttr": true,
+      "toggleDisplay": "none",
+      "swHiddenAttr": true,
+      "swDisplay": "none",
+      "heroPrimary": {
+        "href": "/#product",
+        "x": 38.421875,
+        "right": 194.375,
+        "h": 48
+      },
+      "overflow": true,
+      "heading": "Make themlook."
+    }
+  },
+  "Skip link visible above header on focus and targets main": {
+    "result": "PASS",
+    "value": {
+      "skipFocus": {
+        "tag": "A",
+        "cls": "skip",
+        "href": "#main",
+        "rect": {
+          "x": 8,
+          "y": 8,
+          "w": 143.671875,
+          "h": 50.34375,
+          "bottom": 58.34375
+        },
+        "transform": "none",
+        "zIndex": "30",
+        "visible": true
+      },
+      "skipActivation": {
+        "hash": "#main",
+        "activeId": "main",
+        "activeTag": "MAIN",
+        "skipTop": -67.515625
+      }
+    }
+  },
+  "Dev /design-system renders with switch": {
+    "result": "PASS",
+    "value": {
+      "title": "Private · Lunes design system",
+      "heading": "Design system",
+      "theme": "light",
+      "swRole": "switch",
+      "swChecked": "false",
+      "swVisible": true,
+      "swW": 64,
+      "swH": 44,
+      "bodyBg": "rgb(245, 242, 238)",
+      "overflow": true,
+      "tabs": 5,
+      "details": 3
+    }
+  },
+  "Dev /design-system theme switch works": {
+    "result": "PASS",
+    "value": {
+      "theme": "dark",
+      "swChecked": "true",
+      "bodyBg": "rgb(29, 29, 30)"
+    }
+  },
+  "Dev workbench no external runtime requests": {
+    "result": "PASS",
+    "value": {
+      "requestCount": 34,
+      "foreign": [],
+      "sample": [
+        "http://127.0.0.1:4321/design-system",
+        "http://127.0.0.1:4321/@vite/client",
+        "http://127.0.0.1:4321/@id/astro/runtime/client/dev-toolbar/entrypoint.js",
+        "http://127.0.0.1:4321/src/styles/global.scss",
+        "http://127.0.0.1:4321/src/layouts/BaseLayout.astro?astro&type=style&index=0&lang.css",
+        "http://127.0.0.1:4321/src/components/ui/Accordion.astro?astro&type=style&index=0&lang.css",
+        "http://127.0.0.1:4321/src/components/ui/Button.astro?astro&type=style&index=0&lang.css",
+        "http://127.0.0.1:4321/src/components/ui/Card.astro?astro&type=style&index=0&lang.css",
+        "http://127.0.0.1:4321/src/components/ui/Container.astro?astro&type=style&index=0&lang.css",
+        "http://127.0.0.1:4321/src/components/ui/Tabs.astro?astro&type=style&index=0&lang.css",
+        "http://127.0.0.1:4321/src/components/ui/ThemeToggle.astro?astro&type=style&index=0&lang.css",
+        "http://127.0.0.1:4321/src/dev/DesignSystem.astro?astro&type=style&index=0&lang.css"
+      ]
+    }
+  },
+  "Dev workbench no console errors": {
+    "result": "PASS",
+    "value": {
+      "consoleEvents": [],
+      "exceptions": []
+    }
+  },
+  "Dev homepage renders up-to-date build": {
+    "result": "PASS",
+    "value": {
+      "title": "Lunes — Make them look.",
+      "heading": "Make themlook.",
+      "theme": "light",
+      "header": true,
+      "toolbar": true,
+      "overflow": true
+    }
+  },
+  "Preview /design-system is 404 and not linked": {
+    "result": "PASS",
+    "value": {
+      "status": 404,
+      "bodyLength": 4307,
+      "linked": false
+    }
+  }
+}

@@ -1,0 +1,792 @@
+[
+  {
+    "name": "ready: WebGL active, single rAF scheduler",
+    "result": "PASS",
+    "value": {
+      "state": "webgl",
+      "running": "true",
+      "raf": 1,
+      "draws": 50
+    }
+  },
+  {
+    "name": "ready: initial sizes & backing ceiling",
+    "result": "PASS",
+    "value": {
+      "canvas": {
+        "kind": "webgl",
+        "visible": "true",
+        "opacity": "1",
+        "w": 1060,
+        "h": 1178,
+        "pixels": 1248680,
+        "rect": {
+          "w": 1425,
+          "h": 1584.640625
+        }
+      },
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "w": 1425,
+        "h": 1584.640625
+      }
+    }
+  },
+  {
+    "name": "ready: uniforms & clocks",
+    "result": "PASS",
+    "value": {
+      "u_time": 0.34579299999999985,
+      "u_dark": 0,
+      "u_influence": 0,
+      "u_strength": 0.4
+    }
+  },
+  {
+    "name": "clocks: ambient flow near 0.25x while running",
+    "result": "PASS",
+    "value": {
+      "delta": 0.2624749999999995,
+      "expectedApprox": 0.25
+    }
+  },
+  {
+    "name": "pointer: native cursor retained, no cursor:none, touch-action untouched",
+    "result": "PASS",
+    "value": {
+      "body": "auto",
+      "hero": "auto",
+      "touchAction": "auto",
+      "noCursorNone": true
+    }
+  },
+  {
+    "name": "listeners: hero pointer events passive, no pointer capture/preventDefault",
+    "result": "PASS",
+    "value": {
+      "passive": {
+        "window:scroll": true,
+        "hero:pointermove": true,
+        "hero:pointerleave": true,
+        "hero:pointercancel": true,
+        "hero:pointerdown": true,
+        "window:resize": true
+      }
+    }
+  },
+  {
+    "name": "globals: hero motion does not add window globals",
+    "result": "PASS",
+    "value": []
+  },
+  {
+    "name": "theme: pre-CSS bootstrap inline script precedes stylesheet",
+    "result": "PASS",
+    "value": {
+      "styleIdx": 5,
+      "bootIdx": 2,
+      "href": "http://127.0.0.1:4322/_astro/index.B5icgLAN.css"
+    }
+  },
+  {
+    "name": "canvas: masked, non-interactive, aria-hidden",
+    "result": "PASS",
+    "value": {
+      "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 72%, rgba(0, 0, 0, 0) 100%)",
+      "opacity": "1",
+      "pointerEvents": "none",
+      "ariaHidden": "true"
+    }
+  },
+  {
+    "name": "suppressed h1: follower hidden & no pulse",
+    "result": "PASS",
+    "value": {
+      "ring": {
+        "active": "false",
+        "opacity": "0"
+      },
+      "pulses": 0
+    }
+  },
+  {
+    "name": "suppressed cta: follower hidden & no pulse",
+    "result": "PASS",
+    "value": {
+      "ring": {
+        "active": "false",
+        "opacity": "0"
+      },
+      "pulses": 0
+    }
+  },
+  {
+    "name": "suppressed preview: follower hidden & no pulse",
+    "result": "PASS",
+    "value": {
+      "ring": {
+        "active": "false",
+        "opacity": "0"
+      },
+      "pulses": 0
+    }
+  },
+  {
+    "name": "suppressed mascot: follower hidden & no pulse",
+    "result": "PASS",
+    "value": {
+      "ring": {
+        "active": "false",
+        "opacity": "0"
+      },
+      "pulses": 0
+    }
+  },
+  {
+    "name": "follower: active on empty fine-pointer hero area",
+    "result": "PASS",
+    "value": {
+      "opacity": "0.566",
+      "computedOpacity": "0.566",
+      "display": "block",
+      "transform": "translate3d(66.44px, 386.11px, 0px) scale(1.029)",
+      "active": "true",
+      "pointerEvents": "none",
+      "width": "28px",
+      "height": "28px",
+      "borderWidth": "1px"
+    }
+  },
+  {
+    "name": "follower: transform-only geometry, 28px ring, scale within 1..1.55",
+    "result": "PASS",
+    "value": {
+      "transform": "translate3d(66.44px, 386.11px, 0px) scale(1.029)",
+      "parsed": [
+        "66.44",
+        "386.11",
+        "1.029"
+      ]
+    }
+  },
+  {
+    "name": "follower: ring CSS declares 1.5px ring geometry",
+    "result": "PASS",
+    "value": {
+      "borderTopWidth": "1px",
+      "borderTopStyle": "solid",
+      "boxShadow": "color(srgb 0.901961 0.415686 0.211765 / 0.22) 0px 0px 14px 0px"
+    }
+  },
+  {
+    "name": "wakes: sampled up to max 6 active wakes",
+    "result": "PASS",
+    "value": {
+      "active": 6,
+      "wake": [
+        97.27872467041016,
+        441.7137145996094,
+        0.5715237855911255,
+        0.5166211724281311,
+        122.28190612792969,
+        453.9563293457031,
+        0.650857150554657,
+        0.4913078844547272,
+        154.92152404785156,
+        465.8963623046875,
+        0.7301904559135437,
+        0.5244802236557007,
+        134.56353759765625,
+        477.45245361328125,
+        0.8095238208770752,
+        0.5241527557373047,
+        94.34178924560547,
+        488.5368347167969,
+        0.888952374458313,
+        0.5767443776130676,
+        97.73922729492188,
+        499.0224914550781,
+        0.9683809280395508,
+        0.5018391609191895
+      ]
+    }
+  },
+  {
+    "name": "wakes: expire after ~1.05s interaction lifetime",
+    "result": "PASS",
+    "value": {
+      "active": 0,
+      "wake": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "pulses: empty clicks produce max 3 active circular wakes",
+    "result": "PASS",
+    "value": {
+      "active": 3,
+      "data": [
+        [
+          130,
+          300,
+          0.48,
+          1
+        ],
+        [
+          90,
+          520,
+          0.37,
+          1
+        ],
+        [
+          170,
+          600,
+          0.22,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "name": "pulses: expire after ~2.1s lifetime",
+    "result": "PASS",
+    "value": {
+      "active": 0
+    }
+  },
+  {
+    "name": "follower: hidden on pointer exit",
+    "result": "PASS",
+    "value": {
+      "active": "false",
+      "opacity": "0"
+    }
+  },
+  {
+    "name": "pause control: visible compact native button, 44px, labeled",
+    "result": "PASS",
+    "value": {
+      "hidden": false,
+      "display": "flex",
+      "pressed": "false",
+      "text": "Pause motion",
+      "rect": {
+        "x": 1253.515625,
+        "y": 734.640625,
+        "w": 107.484375,
+        "h": 44,
+        "bottom": 778.640625
+      },
+      "bg": "rgb(253, 251, 248)",
+      "color": "rgb(34, 33, 32)"
+    }
+  },
+  {
+    "name": "pause control: native button type=button focusable",
+    "result": "PASS",
+    "value": {
+      "tag": "BUTTON",
+      "type": "button",
+      "ariaPressed": "false",
+      "tabIndex": 0
+    }
+  },
+  {
+    "name": "pause control: reachable in keyboard tab order",
+    "result": "PASS",
+    "value": {
+      "tabCount": 2
+    }
+  },
+  {
+    "name": "pause control: visible focus ring",
+    "result": "PASS",
+    "value": {
+      "outlineStyle": "solid",
+      "outlineWidth": "2px"
+    }
+  },
+  {
+    "name": "pause: Space toggles paused state, stops loop, freezes frame",
+    "result": "PASS",
+    "value": {
+      "state": "paused",
+      "running": "false",
+      "raf": 0,
+      "btn": {
+        "hidden": false,
+        "display": "flex",
+        "pressed": "true",
+        "text": "Resume motion",
+        "rect": {
+          "x": 1241.4375,
+          "y": 734.640625,
+          "w": 119.5625,
+          "h": 44,
+          "bottom": 778.640625
+        },
+        "bg": "rgb(244, 232, 223)",
+        "color": "rgb(34, 33, 32)"
+      },
+      "canvas": {
+        "kind": "webgl",
+        "visible": "true",
+        "opacity": "1",
+        "w": 553,
+        "h": 615,
+        "pixels": 340095,
+        "rect": {
+          "w": 1425,
+          "h": 1584.640625
+        }
+      }
+    }
+  },
+  {
+    "name": "pause: no rAF/draw, ambient clock frozen",
+    "result": "PASS",
+    "value": {
+      "draws": [
+        687,
+        687
+      ],
+      "time": [
+        3.203992999999991,
+        3.203992999999991
+      ]
+    }
+  },
+  {
+    "name": "paused theme change: redraws frozen frame with dark material, no clock advance",
+    "result": "PASS",
+    "value": {
+      "theme": "dark",
+      "dark": 1,
+      "draws": [
+        687,
+        688
+      ],
+      "time": 3.203992999999991,
+      "compiles": 2
+    }
+  },
+  {
+    "name": "paused theme change back: redraws light frozen frame",
+    "result": "PASS",
+    "value": {
+      "theme": "light",
+      "draws": 689,
+      "time": 3.203992999999991
+    }
+  },
+  {
+    "name": "resume: Enter resumes WebGL, one rAF, delta restarts ambient clock",
+    "result": "PASS",
+    "value": {
+      "state": "webgl",
+      "running": "true",
+      "raf": 1,
+      "btn": {
+        "hidden": false,
+        "display": "flex",
+        "pressed": "false",
+        "text": "Pause motion",
+        "rect": {
+          "x": 1253.515625,
+          "y": 734.640625,
+          "w": 107.484375,
+          "h": 44,
+          "bottom": 778.640625
+        },
+        "bg": "rgb(253, 251, 248)",
+        "color": "rgb(34, 33, 32)"
+      },
+      "time": [
+        3.203992999999991,
+        3.27480999999999
+      ]
+    }
+  },
+  {
+    "name": "theme: no shader recompilation on theme change",
+    "result": "PASS",
+    "value": {
+      "compiles": 2,
+      "links": 1
+    }
+  },
+  {
+    "name": "theme: dark switch updates material, html attribute and localStorage",
+    "result": "PASS",
+    "value": {
+      "state": "dark",
+      "u_dark": 1,
+      "storage": {
+        "theme": "dark",
+        "stored": "dark"
+      }
+    }
+  },
+  {
+    "name": "theme: persists dark across reload",
+    "result": "PASS",
+    "value": {
+      "theme": "dark",
+      "u_dark": 1,
+      "state": "webgl"
+    }
+  },
+  {
+    "name": "theme: ambient clock not reset by theme switch (pre-reload continuity check)",
+    "result": "PASS",
+    "value": {
+      "frozenTime": 3.203992999999991,
+      "timeBeforeReload": 3.3414599999999886
+    }
+  },
+  {
+    "name": "production: no console/network errors",
+    "result": "PASS",
+    "value": {
+      "logs": [],
+      "failed": []
+    }
+  },
+  {
+    "name": "touch: coarse media detected and follower hidden",
+    "result": "PASS",
+    "value": {
+      "mq": {
+        "coarse": true,
+        "fine": false,
+        "hoverNone": true,
+        "ringDisplay": "none"
+      },
+      "ring": {
+        "opacity": "0",
+        "computedOpacity": "0",
+        "display": "none",
+        "transform": "",
+        "active": "false",
+        "pointerEvents": "none",
+        "width": "28px",
+        "height": "28px",
+        "borderWidth": "1px"
+      }
+    }
+  },
+  {
+    "name": "touch: found empty hero background point",
+    "result": "PASS",
+    "value": {
+      "x": 8,
+      "y": 150
+    }
+  },
+  {
+    "name": "touch: tap on empty background triggers pulse",
+    "result": "PASS",
+    "value": {
+      "pulses": 1,
+      "pulse": [
+        8,
+        150,
+        0.25,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "touch: no follower, no wakes, no pointer capture/preventDefault",
+    "result": "PASS",
+    "value": {
+      "ring": {
+        "opacity": "0",
+        "computedOpacity": "0",
+        "display": "none",
+        "transform": "",
+        "active": "false",
+        "pointerEvents": "none",
+        "width": "28px",
+        "height": "28px",
+        "borderWidth": "1px"
+      },
+      "wakes": 0,
+      "cap": [
+        0,
+        0
+      ],
+      "pd": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "name": "touch: activation over CTA suppressed",
+    "result": "PASS",
+    "value": {
+      "before": 1,
+      "after": 1
+    }
+  },
+  {
+    "name": "touch: no console/network errors",
+    "result": "PASS",
+    "value": {
+      "logs": [],
+      "failed": []
+    }
+  },
+  {
+    "name": "reduced: static renderer, no rAF/draw, canvas hidden, button hidden",
+    "result": "PASS",
+    "value": {
+      "state": "static",
+      "running": "false",
+      "raf": 0,
+      "draws": 0,
+      "canvas": {
+        "kind": "webgl",
+        "visible": "false",
+        "opacity": "0",
+        "w": 300,
+        "h": 150,
+        "pixels": 45000,
+        "rect": {
+          "w": 1425,
+          "h": 1584.640625
+        }
+      },
+      "btnHidden": true
+    }
+  },
+  {
+    "name": "reduced: CSS gradient visible, follower display none",
+    "result": "PASS",
+    "value": {
+      "bg": "radial-gradient(at 91% 1%, rgb(247, 183, 143) 0%, rgb(244, 232, 223) 34%, rgb(245, 242, 238) 76%)",
+      "ringDisplay": "none"
+    }
+  },
+  {
+    "name": "reduced: shader resources kept initialized for later resume",
+    "result": "PASS",
+    "value": {
+      "compiles": 2,
+      "links": 1
+    }
+  },
+  {
+    "name": "reduced: pointer/click inert",
+    "result": "PASS",
+    "value": {
+      "draws": 0,
+      "pulses": 0,
+      "ring": {
+        "opacity": "0",
+        "computedOpacity": "0",
+        "display": "none",
+        "transform": "",
+        "active": "false",
+        "pointerEvents": "none",
+        "width": "28px",
+        "height": "28px",
+        "borderWidth": "1px"
+      }
+    }
+  },
+  {
+    "name": "reduced cleared: resumes WebGL without shader recompile",
+    "result": "PASS",
+    "value": {
+      "state": "webgl",
+      "running": "true",
+      "raf": 1,
+      "draws": 14,
+      "compiles": 2
+    }
+  },
+  {
+    "name": "data-motion=off: static, rAF stopped, canvas hidden, controls hidden",
+    "result": "PASS",
+    "value": {
+      "mode": "off",
+      "state": "static",
+      "raf": 0,
+      "canvasVisible": "false",
+      "btnHidden": true,
+      "ringDisplay": "none"
+    }
+  },
+  {
+    "name": "data-motion=off: pointer/click inert",
+    "result": "PASS",
+    "value": {
+      "draws": [
+        14,
+        14
+      ],
+      "pulses": 0
+    }
+  },
+  {
+    "name": "data-motion=quiet: mode quiet, WebGL still active",
+    "result": "PASS",
+    "value": {
+      "mode": "quiet",
+      "state": "webgl",
+      "running": "true",
+      "raf": 1
+    }
+  },
+  {
+    "name": "reduced overrides quiet/off mode",
+    "result": "PASS",
+    "value": {
+      "mode": "reduced",
+      "state": "static",
+      "raf": 0
+    }
+  },
+  {
+    "name": "preferences removed: returns to expressive WebGL",
+    "result": "PASS",
+    "value": {
+      "mode": "expressive",
+      "state": "webgl",
+      "raf": 1,
+      "compiles": 2
+    }
+  },
+  {
+    "name": "preferences: no console/network errors",
+    "result": "PASS",
+    "value": {
+      "logs": [],
+      "failed": []
+    }
+  },
+  {
+    "name": "scroll: pointer coordinates re-anchor to hero-local position",
+    "result": "PASS",
+    "value": {
+      "before": 386,
+      "after": 506,
+      "delta": 120
+    }
+  },
+  {
+    "name": "resize: canvas backing updates within ceiling, no horizontal overflow",
+    "result": "PASS",
+    "value": {
+      "hero": {
+        "x": 0,
+        "y": -120,
+        "w": 1185,
+        "h": 1416.5625
+      },
+      "canvas": {
+        "kind": "webgl",
+        "visible": "true",
+        "opacity": "1",
+        "w": 1022,
+        "h": 1222,
+        "pixels": 1248884,
+        "rect": {
+          "w": 1185,
+          "h": 1416.5625
+        }
+      },
+      "scroll": {
+        "y": 120,
+        "width": 1185,
+        "client": 1185
+      }
+    }
+  },
+  {
+    "name": "visibility hidden: stops loop and rendering",
+    "result": "PASS",
+    "value": {
+      "running": "false",
+      "raf": 0,
+      "draws": [
+        74,
+        74
+      ]
+    }
+  },
+  {
+    "name": "visibility visible: resumes rendering one scheduler",
+    "result": "PASS",
+    "value": {
+      "running": "true",
+      "raf": 1,
+      "draws": 86
+    }
+  },
+  {
+    "name": "offscreen: IntersectionObserver suspends background loop",
+    "result": "PASS",
+    "value": {
+      "running": "false",
+      "raf": 0,
+      "draws": [
+        89,
+        89
+      ],
+      "scrollY": 3326
+    }
+  },
+  {
+    "name": "offscreen return: resumes background loop",
+    "result": "PASS",
+    "value": {
+      "running": "true",
+      "raf": 1,
+      "draws": 102
+    }
+  },
+  {
+    "name": "visibility/offscreen: no console/network errors",
+    "result": "PASS",
+    "value": {
+      "logs": [],
+      "failed": []
+    }
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "generatedAt": "2026-12-16T14:23:43.730Z",
+  "totalChecks": 131,
+  "passed": 131,
+  "failed": 0,
+  "suites": {
+    "lifecycle": {
+      "checks": 29,
+      "pass": 29,
+      "fail": 0,
+      "file": "checks-lifecycle.json"
+    },
+    "interactions": {
+      "checks": 59,
+      "pass": 59,
+      "fail": 0,
+      "file": "checks-interactions.json"
+    },
+    "coordinator": {
+      "checks": 22,
+      "pass": 22,
+      "fail": 0,
+      "file": "checks-coordinator.json"
+    },
+    "responsive-theme": {
+      "checks": 21,
+      "pass": 21,
+      "fail": 0,
+      "file": "checks-responsive-theme.json"
+    }
+  },
+  "protectedFiles": {
+    "baseline": 93,
+    "unchanged": 92,
+    "expectedModified": [
+      "src/components/sections/Hero.astro"
+    ]
+  },
+  "commands": {
+    "check": "pass",
+    "build": "pass"
+  }
+}

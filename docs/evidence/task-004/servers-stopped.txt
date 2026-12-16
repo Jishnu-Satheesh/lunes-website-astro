@@ -1,0 +1,5 @@
+servers stopped at 2026-12-16T14:24:01Z
+port 4322: closed
+port 4323: closed
+port 9333: closed
+port 9336: closed

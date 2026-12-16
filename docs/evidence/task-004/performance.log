@@ -1,0 +1,149 @@
+blankBaseline {
+  frames: 122,
+  samples: 121,
+  durationMs: 2010,
+  fps: 60.2,
+  avgMs: 16.67,
+  p50Ms: 16.7,
+  p95Ms: 16.7,
+  p99Ms: 16.8,
+  maxMs: 16.8
+}
+desktopWebGLIdle {
+  frames: 117,
+  samples: 116,
+  durationMs: 2003.8,
+  fps: 57.89,
+  avgMs: 17.24,
+  p50Ms: 16.7,
+  p95Ms: 16.8,
+  p99Ms: 33.4,
+  maxMs: 33.4,
+  canvas: {
+    kind: 'webgl',
+    visible: 'true',
+    opacity: '1',
+    w: 766,
+    h: 851,
+    pixels: 651866,
+    rect: { w: 1425, h: 1584.640625 }
+  },
+  drawsDuring: 118,
+  rafActive: 1,
+  feedback: { compiles: 2, links: 1 }
+}
+desktopWebGLActive {
+  frames: 112,
+  samples: 111,
+  durationMs: 2002.7,
+  fps: 55.43,
+  avgMs: 18.02,
+  p50Ms: 16.7,
+  p95Ms: 33.3,
+  p99Ms: 33.4,
+  maxMs: 33.4,
+  canvas: {
+    kind: 'webgl',
+    visible: 'true',
+    opacity: '1',
+    w: 766,
+    h: 851,
+    pixels: 651866,
+    rect: { w: 1425, h: 1584.640625 }
+  },
+  drawsDuring: 112,
+  rafActive: 1
+}
+desktopPaused {
+  frames: 91,
+  samples: 90,
+  durationMs: 1505.3,
+  fps: 59.79,
+  avgMs: 16.67,
+  p50Ms: 16.7,
+  p95Ms: 16.7,
+  p99Ms: 16.8,
+  maxMs: 16.8,
+  canvas: {
+    kind: 'webgl',
+    visible: 'true',
+    opacity: '1',
+    w: 766,
+    h: 851,
+    pixels: 651866,
+    rect: { w: 1425, h: 1584.640625 }
+  },
+  rafActive: 0,
+  drawerFramesActive: false
+}
+desktopCanvas2D {
+  frames: 115,
+  samples: 114,
+  durationMs: 2001.2,
+  fps: 56.97,
+  avgMs: 17.54,
+  p50Ms: 16.7,
+  p95Ms: 16.8,
+  p99Ms: 33.4,
+  maxMs: 50.1,
+  canvas: {
+    kind: 'fallback',
+    visible: 'true',
+    opacity: '1',
+    w: 840,
+    h: 935,
+    pixels: 785400,
+    rect: { w: 1425, h: 1584.640625 }
+  },
+  fallbackFillsDuring: 2990,
+  draws: 0,
+  state: 'canvas2d',
+  rafActive: 1
+}
+mobileWebGL {
+  frames: 108,
+  samples: 107,
+  durationMs: 1812.7,
+  fps: 59.03,
+  avgMs: 16.82,
+  p50Ms: 16.7,
+  p95Ms: 16.7,
+  p99Ms: 16.8,
+  maxMs: 33.4,
+  canvas: {
+    kind: 'webgl',
+    visible: 'true',
+    opacity: '1',
+    w: 375,
+    h: 799,
+    pixels: 299625,
+    rect: { w: 375, h: 799.28125 }
+  },
+  drawsDuring: 109,
+  state: 'webgl',
+  rafActive: 1
+}
+mobileCanvas2D {
+  frames: 109,
+  samples: 108,
+  durationMs: 1807.9,
+  fps: 59.74,
+  avgMs: 16.67,
+  p50Ms: 16.7,
+  p95Ms: 16.7,
+  p99Ms: 16.8,
+  maxMs: 16.8,
+  canvas: {
+    kind: 'fallback',
+    visible: 'true',
+    opacity: '1',
+    w: 318,
+    h: 679,
+    pixels: 215922,
+    rect: { w: 375, h: 799.28125 }
+  },
+  fallbackFillsDuring: 2834,
+  state: 'canvas2d',
+  rafActive: 1
+}
+perf saved

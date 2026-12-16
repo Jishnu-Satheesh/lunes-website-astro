@@ -1,9 +1,11 @@
 ---
+import type { HTMLAttributes } from 'astro/types';
+
 const widths = { reading: '--reading', main: '--max', wide: '--wide', product: '--preview' };
-interface Props { size?: keyof typeof widths }
-const { size = 'main' } = Astro.props;
+interface Props extends HTMLAttributes<'div'> { size?: keyof typeof widths }
+const { size = 'main', class: className, ...attrs } = Astro.props;
 ---
-<div class="container" data-size={size} style={{ '--limit': `var(${widths[size]})` }}>
+<div class:list={['container', className]} data-size={size} style={{ '--limit': `var(${widths[size]})` }} {...attrs}>
   <slot />
 </div>
 

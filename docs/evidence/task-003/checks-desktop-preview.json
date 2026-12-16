@@ -1,0 +1,1190 @@
+{
+  "Fresh visit light default despite OS dark": {
+    "result": "PASS",
+    "value": {
+      "theme": "light",
+      "checked": "false",
+      "toggleHidden": false,
+      "toggleLabel": "Dark theme",
+      "role": "switch",
+      "storage": null,
+      "floating": false,
+      "header": {
+        "x": 120,
+        "y": 0,
+        "w": 1200,
+        "h": 80,
+        "right": 1320,
+        "bottom": 80
+      },
+      "headerStyle": {
+        "maxWidth": "1200px",
+        "height": "80px",
+        "padding": "0px",
+        "transform": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transitionDuration": "0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s",
+        "transitionTimingFunction": "cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "position": "relative"
+      },
+      "bodyBg": "rgb(245, 242, 238)",
+      "htmlClass": "js",
+      "osDark": true,
+      "slot": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 80,
+        "right": 1440,
+        "bottom": 80
+      },
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 1584.640625,
+        "right": 1440,
+        "bottom": 1584.640625
+      },
+      "docHeight": 1585
+    }
+  },
+  "Theme switch semantics initial": {
+    "result": "PASS",
+    "value": {
+      "theme": "light",
+      "checked": "false",
+      "toggleHidden": false,
+      "toggleLabel": "Dark theme",
+      "role": "switch",
+      "storage": null,
+      "floating": false,
+      "header": {
+        "x": 120,
+        "y": 0,
+        "w": 1200,
+        "h": 80,
+        "right": 1320,
+        "bottom": 80
+      },
+      "headerStyle": {
+        "maxWidth": "1200px",
+        "height": "80px",
+        "padding": "0px",
+        "transform": "none",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "borderColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": "none",
+        "backdropFilter": "none",
+        "transitionDuration": "0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s",
+        "transitionTimingFunction": "cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "position": "relative"
+      },
+      "bodyBg": "rgb(245, 242, 238)",
+      "htmlClass": "js",
+      "osDark": true,
+      "slot": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 80,
+        "right": 1440,
+        "bottom": 80
+      },
+      "hero": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 1584.640625,
+        "right": 1440,
+        "bottom": 1584.640625
+      },
+      "docHeight": 1585
+    }
+  },
+  "Initial header state": {
+    "result": "PASS",
+    "value": {
+      "maxWidth": "1200px",
+      "height": "80px",
+      "padding": "0px",
+      "transform": "none",
+      "backgroundColor": "rgba(0, 0, 0, 0)",
+      "backgroundImage": "none",
+      "borderColor": "rgba(0, 0, 0, 0)",
+      "boxShadow": "none",
+      "backdropFilter": "none",
+      "transitionDuration": "0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s",
+      "transitionTimingFunction": "cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "position": "relative"
+    }
+  },
+  "Local fonts loaded": {
+    "result": "PASS",
+    "value": {
+      "loaded": [
+        [
+          {
+            "family": "MuseoModerno",
+            "weight": "100 900",
+            "status": "loaded"
+          }
+        ],
+        [
+          {
+            "family": "MuseoModerno",
+            "weight": "100 900",
+            "status": "loaded"
+          }
+        ],
+        [
+          {
+            "family": "TASA Orbiter",
+            "weight": "400 800",
+            "status": "loaded"
+          }
+        ],
+        [
+          {
+            "family": "TASA Orbiter",
+            "weight": "400 800",
+            "status": "loaded"
+          }
+        ],
+        [
+          {
+            "family": "TASA Orbiter",
+            "weight": "400 800",
+            "status": "loaded"
+          }
+        ]
+      ],
+      "checks": {
+        "museo": true,
+        "tasa": true
+      }
+    }
+  },
+  "Rendered custom glyph fonts": {
+    "result": "PASS",
+    "value": {
+      "h1Fonts": [
+        {
+          "familyName": "MuseoModerno Thin",
+          "postScriptName": "MuseoModerno-Thin",
+          "isCustomFont": true,
+          "glyphCount": 14
+        }
+      ],
+      "leadFonts": [
+        {
+          "familyName": "TASA Orbiter",
+          "postScriptName": "TASAOrbiter-Regular",
+          "isCustomFont": true,
+          "glyphCount": 103
+        }
+      ],
+      "wordFonts": [
+        {
+          "familyName": "MuseoModerno Thin",
+          "postScriptName": "MuseoModerno-Thin",
+          "isCustomFont": true,
+          "glyphCount": 6
+        }
+      ]
+    }
+  },
+  "Desktop nav order and dimensions": {
+    "result": "PASS",
+    "value": {
+      "navOrder": [
+        "Product",
+        "How it works",
+        "Pricing",
+        "FAQ"
+      ],
+      "header": {
+        "x": 120,
+        "y": 0,
+        "w": 1200,
+        "h": 80,
+        "right": 1320,
+        "bottom": 80
+      },
+      "wordmark": {
+        "rect": {
+          "x": 121,
+          "y": 18,
+          "w": 84.015625,
+          "h": 44,
+          "right": 205.015625,
+          "bottom": 62
+        },
+        "font": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+        "weight": "700",
+        "dotColor": "rgb(230, 106, 54)"
+      }
+    }
+  },
+  "Nav destinations / pending states": {
+    "result": "PASS",
+    "value": [
+      {
+        "text": "Product",
+        "tag": "A",
+        "href": "/#product",
+        "ariaDisabled": null,
+        "tabIndex": 0,
+        "rect": {
+          "x": 576,
+          "y": 18,
+          "w": 54.96875,
+          "h": 44,
+          "right": 630.96875,
+          "bottom": 62
+        },
+        "color": "rgb(34, 33, 32)"
+      },
+      {
+        "text": "How it works",
+        "tag": "SPAN",
+        "href": null,
+        "ariaDisabled": "true",
+        "tabIndex": -1,
+        "rect": {
+          "x": 652.5625,
+          "y": 18,
+          "w": 91.0625,
+          "h": 44,
+          "right": 743.625,
+          "bottom": 62
+        },
+        "color": "rgb(85, 80, 76)"
+      },
+      {
+        "text": "Pricing",
+        "tag": "SPAN",
+        "href": null,
+        "ariaDisabled": "true",
+        "tabIndex": -1,
+        "rect": {
+          "x": 765.21875,
+          "y": 18,
+          "w": 47.921875,
+          "h": 44,
+          "right": 813.140625,
+          "bottom": 62
+        },
+        "color": "rgb(85, 80, 76)"
+      },
+      {
+        "text": "FAQ",
+        "tag": "SPAN",
+        "href": null,
+        "ariaDisabled": "true",
+        "tabIndex": -1,
+        "rect": {
+          "x": 834.734375,
+          "y": 18,
+          "w": 29.25,
+          "h": 44,
+          "right": 863.984375,
+          "bottom": 62
+        },
+        "color": "rgb(85, 80, 76)"
+      }
+    ]
+  },
+  "Header CTA": {
+    "result": "PASS",
+    "value": {
+      "rect": {
+        "x": 1154.625,
+        "y": 18,
+        "w": 164.375,
+        "h": 44,
+        "right": 1319,
+        "bottom": 62
+      },
+      "height": "44px",
+      "minHeight": "44px",
+      "bg": "rgb(44, 41, 39)",
+      "color": "rgb(255, 255, 255)",
+      "radius": "999px",
+      "href": "/#product"
+    }
+  },
+  "Theme switch dimensions and light visuals": {
+    "result": "PASS",
+    "value": {
+      "rect": {
+        "x": 1082.625,
+        "y": 18,
+        "w": 64,
+        "h": 44,
+        "right": 1146.625,
+        "bottom": 62
+      },
+      "track": {
+        "x": 1083.625,
+        "y": 23,
+        "w": 62,
+        "h": 34,
+        "right": 1145.625,
+        "bottom": 57
+      },
+      "thumb": {
+        "x": 1115.625,
+        "y": 27,
+        "w": 26,
+        "h": 26,
+        "right": 1141.625,
+        "bottom": 53
+      },
+      "trackBg": "rgb(230, 106, 54)",
+      "trackBorder": "rgb(140, 126, 115)",
+      "thumbBg": "rgb(251, 245, 239)",
+      "thumbTransform": "matrix(1, 0, 0, 1, 28, 0)",
+      "sunColor": "rgb(34, 33, 32)",
+      "moonColor": "rgb(251, 245, 239)",
+      "trackTransition": "0.3s, 0.3s",
+      "thumbTransition": "0.3s",
+      "iconTransition": "0.22s"
+    }
+  },
+  "Theme switch transitions 300/220": {
+    "result": "PASS",
+    "value": {
+      "track": "0.3s, 0.3s",
+      "thumb": "0.3s",
+      "icon": "0.22s"
+    }
+  },
+  "Hero badge": {
+    "result": "PASS",
+    "value": {
+      "rect": {
+        "x": 589.4375,
+        "y": 191.984375,
+        "w": 261.125,
+        "h": 33.546875,
+        "right": 850.5625,
+        "bottom": 225.53125
+      },
+      "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+      "size": "13px",
+      "weight": "600",
+      "bg": "rgb(253, 251, 248)",
+      "border": "rgb(140, 126, 115)",
+      "radius": "999px",
+      "text": "Brand DNA · AI Campaign Strategist",
+      "dot": {
+        "x": 604.4375,
+        "y": 204.75,
+        "w": 8,
+        "h": 8,
+        "right": 612.4375,
+        "bottom": 212.75
+      },
+      "dotBg": "rgb(230, 106, 54)",
+      "tag": "SPAN",
+      "role": null
+    }
+  },
+  "Hero h1 typography & two lines": {
+    "result": "PASS",
+    "value": {
+      "rect": {
+        "x": 340,
+        "y": 249.53125,
+        "w": 760,
+        "h": 204,
+        "right": 1100,
+        "bottom": 453.53125
+      },
+      "text": "Make themlook.",
+      "size": "100px",
+      "weight": "600",
+      "family": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+      "ls": "-3.5px",
+      "lh": "102px",
+      "align": "center",
+      "textRects": [
+        {
+          "x": 449.546875,
+          "y": 220.53125,
+          "right": 990.453125,
+          "bottom": 380.53125,
+          "w": 540.90625,
+          "h": 160
+        },
+        {
+          "x": 610.1875,
+          "y": 322.53125,
+          "right": 806.6875,
+          "bottom": 482.53125,
+          "w": 196.5,
+          "h": 160
+        },
+        {
+          "x": 806.6875,
+          "y": 322.53125,
+          "right": 829.796875,
+          "bottom": 482.53125,
+          "w": 23.109375,
+          "h": 160
+        },
+        {
+          "x": 806.6875,
+          "y": 322.53125,
+          "right": 829.796875,
+          "bottom": 482.53125,
+          "w": 23.109375,
+          "h": 160
+        }
+      ],
+      "dotColor": "rgb(230, 106, 54)"
+    }
+  },
+  "Hero supporting copy": {
+    "result": "PASS",
+    "value": {
+      "rect": {
+        "x": 450,
+        "y": 477.53125,
+        "w": 540,
+        "h": 58.875,
+        "right": 990,
+        "bottom": 536.40625
+      },
+      "text": "An agentic AI marketing platform designed to understand your brand and turn marketing ideas into action.",
+      "size": "19px",
+      "color": "rgb(85, 80, 76)",
+      "maxWidth": "540px",
+      "marginTop": "24px",
+      "lh": "29.45px",
+      "gapBelowH1": 24
+    }
+  },
+  "Hero CTAs": {
+    "result": "PASS",
+    "value": {
+      "rect": {
+        "x": 340,
+        "y": 568.40625,
+        "w": 760,
+        "h": 49.25,
+        "right": 1100,
+        "bottom": 617.65625
+      },
+      "gap": "12px",
+      "marginTop": "32px",
+      "gapBelowLead": 32,
+      "buttons": [
+        {
+          "text": "Explore Lunes",
+          "tag": "A",
+          "href": "/#product",
+          "rect": {
+            "x": 544.25,
+            "y": 568.40625,
+            "w": 174.375,
+            "h": 49.25,
+            "right": 718.625,
+            "bottom": 617.65625
+          },
+          "bg": "rgb(44, 41, 39)",
+          "color": "rgb(255, 255, 255)",
+          "radius": "999px",
+          "minHeight": "48px",
+          "opacity": "1",
+          "iconBg": "rgb(247, 183, 143)",
+          "iconColor": "rgb(34, 33, 32)",
+          "iconRadius": "50%"
+        },
+        {
+          "text": "See how it works",
+          "tag": "BUTTON",
+          "href": null,
+          "disabled": true,
+          "rect": {
+            "x": 730.625,
+            "y": 568.40625,
+            "w": 165.125,
+            "h": 49.25,
+            "right": 895.75,
+            "bottom": 617.65625
+          },
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(34, 33, 32)",
+          "radius": "999px",
+          "minHeight": "48px",
+          "opacity": "0.48",
+          "iconBg": null,
+          "iconColor": null,
+          "iconRadius": null
+        }
+      ]
+    }
+  },
+  "Hero preview": {
+    "result": "PASS",
+    "value": {
+      "container": {
+        "x": 100,
+        "y": 713.640625,
+        "w": 1240,
+        "h": 775,
+        "right": 1340,
+        "bottom": 1488.640625
+      },
+      "surface": {
+        "x": 100,
+        "y": 713.640625,
+        "w": 1240,
+        "h": 775,
+        "right": 1340,
+        "bottom": 1488.640625
+      },
+      "ratio": 1.6,
+      "radius": "24px",
+      "bg": "rgb(253, 251, 248)",
+      "border": "rgb(196, 185, 175)",
+      "shadow": "rgba(33, 28, 27, 0.12) 0px 12px 32px 0px",
+      "children": 0,
+      "text": "",
+      "id": "product",
+      "role": "img",
+      "ariaLabel": "Blank reserved product preview",
+      "scrollMarginTop": "96px"
+    }
+  },
+  "Hero top spacing": {
+    "result": "PASS",
+    "value": {
+      "copyY": 191.984375,
+      "badgeY": 191.984375
+    }
+  },
+  "Mascot anchor": {
+    "result": "PASS",
+    "value": {
+      "rect": {
+        "x": 1200,
+        "y": 633.65625,
+        "w": 110,
+        "h": 95.09375,
+        "right": 1310,
+        "bottom": 728.75
+      },
+      "width": "110px",
+      "rightOffset": 30,
+      "empty": true,
+      "tabIndex": -1,
+      "ariaHidden": "true",
+      "pointerEvents": "none",
+      "overlapsCtas": false
+    }
+  },
+  "Background and cursor mounts": {
+    "result": "PASS",
+    "value": {
+      "background": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 1584.640625,
+          "right": 1440,
+          "bottom": 1584.640625
+        },
+        "z": "-2",
+        "pointerEvents": "none",
+        "ariaHidden": "true",
+        "position": "absolute"
+      },
+      "cursor": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 1584.640625,
+          "right": 1440,
+          "bottom": 1584.640625
+        },
+        "z": "3",
+        "pointerEvents": "none",
+        "ariaHidden": "true",
+        "position": "absolute"
+      },
+      "isolation": "isolate"
+    }
+  },
+  "No desktop overflow": {
+    "result": "PASS",
+    "value": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440,
+      "bodyScrollWidth": 1440
+    }
+  },
+  "Hero radial Graphite Flare": {
+    "result": "PASS",
+    "value": {
+      "heroBg": "radial-gradient(at 91% 1%, rgb(247, 183, 143) 0%, rgb(244, 232, 223) 34%, rgb(245, 242, 238) 76%)",
+      "calm": "radial-gradient(at 50% 23%, rgb(245, 242, 238) 0%, color(srgb 0.960784 0.94902 0.933333 / 0.92) 23%, rgba(0, 0, 0, 0) 58%)"
+    }
+  },
+  "Only valid link destinations": {
+    "result": "PASS",
+    "value": [
+      "#main",
+      "/",
+      "/#product",
+      "/#product",
+      "/#product",
+      "/#product",
+      "/#product"
+    ]
+  },
+  "Scroll thresholds hysteresis": {
+    "result": "PASS",
+    "value": {
+      "at0": {
+        "y": 0,
+        "floating": false
+      },
+      "at31": {
+        "y": 31,
+        "floating": false
+      },
+      "at32": {
+        "y": 32,
+        "floating": true
+      },
+      "floatingRect": {
+        "x": 270,
+        "y": 10,
+        "w": 900,
+        "h": 64,
+        "right": 1170,
+        "bottom": 74
+      },
+      "floatingStyle": {
+        "maxWidth": "900px",
+        "height": "64px",
+        "padding": "0px 16px",
+        "transform": "matrix(1, 0, 0, 1, 0, 10)",
+        "backgroundColor": "color(srgb 0.992157 0.984314 0.972549 / 0.86)",
+        "borderColor": "rgb(196, 185, 175)",
+        "boxShadow": "rgba(33, 28, 27, 0.12) 0px 12px 32px 0px",
+        "backdropFilter": "blur(16px)",
+        "transitionDuration": "0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s",
+        "transitionTimingFunction": "cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "slotHeight": 80
+      },
+      "wordmarkSize": "26px",
+      "linksGap": "14px",
+      "cta": {
+        "padLeft": "13px",
+        "gap": "6px"
+      },
+      "docPositions": {
+        "badgeBefore": 191.984375,
+        "badgeAfter": 191.984375,
+        "previewBefore": 713.640625,
+        "previewAfter": 713.640625
+      },
+      "at17": {
+        "y": 17,
+        "floating": true
+      },
+      "at16": {
+        "y": 16,
+        "floating": false
+      },
+      "at100": {
+        "y": 100,
+        "floating": true
+      },
+      "returnAt20": {
+        "y": 20,
+        "floating": true
+      },
+      "returnAt5": {
+        "y": 5,
+        "floating": false
+      },
+      "rapidEnd": {
+        "y": 0,
+        "floating": false
+      },
+      "reverseEnd": {
+        "y": 0,
+        "floating": false
+      }
+    }
+  },
+  "Floating header dimensions & glass": {
+    "result": "PASS",
+    "value": {
+      "at0": {
+        "y": 0,
+        "floating": false
+      },
+      "at31": {
+        "y": 31,
+        "floating": false
+      },
+      "at32": {
+        "y": 32,
+        "floating": true
+      },
+      "floatingRect": {
+        "x": 270,
+        "y": 10,
+        "w": 900,
+        "h": 64,
+        "right": 1170,
+        "bottom": 74
+      },
+      "floatingStyle": {
+        "maxWidth": "900px",
+        "height": "64px",
+        "padding": "0px 16px",
+        "transform": "matrix(1, 0, 0, 1, 0, 10)",
+        "backgroundColor": "color(srgb 0.992157 0.984314 0.972549 / 0.86)",
+        "borderColor": "rgb(196, 185, 175)",
+        "boxShadow": "rgba(33, 28, 27, 0.12) 0px 12px 32px 0px",
+        "backdropFilter": "blur(16px)",
+        "transitionDuration": "0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s, 0.3s",
+        "transitionTimingFunction": "cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "slotHeight": 80
+      },
+      "wordmarkSize": "26px",
+      "linksGap": "14px",
+      "cta": {
+        "padLeft": "13px",
+        "gap": "6px"
+      },
+      "docPositions": {
+        "badgeBefore": 191.984375,
+        "badgeAfter": 191.984375,
+        "previewBefore": 713.640625,
+        "previewAfter": 713.640625
+      },
+      "at17": {
+        "y": 17,
+        "floating": true
+      },
+      "at16": {
+        "y": 16,
+        "floating": false
+      },
+      "at100": {
+        "y": 100,
+        "floating": true
+      },
+      "returnAt20": {
+        "y": 20,
+        "floating": true
+      },
+      "returnAt5": {
+        "y": 5,
+        "floating": false
+      },
+      "rapidEnd": {
+        "y": 0,
+        "floating": false
+      },
+      "reverseEnd": {
+        "y": 0,
+        "floating": false
+      }
+    }
+  },
+  "No document flow shift on float": {
+    "result": "PASS",
+    "value": {
+      "badgeBefore": 191.984375,
+      "badgeAfter": 191.984375,
+      "previewBefore": 713.640625,
+      "previewAfter": 713.640625
+    }
+  },
+  "Restored scroll position initializes floating": {
+    "result": "PASS",
+    "value": {
+      "beforeReload": {
+        "y": 240,
+        "floating": true
+      },
+      "afterReload": {
+        "y": 240,
+        "floating": true,
+        "headerRect": {
+          "y": 10,
+          "h": 64
+        }
+      }
+    }
+  },
+  "Hash load at #product": {
+    "result": "PASS",
+    "value": {
+      "y": 618,
+      "floating": true,
+      "hash": "#product",
+      "targetTop": 95.640625
+    }
+  },
+  "Primary CTA targets product surface locally": {
+    "result": "PASS",
+    "value": {
+      "marker": "kept",
+      "hash": "#product",
+      "y": 618,
+      "floating": true,
+      "productTop": 95.640625
+    }
+  },
+  "Dark selection state, persistence, scroll retention": {
+    "result": "PASS",
+    "value": {
+      "theme": "dark",
+      "checked": "true",
+      "label": "Dark theme",
+      "storage": "dark",
+      "y": 260,
+      "floating": true,
+      "headerBg": "color(srgb 0.160784 0.14902 0.145098 / 0.86)",
+      "bodyBg": "rgb(29, 29, 30)",
+      "trackBg": "color(srgb 0.200784 0.198431 0.199608)",
+      "trackBorder": "rgb(163, 151, 140)",
+      "thumbTransform": "matrix(1, 0, 0, 1, 0, 0)",
+      "sunOpacity": "0",
+      "moonOpacity": "1",
+      "moonColor": "rgb(251, 245, 239)",
+      "thumbBg": "rgb(251, 245, 239)",
+      "previewBg": "rgb(41, 38, 37)",
+      "previewBorder": "rgb(98, 86, 80)",
+      "heroBg": "radial-gradient(at 91% 1%, rgb(102, 61, 45) 0%, rgb(52, 42, 39) 34%, rgb(29, 29, 30) 76%)",
+      "colorScheme": "dark",
+      "activeElement": "theme-switch"
+    }
+  },
+  "Dark preference restored on refresh": {
+    "result": "PASS",
+    "value": {
+      "theme": "dark",
+      "checked": "true",
+      "hidden": false,
+      "bodyBg": "rgb(29, 29, 30)",
+      "storage": "dark"
+    }
+  },
+  "Space activates theme switch and persists light": {
+    "result": "PASS",
+    "value": {
+      "theme": "light",
+      "checked": "false",
+      "storage": "light",
+      "focus": true,
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(135, 61, 32)"
+    }
+  },
+  "Enter activates theme switch": {
+    "result": "PASS",
+    "value": {
+      "theme": "dark",
+      "checked": "true",
+      "storage": "dark"
+    }
+  },
+  "Return to light persists": {
+    "result": "PASS",
+    "value": {
+      "theme": "light",
+      "checked": "false",
+      "storage": "light",
+      "bodyBg": "rgb(245, 242, 238)"
+    }
+  },
+  "No off-origin runtime requests": {
+    "result": "PASS",
+    "value": {
+      "requests": [
+        "http://127.0.0.1:4322/",
+        "http://127.0.0.1:4322/_astro/index.8P4Rb12Q.css",
+        "http://127.0.0.1:4322/fonts/tasaorbiter-latin.woff2",
+        "http://127.0.0.1:4322/fonts/museomoderno-latin.woff2",
+        "http://127.0.0.1:4322/favicon.ico"
+      ],
+      "foreign": []
+    }
+  },
+  "No browser console errors on load/interactions": {
+    "result": "PASS",
+    "value": {
+      "consoleEvents": [],
+      "exceptions": []
+    }
+  },
+  "Mobile collapsed header": {
+    "result": "PASS",
+    "value": {
+      "header": {
+        "x": 20,
+        "y": 0,
+        "w": 349.984375,
+        "h": 64,
+        "right": 369.984375,
+        "bottom": 64
+      },
+      "slot": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 64,
+        "right": 390,
+        "bottom": 64
+      },
+      "toggle": {
+        "rect": {
+          "x": 324.984375,
+          "y": 10,
+          "w": 44,
+          "h": 44,
+          "right": 368.984375,
+          "bottom": 54
+        },
+        "hidden": false,
+        "display": "grid",
+        "expanded": "false",
+        "controls": "mobile-navigation",
+        "label": "Open navigation"
+      },
+      "panel": {
+        "hidden": true,
+        "display": "none",
+        "open": null
+      },
+      "navDisplay": "none",
+      "headerCtaDisplay": "none",
+      "theme": {
+        "x": 256.984375,
+        "y": 10,
+        "w": 64,
+        "h": 44,
+        "right": 320.984375,
+        "bottom": 54
+      },
+      "wordmark": {
+        "x": 21,
+        "y": 10,
+        "w": 72.828125,
+        "h": 44,
+        "right": 93.828125,
+        "bottom": 54
+      },
+      "scrollWidth": 390,
+      "clientWidth": 390
+    }
+  },
+  "Mobile keyboard tab order": {
+    "result": "PASS",
+    "value": [
+      {
+        "tag": "A",
+        "cls": "skip",
+        "label": null,
+        "text": "Skip to content"
+      },
+      {
+        "tag": "A",
+        "cls": "wordmark",
+        "label": null,
+        "text": "Lunes."
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "theme-switch",
+        "label": "Dark theme",
+        "text": ""
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "menu-toggle",
+        "label": "Open navigation",
+        "text": ""
+      }
+    ]
+  },
+  "Mobile menu opens with keyboard": {
+    "result": "PASS",
+    "value": {
+      "expanded": "true",
+      "label": "Close navigation",
+      "hidden": false,
+      "display": "block",
+      "open": "true",
+      "rect": {
+        "x": 21,
+        "y": 71,
+        "w": 347.984375,
+        "h": 274
+      },
+      "active": "menu-toggle",
+      "links": [
+        {
+          "tag": "A",
+          "cls": "mobile-link",
+          "href": "/#product",
+          "text": "Product"
+        },
+        {
+          "tag": "A",
+          "cls": "button primary mobile-cta",
+          "href": "/#product",
+          "text": "Explore Lunes"
+        }
+      ]
+    }
+  },
+  "Mobile menu keyboard navigation and Escape focus restoration": {
+    "result": "PASS",
+    "value": {
+      "inPanel": {
+        "cls": "mobile-link",
+        "href": "/#product",
+        "text": "Product",
+        "inPanel": true
+      },
+      "afterEscape": {
+        "expanded": "false",
+        "label": "Open navigation",
+        "panelHidden": true,
+        "panelDisplay": "none",
+        "focusCls": "menu-toggle"
+      }
+    }
+  },
+  "Mobile menu not trapped and CTA present": {
+    "result": "PASS",
+    "value": {
+      "spaceOpen": "true",
+      "focusCta": {
+        "cls": "button primary mobile-cta",
+        "text": "Explore Lunes",
+        "inPanel": true
+      },
+      "afterPanelTab": {
+        "cls": "button primary hero-cta-primary",
+        "text": "Explore Lunes",
+        "inPanel": false
+      }
+    }
+  },
+  "Mobile menu dismisses after navigating": {
+    "result": "PASS",
+    "value": {
+      "hash": "#product",
+      "y": 211,
+      "expanded": "false",
+      "panelHidden": true,
+      "floating": true
+    }
+  },
+  "Mobile menu dismisses on outside click": {
+    "result": "PASS",
+    "value": {
+      "openBeforeOutside": "true",
+      "afterOutside": {
+        "expanded": "false",
+        "hidden": true
+      }
+    }
+  },
+  "Theme switching with mobile menu open": {
+    "result": "PASS",
+    "value": {
+      "theme": "dark",
+      "expanded": "true",
+      "panelHidden": false,
+      "display": "block",
+      "checked": "true"
+    }
+  },
+  "Viewport resize closes and keeps menu closed": {
+    "result": "PASS",
+    "value": {
+      "afterResizeDesktop": {
+        "expanded": "false",
+        "hidden": true,
+        "toggleDisplay": "none",
+        "navDisplay": "flex"
+      },
+      "afterResizeMobile": {
+        "expanded": "false",
+        "hidden": true,
+        "toggleDisplay": "grid",
+        "panelDisplay": "none"
+      }
+    }
+  },
+  "Mobile floating header dimensions": {
+    "result": "PASS",
+    "value": {
+      "y": 64,
+      "docH": 811,
+      "rect": {
+        "x": 20,
+        "y": 8,
+        "w": 349.984375,
+        "h": 60
+      },
+      "maxWidth": "900px",
+      "height": "60px",
+      "transform": "matrix(1, 0, 0, 1, 0, 8)",
+      "padding": "0px 10px",
+      "backdropFilter": "blur(16px)",
+      "bg": "color(srgb 0.160784 0.14902 0.145098 / 0.86)",
+      "expanded": "false",
+      "floating": true,
+      "theme": "dark"
+    }
+  },
+  "No-JS mobile navigation access": {
+    "result": "PASS",
+    "value": {
+      "htmlClass": "",
+      "theme": "light",
+      "toggleHidden": true,
+      "toggleDisplay": "none",
+      "panelDisplay": "block",
+      "panelHidden": false,
+      "panelRect": {
+        "x": 21,
+        "y": 71,
+        "w": 347.984375,
+        "h": 274
+      },
+      "linkCount": 2,
+      "hrefs": [
+        "/#product",
+        "/#product"
+      ],
+      "themeDisplay": "none",
+      "themeHidden": true,
+      "bodyBg": "rgb(245, 242, 238)",
+      "heading": "Make themlook."
+    }
+  }
+}

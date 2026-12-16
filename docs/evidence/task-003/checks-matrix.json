@@ -1,0 +1,462 @@
+{
+  "base": "http://127.0.0.1:4322",
+  "timestamp": "2026-12-15T13:31:51.908Z",
+  "widths": [
+    320,
+    390,
+    640,
+    768,
+    1000,
+    1001,
+    1440,
+    1920
+  ],
+  "height": 900,
+  "totalMatrixChecks": "see failures; metrics per width/theme",
+  "failures": [],
+  "results": [
+    {
+      "width": 320,
+      "light": {
+        "headerHeight": 64,
+        "headerWidth": 280,
+        "h1": "36.8px",
+        "h1Lines": 2,
+        "lead": "16px",
+        "previewRatio": 1.3333,
+        "previewWidth": 280,
+        "mascotWidth": "80px",
+        "navVisible": false,
+        "menuToggleVisible": true,
+        "overflow": true,
+        "overlaps": []
+      },
+      "dark": {
+        "headerHeight": 64,
+        "headerWidth": 280,
+        "h1": "36.8px",
+        "lead": "16px",
+        "previewRatio": 1.3333,
+        "previewBg": "rgb(41, 38, 37)",
+        "trackBg": "color(srgb 0.200784 0.198431 0.199608)",
+        "overflow": true,
+        "overlaps": [],
+        "ratios": {
+          "trackVsCanvas": null,
+          "borderVsCanvas": null,
+          "thumbVsTrack": null,
+          "focusVsCanvas": null
+        }
+      }
+    },
+    {
+      "width": 390,
+      "light": {
+        "headerHeight": 64,
+        "headerWidth": 349.984375,
+        "h1": "44.85px",
+        "h1Lines": 2,
+        "lead": "16px",
+        "previewRatio": 1.3334,
+        "previewWidth": 350,
+        "mascotWidth": "80px",
+        "navVisible": false,
+        "menuToggleVisible": true,
+        "overflow": true,
+        "overlaps": []
+      },
+      "dark": {
+        "headerHeight": 64,
+        "headerWidth": 349.984375,
+        "h1": "44.85px",
+        "lead": "16px",
+        "previewRatio": 1.3334,
+        "previewBg": "rgb(41, 38, 37)",
+        "trackBg": "color(srgb 0.200784 0.198431 0.199608)",
+        "overflow": true,
+        "overlaps": [],
+        "ratios": {
+          "trackVsCanvas": null,
+          "borderVsCanvas": null,
+          "thumbVsTrack": null,
+          "focusVsCanvas": null
+        }
+      }
+    },
+    {
+      "width": 640,
+      "light": {
+        "headerHeight": 64,
+        "headerWidth": 579.046875,
+        "h1": "64px",
+        "h1Lines": 2,
+        "lead": "16px",
+        "previewRatio": 1.3333,
+        "previewWidth": 579,
+        "mascotWidth": "80px",
+        "navVisible": false,
+        "menuToggleVisible": true,
+        "overflow": true,
+        "overlaps": []
+      },
+      "dark": {
+        "headerHeight": 64,
+        "headerWidth": 579.046875,
+        "h1": "64px",
+        "lead": "16px",
+        "previewRatio": 1.3333,
+        "previewBg": "rgb(41, 38, 37)",
+        "trackBg": "color(srgb 0.200784 0.198431 0.199608)",
+        "overflow": true,
+        "overlaps": [],
+        "ratios": {
+          "trackVsCanvas": null,
+          "borderVsCanvas": null,
+          "thumbVsTrack": null,
+          "focusVsCanvas": null
+        }
+      }
+    },
+    {
+      "width": 768,
+      "light": {
+        "headerHeight": 80,
+        "headerWidth": 696.3125,
+        "h1": "54.528px",
+        "h1Lines": 2,
+        "lead": "16px",
+        "previewRatio": 1.6,
+        "previewWidth": 696,
+        "mascotWidth": "110px",
+        "navVisible": false,
+        "menuToggleVisible": true,
+        "overflow": true,
+        "overlaps": []
+      },
+      "dark": {
+        "headerHeight": 80,
+        "headerWidth": 696.3125,
+        "h1": "54.528px",
+        "lead": "16px",
+        "previewRatio": 1.6,
+        "previewBg": "rgb(41, 38, 37)",
+        "trackBg": "color(srgb 0.200784 0.198431 0.199608)",
+        "overflow": true,
+        "overlaps": [],
+        "ratios": {
+          "trackVsCanvas": null,
+          "borderVsCanvas": null,
+          "thumbVsTrack": null,
+          "focusVsCanvas": null
+        }
+      }
+    },
+    {
+      "width": 1000,
+      "light": {
+        "headerHeight": 80,
+        "headerWidth": 908.875,
+        "h1": "71px",
+        "h1Lines": 2,
+        "lead": "16px",
+        "previewRatio": 1.6,
+        "previewWidth": 909,
+        "mascotWidth": "110px",
+        "navVisible": false,
+        "menuToggleVisible": true,
+        "overflow": true,
+        "overlaps": []
+      },
+      "dark": {
+        "headerHeight": 80,
+        "headerWidth": 908.875,
+        "h1": "71px",
+        "lead": "16px",
+        "previewRatio": 1.6,
+        "previewBg": "rgb(41, 38, 37)",
+        "trackBg": "color(srgb 0.200784 0.198431 0.199608)",
+        "overflow": true,
+        "overlaps": [],
+        "ratios": {
+          "trackVsCanvas": null,
+          "borderVsCanvas": null,
+          "thumbVsTrack": null,
+          "focusVsCanvas": null
+        }
+      }
+    },
+    {
+      "width": 1001,
+      "light": {
+        "headerHeight": 80,
+        "headerWidth": 909.78125,
+        "h1": "71.071px",
+        "h1Lines": 2,
+        "lead": "16px",
+        "previewRatio": 1.6,
+        "previewWidth": 910,
+        "mascotWidth": "110px",
+        "navVisible": true,
+        "menuToggleVisible": false,
+        "overflow": true,
+        "overlaps": []
+      },
+      "dark": {
+        "headerHeight": 80,
+        "headerWidth": 909.78125,
+        "h1": "71.071px",
+        "lead": "16px",
+        "previewRatio": 1.6,
+        "previewBg": "rgb(41, 38, 37)",
+        "trackBg": "color(srgb 0.200784 0.198431 0.199608)",
+        "overflow": true,
+        "overlaps": [],
+        "ratios": {
+          "trackVsCanvas": null,
+          "borderVsCanvas": null,
+          "thumbVsTrack": null,
+          "focusVsCanvas": null
+        }
+      }
+    },
+    {
+      "width": 1440,
+      "light": {
+        "headerHeight": 80,
+        "headerWidth": 1200,
+        "h1": "100px",
+        "h1Lines": 2,
+        "lead": "19px",
+        "previewRatio": 1.6,
+        "previewWidth": 1240,
+        "mascotWidth": "110px",
+        "navVisible": true,
+        "menuToggleVisible": false,
+        "overflow": true,
+        "overlaps": []
+      },
+      "dark": {
+        "headerHeight": 80,
+        "headerWidth": 1200,
+        "h1": "100px",
+        "lead": "19px",
+        "previewRatio": 1.6,
+        "previewBg": "rgb(41, 38, 37)",
+        "trackBg": "color(srgb 0.200784 0.198431 0.199608)",
+        "overflow": true,
+        "overlaps": [],
+        "ratios": {
+          "trackVsCanvas": null,
+          "borderVsCanvas": null,
+          "thumbVsTrack": null,
+          "focusVsCanvas": null
+        }
+      }
+    },
+    {
+      "width": 1920,
+      "light": {
+        "headerHeight": 80,
+        "headerWidth": 1200,
+        "h1": "100px",
+        "h1Lines": 2,
+        "lead": "19px",
+        "previewRatio": 1.6,
+        "previewWidth": 1240,
+        "mascotWidth": "110px",
+        "navVisible": true,
+        "menuToggleVisible": false,
+        "overflow": true,
+        "overlaps": []
+      },
+      "dark": {
+        "headerHeight": 80,
+        "headerWidth": 1200,
+        "h1": "100px",
+        "lead": "19px",
+        "previewRatio": 1.6,
+        "previewBg": "rgb(41, 38, 37)",
+        "trackBg": "color(srgb 0.200784 0.198431 0.199608)",
+        "overflow": true,
+        "overlaps": [],
+        "ratios": {
+          "trackVsCanvas": null,
+          "borderVsCanvas": null,
+          "thumbVsTrack": null,
+          "focusVsCanvas": null
+        }
+      }
+    }
+  ],
+  "boundaries": {
+    "mobileBoundary1000": {
+      "headerHeight": 80,
+      "navVisible": false,
+      "menuToggleVisible": true,
+      "headerCtaVisible": false,
+      "previewRatio": 1.6,
+      "wordmarkSize": "26px",
+      "fits": true
+    },
+    "desktopBoundary1001": {
+      "headerHeight": 80,
+      "navVisible": true,
+      "menuToggleVisible": false,
+      "headerCtaVisible": true,
+      "navLinks": [
+        {
+          "text": "Product",
+          "tag": "A",
+          "rect": {
+            "x": 366.390625,
+            "y": 18,
+            "w": 54.96875,
+            "h": 44,
+            "right": 421.359375,
+            "bottom": 62
+          },
+          "visible": true
+        },
+        {
+          "text": "How it works",
+          "tag": "SPAN",
+          "rect": {
+            "x": 436.359375,
+            "y": 18,
+            "w": 91.0625,
+            "h": 44,
+            "right": 527.421875,
+            "bottom": 62
+          },
+          "visible": true
+        },
+        {
+          "text": "Pricing",
+          "tag": "SPAN",
+          "rect": {
+            "x": 542.421875,
+            "y": 18,
+            "w": 47.921875,
+            "h": 44,
+            "right": 590.34375,
+            "bottom": 62
+          },
+          "visible": true
+        },
+        {
+          "text": "FAQ",
+          "tag": "SPAN",
+          "rect": {
+            "x": 605.34375,
+            "y": 18,
+            "w": 29.25,
+            "h": 44,
+            "right": 634.59375,
+            "bottom": 62
+          },
+          "visible": true
+        }
+      ],
+      "headerCtaRect": {
+        "x": 790.015625,
+        "y": 18,
+        "w": 164.375,
+        "h": 44,
+        "right": 954.390625,
+        "bottom": 62
+      },
+      "actionsRect": {
+        "x": 718.015625,
+        "y": 18,
+        "w": 236.375,
+        "h": 44,
+        "right": 954.390625,
+        "bottom": 62
+      },
+      "wordmarkRect": {
+        "x": 46.609375,
+        "y": 18,
+        "w": 84.015625,
+        "h": 44,
+        "right": 130.625,
+        "bottom": 62
+      },
+      "previewRatio": 1.6000109917287242,
+      "overlaps": {
+        "brandTheme": false,
+        "brandToggle": false,
+        "themeToggle": false,
+        "badgeH1": false,
+        "h1Lead": false,
+        "leadActions": false,
+        "actionsPreview": false,
+        "mascotActions": false,
+        "buttonButtons": false,
+        "headerBadge": false
+      }
+    }
+  },
+  "contrast": {
+    "light": {
+      "inkCanvas": 14.404263893763662,
+      "mutedCanvas": 7.133191501544022,
+      "inkSurface": 15.56232292803947,
+      "mutedSurface": 7.706678416426144,
+      "mutedFlare": 4.59608593406672,
+      "inkFlare": 9.281011824564391,
+      "brandCanvas": 2.90423839354616,
+      "focusCanvas": 6.922098299544715,
+      "focusSurface": 7.4786139626188675,
+      "controlCanvas": 3.5193535329691357,
+      "controlSurface": 3.8022988596949205,
+      "actionOn": null
+    },
+    "dark": {
+      "inkCanvas": 15.568022940063827,
+      "mutedCanvas": 10.482479162342003,
+      "inkSurface": 13.88114119915747,
+      "mutedSurface": 9.346644331775291,
+      "mutedFlare": 5.756338780186899,
+      "inkFlare": 8.549009522734586,
+      "brandCanvas": 5.197157261864562,
+      "focusCanvas": 9.72528590375104,
+      "focusSurface": 8.671497167744441,
+      "controlCanvas": 5.905534097058849,
+      "controlSurface": 5.265636681890495,
+      "actionOn": 14.404263893763662
+    },
+    "lightTokens": {
+      "canvas": "#f5f2ee",
+      "ink": "#222120",
+      "surface": "#fdfbf8",
+      "muted": "#55504c",
+      "flare": "#f7b78f",
+      "brand": "#e66a36"
+    },
+    "darkTokens": {
+      "canvas": "#1d1d1e",
+      "ink": "#fbf5ef",
+      "surface": "#292625",
+      "muted": "#d1cbc6",
+      "flare": "#663d2d",
+      "brand": "#e66a36"
+    },
+    "lightSwitch": {
+      "trackVsCanvas": null,
+      "borderVsCanvas": null,
+      "thumbVsTrack": null,
+      "focusVsCanvas": null
+    },
+    "darkSwitch": {
+      "trackVsCanvas": null,
+      "borderVsCanvas": null,
+      "thumbVsTrack": null,
+      "focusVsCanvas": null
+    }
+  },
+  "network": {
+    "requestCount": 4,
+    "uniqueCount": 4,
+    "foreign": []
+  }
+}

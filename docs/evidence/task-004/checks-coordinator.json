@@ -1,0 +1,360 @@
+[
+  {
+    "name": "dev: module exports stable controller and no globals",
+    "result": "PASS",
+    "value": {
+      "exports": [
+        "disposeHeroMotion",
+        "getHeroMotion",
+        "initHeroMotion"
+      ],
+      "same": true,
+      "hasCoordinator": true,
+      "controllerKeys": [
+        "coordinator",
+        "dispose"
+      ],
+      "globals": [],
+      "snapshotKeys": [
+        "canAnimate",
+        "decorative",
+        "documentVisible",
+        "energy",
+        "finePointer",
+        "frame",
+        "heroSize",
+        "heroVisible",
+        "motionMode",
+        "normalized",
+        "paused",
+        "pointerInside",
+        "pointerType",
+        "position",
+        "pulses",
+        "rawPosition",
+        "renderer",
+        "running",
+        "theme",
+        "velocity",
+        "wakes"
+      ]
+    }
+  },
+  {
+    "name": "dev: clock relationship ambient = 0.25 * interaction",
+    "result": "PASS",
+    "value": {
+      "ambient": 0.2749750000000001,
+      "interaction": 1.0999000000000003
+    }
+  },
+  {
+    "name": "dev: snapshot contains hero-local downward geometry & pointer metadata",
+    "result": "PASS",
+    "value": {
+      "size": {
+        "width": 1425,
+        "height": 1584.671875
+      },
+      "velocity": {
+        "x": 0,
+        "y": 0,
+        "magnitude": 0,
+        "unit": "css-px/s"
+      }
+    }
+  },
+  {
+    "name": "dev: pointer raw hero-local coordinates",
+    "result": "PASS",
+    "value": {
+      "raw": {
+        "x": 120,
+        "y": 240
+      },
+      "inside": true,
+      "decorative": true,
+      "position": {
+        "x": 120,
+        "y": 240
+      }
+    }
+  },
+  {
+    "name": "dev: normalized coords hero-local 0..1 with Y downward",
+    "result": "PASS",
+    "value": {
+      "normalized": {
+        "x": 0.08421052631578947,
+        "y": 0.15145091156489415
+      },
+      "position": {
+        "x": 120,
+        "y": 240
+      },
+      "size": {
+        "width": 1425,
+        "height": 1584.671875
+      }
+    }
+  },
+  {
+    "name": "dev: velocity bounded and energy normalized 0..1",
+    "result": "PASS",
+    "value": {
+      "velocity": {
+        "x": 659.5550197290758,
+        "y": 278.0726237154365,
+        "magnitude": 715.77734534547,
+        "unit": "css-px/s"
+      },
+      "energy": 0.6488723189679416
+    }
+  },
+  {
+    "name": "dev: pointer leave clears presence/energy",
+    "result": "PASS",
+    "value": {
+      "inside": false,
+      "energy": 0,
+      "raw": null
+    }
+  },
+  {
+    "name": "emit: valid pointer disturbance accepted with hero-local coords",
+    "result": "PASS",
+    "value": {
+      "valid": true,
+      "first": {
+        "x": 300,
+        "y": 400,
+        "strength": 1,
+        "source": "pointer",
+        "bornAt": 2.083199999999999
+      }
+    }
+  },
+  {
+    "name": "emit: rejects non-finite/zero/non-positive strength",
+    "result": "PASS",
+    "value": {
+      "nan": false,
+      "inf": false,
+      "zero": false,
+      "neg": false
+    }
+  },
+  {
+    "name": "emit: clamps coords/strength and preserves mascot source",
+    "result": "PASS",
+    "value": {
+      "clamp": true,
+      "clamped": {
+        "x": 0,
+        "y": 1584.671875,
+        "strength": 1,
+        "source": "mascot",
+        "bornAt": 2.083199999999999
+      },
+      "height": 1584.671875
+    }
+  },
+  {
+    "name": "emit: defaults missing strength to 1 and preserves touch source",
+    "result": "PASS",
+    "value": {
+      "pulse": {
+        "x": 123,
+        "y": 456,
+        "strength": 1,
+        "source": "touch",
+        "bornAt": 2.083199999999999
+      },
+      "count": 3
+    }
+  },
+  {
+    "name": "emit: pulses expire after 2.1s interaction lifetime",
+    "result": "PASS",
+    "value": {
+      "after2200ms": 0
+    }
+  },
+  {
+    "name": "emit: max 3 pulses rotating oldest out, metadata preserved",
+    "result": "PASS",
+    "value": [
+      {
+        "x": 20,
+        "source": "touch",
+        "strength": 0.5
+      },
+      {
+        "x": 30,
+        "source": "pointer",
+        "strength": 0.5
+      },
+      {
+        "x": 40,
+        "source": "touch",
+        "strength": 0.5
+      }
+    ]
+  },
+  {
+    "name": "gating: paused clears transients, blocks emit, stops clocks",
+    "result": "PASS",
+    "value": {
+      "emitPaused": false,
+      "pausedRunning": false,
+      "pausedPulses": 0,
+      "pausedRenderer": "paused",
+      "before": {
+        "delta": 0.0165,
+        "ambientTime": 1.0748999999999995,
+        "interactionTime": 4.299599999999998
+      },
+      "pausedFrame": {
+        "delta": 0,
+        "ambientTime": 1.0748999999999995,
+        "interactionTime": 4.299599999999998
+      },
+      "afterResume": {
+        "interaction": 4.449645999999997,
+        "ambient": 1.1124114999999992,
+        "running": true,
+        "delta": 0.016799999999999274,
+        "pulses": 0
+      },
+      "offState": "static",
+      "offRunning": false,
+      "offMode": "off",
+      "emitOff": false
+    }
+  },
+  {
+    "name": "gating: resume continues clocks without large jump",
+    "result": "PASS",
+    "value": {
+      "interaction": 4.449645999999997,
+      "ambient": 1.1124114999999992,
+      "running": true,
+      "delta": 0.016799999999999274,
+      "pulses": 0
+    }
+  },
+  {
+    "name": "gating: data-motion=off forces static and blocks emit",
+    "result": "PASS",
+    "value": {
+      "mode": "off",
+      "state": "static",
+      "running": false,
+      "emit": false
+    }
+  },
+  {
+    "name": "subscriptions: immediate call, notifies, unsubscribes cleanly",
+    "result": "PASS",
+    "value": {
+      "initialCalls": 1,
+      "afterPublishes": 3,
+      "afterUnsub": 3,
+      "last": true
+    }
+  },
+  {
+    "name": "dispose: controller cleared, datasets disposed, UI/dom/ring removed, run stopped",
+    "result": "PASS",
+    "value": {
+      "controller": null,
+      "bgDataset": "disposed",
+      "heroDataset": "disposed",
+      "bgRunning": "false",
+      "canvases": 0,
+      "rings": 0,
+      "btnHidden": true,
+      "btnText": "Pause motion",
+      "btnPressed": "false"
+    }
+  },
+  {
+    "name": "dispose: all hero motion listeners removed",
+    "result": "PASS",
+    "value": {
+      "active": {
+        "window:beforeunload": 1,
+        "window:error": 1,
+        "window:unhandledrejection": 1,
+        "document:DOMContentLoaded": 2,
+        "window:scroll": 2,
+        "window:pageshow": 1,
+        "document:keydown": 1,
+        "document:pointerdown": 1,
+        "hero:pointermove": 0,
+        "hero:pointerleave": 0,
+        "hero:pointercancel": 0,
+        "hero:pointerdown": 0,
+        "window:resize": 1,
+        "document:visibilitychange": 0,
+        "document:keyup": 1,
+        "document:astro:after-swap": 6,
+        "document:astro:page-load": 2,
+        "document:astro:before-preparation": 1
+      },
+      "removed": [
+        "hero:pointermove",
+        "hero:pointerleave",
+        "hero:pointercancel",
+        "hero:pointerdown",
+        "window:scroll",
+        "window:resize",
+        "document:visibilitychange"
+      ]
+    }
+  },
+  {
+    "name": "re-init: fresh controller, renderer and ring restored, emits work",
+    "result": "PASS",
+    "value": {
+      "newController": true,
+      "state": "webgl",
+      "running": true,
+      "canvases": [
+        {
+          "kind": "webgl",
+          "visible": "true"
+        }
+      ],
+      "rings": 1,
+      "btnHidden": false,
+      "rafActive": 1,
+      "emit": true,
+      "pulse": {
+        "x": 200,
+        "y": 300,
+        "strength": 0.75,
+        "source": "mascot",
+        "bornAt": 0.5499740000000002
+      }
+    }
+  },
+  {
+    "name": "re-init dispose: cleanly removed again",
+    "result": "PASS",
+    "value": {
+      "raf": 0,
+      "state": "disposed",
+      "canvases": 0,
+      "ring": null
+    }
+  },
+  {
+    "name": "dev: no console/network errors",
+    "result": "PASS",
+    "value": {
+      "logs": [],
+      "failed": []
+    }
+  }
+]
