@@ -1,0 +1,9 @@
+PASS initial hidden document refuses live download, keeps static; unhide activates single live runtime
+PASS initial offscreen hero refuses live download; scrolling/revealing activates live runtime
+PASS pre-init static visible while import pending; no layout shift; static hides only at live; single runtime
+PASS import race: off during pending runtime import cancels generation; no runtime mount/assets; reset recovers live
+PASS mount race: off during pending asset mount disposes runtime, no stale mount; reset creates one live runtime
+PASS context loss mid-hop keeps runtime fallback, no stale landing; restore activates same runtime and fresh hop works
+PASS post-live render failure disposes runtime to static fallback without retry loop; off/on recovers
+PASS reduced wins over off, pause alignment; clearing reduced while paused keeps static until resume
+SUMMARY 8/8 passed

@@ -1,0 +1,1073 @@
+{
+  "generatedAt": "2026-12-17T11:25:36.940Z",
+  "base": "http://127.0.0.1:4173/",
+  "intervals": [
+    {
+      "label": "desktop-1440x900-expressive-idle",
+      "requestedMs": 10000,
+      "wallMs": 10068,
+      "timer": {
+        "label": "desktop-1440x900-expressive-idle",
+        "elapsedMs": 10013,
+        "perfStart": 3358.5,
+        "perfEnd": 13371.5,
+        "loops": [
+          {
+            "chain": 1,
+            "count": 571,
+            "fps": 57,
+            "pendingAtEnd": true,
+            "lastTs": 13358.1,
+            "deltaMs": {
+              "count": 570,
+              "avg": 17.543,
+              "p50": 16.7,
+              "p95": 16.8,
+              "p99": 33.4,
+              "min": 16.5,
+              "max": 66.7,
+              "long25": 26,
+              "long33": 4,
+              "long50": 2
+            },
+            "durationMs": {
+              "count": 571,
+              "avg": 0.523,
+              "p50": 0.3,
+              "p95": 0.5,
+              "p99": 0.9,
+              "min": 0,
+              "max": 70.3,
+              "long25": 2,
+              "long33": 2,
+              "long50": 2
+            }
+          },
+          {
+            "chain": 2,
+            "count": 571,
+            "fps": 57,
+            "pendingAtEnd": true,
+            "lastTs": 13358.1,
+            "deltaMs": {
+              "count": 570,
+              "avg": 17.543,
+              "p50": 16.7,
+              "p95": 16.8,
+              "p99": 33.4,
+              "min": 16.5,
+              "max": 66.7,
+              "long25": 26,
+              "long33": 4,
+              "long50": 2
+            },
+            "durationMs": {
+              "count": 571,
+              "avg": 2.999,
+              "p50": 2.9,
+              "p95": 4.7,
+              "p99": 5.9,
+              "min": 0.8,
+              "max": 7.9,
+              "long25": 0,
+              "long33": 0,
+              "long50": 0
+            }
+          }
+        ],
+        "display": {
+          "uniqueFrames": 571,
+          "fps": 57,
+          "deltaMs": {
+            "count": 570,
+            "avg": 17.543,
+            "p50": 16.7,
+            "p95": 16.8,
+            "p99": 33.4,
+            "min": 16.5,
+            "max": 66.7,
+            "long25": 26,
+            "long33": 4,
+            "long50": 2
+          }
+        },
+        "longTasks": {
+          "count": 2,
+          "totalMs": 131,
+          "maxMs": 72,
+          "items": [
+            {
+              "startMs": 55.1,
+              "duration": 72
+            },
+            {
+              "startMs": 681.4,
+              "duration": 59
+            }
+          ]
+        },
+        "allTasks": 2
+      },
+      "before": {
+        "runtimeStats": {
+          "mode": "live",
+          "ready": true,
+          "paused": false,
+          "reducedMotion": false,
+          "suspended": false,
+          "contextLost": false,
+          "fps": 34.78260869565217,
+          "frameMs": 28.75,
+          "frameMsP95": 33.40000000000009,
+          "frameCount": 40,
+          "drawCalls": 18,
+          "triangles": 130784,
+          "geometries": 9,
+          "textures": 8,
+          "programs": 8,
+          "canvasWidth": 157,
+          "canvasHeight": 157,
+          "pixelRatio": 1,
+          "jsHeapMB": 14.004996299743652,
+          "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+          "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "activeLoops": 1,
+          "gl": {
+            "textures": 8,
+            "geometries": 9,
+            "programs": 8
+          }
+        },
+        "runtimeMode": "live",
+        "runtimeSuspended": "false",
+        "runtimePaused": "false",
+        "runtimeQuiet": "false",
+        "mascotState": "live",
+        "heroMode": "expressive",
+        "heroState": "webgl",
+        "heroRunning": "true",
+        "bgRenderer": "webgl",
+        "bgRunning": "true",
+        "bgCanvas": {
+          "width": 1065,
+          "height": 1172,
+          "rectW": 1440,
+          "rectH": 1584.640625
+        },
+        "mascotCanvas": {
+          "width": 157,
+          "height": 157,
+          "rectW": 157.046875,
+          "rectH": 157.046875
+        },
+        "heapMB": 14,
+        "heapLimitMB": 4004.3
+      },
+      "after": {
+        "runtimeStats": {
+          "mode": "live",
+          "ready": true,
+          "paused": false,
+          "reducedMotion": false,
+          "suspended": false,
+          "contextLost": false,
+          "fps": 58.06638923836251,
+          "frameMs": 17.22166666666667,
+          "frameMsP95": 16.799999999999272,
+          "frameCount": 613,
+          "drawCalls": 18,
+          "triangles": 130784,
+          "geometries": 9,
+          "textures": 8,
+          "programs": 8,
+          "canvasWidth": 157,
+          "canvasHeight": 157,
+          "pixelRatio": 1,
+          "jsHeapMB": 17.550430297851562,
+          "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+          "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "activeLoops": 1,
+          "gl": {
+            "textures": 8,
+            "geometries": 9,
+            "programs": 8
+          }
+        },
+        "runtimeMode": "live",
+        "runtimeSuspended": "false",
+        "runtimePaused": "false",
+        "runtimeQuiet": "false",
+        "mascotState": "live",
+        "heroMode": "expressive",
+        "heroState": "webgl",
+        "heroRunning": "true",
+        "bgRenderer": "webgl",
+        "bgRunning": "true",
+        "bgCanvas": {
+          "width": 770,
+          "height": 847,
+          "rectW": 1440,
+          "rectH": 1584.640625
+        },
+        "mascotCanvas": {
+          "width": 157,
+          "height": 157,
+          "rectW": 157.046875,
+          "rectH": 157.046875
+        },
+        "heapMB": 17.55,
+        "heapLimitMB": 4004.3
+      },
+      "events": {
+        "counts": {
+          "total": 3,
+          "reaction": 3
+        },
+        "reactionCounts": {
+          "blink-double": 1,
+          "blink-both": 2
+        },
+        "hops": 0,
+        "landings": 0,
+        "hopClipStarts": 0,
+        "markers": []
+      },
+      "calls": {
+        "setAttentionTarget": 0,
+        "setProximity": 0,
+        "hop": 0,
+        "setQuiet": 0,
+        "resize": 0
+      },
+      "eventLog": [
+        {
+          "type": "reaction",
+          "timeMs": 2716.5999999999995,
+          "clipId": null,
+          "reason": "blink-double",
+          "t": 5059.5
+        },
+        {
+          "type": "reaction",
+          "timeMs": 6216.400000000001,
+          "clipId": null,
+          "reason": "blink-both",
+          "t": 8559.3
+        },
+        {
+          "type": "reaction",
+          "timeMs": 10599.7,
+          "clipId": null,
+          "reason": "blink-both",
+          "t": 12954.5
+        }
+      ]
+    },
+    {
+      "label": "desktop-1440x900-expressive-active",
+      "requestedMs": 10000,
+      "wallMs": 10094,
+      "timer": {
+        "label": "desktop-1440x900-expressive-active",
+        "elapsedMs": 10076.6,
+        "perfStart": 14312.9,
+        "perfEnd": 24389.5,
+        "loops": [
+          {
+            "chain": 1,
+            "count": 561,
+            "fps": 55.7,
+            "pendingAtEnd": true,
+            "lastTs": 24374.3,
+            "deltaMs": {
+              "count": 560,
+              "avg": 17.946,
+              "p50": 16.7,
+              "p95": 33.3,
+              "p99": 33.4,
+              "min": 16.5,
+              "max": 33.4,
+              "long25": 43,
+              "long33": 11,
+              "long50": 0
+            },
+            "durationMs": {
+              "count": 561,
+              "avg": 0.398,
+              "p50": 0.4,
+              "p95": 0.6,
+              "p99": 0.8,
+              "min": 0.1,
+              "max": 2.1,
+              "long25": 0,
+              "long33": 0,
+              "long50": 0
+            }
+          },
+          {
+            "chain": 2,
+            "count": 561,
+            "fps": 55.7,
+            "pendingAtEnd": true,
+            "lastTs": 24374.3,
+            "deltaMs": {
+              "count": 560,
+              "avg": 17.946,
+              "p50": 16.7,
+              "p95": 33.3,
+              "p99": 33.4,
+              "min": 16.5,
+              "max": 33.4,
+              "long25": 43,
+              "long33": 11,
+              "long50": 0
+            },
+            "durationMs": {
+              "count": 561,
+              "avg": 2.86,
+              "p50": 2.9,
+              "p95": 3.8,
+              "p99": 4.8,
+              "min": 0.7,
+              "max": 11.6,
+              "long25": 0,
+              "long33": 0,
+              "long50": 0
+            }
+          }
+        ],
+        "display": {
+          "uniqueFrames": 561,
+          "fps": 55.7,
+          "deltaMs": {
+            "count": 560,
+            "avg": 17.946,
+            "p50": 16.7,
+            "p95": 33.3,
+            "p99": 33.4,
+            "min": 16.5,
+            "max": 33.4,
+            "long25": 43,
+            "long33": 11,
+            "long50": 0
+          }
+        },
+        "longTasks": {
+          "count": 0,
+          "totalMs": 0,
+          "maxMs": 0,
+          "items": []
+        },
+        "allTasks": 2
+      },
+      "before": {
+        "runtimeStats": {
+          "mode": "live",
+          "ready": true,
+          "paused": false,
+          "reducedMotion": false,
+          "suspended": false,
+          "contextLost": false,
+          "fps": 58.06357961968353,
+          "frameMs": 17.222500000000007,
+          "frameMsP95": 16.80000000000109,
+          "frameCount": 666,
+          "drawCalls": 18,
+          "triangles": 130784,
+          "geometries": 9,
+          "textures": 8,
+          "programs": 8,
+          "canvasWidth": 157,
+          "canvasHeight": 157,
+          "pixelRatio": 1,
+          "jsHeapMB": 15.983654022216797,
+          "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+          "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "activeLoops": 1,
+          "gl": {
+            "textures": 8,
+            "geometries": 9,
+            "programs": 8
+          }
+        },
+        "runtimeMode": "live",
+        "runtimeSuspended": "false",
+        "runtimePaused": "false",
+        "runtimeQuiet": "false",
+        "mascotState": "live",
+        "heroMode": "expressive",
+        "heroState": "webgl",
+        "heroRunning": "true",
+        "bgRenderer": "webgl",
+        "bgRunning": "true",
+        "bgCanvas": {
+          "width": 770,
+          "height": 847,
+          "rectW": 1440,
+          "rectH": 1584.640625
+        },
+        "mascotCanvas": {
+          "width": 157,
+          "height": 157,
+          "rectW": 157.046875,
+          "rectH": 157.046875
+        },
+        "heapMB": 15.98,
+        "heapLimitMB": 4004.3
+      },
+      "after": {
+        "runtimeStats": {
+          "mode": "live",
+          "ready": true,
+          "paused": false,
+          "reducedMotion": false,
+          "suspended": false,
+          "contextLost": false,
+          "fps": 54.96267118581965,
+          "frameMs": 18.19416666666666,
+          "frameMsP95": 33.29999999999927,
+          "frameCount": 1228,
+          "drawCalls": 18,
+          "triangles": 130784,
+          "geometries": 9,
+          "textures": 8,
+          "programs": 8,
+          "canvasWidth": 157,
+          "canvasHeight": 157,
+          "pixelRatio": 1,
+          "jsHeapMB": 14.652607917785645,
+          "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+          "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "activeLoops": 1,
+          "gl": {
+            "textures": 8,
+            "geometries": 9,
+            "programs": 8
+          }
+        },
+        "runtimeMode": "live",
+        "runtimeSuspended": "false",
+        "runtimePaused": "false",
+        "runtimeQuiet": "false",
+        "mascotState": "live",
+        "heroMode": "expressive",
+        "heroState": "webgl",
+        "heroRunning": "true",
+        "bgRenderer": "webgl",
+        "bgRunning": "true",
+        "bgCanvas": {
+          "width": 770,
+          "height": 847,
+          "rectW": 1440,
+          "rectH": 1584.640625
+        },
+        "mascotCanvas": {
+          "width": 157,
+          "height": 157,
+          "rectW": 157.046875,
+          "rectH": 157.046875
+        },
+        "heapMB": 14.65,
+        "heapLimitMB": 4004.3
+      },
+      "events": {
+        "counts": {
+          "total": 33,
+          "hopstart": 4,
+          "clipstart": 4,
+          "takeoff": 4,
+          "apex": 4,
+          "landing": 4,
+          "settled": 4,
+          "clipend": 4,
+          "reaction": 5
+        },
+        "reactionCounts": {
+          "blink-left": 1,
+          "proximity-curiosity": 3,
+          "blink-right": 1
+        },
+        "hops": 4,
+        "landings": 4,
+        "hopClipStarts": 4,
+        "markers": [
+          {
+            "type": "hopstart",
+            "timeMs": 11982.900000000001,
+            "t": 14327.3
+          },
+          {
+            "type": "takeoff",
+            "timeMs": 12099.6,
+            "t": 14442.4
+          },
+          {
+            "type": "apex",
+            "timeMs": 12332.900000000001,
+            "t": 14675.6
+          },
+          {
+            "type": "landing",
+            "timeMs": 12566.2,
+            "t": 14909.1
+          },
+          {
+            "type": "hopstart",
+            "timeMs": 14682.8,
+            "t": 17034.8
+          },
+          {
+            "type": "takeoff",
+            "timeMs": 14799.5,
+            "t": 17155.3
+          },
+          {
+            "type": "apex",
+            "timeMs": 15032.8,
+            "t": 17387.1
+          },
+          {
+            "type": "landing",
+            "timeMs": 15266.100000000002,
+            "t": 17621.1
+          },
+          {
+            "type": "hopstart",
+            "timeMs": 17382.7,
+            "t": 19731.2
+          },
+          {
+            "type": "takeoff",
+            "timeMs": 17499.4,
+            "t": 19851.8
+          },
+          {
+            "type": "apex",
+            "timeMs": 17732.7,
+            "t": 20085.1
+          },
+          {
+            "type": "landing",
+            "timeMs": 17966,
+            "t": 20317.4
+          },
+          {
+            "type": "hopstart",
+            "timeMs": 20066,
+            "t": 22415.1
+          },
+          {
+            "type": "takeoff",
+            "timeMs": 20182.600000000002,
+            "t": 22539.3
+          },
+          {
+            "type": "apex",
+            "timeMs": 20415.9,
+            "t": 22771.4
+          },
+          {
+            "type": "landing",
+            "timeMs": 20649.3,
+            "t": 23003.5
+          }
+        ]
+      },
+      "calls": {
+        "setAttentionTarget": 75,
+        "setProximity": 75,
+        "hop": 4,
+        "setQuiet": 0,
+        "resize": 0
+      },
+      "eventLog": [
+        {
+          "type": "hopstart",
+          "timeMs": 11982.900000000001,
+          "clipId": "A05_HOP_780",
+          "reason": null,
+          "t": 14327.3
+        },
+        {
+          "type": "clipstart",
+          "timeMs": 11982.900000000001,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 14327.5
+        },
+        {
+          "type": "takeoff",
+          "timeMs": 12099.6,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 14442.4
+        },
+        {
+          "type": "apex",
+          "timeMs": 12332.900000000001,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 14675.6
+        },
+        {
+          "type": "landing",
+          "timeMs": 12566.2,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 14909.1
+        },
+        {
+          "type": "settled",
+          "timeMs": 12766.2,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 15109
+        },
+        {
+          "type": "clipend",
+          "timeMs": 12766.2,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 15109.5
+        },
+        {
+          "type": "reaction",
+          "timeMs": 14549.400000000001,
+          "clipId": null,
+          "reason": "blink-left",
+          "t": 16900.6
+        },
+        {
+          "type": "hopstart",
+          "timeMs": 14682.8,
+          "clipId": "A05_HOP_780",
+          "reason": null,
+          "t": 17034.8
+        },
+        {
+          "type": "clipstart",
+          "timeMs": 14682.8,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 17035
+        },
+        {
+          "type": "takeoff",
+          "timeMs": 14799.5,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 17155.3
+        },
+        {
+          "type": "apex",
+          "timeMs": 15032.8,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 17387.1
+        },
+        {
+          "type": "landing",
+          "timeMs": 15266.100000000002,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 17621.1
+        },
+        {
+          "type": "settled",
+          "timeMs": 15482.8,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 17825.9
+        },
+        {
+          "type": "clipend",
+          "timeMs": 15482.8,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 17825.9
+        },
+        {
+          "type": "hopstart",
+          "timeMs": 17382.7,
+          "clipId": "A05_HOP_780",
+          "reason": null,
+          "t": 19731.2
+        },
+        {
+          "type": "clipstart",
+          "timeMs": 17382.7,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 19731.3
+        },
+        {
+          "type": "reaction",
+          "timeMs": 17499.4,
+          "clipId": null,
+          "reason": "proximity-curiosity",
+          "t": 19851.7
+        },
+        {
+          "type": "takeoff",
+          "timeMs": 17499.4,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 19851.8
+        },
+        {
+          "type": "apex",
+          "timeMs": 17732.7,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 20085.1
+        },
+        {
+          "type": "landing",
+          "timeMs": 17966,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 20317.4
+        },
+        {
+          "type": "settled",
+          "timeMs": 18166,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 20512.1
+        },
+        {
+          "type": "clipend",
+          "timeMs": 18166,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 20512.2
+        },
+        {
+          "type": "reaction",
+          "timeMs": 18599.4,
+          "clipId": null,
+          "reason": "proximity-curiosity",
+          "t": 20949.2
+        },
+        {
+          "type": "reaction",
+          "timeMs": 19082.600000000002,
+          "clipId": null,
+          "reason": "blink-right",
+          "t": 21440.4
+        },
+        {
+          "type": "hopstart",
+          "timeMs": 20066,
+          "clipId": "A05_HOP_780",
+          "reason": null,
+          "t": 22415.1
+        },
+        {
+          "type": "clipstart",
+          "timeMs": 20066,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 22415.2
+        },
+        {
+          "type": "reaction",
+          "timeMs": 20182.600000000002,
+          "clipId": null,
+          "reason": "proximity-curiosity",
+          "t": 22539.2
+        },
+        {
+          "type": "takeoff",
+          "timeMs": 20182.600000000002,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 22539.3
+        },
+        {
+          "type": "apex",
+          "timeMs": 20415.9,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 22771.4
+        },
+        {
+          "type": "landing",
+          "timeMs": 20649.3,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 23003.5
+        },
+        {
+          "type": "settled",
+          "timeMs": 20849.3,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 23203.4
+        },
+        {
+          "type": "clipend",
+          "timeMs": 20849.3,
+          "clipId": "A05_HOP_780",
+          "reason": "hop",
+          "t": 23203.5
+        }
+      ]
+    },
+    {
+      "label": "mobile-390x844-expressive-idle",
+      "requestedMs": 10000,
+      "wallMs": 10032,
+      "timer": {
+        "label": "mobile-390x844-expressive-idle",
+        "elapsedMs": 10010.6,
+        "perfStart": 26168.9,
+        "perfEnd": 36179.5,
+        "loops": [
+          {
+            "chain": 1,
+            "count": 601,
+            "fps": 60,
+            "pendingAtEnd": true,
+            "lastTs": 36173.8,
+            "deltaMs": {
+              "count": 600,
+              "avg": 16.666,
+              "p50": 16.7,
+              "p95": 16.8,
+              "p99": 16.8,
+              "min": 16.5,
+              "max": 16.8,
+              "long25": 0,
+              "long33": 0,
+              "long50": 0
+            },
+            "durationMs": {
+              "count": 601,
+              "avg": 0.202,
+              "p50": 0.2,
+              "p95": 0.4,
+              "p99": 0.4,
+              "min": 0,
+              "max": 2.7,
+              "long25": 0,
+              "long33": 0,
+              "long50": 0
+            }
+          },
+          {
+            "chain": 2,
+            "count": 601,
+            "fps": 60,
+            "pendingAtEnd": true,
+            "lastTs": 36173.8,
+            "deltaMs": {
+              "count": 600,
+              "avg": 16.666,
+              "p50": 16.7,
+              "p95": 16.8,
+              "p99": 16.8,
+              "min": 16.5,
+              "max": 16.8,
+              "long25": 0,
+              "long33": 0,
+              "long50": 0
+            },
+            "durationMs": {
+              "count": 601,
+              "avg": 2.537,
+              "p50": 2.5,
+              "p95": 4.4,
+              "p99": 6.4,
+              "min": 0.6,
+              "max": 8.7,
+              "long25": 0,
+              "long33": 0,
+              "long50": 0
+            }
+          }
+        ],
+        "display": {
+          "uniqueFrames": 601,
+          "fps": 60,
+          "deltaMs": {
+            "count": 600,
+            "avg": 16.666,
+            "p50": 16.7,
+            "p95": 16.8,
+            "p99": 16.8,
+            "min": 16.5,
+            "max": 16.8,
+            "long25": 0,
+            "long33": 0,
+            "long50": 0
+          }
+        },
+        "longTasks": {
+          "count": 0,
+          "totalMs": 0,
+          "maxMs": 0,
+          "items": []
+        },
+        "allTasks": 2
+      },
+      "before": {
+        "runtimeStats": {
+          "mode": "live",
+          "ready": true,
+          "paused": false,
+          "reducedMotion": false,
+          "suspended": false,
+          "contextLost": false,
+          "fps": 59.02316659288775,
+          "frameMs": 16.94249999999999,
+          "frameMsP95": 16.799999999999272,
+          "frameCount": 1334,
+          "drawCalls": 18,
+          "triangles": 130784,
+          "geometries": 9,
+          "textures": 8,
+          "programs": 8,
+          "canvasWidth": 114,
+          "canvasHeight": 114,
+          "pixelRatio": 1,
+          "jsHeapMB": 16.243000984191895,
+          "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+          "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "activeLoops": 1,
+          "gl": {
+            "textures": 8,
+            "geometries": 9,
+            "programs": 8
+          }
+        },
+        "runtimeMode": "live",
+        "runtimeSuspended": "false",
+        "runtimePaused": "false",
+        "runtimeQuiet": "false",
+        "mascotState": "live",
+        "heroMode": "expressive",
+        "heroState": "webgl",
+        "heroRunning": "true",
+        "bgRenderer": "webgl",
+        "bgRunning": "true",
+        "bgCanvas": {
+          "width": 390,
+          "height": 810,
+          "rectW": 390,
+          "rectH": 810.53125
+        },
+        "mascotCanvas": {
+          "width": 114,
+          "height": 114,
+          "rectW": 114.21875,
+          "rectH": 114.21875
+        },
+        "heapMB": 16.24,
+        "heapLimitMB": 4004.3
+      },
+      "after": {
+        "runtimeStats": {
+          "mode": "live",
+          "ready": true,
+          "paused": false,
+          "reducedMotion": false,
+          "suspended": false,
+          "contextLost": false,
+          "fps": 60.00300015000745,
+          "frameMs": 16.665833333333346,
+          "frameMsP95": 16.799999999995634,
+          "frameCount": 1935,
+          "drawCalls": 18,
+          "triangles": 130784,
+          "geometries": 9,
+          "textures": 8,
+          "programs": 8,
+          "canvasWidth": 114,
+          "canvasHeight": 114,
+          "pixelRatio": 1,
+          "jsHeapMB": 18.07247257232666,
+          "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+          "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+          "activeLoops": 1,
+          "gl": {
+            "textures": 8,
+            "geometries": 9,
+            "programs": 8
+          }
+        },
+        "runtimeMode": "live",
+        "runtimeSuspended": "false",
+        "runtimePaused": "false",
+        "runtimeQuiet": "false",
+        "mascotState": "live",
+        "heroMode": "expressive",
+        "heroState": "webgl",
+        "heroRunning": "true",
+        "bgRenderer": "webgl",
+        "bgRunning": "true",
+        "bgCanvas": {
+          "width": 390,
+          "height": 810,
+          "rectW": 390,
+          "rectH": 810.53125
+        },
+        "mascotCanvas": {
+          "width": 114,
+          "height": 114,
+          "rectW": 114.21875,
+          "rectH": 114.21875
+        },
+        "heapMB": 18.07,
+        "heapLimitMB": 4004.3
+      },
+      "events": {
+        "counts": {
+          "total": 3,
+          "reaction": 3
+        },
+        "reactionCounts": {
+          "blink-both": 3
+        },
+        "hops": 0,
+        "landings": 0,
+        "hopClipStarts": 0,
+        "markers": []
+      },
+      "calls": {
+        "setAttentionTarget": 0,
+        "setProximity": 0,
+        "hop": 0,
+        "setQuiet": 0,
+        "resize": 0
+      },
+      "eventLog": [
+        {
+          "type": "reaction",
+          "timeMs": 24532.4,
+          "clipId": null,
+          "reason": "blink-both",
+          "t": 26876.8
+        },
+        {
+          "type": "reaction",
+          "timeMs": 29082.2,
+          "clipId": null,
+          "reason": "blink-both",
+          "t": 31425
+        },
+        {
+          "type": "reaction",
+          "timeMs": 33065.4,
+          "clipId": null,
+          "reason": "blink-both",
+          "t": 35408.1
+        }
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "totalIntervalWallMs": 30194,
+  "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+}

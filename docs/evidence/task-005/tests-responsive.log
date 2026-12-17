@@ -1,0 +1,5 @@
+PASS responsive live framing matrix: widths x themes, no overflow, exact visible dimensions
+PASS DPR2 responsive matrix: balanced canvas ceiling, sizing parity, no overflow
+PASS live alpha silhouette alignment vs approved static PNG and ground contact
+PASS theme bootstrap default/light, persistent dark reload, runtime sync
+SUMMARY 4/4 passed

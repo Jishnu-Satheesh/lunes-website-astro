@@ -1,0 +1,16 @@
+{
+  "base": "http://127.0.0.1:4173/",
+  "results": [
+    {
+      "name": "initial html[data-motion=\"off\"] does not fetch runtime/assets, stays static; on loads live; off tears down",
+      "ok": true,
+      "ms": 6845
+    },
+    {
+      "name": "hop markers ~110/345/580/780ms and mid-air facial reaction preserves arc, single landing",
+      "ok": true,
+      "ms": 9556
+    }
+  ],
+  "failures": 0
+}

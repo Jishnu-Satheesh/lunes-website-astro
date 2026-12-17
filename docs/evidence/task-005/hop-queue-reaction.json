@@ -1,0 +1,101 @@
+{
+  "calls": [
+    {
+      "name": "hop",
+      "result": true,
+      "t": 3564.7000000001863
+    },
+    {
+      "name": "hop",
+      "result": false,
+      "t": 3700.9000000003725
+    }
+  ],
+  "events": [
+    {
+      "type": "hopstart",
+      "timeMs": 666.5999999999999,
+      "clipId": "A05_HOP_780",
+      "reason": null,
+      "t": 3563.2000000001863
+    },
+    {
+      "type": "clipstart",
+      "timeMs": 666.5999999999999,
+      "clipId": "A05_HOP_780",
+      "reason": "hop",
+      "t": 3564
+    },
+    {
+      "type": "takeoff",
+      "timeMs": 783.2999999999997,
+      "clipId": "A05_HOP_780",
+      "reason": "hop",
+      "t": 3659.9000000003725
+    },
+    {
+      "type": "apex",
+      "timeMs": 1016.5999999999999,
+      "clipId": "A05_HOP_780",
+      "reason": "hop",
+      "t": 3884.5
+    },
+    {
+      "type": "landing",
+      "timeMs": 1249.8999999999996,
+      "clipId": "A05_HOP_780",
+      "reason": "hop",
+      "t": 4125.600000000559
+    },
+    {
+      "type": "settled",
+      "timeMs": 1466.5999999999995,
+      "clipId": "A05_HOP_780",
+      "reason": "hop",
+      "t": 4337
+    },
+    {
+      "type": "clipend",
+      "timeMs": 1466.5999999999995,
+      "clipId": "A05_HOP_780",
+      "reason": "hop",
+      "t": 4337.600000000559
+    },
+    {
+      "type": "reaction",
+      "timeMs": 2133.2,
+      "clipId": null,
+      "reason": "blink-both",
+      "t": 5000.600000000559
+    }
+  ],
+  "pulses": 50,
+  "maxActive": 1,
+  "motionState": {
+    "timeMs": 2349.8999999999996,
+    "paused": false,
+    "expression": "neutral",
+    "activeClipId": null,
+    "activeClipTimeMs": 0,
+    "transitionMs": 0,
+    "carryClipId": null,
+    "carryTimeMs": 0,
+    "rootZ": 0,
+    "airborne": false,
+    "blinkKind": null,
+    "attentionActive": false,
+    "proximity": 0.0002612226191512956,
+    "hopCount": 1,
+    "landingCount": 1
+  },
+  "pulse": {
+    "x": 1255,
+    "y": 741.2615966796875,
+    "age": 0.033399999141693115,
+    "strength": 0.3499999940395355
+  },
+  "expected": {
+    "x": 1255,
+    "y": 741.2616183223823
+  }
+}

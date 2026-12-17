@@ -1,0 +1,46 @@
+{
+  "base": "http://127.0.0.1:4173/",
+  "results": [
+    {
+      "name": "initial hidden document refuses live download, keeps static; unhide activates single live runtime",
+      "ok": true,
+      "ms": 7563
+    },
+    {
+      "name": "initial offscreen hero refuses live download; scrolling/revealing activates live runtime",
+      "ok": true,
+      "ms": 6072
+    },
+    {
+      "name": "pre-init static visible while import pending; no layout shift; static hides only at live; single runtime",
+      "ok": true,
+      "ms": 7445
+    },
+    {
+      "name": "import race: off during pending runtime import cancels generation; no runtime mount/assets; reset recovers live",
+      "ok": true,
+      "ms": 5726
+    },
+    {
+      "name": "mount race: off during pending asset mount disposes runtime, no stale mount; reset creates one live runtime",
+      "ok": true,
+      "ms": 6426
+    },
+    {
+      "name": "context loss mid-hop keeps runtime fallback, no stale landing; restore activates same runtime and fresh hop works",
+      "ok": true,
+      "ms": 8604
+    },
+    {
+      "name": "post-live render failure disposes runtime to static fallback without retry loop; off/on recovers",
+      "ok": true,
+      "ms": 7672
+    },
+    {
+      "name": "reduced wins over off, pause alignment; clearing reduced while paused keeps static until resume",
+      "ok": true,
+      "ms": 9178
+    }
+  ],
+  "failures": 0
+}

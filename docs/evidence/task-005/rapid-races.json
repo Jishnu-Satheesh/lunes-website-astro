@@ -1,0 +1,90 @@
+{
+  "stable": {
+    "state": "live",
+    "runtimeCount": 1,
+    "canvasCount": 1,
+    "mode": "expressive",
+    "rtMode": "live",
+    "paused": "false",
+    "quiet": "false",
+    "suspended": "false",
+    "btnHidden": false,
+    "btnDisabled": false,
+    "pauseHidden": false,
+    "pauseText": "Pause motion",
+    "running": "true"
+  },
+  "finalState": {
+    "state": "live",
+    "runtimeCount": 1,
+    "canvasCount": 1,
+    "btnDisabled": false,
+    "imgDisplay": "none"
+  },
+  "finalEvents": [
+    {
+      "type": "hopstart",
+      "timeMs": 1300,
+      "clipId": "A05_HOP_780",
+      "reason": null,
+      "rootZ": null,
+      "t": 7595.9000000003725
+    },
+    {
+      "type": "clipstart",
+      "timeMs": 1300,
+      "clipId": "A05_HOP_780",
+      "reason": "hop",
+      "rootZ": null,
+      "t": 7596
+    },
+    {
+      "type": "takeoff",
+      "timeMs": 1416.5999999999995,
+      "clipId": "A05_HOP_780",
+      "reason": "hop",
+      "rootZ": null,
+      "t": 7708.5
+    },
+    {
+      "type": "apex",
+      "timeMs": 1650,
+      "clipId": "A05_HOP_780",
+      "reason": "hop",
+      "rootZ": 0.2956123117537647,
+      "t": 7933
+    },
+    {
+      "type": "landing",
+      "timeMs": 1883.2999999999993,
+      "clipId": "A05_HOP_780",
+      "reason": "hop",
+      "rootZ": 0,
+      "t": 8169.4000000003725
+    },
+    {
+      "type": "settled",
+      "timeMs": 2083.199999999999,
+      "clipId": "A05_HOP_780",
+      "reason": "hop",
+      "rootZ": 0,
+      "t": 8373.400000000373
+    },
+    {
+      "type": "clipend",
+      "timeMs": 2083.199999999999,
+      "clipId": "A05_HOP_780",
+      "reason": "hop",
+      "rootZ": null,
+      "t": 8374
+    },
+    {
+      "type": "reaction",
+      "timeMs": 2100,
+      "clipId": null,
+      "reason": "blink-left",
+      "rootZ": null,
+      "t": 8390.5
+    }
+  ]
+}

@@ -49,6 +49,7 @@ interface MutableSnapshot {
   renderer: RendererState;
   canAnimate: boolean;
   running: boolean;
+  auxiliaryMotion: boolean;
   wakes: readonly WakeSample[];
   pulses: readonly Disturbance[];
 }
@@ -106,7 +107,11 @@ export class MotionCoordinator {
   private rafId = 0;
   private boundsDirty = true;
   private lastTimestamp = 0;
+  /** Background renderer loop eligibility (also gates background disturbances). */
   private running = false;
+  /** Coordinator rAF/input loop eligibility (background or auxiliary consumer). */
+  private loopRunning = false;
+  private auxiliaryMotion = false;
   /** Last observed primary pointer capability from real events, if any. */
   private fineFromEvents: boolean | null = null;
 
@@ -147,6 +152,7 @@ export class MotionCoordinator {
       renderer: 'initializing',
       canAnimate: true,
       running: false,
+      auxiliaryMotion: false,
       wakes: this.wakeSamples,
       pulses: this.pulseSamples,
     };
@@ -179,6 +185,13 @@ export class MotionCoordinator {
   setPaused(paused: boolean): void {
     if (this.disposed || this.state.paused === paused) return;
     this.state.paused = paused;
+    this.externalChange();
+  }
+
+  /** Register/unregister an auxiliary live consumer sharing input and lifecycle. */
+  setAuxiliaryMotion(active: boolean): void {
+    if (this.disposed || this.auxiliaryMotion === active) return;
+    this.auxiliaryMotion = active;
     this.externalChange();
   }
 
@@ -235,7 +248,11 @@ export class MotionCoordinator {
     this.intersectionObserver = null;
     this.subscribers.clear();
     this.clearTransient();
+    this.running = false;
+    this.loopRunning = false;
+    this.auxiliaryMotion = false;
     this.state.running = false;
+    this.state.auxiliaryMotion = false;
     this.state.canAnimate = false;
     this.state.renderer = 'disposed';
   }
@@ -303,7 +320,7 @@ export class MotionCoordinator {
     // environments whose primary pointer media query reports none).
     this.fineFromEvents = true;
     this.state.finePointer = true;
-    if (!this.running) return;
+    if (!this.loopRunning) return;
     if (this.boundsDirty) this.refreshBounds();
     if (!this.pointWithinHero(event.clientX, event.clientY)) return;
 
@@ -377,7 +394,7 @@ export class MotionCoordinator {
     if (this.disposed) return;
     // While the frame loop is live, bounds refresh happens at the start of the
     // next frame (before any drawing) to keep layout reads out of event bursts.
-    if (this.running) {
+    if (this.loopRunning) {
       this.boundsDirty = true;
       return;
     }
@@ -433,7 +450,7 @@ export class MotionCoordinator {
 
   private syncLoop(): void {
     this.updateDerived();
-    if (this.running) {
+    if (this.loopRunning) {
       if (!this.rafId) {
         this.lastTimestamp = 0;
         this.state.frame.delta = 0;
@@ -451,13 +468,13 @@ export class MotionCoordinator {
   private readonly frame = (now: number): void => {
     this.rafId = 0;
     if (this.disposed) return;
-    const wasRunning = this.running;
+    const wasLoopRunning = this.loopRunning;
     if (this.boundsDirty) this.refreshBounds();
     this.updateDerived();
-    if (!this.running) {
+    if (!this.loopRunning) {
       this.lastTimestamp = 0;
       this.state.frame.delta = 0;
-      if (wasRunning) this.publish();
+      if (wasLoopRunning) this.publish();
       return;
     }
 
@@ -473,7 +490,7 @@ export class MotionCoordinator {
     this.pruneTransient();
     this.updateDerived();
     this.publish();
-    if (this.running) {
+    if (this.loopRunning) {
       this.rafId = requestAnimationFrame(this.frame);
     }
   };
@@ -675,15 +692,17 @@ export class MotionCoordinator {
     state.canAnimate = motionAllowed;
     const liveBackend = this.backend === 'webgl' || this.backend === 'canvas2d';
     const nextRunning = motionAllowed && liveBackend;
-    const wasRunning = this.running;
+    const nextLoopRunning = motionAllowed && (liveBackend || this.auxiliaryMotion);
+    const wasLoopRunning = this.loopRunning;
     this.running = nextRunning;
+    this.loopRunning = nextLoopRunning;
     state.running = nextRunning;
-    if (wasRunning && !nextRunning) {
+    state.auxiliaryMotion = this.auxiliaryMotion;
+    if (wasLoopRunning && !nextLoopRunning) {
       // The frame loop has stopped; clear transient pointer state so a later
       // resume starts cleanly.
       this.clearTransient();
       state.frame.delta = 0;
-      state.running = nextRunning;
     }
 
     if (this.backend === 'disposed') state.renderer = 'disposed';

@@ -1,0 +1,45 @@
+{
+  "off": {
+    "mode": "off",
+    "state": "static",
+    "runtimeCount": 0,
+    "imgDisplay": "block",
+    "imgComplete": true,
+    "naturalW": 158,
+    "btnHidden": true,
+    "btnDisabled": true,
+    "btnDisplay": "none",
+    "pauseHidden": true
+  },
+  "live": {
+    "mode": "expressive",
+    "state": "live",
+    "runtimeCount": 1,
+    "imgDisplay": "none",
+    "btnHidden": false,
+    "btnDisabled": false,
+    "pauseHidden": false
+  },
+  "offAgain": {
+    "mode": "off",
+    "state": "static",
+    "runtimeCount": 0,
+    "imgDisplay": "block",
+    "btnHidden": true,
+    "btnDisabled": true,
+    "pauseHidden": true
+  },
+  "requests": [
+    "http://127.0.0.1:4173/",
+    "http://127.0.0.1:4173/_astro/index.C1SPutYv.css",
+    "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+    "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.D85Epkhz.js",
+    "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+    "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+    "http://127.0.0.1:4173/favicon.ico",
+    "http://127.0.0.1:4173/_astro/runtime.kpecT3zi.js",
+    "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb"
+  ]
+}

@@ -1,0 +1,12 @@
+IDENTICAL  compose.ts
+IDENTICAL  constants.ts
+MODIFIED   engine.ts
+IDENTICAL  index.ts
+IDENTICAL  materials.ts
+MODIFIED   motion.ts
+IDENTICAL  pose.ts
+MODIFIED   runtime.ts
+IDENTICAL  tracks.ts
+IDENTICAL  types.ts
+
+Not copied (excluded by task): compare.html, index.html, package.json, pnpm-lock.yaml, pnpm-workspace.yaml, README.md, tsconfig.json, vite.config.ts, .gitignore, scripts/, tests/, build/, public/assets/, docs/evidence artifacts.

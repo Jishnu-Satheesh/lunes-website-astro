@@ -1,0 +1,165 @@
+{
+  "bgPress": {
+    "pulses": 10,
+    "maxActive": 1,
+    "events": [],
+    "influence": 1,
+    "cursor": {
+      "active": "true",
+      "opacity": "0.547"
+    },
+    "firstPulse": {
+      "x": 40,
+      "y": 300,
+      "age": 0.0333000011742115,
+      "strength": 1
+    }
+  },
+  "downState": {
+    "pulses": 0,
+    "events": [
+      {
+        "type": "hopstart",
+        "timeMs": 11382.9,
+        "clipId": "A05_HOP_780",
+        "reason": null,
+        "t": 15757.700000000186
+      },
+      {
+        "type": "clipstart",
+        "timeMs": 11382.9,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 15757.700000000186
+      },
+      {
+        "type": "reaction",
+        "timeMs": 11466.199999999999,
+        "clipId": null,
+        "reason": "proximity-curiosity",
+        "t": 15832.300000000745
+      },
+      {
+        "type": "takeoff",
+        "timeMs": 11499.599999999999,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 15865.300000000745
+      }
+    ],
+    "calls": [
+      {
+        "name": "hop",
+        "result": true,
+        "t": 15757.800000000745
+      }
+    ],
+    "influence": 0,
+    "cursor": {
+      "active": "false",
+      "opacity": "0.006"
+    },
+    "motion": {
+      "timeMs": 11549.599999999999,
+      "paused": false,
+      "expression": "neutral",
+      "activeClipId": "A05_HOP_780",
+      "activeClipTimeMs": 166.6999999999989,
+      "transitionMs": 0,
+      "carryClipId": null,
+      "carryTimeMs": 0,
+      "rootZ": 0.1272979527781091,
+      "airborne": true,
+      "blinkKind": null,
+      "attentionActive": true,
+      "proximity": 0.7397607415103539,
+      "hopCount": 3,
+      "landingCount": 2
+    }
+  },
+  "mascotClick": {
+    "events": [
+      {
+        "type": "hopstart",
+        "timeMs": 11382.9,
+        "clipId": "A05_HOP_780",
+        "reason": null,
+        "t": 15757.700000000186
+      },
+      {
+        "type": "clipstart",
+        "timeMs": 11382.9,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 15757.700000000186
+      },
+      {
+        "type": "reaction",
+        "timeMs": 11466.199999999999,
+        "clipId": null,
+        "reason": "proximity-curiosity",
+        "t": 15832.300000000745
+      },
+      {
+        "type": "takeoff",
+        "timeMs": 11499.599999999999,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 15865.300000000745
+      },
+      {
+        "type": "apex",
+        "timeMs": 11732.9,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 16098.800000000745
+      },
+      {
+        "type": "landing",
+        "timeMs": 11966.3,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 16332.100000000559
+      },
+      {
+        "type": "settled",
+        "timeMs": 12166.2,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 16532.200000000186
+      },
+      {
+        "type": "clipend",
+        "timeMs": 12166.2,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 16532.200000000186
+      }
+    ],
+    "pulses": 19,
+    "maxActive": 1,
+    "motion": {
+      "timeMs": 12282.899999999998,
+      "paused": false,
+      "expression": "neutral",
+      "activeClipId": null,
+      "activeClipTimeMs": 0,
+      "transitionMs": 133.29999999999927,
+      "carryClipId": null,
+      "carryTimeMs": 0,
+      "rootZ": 0,
+      "airborne": false,
+      "blinkKind": null,
+      "attentionActive": true,
+      "proximity": 0.9844941586000319,
+      "hopCount": 3,
+      "landingCount": 3
+    },
+    "firstPulse": {
+      "x": 1255,
+      "y": 741.2615966796875,
+      "age": 0.016599999740719795,
+      "strength": 0.3499999940395355
+    }
+  }
+}

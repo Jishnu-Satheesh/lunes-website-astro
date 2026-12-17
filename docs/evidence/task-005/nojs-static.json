@@ -1,0 +1,59 @@
+{
+  "desktopMobileFinal": {
+    "state": "static",
+    "runtimeCount": 0,
+    "anchor": {
+      "x": 277.984375,
+      "y": 444.046875,
+      "w": 80,
+      "h": 78.25,
+      "cssTop": "-40px",
+      "cssRight": "12px",
+      "pe": "none"
+    },
+    "stage": {
+      "w": 114.21875,
+      "h": 114.21875,
+      "topOffset": -17.84375,
+      "centerDelta": 0,
+      "ariaHidden": "true"
+    },
+    "anchorAriaHidden": null,
+    "img": {
+      "display": "block",
+      "src": "/mascot/lunes-fallback-512.png",
+      "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+      "sizes": "(max-width: 640px) 115px, 158px",
+      "widthAttr": "512",
+      "heightAttr": "512",
+      "alt": "",
+      "complete": true,
+      "naturalW": 115,
+      "rect": {
+        "x": 260.875,
+        "y": 426.203125,
+        "w": 114.21875,
+        "h": 114.21875
+      }
+    },
+    "btn": {
+      "hidden": true,
+      "disabled": true,
+      "display": "none",
+      "label": "Make the Lunes mascot hop",
+      "w": 0,
+      "h": 0
+    },
+    "pauseHidden": true,
+    "docW": 390,
+    "innerW": 390
+  },
+  "requests": [
+    "http://127.0.0.1:4173/",
+    "http://127.0.0.1:4173/_astro/index.C1SPutYv.css",
+    "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+    "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+    "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+    "http://127.0.0.1:4173/favicon.ico"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "base": "http://127.0.0.1:4173/",
+  "results": [
+    {
+      "name": "responsive live framing matrix: widths x themes, no overflow, exact visible dimensions",
+      "ok": true,
+      "ms": 8310
+    },
+    {
+      "name": "DPR2 responsive matrix: balanced canvas ceiling, sizing parity, no overflow",
+      "ok": true,
+      "ms": 7089
+    },
+    {
+      "name": "live alpha silhouette alignment vs approved static PNG and ground contact",
+      "ok": true,
+      "ms": 2312
+    },
+    {
+      "name": "theme bootstrap default/light, persistent dark reload, runtime sync",
+      "ok": true,
+      "ms": 2387
+    }
+  ],
+  "failures": 0
+}

@@ -109,8 +109,10 @@ export interface MotionSnapshot {
   readonly renderer: RendererState;
   /** True when motion preference, pause state and visibility allow animation. */
   readonly canAnimate: boolean;
-  /** True when a live renderer and the coordinator frame loop are running. */
+  /** True when the background renderer is live and the coordinator loop is running. */
   readonly running: boolean;
+  /** True while a host consumer (the live mascot) needs the shared input/lifecycle loop. */
+  readonly auxiliaryMotion: boolean;
   readonly wakes: readonly WakeSample[];
   readonly pulses: readonly Disturbance[];
 }

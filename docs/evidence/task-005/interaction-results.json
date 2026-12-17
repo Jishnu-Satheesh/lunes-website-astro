@@ -1,0 +1,21 @@
+{
+  "base": "http://127.0.0.1:4173/",
+  "results": [
+    {
+      "name": "attention/proximity, pointer exit neutral, cursor hidden over mascot, touch never hover, landing pulse, keyboard focus",
+      "ok": true,
+      "ms": 18805
+    },
+    {
+      "name": "hidden + offscreen suspend all rAF loops mid-hop (activeLoops 0), resume completes one landing",
+      "ok": true,
+      "ms": 13695
+    },
+    {
+      "name": "background unavailable keeps auxiliary mascot/pause control; no pulse while running=false; restore recovers",
+      "ok": true,
+      "ms": 8783
+    }
+  ],
+  "failures": 0
+}

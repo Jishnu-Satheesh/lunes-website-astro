@@ -1,0 +1,10 @@
+baseline files: 133
+unchanged: 127
+modified: 6
+  EXPECTED package.json
+  EXPECTED pnpm-lock.yaml
+  EXPECTED src/components/sections/Hero.astro
+  EXPECTED src/lib/motion/hero-motion.ts
+  EXPECTED src/lib/motion/motion-coordinator.ts
+  EXPECTED src/lib/motion/types.ts
+unexpected modifications: 0

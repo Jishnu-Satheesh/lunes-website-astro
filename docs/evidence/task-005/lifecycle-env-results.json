@@ -1,0 +1,36 @@
+{
+  "base": "http://127.0.0.1:4173/",
+  "results": [
+    {
+      "name": "no-JS static approved mascot desktop + mobile framing; zero runtime/Three/asset downloads",
+      "ok": true,
+      "ms": 4256
+    },
+    {
+      "name": "runtime import failure blocks retries in static fallback; hidden lifecycle reset recovers live",
+      "ok": true,
+      "ms": 5994
+    },
+    {
+      "name": "asset load failure disposes runtime to blocked static fallback; off/on reset recovers single live runtime",
+      "ok": true,
+      "ms": 6724
+    },
+    {
+      "name": "WebGL2 unavailable uses approved static fallback while Molten Horizon background continues",
+      "ok": true,
+      "ms": 4897
+    },
+    {
+      "name": "rapid mode/pause/resize/visibility races stay single-runtime; off mid-hop tears down with no stale landing",
+      "ok": true,
+      "ms": 9698
+    },
+    {
+      "name": "quiet mode prevents unsolicited proximity reaction while allowing deliberate hop; expressive resumes reaction and theme sync",
+      "ok": true,
+      "ms": 13717
+    }
+  ],
+  "failures": 0
+}

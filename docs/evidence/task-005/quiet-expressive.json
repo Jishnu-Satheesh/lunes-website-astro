@@ -1,0 +1,33 @@
+{
+  "quietState": {
+    "sameElement": true,
+    "runtimeCount": 1,
+    "quiet": "true",
+    "mode": "live",
+    "state": "live",
+    "quietCalls": [
+      true
+    ]
+  },
+  "finalEvents": [
+    {
+      "type": "reaction",
+      "timeMs": 9832.9,
+      "clipId": null,
+      "reason": "proximity-curiosity",
+      "rootZ": null,
+      "t": 12286.099999999627
+    }
+  ],
+  "markerTimes": {
+    "hopstart": 5916.4,
+    "takeoff": 6033.1,
+    "apex": 6266.5,
+    "landing": 6499.799999999999
+  },
+  "rel": {
+    "takeoff": 116.70000000000073,
+    "apex": 350.10000000000036,
+    "landing": 583.3999999999996
+  }
+}

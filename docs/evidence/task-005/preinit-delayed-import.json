@@ -1,0 +1,103 @@
+{
+  "pre": {
+    "state": "loading",
+    "runtimeCount": 0,
+    "imgDisplay": "block",
+    "imgRect": {
+      "x": 1176.4765625,
+      "y": 609.125,
+      "w": 157.046875,
+      "h": 157.046875
+    },
+    "stageRect": {
+      "x": 1176.4765625,
+      "y": 609.125,
+      "w": 157.046875,
+      "h": 157.046875
+    },
+    "surfaceRect": {
+      "x": 100,
+      "y": 713.640625,
+      "w": 1240,
+      "h": 775
+    },
+    "h1Rect": {
+      "x": 340,
+      "y": 249.53125,
+      "w": 760,
+      "h": 204
+    },
+    "btnHidden": true,
+    "btnDisplay": "none",
+    "pauseHidden": false,
+    "bgRenderer": "webgl",
+    "bgRunning": "true"
+  },
+  "post": {
+    "state": "live",
+    "runtimeCount": 1,
+    "imgDisplay": "none",
+    "surfaceRect": {
+      "x": 100,
+      "y": 713.640625,
+      "w": 1240,
+      "h": 775
+    },
+    "h1Rect": {
+      "x": 340,
+      "y": 249.53125,
+      "w": 760,
+      "h": 204
+    },
+    "rootMode": "live",
+    "buffer": "157x157",
+    "canvasW": 157,
+    "canvasH": 157,
+    "shifts": [
+      {
+        "value": 0.007054039137517147,
+        "t": 1797505910930.7,
+        "startTime": 3130.7999999998137,
+        "nodes": [
+          {
+            "text": "."
+          },
+          {
+            "text": "Make them"
+          },
+          {
+            "text": "An agentic AI marketing "
+          },
+          {
+            "tag": "SPAN",
+            "id": null,
+            "cls": "hero-badge",
+            "inMascot": false,
+            "inPreview": false,
+            "rect": [
+              589.4375,
+              191.984375,
+              261.125,
+              33.546875
+            ]
+          },
+          {
+            "tag": "NAV",
+            "id": null,
+            "cls": "site-nav",
+            "inMascot": false,
+            "inPreview": false,
+            "rect": [
+              576,
+              18,
+              287.984375,
+              44
+            ]
+          }
+        ]
+      }
+    ],
+    "preAt": 1797505911062.7
+  },
+  "heldRequests": 1
+}

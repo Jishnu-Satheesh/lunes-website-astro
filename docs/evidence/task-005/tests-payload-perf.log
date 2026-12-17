@@ -1,0 +1,5 @@
+PAYLOAD OK; live requests: 11 reduced: 7 noJS: 6
+PERF INTERVAL desktop-1440x900-expressive-idle 10068ms display 57 fps p95 16.8 loops 1:57fps/p95=16.8,2:57fps/p95=16.8 longTasks 2
+PERF INTERVAL desktop-1440x900-expressive-active 10094ms display 55.7 fps p95 33.3 loops 1:55.7fps/p95=33.3,2:55.7fps/p95=33.3 longTasks 0
+PERF INTERVAL mobile-390x844-expressive-idle 10032ms display 60 fps p95 16.8 loops 1:60fps/p95=16.8,2:60fps/p95=16.8 longTasks 0
+PERF OK total interval wall ms: 30194

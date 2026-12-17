@@ -1,0 +1,4 @@
+PASS attention/proximity, pointer exit neutral, cursor hidden over mascot, touch never hover, landing pulse, keyboard focus
+PASS hidden + offscreen suspend all rAF loops mid-hop (activeLoops 0), resume completes one landing
+PASS background unavailable keeps auxiliary mascot/pause control; no pulse while running=false; restore recovers
+SUMMARY 3/3 passed

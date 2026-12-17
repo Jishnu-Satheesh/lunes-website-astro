@@ -1,0 +1,332 @@
+{
+  "before": {
+    "state": {
+      "timeMs": 4933.099999999999,
+      "paused": false,
+      "expression": "neutral",
+      "activeClipId": "A05_HOP_780",
+      "activeClipTimeMs": 150,
+      "transitionMs": 0,
+      "carryClipId": null,
+      "carryTimeMs": 0,
+      "rootZ": 0.093436,
+      "airborne": true,
+      "blinkKind": null,
+      "attentionActive": false,
+      "proximity": 1.2651093502304898e-8,
+      "hopCount": 2,
+      "landingCount": 1
+    },
+    "stats": {
+      "mode": "live",
+      "ready": true,
+      "paused": false,
+      "reducedMotion": false,
+      "suspended": false,
+      "contextLost": false,
+      "fps": 59.020263623844194,
+      "frameMs": 16.94333333333333,
+      "frameMsP95": 16.800000000000182,
+      "frameCount": 244,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "geometries": 9,
+      "textures": 8,
+      "programs": 8,
+      "canvasWidth": 157,
+      "canvasHeight": 157,
+      "pixelRatio": 1,
+      "jsHeapMB": 15.698741912841797,
+      "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "activeLoops": 1,
+      "gl": {
+        "textures": 8,
+        "geometries": 9,
+        "programs": 8
+      }
+    },
+    "events": [
+      "hopstart:A05_HOP_780",
+      "clipstart:A05_HOP_780",
+      "takeoff:A05_HOP_780"
+    ]
+  },
+  "paused1": {
+    "motion": {
+      "timeMs": 4966.5,
+      "paused": true,
+      "expression": "neutral",
+      "activeClipId": "A05_HOP_780",
+      "activeClipTimeMs": 183.40000000000055,
+      "transitionMs": 0,
+      "carryClipId": null,
+      "carryTimeMs": 0,
+      "rootZ": 0.15813161306773954,
+      "airborne": true,
+      "blinkKind": null,
+      "attentionActive": false,
+      "proximity": 1.1125971119087355e-8,
+      "hopCount": 2,
+      "landingCount": 1
+    },
+    "stats": {
+      "mode": "live",
+      "ready": true,
+      "paused": true,
+      "reducedMotion": false,
+      "suspended": false,
+      "contextLost": false,
+      "fps": 58.53658536585366,
+      "frameMs": 17.083333333333332,
+      "frameMsP95": 16.800000000000182,
+      "frameCount": 245,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "geometries": 9,
+      "textures": 8,
+      "programs": 8,
+      "canvasWidth": 157,
+      "canvasHeight": 157,
+      "pixelRatio": 1,
+      "jsHeapMB": 16.1713228225708,
+      "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "activeLoops": 0,
+      "gl": {
+        "textures": 8,
+        "geometries": 9,
+        "programs": 8
+      }
+    },
+    "activeRaf": 0,
+    "invoked": 503,
+    "events": [
+      {
+        "type": "hopstart",
+        "timeMs": 4783.099999999999,
+        "clipId": "A05_HOP_780",
+        "reason": null,
+        "t": 7656
+      },
+      {
+        "type": "clipstart",
+        "timeMs": 4783.099999999999,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 7656.200000000186
+      },
+      {
+        "type": "takeoff",
+        "timeMs": 4899.8,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 7776.9000000003725
+      }
+    ],
+    "pulses": 0,
+    "pauseText": "Resume motion",
+    "pressed": "true",
+    "btnDisabled": true,
+    "heroState": "paused"
+  },
+  "paused2": {
+    "motion": {
+      "timeMs": 4966.5,
+      "paused": true,
+      "expression": "neutral",
+      "activeClipId": "A05_HOP_780",
+      "activeClipTimeMs": 183.40000000000055,
+      "transitionMs": 0,
+      "carryClipId": null,
+      "carryTimeMs": 0,
+      "rootZ": 0.15813161306773954,
+      "airborne": true,
+      "blinkKind": null,
+      "attentionActive": false,
+      "proximity": 1.1125971119087355e-8,
+      "hopCount": 2,
+      "landingCount": 1
+    },
+    "stats": {
+      "mode": "live",
+      "ready": true,
+      "paused": true,
+      "reducedMotion": false,
+      "suspended": false,
+      "contextLost": false,
+      "fps": 58.53658536585366,
+      "frameMs": 17.083333333333332,
+      "frameMsP95": 16.800000000000182,
+      "frameCount": 245,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "geometries": 9,
+      "textures": 8,
+      "programs": 8,
+      "canvasWidth": 157,
+      "canvasHeight": 157,
+      "pixelRatio": 1,
+      "jsHeapMB": 15.795539855957031,
+      "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "activeLoops": 0,
+      "gl": {
+        "textures": 8,
+        "geometries": 9,
+        "programs": 8
+      }
+    },
+    "invoked": 503,
+    "events": [
+      {
+        "type": "hopstart",
+        "timeMs": 4783.099999999999,
+        "clipId": "A05_HOP_780",
+        "reason": null,
+        "t": 7656
+      },
+      {
+        "type": "clipstart",
+        "timeMs": 4783.099999999999,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 7656.200000000186
+      },
+      {
+        "type": "takeoff",
+        "timeMs": 4899.8,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 7776.9000000003725
+      }
+    ],
+    "pulses": 0
+  },
+  "resumedAt": 9336.300000000745,
+  "final": {
+    "motion": {
+      "timeMs": 5966.5,
+      "paused": false,
+      "expression": "neutral",
+      "activeClipId": null,
+      "activeClipTimeMs": 0,
+      "transitionMs": 0,
+      "carryClipId": null,
+      "carryTimeMs": 0,
+      "rootZ": 0,
+      "airborne": false,
+      "blinkKind": null,
+      "attentionActive": false,
+      "proximity": 2.3767009311460545e-10,
+      "hopCount": 2,
+      "landingCount": 2
+    },
+    "stats": {
+      "mode": "live",
+      "ready": true,
+      "paused": false,
+      "reducedMotion": false,
+      "suspended": false,
+      "contextLost": false,
+      "fps": 59.01445854234286,
+      "frameMs": 16.945000000000004,
+      "frameMsP95": 16.700000000000728,
+      "frameCount": 305,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "geometries": 9,
+      "textures": 8,
+      "programs": 8,
+      "canvasWidth": 157,
+      "canvasHeight": 157,
+      "pixelRatio": 1,
+      "jsHeapMB": 15.696346282958984,
+      "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "activeLoops": 1,
+      "gl": {
+        "textures": 8,
+        "geometries": 9,
+        "programs": 8
+      }
+    },
+    "events": [
+      {
+        "type": "hopstart",
+        "timeMs": 4783.099999999999,
+        "clipId": "A05_HOP_780",
+        "reason": null,
+        "t": 7656
+      },
+      {
+        "type": "clipstart",
+        "timeMs": 4783.099999999999,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 7656.200000000186
+      },
+      {
+        "type": "takeoff",
+        "timeMs": 4899.8,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 7776.9000000003725
+      },
+      {
+        "type": "apex",
+        "timeMs": 5133.0999999999985,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 9498.800000000745
+      },
+      {
+        "type": "landing",
+        "timeMs": 5366.5,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 9731.800000000745
+      },
+      {
+        "type": "settled",
+        "timeMs": 5566.4,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 9932.300000000745
+      },
+      {
+        "type": "clipend",
+        "timeMs": 5566.4,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "t": 9932.400000000373
+      }
+    ],
+    "pulseCount": 36,
+    "maxActive": 1,
+    "pauseText": "Pause motion",
+    "btnDisabled": false
+  },
+  "landingTimes": [
+    {
+      "type": "hopstart",
+      "timeMs": 4783.099999999999
+    },
+    {
+      "type": "takeoff",
+      "timeMs": 4899.8
+    },
+    {
+      "type": "apex",
+      "timeMs": 5133.0999999999985
+    },
+    {
+      "type": "landing",
+      "timeMs": 5366.5
+    },
+    {
+      "type": "settled",
+      "timeMs": 5566.4
+    }
+  ]
+}

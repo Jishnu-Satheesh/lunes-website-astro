@@ -1,0 +1,46 @@
+{
+  "geo": {
+    "hero": {
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 1584.640625
+    },
+    "anchor": {
+      "x": 1200,
+      "y": 633.65625,
+      "w": 110,
+      "h": 107.59375
+    },
+    "stage": {
+      "x": 1176.4765625,
+      "y": 609.125,
+      "w": 157.046875,
+      "h": 157.046875
+    },
+    "btn": {
+      "x": 1200,
+      "y": 633.65625,
+      "w": 110,
+      "h": 107.59375
+    },
+    "backgroundPoint": {
+      "x": 40,
+      "y": 300
+    },
+    "backgroundPointElement": {
+      "tag": "SECTION",
+      "cls": "hero"
+    }
+  },
+  "focusStyle": {
+    "focusVisible": true,
+    "outlineStyle": "solid",
+    "outlineWidth": "2px",
+    "outlineColor": "rgb(135, 61, 32)",
+    "outlineOffset": "3px",
+    "focusToken": "rgb(135, 61, 32)"
+  },
+  "tabs": 6,
+  "requests": 11
+}

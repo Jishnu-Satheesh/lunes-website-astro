@@ -1,0 +1,269 @@
+{
+  "desktop": {
+    "width": 157.05,
+    "height": 157.05,
+    "visibleWidth": 110,
+    "viewportStage": {
+      "x": 1176.4765625,
+      "y": 609.125,
+      "w": 157.046875,
+      "h": 157.046875
+    },
+    "canvasBuffer": {
+      "w": 157,
+      "h": 157
+    },
+    "liveRaw": {
+      "t8": {
+        "count": 8890,
+        "minX": 23,
+        "maxX": 133,
+        "minYFromBottom": 25,
+        "maxYFromBottom": 132,
+        "leftFrac": 0.1464968152866242,
+        "rightFrac": 0.8535031847133758,
+        "widthFrac": 0.7070063694267515,
+        "centerXFrac": 0.5,
+        "topFrac": 0.15286624203821653,
+        "bottomFrac": 0.8407643312101911,
+        "heightFrac": 0.6878980891719745
+      },
+      "t32": {
+        "count": 8890,
+        "minX": 23,
+        "maxX": 133,
+        "minYFromBottom": 25,
+        "maxYFromBottom": 132,
+        "leftFrac": 0.1464968152866242,
+        "rightFrac": 0.8535031847133758,
+        "widthFrac": 0.7070063694267515,
+        "centerXFrac": 0.5,
+        "topFrac": 0.15286624203821653,
+        "bottomFrac": 0.8407643312101911,
+        "heightFrac": 0.6878980891719745
+      },
+      "t128": {
+        "count": 8727,
+        "minX": 24,
+        "maxX": 132,
+        "minYFromBottom": 25,
+        "maxYFromBottom": 131,
+        "leftFrac": 0.15286624203821655,
+        "rightFrac": 0.8471337579617835,
+        "widthFrac": 0.6942675159235668,
+        "centerXFrac": 0.5,
+        "topFrac": 0.15923566878980888,
+        "bottomFrac": 0.8407643312101911,
+        "heightFrac": 0.6815286624203821
+      }
+    },
+    "pngRaw": {
+      "t8": {
+        "count": 93987,
+        "leftFrac": 0.1484375,
+        "rightFrac": 0.8515625,
+        "widthFrac": 0.703125,
+        "centerXFrac": 0.5,
+        "topFrac": 0.15625,
+        "bottomFrac": 0.841796875,
+        "heightFrac": 0.685546875,
+        "minX": 76,
+        "maxX": 435,
+        "minY": 80,
+        "maxY": 430,
+        "sw": 512,
+        "sh": 512
+      },
+      "t32": {
+        "count": 93781,
+        "leftFrac": 0.1484375,
+        "rightFrac": 0.8515625,
+        "widthFrac": 0.703125,
+        "centerXFrac": 0.5,
+        "topFrac": 0.15625,
+        "bottomFrac": 0.841796875,
+        "heightFrac": 0.685546875,
+        "minX": 76,
+        "maxX": 435,
+        "minY": 80,
+        "maxY": 430,
+        "sw": 512,
+        "sh": 512
+      },
+      "t128": {
+        "count": 93280,
+        "leftFrac": 0.150390625,
+        "rightFrac": 0.849609375,
+        "widthFrac": 0.69921875,
+        "centerXFrac": 0.5,
+        "topFrac": 0.158203125,
+        "bottomFrac": 0.841796875,
+        "heightFrac": 0.68359375,
+        "minX": 77,
+        "maxX": 434,
+        "minY": 81,
+        "maxY": 430,
+        "sw": 512,
+        "sh": 512
+      }
+    },
+    "liveCss": {
+      "width": 111.03535031847134,
+      "height": 108.0343949044586,
+      "centerX": 78.525,
+      "top": 24.00764331210191,
+      "bottom": 132.0420382165605
+    },
+    "pngCss": {
+      "width": 110.42578125000001,
+      "height": 107.66513671875,
+      "centerX": 78.525,
+      "top": 24.5390625,
+      "bottom": 132.20419921875
+    },
+    "diffs": {
+      "width": 0.6095690684713304,
+      "height": 0.36925818570858837,
+      "centerX": 0,
+      "top": -0.5314191878980914,
+      "bottom": -0.16216100218949236
+    }
+  },
+  "mobile": {
+    "width": 114.22,
+    "height": 114.22,
+    "visibleWidth": 80,
+    "viewportStage": {
+      "x": 260.875,
+      "y": 426.203125,
+      "w": 114.21875,
+      "h": 114.21875
+    },
+    "canvasBuffer": {
+      "w": 114,
+      "h": 114
+    },
+    "liveRaw": {
+      "t8": {
+        "count": 4716,
+        "minX": 17,
+        "maxX": 96,
+        "minYFromBottom": 18,
+        "maxYFromBottom": 95,
+        "leftFrac": 0.14912280701754385,
+        "rightFrac": 0.8508771929824561,
+        "widthFrac": 0.7017543859649122,
+        "centerXFrac": 0.5,
+        "topFrac": 0.1578947368421053,
+        "bottomFrac": 0.8421052631578947,
+        "heightFrac": 0.6842105263157895
+      },
+      "t32": {
+        "count": 4716,
+        "minX": 17,
+        "maxX": 96,
+        "minYFromBottom": 18,
+        "maxYFromBottom": 95,
+        "leftFrac": 0.14912280701754385,
+        "rightFrac": 0.8508771929824561,
+        "widthFrac": 0.7017543859649122,
+        "centerXFrac": 0.5,
+        "topFrac": 0.1578947368421053,
+        "bottomFrac": 0.8421052631578947,
+        "heightFrac": 0.6842105263157895
+      },
+      "t128": {
+        "count": 4590,
+        "minX": 17,
+        "maxX": 96,
+        "minYFromBottom": 18,
+        "maxYFromBottom": 95,
+        "leftFrac": 0.14912280701754385,
+        "rightFrac": 0.8508771929824561,
+        "widthFrac": 0.7017543859649122,
+        "centerXFrac": 0.5,
+        "topFrac": 0.1578947368421053,
+        "bottomFrac": 0.8421052631578947,
+        "heightFrac": 0.6842105263157895
+      }
+    },
+    "pngRaw": {
+      "t8": {
+        "count": 93987,
+        "leftFrac": 0.1484375,
+        "rightFrac": 0.8515625,
+        "widthFrac": 0.703125,
+        "centerXFrac": 0.5,
+        "topFrac": 0.15625,
+        "bottomFrac": 0.841796875,
+        "heightFrac": 0.685546875,
+        "minX": 76,
+        "maxX": 435,
+        "minY": 80,
+        "maxY": 430,
+        "sw": 512,
+        "sh": 512
+      },
+      "t32": {
+        "count": 93781,
+        "leftFrac": 0.1484375,
+        "rightFrac": 0.8515625,
+        "widthFrac": 0.703125,
+        "centerXFrac": 0.5,
+        "topFrac": 0.15625,
+        "bottomFrac": 0.841796875,
+        "heightFrac": 0.685546875,
+        "minX": 76,
+        "maxX": 435,
+        "minY": 80,
+        "maxY": 430,
+        "sw": 512,
+        "sh": 512
+      },
+      "t128": {
+        "count": 93280,
+        "leftFrac": 0.150390625,
+        "rightFrac": 0.849609375,
+        "widthFrac": 0.69921875,
+        "centerXFrac": 0.5,
+        "topFrac": 0.158203125,
+        "bottomFrac": 0.841796875,
+        "heightFrac": 0.68359375,
+        "minX": 77,
+        "maxX": 434,
+        "minY": 81,
+        "maxY": 430,
+        "sw": 512,
+        "sh": 512
+      }
+    },
+    "liveCss": {
+      "width": 80.15438596491228,
+      "height": 78.15052631578948,
+      "centerX": 57.11,
+      "top": 18.034736842105268,
+      "bottom": 96.18526315789472
+    },
+    "pngCss": {
+      "width": 80.3109375,
+      "height": 78.3031640625,
+      "centerX": 57.11,
+      "top": 17.846875,
+      "bottom": 96.1500390625
+    },
+    "diffs": {
+      "width": -0.1565515350877149,
+      "height": -0.15263774671052488,
+      "centerX": 0,
+      "top": 0.18786184210526713,
+      "bottom": 0.035224095394724486
+    }
+  },
+  "formula": {
+    "FRACTION": 0.7003929824561403,
+    "STAGE_SCALE": 1.4277698735546962,
+    "STAGE_TOP": -0.2230890427429213,
+    "ANCHOR_HEIGHT": 0.9782126885656006,
+    "GROUND_FROM_TOP": 0.8413833024209005
+  }
+}

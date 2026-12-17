@@ -1,0 +1,84 @@
+{
+  "requests": [
+    "http://127.0.0.1:4173/",
+    "http://127.0.0.1:4173/_astro/index.C1SPutYv.css",
+    "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+    "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.D85Epkhz.js",
+    "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+    "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+    "http://127.0.0.1:4173/favicon.ico"
+  ],
+  "state": {
+    "state": "static",
+    "reason": null,
+    "mode": "expressive",
+    "heroState": "webgl",
+    "heroRunning": "false",
+    "bgRenderer": "webgl",
+    "bgRunning": "false",
+    "bgCanvasCount": 1,
+    "runtimeCount": 0,
+    "runtime": null,
+    "img": {
+      "display": "block",
+      "complete": true,
+      "naturalW": 158,
+      "src": "/mascot/lunes-fallback-512.png",
+      "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+      "sizes": "(max-width: 640px) 115px, 158px",
+      "rect": {
+        "x": 1176.4765625,
+        "y": 2409.125,
+        "w": 157.046875,
+        "h": 157.046875
+      }
+    },
+    "anchor": {
+      "rect": {
+        "x": 1200,
+        "y": 2433.65625,
+        "w": 110,
+        "h": 107.59375
+      },
+      "ariaHidden": null
+    },
+    "stage": {
+      "rect": {
+        "x": 1176.4765625,
+        "y": 2409.125,
+        "w": 157.046875,
+        "h": 157.046875
+      },
+      "ariaHidden": "true"
+    },
+    "btn": {
+      "hidden": true,
+      "disabled": true,
+      "display": "none",
+      "text": "",
+      "label": "Make the Lunes mascot hop",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    "pause": {
+      "hidden": false,
+      "text": "Pause motion",
+      "pressed": "false",
+      "rect": {
+        "w": 107.484375,
+        "h": 44
+      }
+    },
+    "scroll": {
+      "y": 0,
+      "docH": 3385,
+      "innerH": 900
+    },
+    "docHidden": false,
+    "visibility": "visible"
+  }
+}

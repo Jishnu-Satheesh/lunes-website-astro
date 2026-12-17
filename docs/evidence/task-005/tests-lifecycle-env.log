@@ -1,0 +1,7 @@
+PASS no-JS static approved mascot desktop + mobile framing; zero runtime/Three/asset downloads
+PASS runtime import failure blocks retries in static fallback; hidden lifecycle reset recovers live
+PASS asset load failure disposes runtime to blocked static fallback; off/on reset recovers single live runtime
+PASS WebGL2 unavailable uses approved static fallback while Molten Horizon background continues
+PASS rapid mode/pause/resize/visibility races stay single-runtime; off mid-hop tears down with no stale landing
+PASS quiet mode prevents unsolicited proximity reaction while allowing deliberate hop; expressive resumes reaction and theme sync
+SUMMARY 6/6 passed

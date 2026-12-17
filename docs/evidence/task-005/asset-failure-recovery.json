@@ -1,0 +1,122 @@
+{
+  "failed": {
+    "state": "fallback",
+    "runtimeCount": 0,
+    "anchor": {
+      "x": 1200,
+      "y": 633.65625,
+      "w": 110,
+      "h": 107.59375,
+      "cssTop": "-80px",
+      "cssRight": "30px",
+      "pe": "none"
+    },
+    "stage": {
+      "w": 157.046875,
+      "h": 157.046875,
+      "topOffset": -24.53125,
+      "centerDelta": 0,
+      "ariaHidden": "true"
+    },
+    "anchorAriaHidden": null,
+    "img": {
+      "display": "block",
+      "src": "/mascot/lunes-fallback-512.png",
+      "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+      "sizes": "(max-width: 640px) 115px, 158px",
+      "widthAttr": "512",
+      "heightAttr": "512",
+      "alt": "",
+      "complete": true,
+      "naturalW": 158,
+      "rect": {
+        "x": 1176.4765625,
+        "y": 609.125,
+        "w": 157.046875,
+        "h": 157.046875
+      }
+    },
+    "btn": {
+      "hidden": true,
+      "disabled": true,
+      "display": "none",
+      "label": "Make the Lunes mascot hop",
+      "w": 0,
+      "h": 0
+    },
+    "pauseHidden": false,
+    "docW": 1440,
+    "innerW": 1440
+  },
+  "extra": {
+    "reason": "load-failed",
+    "bgRenderer": "webgl",
+    "bgRunning": "true",
+    "pauseHidden": false
+  },
+  "recovered": {
+    "state": "live",
+    "runtimeCount": 1,
+    "anchor": {
+      "x": 1200,
+      "y": 633.65625,
+      "w": 110,
+      "h": 107.59375,
+      "cssTop": "-80px",
+      "cssRight": "30px",
+      "pe": "none"
+    },
+    "stage": {
+      "w": 157.046875,
+      "h": 157.046875,
+      "topOffset": -24.53125,
+      "centerDelta": 0,
+      "ariaHidden": "true"
+    },
+    "anchorAriaHidden": null,
+    "img": {
+      "display": "none",
+      "src": "/mascot/lunes-fallback-512.png",
+      "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+      "sizes": "(max-width: 640px) 115px, 158px",
+      "widthAttr": "512",
+      "heightAttr": "512",
+      "alt": "",
+      "complete": true,
+      "naturalW": 158,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    "btn": {
+      "hidden": false,
+      "disabled": false,
+      "display": "block",
+      "label": "Make the Lunes mascot hop",
+      "w": 110,
+      "h": 107.59375
+    },
+    "pauseHidden": false,
+    "docW": 1440,
+    "innerW": 1440
+  },
+  "requests": [
+    "http://127.0.0.1:4173/",
+    "http://127.0.0.1:4173/_astro/index.C1SPutYv.css",
+    "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+    "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.D85Epkhz.js",
+    "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+    "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+    "http://127.0.0.1:4173/_astro/runtime.kpecT3zi.js",
+    "http://127.0.0.1:4173/favicon.ico",
+    "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+    "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb"
+  ]
+}

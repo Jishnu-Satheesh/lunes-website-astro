@@ -1,0 +1,192 @@
+{
+  "failed": {
+    "state": "fallback",
+    "reason": "render-failed",
+    "mode": "expressive",
+    "heroState": "webgl",
+    "heroRunning": "true",
+    "bgRenderer": "webgl",
+    "bgRunning": "true",
+    "bgCanvasCount": 1,
+    "runtimeCount": 0,
+    "runtime": null,
+    "img": {
+      "display": "block",
+      "complete": true,
+      "naturalW": 158,
+      "src": "/mascot/lunes-fallback-512.png",
+      "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+      "sizes": "(max-width: 640px) 115px, 158px",
+      "rect": {
+        "x": 1176.4765625,
+        "y": 609.125,
+        "w": 157.046875,
+        "h": 157.046875
+      }
+    },
+    "anchor": {
+      "rect": {
+        "x": 1200,
+        "y": 633.65625,
+        "w": 110,
+        "h": 107.59375
+      },
+      "ariaHidden": null
+    },
+    "stage": {
+      "rect": {
+        "x": 1176.4765625,
+        "y": 609.125,
+        "w": 157.046875,
+        "h": 157.046875
+      },
+      "ariaHidden": "true"
+    },
+    "btn": {
+      "hidden": true,
+      "disabled": true,
+      "display": "none",
+      "text": "",
+      "label": "Make the Lunes mascot hop",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    "pause": {
+      "hidden": false,
+      "text": "Pause motion",
+      "pressed": "false",
+      "rect": {
+        "w": 107.484375,
+        "h": 44
+      }
+    },
+    "scroll": {
+      "y": 0,
+      "docH": 1694,
+      "innerH": 900
+    },
+    "docHidden": false,
+    "visibility": "visible"
+  },
+  "events": [
+    {
+      "type": "error",
+      "clipId": null,
+      "reason": "synthetic mascot render failure",
+      "rootZ": null,
+      "t": 3188.7999999998137,
+      "mode": "live"
+    },
+    {
+      "type": "fallback",
+      "clipId": null,
+      "reason": "render-failed",
+      "rootZ": null,
+      "t": 3189.5999999996275,
+      "mode": "fallback"
+    }
+  ],
+  "recovered": {
+    "state": "live",
+    "reason": null,
+    "mode": "expressive",
+    "heroState": "webgl",
+    "heroRunning": "true",
+    "bgRenderer": "webgl",
+    "bgRunning": "true",
+    "bgCanvasCount": 1,
+    "runtimeCount": 1,
+    "runtime": {
+      "mode": "live",
+      "context": null,
+      "paused": "false",
+      "quiet": "false",
+      "suspended": "false",
+      "theme": "light",
+      "buffer": "157x157",
+      "interactive": "false",
+      "ariaHidden": "true",
+      "role": null,
+      "tabIndex": null,
+      "rootPe": "none",
+      "rect": {
+        "x": 1176.4765625,
+        "y": 609.125,
+        "w": 157.046875,
+        "h": 157.046875
+      },
+      "canvasDisplay": "block",
+      "canvasW": 157,
+      "canvasH": 157,
+      "fallbackSrc": null,
+      "fallbackDisplay": "none",
+      "fallbackComplete": true,
+      "fallbackNaturalW": 0
+    },
+    "img": {
+      "display": "none",
+      "complete": true,
+      "naturalW": 158,
+      "src": "/mascot/lunes-fallback-512.png",
+      "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+      "sizes": "(max-width: 640px) 115px, 158px",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      }
+    },
+    "anchor": {
+      "rect": {
+        "x": 1200,
+        "y": 633.65625,
+        "w": 110,
+        "h": 107.59375
+      },
+      "ariaHidden": null
+    },
+    "stage": {
+      "rect": {
+        "x": 1176.4765625,
+        "y": 609.125,
+        "w": 157.046875,
+        "h": 157.046875
+      },
+      "ariaHidden": "true"
+    },
+    "btn": {
+      "hidden": false,
+      "disabled": false,
+      "display": "block",
+      "text": "",
+      "label": "Make the Lunes mascot hop",
+      "rect": {
+        "x": 1200,
+        "y": 633.65625,
+        "w": 110,
+        "h": 107.59375
+      }
+    },
+    "pause": {
+      "hidden": false,
+      "text": "Pause motion",
+      "pressed": "false",
+      "rect": {
+        "w": 107.484375,
+        "h": 44
+      }
+    },
+    "scroll": {
+      "y": 0,
+      "docH": 1694,
+      "innerH": 900
+    },
+    "docHidden": false,
+    "visibility": "visible"
+  }
+}

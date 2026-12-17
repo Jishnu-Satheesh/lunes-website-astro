@@ -1,0 +1,60 @@
+{
+  "geo": {
+    "cx": 1255,
+    "cy": 687.453125,
+    "stage": {
+      "x": 1176.4765625,
+      "y": 609.125,
+      "w": 157.046875,
+      "h": 157.046875
+    },
+    "hero": {
+      "x": 0,
+      "y": 0
+    },
+    "bgRenderer": "webgl"
+  },
+  "unavailable": {
+    "heroState": "unavailable",
+    "heroRunning": "false",
+    "bgState": "unavailable",
+    "bgRunning": "false",
+    "runtimeMode": "live",
+    "runtimeCount": 1,
+    "activeRaf": 2,
+    "loops": 1,
+    "pauseHidden": false,
+    "pauseText": "Pause motion",
+    "btnDisabled": false,
+    "btnHidden": false,
+    "suspended": "false"
+  },
+  "paused": {
+    "text": "Resume motion",
+    "pressed": "true",
+    "hidden": false,
+    "activeRaf": 0,
+    "loops": 0,
+    "btnDisabled": true,
+    "heroState": "unavailable"
+  },
+  "restored": {
+    "bgState": "webgl",
+    "bgRunning": "true",
+    "heroState": "webgl",
+    "pulses": 0,
+    "maxActive": 0,
+    "runtimeMode": "live",
+    "pauseHidden": false
+  },
+  "pulseInfo": {
+    "count": 18,
+    "maxActive": 1,
+    "first": {
+      "x": 1255,
+      "y": 741.2615966796875,
+      "age": 0.016699999570846558,
+      "strength": 0.3499999940395355
+    }
+  }
+}

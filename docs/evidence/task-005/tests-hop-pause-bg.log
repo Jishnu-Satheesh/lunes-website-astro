@@ -1,0 +1,4 @@
+PASS airborne hop rejects queued activations; no click-to-surprise reaction; single landing pulse
+PASS pause mid-hop freezes clock/loops; resume continues arc with exactly one landing and pulse
+PASS free background pointer produces single pulse; clicking mascot with mouse hops without pointer double pulse or surprise reaction
+SUMMARY 3/3 passed

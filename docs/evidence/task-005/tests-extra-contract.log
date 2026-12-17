@@ -1,0 +1,3 @@
+PASS initial html[data-motion="off"] does not fetch runtime/assets, stays static; on loads live; off tears down
+PASS hop markers ~110/345/580/780ms and mid-air facial reaction preserves arc, single landing
+SUMMARY 2/2 passed

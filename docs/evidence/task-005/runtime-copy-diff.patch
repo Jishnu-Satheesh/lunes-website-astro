@@ -1,0 +1,322 @@
+--- canonical-runtime/src/runtime/engine.ts	2026-12-16 17:16:24.139823942 +0530
++++ website/src/lib/mascot/runtime/engine.ts	2026-12-17 13:01:01.403601836 +0530
+@@ -9,7 +9,7 @@
+ 
+ import {
+   DirectionalLight, Group, HemisphereLight, Mesh, NoToneMapping, OrthographicCamera,
+-  PCFShadowMap, Scene, SRGBColorSpace, SpotLight, Vector3, WebGLRenderer,
++  PCFShadowMap, Scene, SRGBColorSpace, SpotLight, WebGLRenderer,
+ } from 'three';
+ import type { Material, Object3D } from 'three';
+ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+@@ -88,7 +88,6 @@
+   private rimLight!: DirectionalLight;
+   private hemiLight!: HemisphereLight;
+   private character: CharacterNodes | null = null;
+-  private assetBase = './assets';
+   private gpuRenderer = '';
+   private glVersion = 'WebGL2';
+   private disposed = false;
+@@ -179,7 +178,6 @@
+   // Assets & character hierarchy
+ 
+   async loadAssets(baseUrl: string): Promise<LoadedAssets> {
+-    this.assetBase = baseUrl;
+     const rigUrl = joinUrl(baseUrl, ASSETS.rig);
+     const rigResponse = await fetch(rigUrl);
+     if (!rigResponse.ok) throw new Error(`Rig manifest request failed (${rigResponse.status})`);
+
+--- canonical-runtime/src/runtime/motion.ts	2026-12-16 18:57:48.610940421 +0530
++++ website/src/lib/mascot/runtime/motion.ts	2026-12-17 13:01:01.376602177 +0530
+@@ -25,6 +25,8 @@
+ export interface MotionOptions {
+   random?: () => number;
+   onEvent?: (event: MascotEvent) => void;
++  /** Restrained ambient life and attention, no unsolicited reactions. */
++  quiet?: boolean;
+ }
+ 
+ interface ActiveClip {
+@@ -174,6 +176,7 @@
+ 
+   private timeMs = 0;
+   private paused = false;
++  private quiet: boolean;
+ 
+   // Live layers.
+   private readonly layers: LayerInputs = createLayerInputs();
+@@ -209,7 +212,6 @@
+ 
+   // Pose scratch buffers (no per-frame allocations).
+   private readonly livePose: ComposedPose = emptyPose();
+-  private readonly clipPose: ComposedPose = emptyPose();
+   private readonly targetPose: ComposedPose = emptyPose();
+   private readonly fromPose: ComposedPose = emptyPose();
+   private readonly outputPose: ComposedPose = emptyPose();
+@@ -223,6 +225,7 @@
+     this.library = library;
+     this.random = options.random ?? Math.random;
+     this.onEvent = options.onEvent ?? (() => {});
++    this.quiet = options.quiet === true;
+     this.nextBlinkAtMs = 1800 + this.random() * 1600;
+   }
+ 
+@@ -259,6 +262,15 @@
+ 
+   get isPaused(): boolean { return this.paused; }
+ 
++  /** Quiet mode keeps restrained ambient life and attention, without unsolicited reactions. */
++  setQuiet(quiet: boolean): void {
++    const next = quiet === true;
++    if (this.quiet === next) return;
++    this.quiet = next;
++    if (next) this.pendingBlink = null;
++    this.nextBlinkAtMs = this.timeMs + (next ? 3600 : 1800) + this.random() * (next ? 2800 : 1600);
++  }
++
+   /** Set the expression preset. Smoothly interrupts any active clip performance (the physical
+    *  hop arc is carried through until the character has landed and settled). */
+   setExpression(name: ExpressionName, options: { interruptClip?: boolean } = {}): void {
+@@ -654,13 +666,20 @@
+       this.pendingBlink = null;
+     }
+     // Autonomous blinks only while the live layers are visible (idle / no clip).
++    // Quiet keeps slower, even blinks as ambient life without a reaction event.
+     if (!this.active && !this.carry && !this.pendingBlink && this.timeMs >= this.nextBlinkAtMs) {
+       const r = this.random();
+-      const kind: BlinkRequest = r < 0.72 ? 'both' : r < 0.84 ? 'left' : r < 0.96 ? 'right' : 'double';
++      const kind: BlinkRequest = this.quiet
++        ? 'both'
++        : r < 0.72 ? 'both' : r < 0.84 ? 'left' : r < 0.96 ? 'right' : 'double';
+       const { pulses, totalMs } = blinkPulses(kind);
+       this.blink = { kind, ageMs: 0, totalMs, pulses };
+-      this.onEvent({ type: 'reaction', timeMs: this.timeMs, reason: 'blink-' + kind });
+-      this.nextBlinkAtMs = this.timeMs + 2700 + this.random() * 2800;
++      if (this.quiet) {
++        this.nextBlinkAtMs = this.timeMs + 4600 + this.random() * 3200;
++      } else {
++        this.onEvent({ type: 'reaction', timeMs: this.timeMs, reason: 'blink-' + kind });
++        this.nextBlinkAtMs = this.timeMs + 2700 + this.random() * 2800;
++      }
+     }
+     // Advance the active blink envelope.
+     if (this.blink.kind) {
+@@ -698,7 +717,7 @@
+     const wasNear = this.proximity >= PROXIMITY_NOTICE_THRESHOLD;
+     this.proximity += (this.proximityTarget - this.proximity) * kp;
+     const isNear = this.proximity >= PROXIMITY_NOTICE_THRESHOLD;
+-    if (!wasNear && isNear && !this.proximityNoticed) {
++    if (!this.quiet && !wasNear && isNear && !this.proximityNoticed) {
+       this.proximityNoticed = true;
+       this.pendingBlink = { atMs: this.timeMs + 90, kind: 'both' };
+       this.onEvent({ type: 'reaction', timeMs: this.timeMs, reason: 'proximity-curiosity' });
+@@ -732,10 +751,11 @@
+     resetLayerInputs(l);
+     const t = this.timeMs / 1000;
+ 
+-    // 1. Ambient: live idle breath, 4.6 s period, ±0.55.
+-    l.ambient.breath = LIVE_BREATH_AMP * Math.sin((2 * Math.PI * this.timeMs) / LIVE_BREATH_PERIOD_MS);
++    // 1. Ambient: live idle breath, 4.6 s period, ±0.55 (±0.2475 in quiet).
++    const breathScale = this.quiet ? 0.45 : 1;
++    l.ambient.breath = LIVE_BREATH_AMP * breathScale * Math.sin((2 * Math.PI * this.timeMs) / LIVE_BREATH_PERIOD_MS);
+ 
+-    const prox = clamp(this.proximity, 0, 1);
++    const prox = clamp(this.proximity, 0, 1) * (this.quiet ? 0.5 : 1);
+     const e = this.expr;
+ 
+     // 2. Attention: pointer gaze + head follow, biased by expression and proximity.
+
+--- canonical-runtime/src/runtime/runtime.ts	2026-12-16 19:17:14.781017682 +0530
++++ website/src/lib/mascot/runtime/runtime.ts	2026-12-17 13:01:45.582057855 +0530
+@@ -13,7 +13,7 @@
+  */
+ 
+ import {
+-  ASSETS, EXPRESSION_NAMES, PHYSICS, VIEW, type ThemeName,
++  ASSETS, EXPRESSION_NAMES, VIEW, type ThemeName,
+ } from './constants.ts';
+ import {
+   MascotEngine, isWebGL2Supported, joinUrl, type LoadedAssets,
+@@ -23,7 +23,7 @@
+ import { ClipLibrary } from './tracks.ts';
+ import type {
+   ClipPack, ComposedPose, ExpressionName, MascotEvent, MascotEventListener,
+-  MascotEventName, MascotStats, RigManifest,
++  MascotEventName, MascotStats,
+ } from './types.ts';
+ 
+ export type RuntimeMode = 'loading' | 'live' | 'fallback';
+@@ -38,6 +38,8 @@
+   visibleWidth?: number;
+   /** Pointer tracking + click/tap reaction. Default true. */
+   interactive?: boolean;
++  /** Host supplies attention, proximity and activation; skips local input listeners. Default false. */
++  hostControlled?: boolean;
+   /** Decorative mode removes the accessible name and keyboard focus. Default false. */
+   decorative?: boolean;
+   /** Accessible label when not decorative. */
+@@ -48,6 +50,8 @@
+   initialExpression?: ExpressionName;
+   /** Start advance/change listening automatically once live. Default true. */
+   autoplay?: boolean;
++  /** Restrained ambient life and attention, no unsolicited reactions. Default false. */
++  quiet?: boolean;
+   /** Theme hint used only for data attributes; the mascot itself paints no background. */
+   theme?: ThemeName;
+   /** Hooks for tests / debugging. */
+@@ -95,10 +99,9 @@
+   readonly canvas: HTMLCanvasElement;
+   readonly fallbackImage: HTMLImageElement;
+ 
+-  private readonly options: MascotRuntimeOptions;
+-  private readonly container: HTMLElement;
+   private readonly baseUrl: string;
+   private readonly interactive: boolean;
++  private readonly hostControlled: boolean;
+   private readonly decorative: boolean;
+   private readonly label: string;
+   private readonly quality: RuntimeQuality;
+@@ -111,7 +114,6 @@
+   private engine: MascotEngine | null = null;
+   private motion: MotionCoordinator | null = null;
+   private library: ClipLibrary | null = null;
+-  private rig: RigManifest | null = null;
+   private rigRest: RigRest | null = null;
+   private readonly rigPose: RigPose = createRigPose();
+ 
+@@ -131,6 +133,7 @@
+   private reducedMotionExplicit = false;
+   private manualProximity = false;
+   private lastAutoProximity = 0;
++  private quiet: boolean;
+ 
+   private raf = 0;
+   private lastTs = 0;
+@@ -145,7 +148,6 @@
+   private mediaQuery: MediaQueryList | null = null;
+ 
+   private lastCssWidth = 1;
+-  private lastCssHeight = 1;
+   private pixelRatio = 1;
+   private bufferWidth = 0;
+   private bufferHeight = 0;
+@@ -157,15 +159,15 @@
+   private listeners = new Map<string, Set<MascotEventListener>>();
+ 
+   constructor(options: MascotRuntimeOptions) {
+-    this.options = options;
+     const container = typeof options.container === 'string'
+       ? document.querySelector<HTMLElement>(options.container)
+       : options.container;
+     if (!container) throw new Error('MascotRuntime: container not found');
+-    this.container = container;
+     this.baseUrl = options.baseUrl ?? './assets';
+     this.interactive = options.interactive !== false;
++    this.hostControlled = options.hostControlled === true;
+     this.decorative = options.decorative === true;
++    this.quiet = options.quiet === true;
+     this.label = options.label ?? 'Lunes, the Lunes mascot';
+     this.quality = options.quality ?? 'optimized';
+     this.maxDpr = options.maxDpr ?? 2;
+@@ -187,6 +189,7 @@
+     root.dataset.mode = 'loading';
+     root.dataset.interactive = String(this.interactive);
+     root.dataset.reducedMotion = String(this.reducedMotion);
++    root.dataset.quiet = String(this.quiet);
+     if (options.theme) root.dataset.theme = options.theme;
+     root.dataset.buffer = '0x0';
+     root.dataset.suspended = 'false';
+@@ -198,7 +201,7 @@
+       root.setAttribute('role', 'img');
+       root.setAttribute('aria-label', this.label);
+     }
+-    if (this.interactive && !this.decorative) {
++    if (this.interactive && !this.decorative && !this.hostControlled) {
+       root.tabIndex = 0;
+       root.setAttribute('aria-description',
+         'Interactive mascot. Enter or Space reacts, H hops, arrow keys look around, Escape returns to neutral.');
+@@ -339,6 +342,16 @@
+ 
+   isPaused(): boolean { return this.paused; }
+ 
++  /** Host-selected quiet mode: restrained ambient life/attention, no unsolicited reactions. */
++  setQuiet(quiet: boolean): void {
++    const next = quiet === true;
++    if (this.quiet === next) return;
++    this.quiet = next;
++    this.root.dataset.quiet = String(next);
++    this.motion?.setQuiet(next);
++    this.renderIfStaticLive();
++  }
++
+   /** Reduced motion defaults to the static approved character image. */
+   setReducedMotion(reduced: boolean): void {
+     this.reducedMotionExplicit = true;
+@@ -485,7 +498,6 @@
+     }
+     this.motion = null;
+     this.library = null;
+-    this.rig = null;
+     this.rigRest = null;
+     this.listeners.clear();
+     this.root.remove();
+@@ -495,21 +507,25 @@
+   // DOM listeners (root-scoped pointer/keyboard only; env listeners are removed on dispose)
+ 
+   private attachRootListeners(): void {
+-    this.root.addEventListener('pointermove', this.onPointerMove, { passive: true });
+-    this.root.addEventListener('pointerleave', this.onPointerLeave, { passive: true });
+-    this.root.addEventListener('pointercancel', this.onPointerLeave, { passive: true });
+-    this.root.addEventListener('click', this.onClick);
+-    this.root.addEventListener('keydown', this.onKeyDown);
++    if (!this.hostControlled) {
++      this.root.addEventListener('pointermove', this.onPointerMove, { passive: true });
++      this.root.addEventListener('pointerleave', this.onPointerLeave, { passive: true });
++      this.root.addEventListener('pointercancel', this.onPointerLeave, { passive: true });
++      this.root.addEventListener('click', this.onClick);
++      this.root.addEventListener('keydown', this.onKeyDown);
++    }
+     this.canvas.addEventListener('webglcontextlost', this.onContextLost as EventListener, false);
+     this.canvas.addEventListener('webglcontextrestored', this.onContextRestored, false);
+   }
+ 
+   private detachRootListeners(): void {
+-    this.root.removeEventListener('pointermove', this.onPointerMove);
+-    this.root.removeEventListener('pointerleave', this.onPointerLeave);
+-    this.root.removeEventListener('pointercancel', this.onPointerLeave);
+-    this.root.removeEventListener('click', this.onClick);
+-    this.root.removeEventListener('keydown', this.onKeyDown);
++    if (!this.hostControlled) {
++      this.root.removeEventListener('pointermove', this.onPointerMove);
++      this.root.removeEventListener('pointerleave', this.onPointerLeave);
++      this.root.removeEventListener('pointercancel', this.onPointerLeave);
++      this.root.removeEventListener('click', this.onClick);
++      this.root.removeEventListener('keydown', this.onKeyDown);
++    }
+     this.canvas.removeEventListener('webglcontextlost', this.onContextLost as EventListener, false);
+     this.canvas.removeEventListener('webglcontextrestored', this.onContextRestored, false);
+   }
+@@ -770,7 +786,6 @@
+         if (this.engine === engine) this.engine = null;
+         return false;
+       }
+-      this.rig = assets.rig;
+       this.rigRest = {
+         ground: assets.rig.rest.ground,
+         bodyCenter: assets.rig.rest.bodyCenter,
+@@ -782,6 +797,7 @@
+       this.library = new ClipLibrary(assets.clips);
+       this.motion = new MotionCoordinator(this.library, {
+         onEvent: (event) => this.emit(event),
++        quiet: this.quiet,
+       });
+       if (this.initialExpression !== 'neutral') {
+         this.motion.setExpression(this.initialExpression, { interruptClip: false });
+@@ -826,7 +842,6 @@
+     const rect = this.root.getBoundingClientRect();
+     const size = resizedWithAspect(Math.round(rect.width * 100) / 100, Math.round(rect.height * 100) / 100);
+     this.lastCssWidth = size.width;
+-    this.lastCssHeight = size.height;
+ 
+     if (this.quality === 'baseline') {
+       // Pre-optimisation baseline: render at the reference 1024 px buffer regardless of size.

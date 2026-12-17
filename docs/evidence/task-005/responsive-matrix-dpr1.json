@@ -1,0 +1,2050 @@
+[
+  {
+    "width": 319,
+    "height": 760,
+    "dpr": 1,
+    "theme": "light",
+    "info": {
+      "viewport": {
+        "w": 319,
+        "h": 760,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 319,
+        "docW": 319
+      },
+      "theme": "light",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 207,
+        "y": 487.390625,
+        "w": 80,
+        "h": 78.25,
+        "right": 287,
+        "top": 487.390625,
+        "cssRight": "12px",
+        "cssTop": "-40px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 20,
+        "y": 527.390625,
+        "w": 279,
+        "h": 209.25,
+        "right": 299,
+        "marginTop": "48px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(253, 251, 248)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 189.890625,
+        "y": 469.546875,
+        "w": 114.21875,
+        "h": 114.21875,
+        "centerDelta": 0,
+        "topOffset": -17.84375,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 115
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "light",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 114.21875,
+        "h": 114.21875,
+        "left": 189.890625,
+        "top": 469.546875,
+        "pe": "none",
+        "canvas": {
+          "w": 114.21875,
+          "h": 114.21875,
+          "bufferW": 114,
+          "bufferH": 114,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "114x114",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 207,
+        "y": 487.390625,
+        "w": 80,
+        "h": 78.25,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 319,
+        "h": 800.640625,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 319
+    }
+  },
+  {
+    "width": 319,
+    "height": 760,
+    "dpr": 1,
+    "theme": "dark",
+    "info": {
+      "viewport": {
+        "w": 319,
+        "h": 760,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 319,
+        "docW": 319
+      },
+      "theme": "dark",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 207,
+        "y": 487.390625,
+        "w": 80,
+        "h": 78.25,
+        "right": 287,
+        "top": 487.390625,
+        "cssRight": "12px",
+        "cssTop": "-40px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 20,
+        "y": 527.390625,
+        "w": 279,
+        "h": 209.25,
+        "right": 299,
+        "marginTop": "48px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(41, 38, 37)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 189.890625,
+        "y": 469.546875,
+        "w": 114.21875,
+        "h": 114.21875,
+        "centerDelta": 0,
+        "topOffset": -17.84375,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 115
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "dark",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 114.21875,
+        "h": 114.21875,
+        "left": 189.890625,
+        "top": 469.546875,
+        "pe": "none",
+        "canvas": {
+          "w": 114.21875,
+          "h": 114.21875,
+          "bufferW": 114,
+          "bufferH": 114,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "114x114",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 207,
+        "y": 487.390625,
+        "w": 80,
+        "h": 78.25,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 319,
+        "h": 800.640625,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 319
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "dpr": 1,
+    "theme": "light",
+    "info": {
+      "viewport": {
+        "w": 390,
+        "h": 844,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "docW": 390
+      },
+      "theme": "light",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 277.984375,
+        "y": 444.046875,
+        "w": 80,
+        "h": 78.25,
+        "right": 357.984375,
+        "top": 444.046875,
+        "cssRight": "12px",
+        "cssTop": "-40px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 20,
+        "y": 484.046875,
+        "w": 349.984375,
+        "h": 262.484375,
+        "right": 369.984375,
+        "marginTop": "48px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(253, 251, 248)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 260.875,
+        "y": 426.203125,
+        "w": 114.21875,
+        "h": 114.21875,
+        "centerDelta": 0,
+        "topOffset": -17.84375,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 115
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "light",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 114.21875,
+        "h": 114.21875,
+        "left": 260.875,
+        "top": 426.203125,
+        "pe": "none",
+        "canvas": {
+          "w": 114.21875,
+          "h": 114.21875,
+          "bufferW": 114,
+          "bufferH": 114,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "114x114",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 277.984375,
+        "y": 444.046875,
+        "w": 80,
+        "h": 78.25,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 390,
+        "h": 810.53125,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 390
+    }
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "dpr": 1,
+    "theme": "dark",
+    "info": {
+      "viewport": {
+        "w": 390,
+        "h": 844,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "docW": 390
+      },
+      "theme": "dark",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 277.984375,
+        "y": 444.046875,
+        "w": 80,
+        "h": 78.25,
+        "right": 357.984375,
+        "top": 444.046875,
+        "cssRight": "12px",
+        "cssTop": "-40px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 20,
+        "y": 484.046875,
+        "w": 349.984375,
+        "h": 262.484375,
+        "right": 369.984375,
+        "marginTop": "48px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(41, 38, 37)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 260.875,
+        "y": 426.203125,
+        "w": 114.21875,
+        "h": 114.21875,
+        "centerDelta": 0,
+        "topOffset": -17.84375,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 115
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "dark",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 114.21875,
+        "h": 114.21875,
+        "left": 260.875,
+        "top": 426.203125,
+        "pe": "none",
+        "canvas": {
+          "w": 114.21875,
+          "h": 114.21875,
+          "bufferW": 114,
+          "bufferH": 114,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "114x114",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 277.984375,
+        "y": 444.046875,
+        "w": 80,
+        "h": 78.25,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 390,
+        "h": 810.53125,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 390
+    }
+  },
+  {
+    "width": 640,
+    "height": 900,
+    "dpr": 1,
+    "theme": "light",
+    "info": {
+      "viewport": {
+        "w": 640,
+        "h": 900,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "docW": 640
+      },
+      "theme": "light",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 517.515625,
+        "y": 481.15625,
+        "w": 80,
+        "h": 78.25,
+        "right": 597.515625,
+        "top": 481.15625,
+        "cssRight": "12px",
+        "cssTop": "-40px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 30.46875,
+        "y": 521.15625,
+        "w": 579.046875,
+        "h": 434.28125,
+        "right": 609.515625,
+        "marginTop": "59.4286px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(253, 251, 248)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 500.40625,
+        "y": 463.3125,
+        "w": 114.21875,
+        "h": 114.21875,
+        "centerDelta": 0,
+        "topOffset": -17.84375,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 115
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "light",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 114.21875,
+        "h": 114.21875,
+        "left": 500.40625,
+        "top": 463.3125,
+        "pe": "none",
+        "canvas": {
+          "w": 114.21875,
+          "h": 114.21875,
+          "bufferW": 114,
+          "bufferH": 114,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "114x114",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 517.515625,
+        "y": 481.15625,
+        "w": 80,
+        "h": 78.25,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 640,
+        "h": 1019.4375,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 640
+    }
+  },
+  {
+    "width": 640,
+    "height": 900,
+    "dpr": 1,
+    "theme": "dark",
+    "info": {
+      "viewport": {
+        "w": 640,
+        "h": 900,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 640,
+        "docW": 640
+      },
+      "theme": "dark",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 517.515625,
+        "y": 481.15625,
+        "w": 80,
+        "h": 78.25,
+        "right": 597.515625,
+        "top": 481.15625,
+        "cssRight": "12px",
+        "cssTop": "-40px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 30.46875,
+        "y": 521.15625,
+        "w": 579.046875,
+        "h": 434.28125,
+        "right": 609.515625,
+        "marginTop": "59.4286px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(41, 38, 37)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 500.40625,
+        "y": 463.3125,
+        "w": 114.21875,
+        "h": 114.21875,
+        "centerDelta": 0,
+        "topOffset": -17.84375,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 115
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "dark",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 114.21875,
+        "h": 114.21875,
+        "left": 500.40625,
+        "top": 463.3125,
+        "pe": "none",
+        "canvas": {
+          "w": 114.21875,
+          "h": 114.21875,
+          "bufferW": 114,
+          "bufferH": 114,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "114x114",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 517.515625,
+        "y": 481.15625,
+        "w": 80,
+        "h": 78.25,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 640,
+        "h": 1019.4375,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 640
+    }
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "dpr": 1,
+    "theme": "light",
+    "info": {
+      "viewport": {
+        "w": 768,
+        "h": 1024,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 768,
+        "docW": 768
+      },
+      "theme": "light",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 592.15625,
+        "y": 500.875,
+        "w": 110,
+        "h": 107.59375,
+        "right": 702.15625,
+        "top": 500.875,
+        "cssRight": "30px",
+        "cssTop": "-49.28px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 35.84375,
+        "y": 550.140625,
+        "w": 696.3125,
+        "h": 435.1875,
+        "right": 732.15625,
+        "marginTop": "65.28px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(253, 251, 248)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 568.6328125,
+        "y": 476.34375,
+        "w": 157.046875,
+        "h": 157.046875,
+        "centerDelta": 0,
+        "topOffset": -24.53125,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 158
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "light",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 157.046875,
+        "h": 157.046875,
+        "left": 568.6328125,
+        "top": 476.34375,
+        "pe": "none",
+        "canvas": {
+          "w": 157.046875,
+          "h": 157.046875,
+          "bufferW": 157,
+          "bufferH": 157,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "157x157",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 592.15625,
+        "y": 500.875,
+        "w": 110,
+        "h": 107.59375,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 768,
+        "h": 1060.84375,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 768
+    }
+  },
+  {
+    "width": 768,
+    "height": 1024,
+    "dpr": 1,
+    "theme": "dark",
+    "info": {
+      "viewport": {
+        "w": 768,
+        "h": 1024,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 768,
+        "docW": 768
+      },
+      "theme": "dark",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 592.15625,
+        "y": 500.875,
+        "w": 110,
+        "h": 107.59375,
+        "right": 702.15625,
+        "top": 500.875,
+        "cssRight": "30px",
+        "cssTop": "-49.28px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 35.84375,
+        "y": 550.140625,
+        "w": 696.3125,
+        "h": 435.1875,
+        "right": 732.15625,
+        "marginTop": "65.28px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(41, 38, 37)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 568.6328125,
+        "y": 476.34375,
+        "w": 157.046875,
+        "h": 157.046875,
+        "centerDelta": 0,
+        "topOffset": -24.53125,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 158
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "dark",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 157.046875,
+        "h": 157.046875,
+        "left": 568.6328125,
+        "top": 476.34375,
+        "pe": "none",
+        "canvas": {
+          "w": 157.046875,
+          "h": 157.046875,
+          "bufferW": 157,
+          "bufferH": 157,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "157x157",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 592.15625,
+        "y": 500.875,
+        "w": 110,
+        "h": 107.59375,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 768,
+        "h": 1060.84375,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 768
+    }
+  },
+  {
+    "width": 1000,
+    "height": 900,
+    "dpr": 1,
+    "theme": "light",
+    "info": {
+      "viewport": {
+        "w": 1000,
+        "h": 900,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 1000,
+        "docW": 1000
+      },
+      "theme": "light",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 814.4375,
+        "y": 545.078125,
+        "w": 110,
+        "h": 107.59375,
+        "right": 924.4375,
+        "top": 545.078125,
+        "cssRight": "30px",
+        "cssTop": "-59.8857px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 45.5625,
+        "y": 604.953125,
+        "w": 908.875,
+        "h": 568.046875,
+        "right": 954.4375,
+        "marginTop": "75.8857px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(253, 251, 248)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 790.9140625,
+        "y": 520.546875,
+        "w": 157.046875,
+        "h": 157.046875,
+        "centerDelta": 0,
+        "topOffset": -24.53125,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 158
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "light",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 157.046875,
+        "h": 157.046875,
+        "left": 790.9140625,
+        "top": 520.546875,
+        "pe": "none",
+        "canvas": {
+          "w": 157.046875,
+          "h": 157.046875,
+          "bufferW": 157,
+          "bufferH": 157,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "157x157",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 814.4375,
+        "y": 545.078125,
+        "w": 110,
+        "h": 107.59375,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 1000,
+        "h": 1255.578125,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 1000
+    }
+  },
+  {
+    "width": 1000,
+    "height": 900,
+    "dpr": 1,
+    "theme": "dark",
+    "info": {
+      "viewport": {
+        "w": 1000,
+        "h": 900,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 1000,
+        "docW": 1000
+      },
+      "theme": "dark",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 814.4375,
+        "y": 545.078125,
+        "w": 110,
+        "h": 107.59375,
+        "right": 924.4375,
+        "top": 545.078125,
+        "cssRight": "30px",
+        "cssTop": "-59.8857px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 45.5625,
+        "y": 604.953125,
+        "w": 908.875,
+        "h": 568.046875,
+        "right": 954.4375,
+        "marginTop": "75.8857px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(41, 38, 37)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 790.9140625,
+        "y": 520.546875,
+        "w": 157.046875,
+        "h": 157.046875,
+        "centerDelta": 0,
+        "topOffset": -24.53125,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 158
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "dark",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 157.046875,
+        "h": 157.046875,
+        "left": 790.9140625,
+        "top": 520.546875,
+        "pe": "none",
+        "canvas": {
+          "w": 157.046875,
+          "h": 157.046875,
+          "bufferW": 157,
+          "bufferH": 157,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "157x157",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 814.4375,
+        "y": 545.078125,
+        "w": 110,
+        "h": 107.59375,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 1000,
+        "h": 1255.578125,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 1000
+    }
+  },
+  {
+    "width": 1001,
+    "height": 900,
+    "dpr": 1,
+    "theme": "light",
+    "info": {
+      "viewport": {
+        "w": 1001,
+        "h": 900,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 1001,
+        "docW": 1001
+      },
+      "theme": "light",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 815.390625,
+        "y": 545.28125,
+        "w": 110,
+        "h": 107.59375,
+        "right": 925.390625,
+        "top": 545.28125,
+        "cssRight": "30px",
+        "cssTop": "-59.9314px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 45.609375,
+        "y": 605.203125,
+        "w": 909.78125,
+        "h": 568.609375,
+        "right": 955.390625,
+        "marginTop": "75.9314px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(253, 251, 248)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 791.8671875,
+        "y": 520.75,
+        "w": 157.046875,
+        "h": 157.046875,
+        "centerDelta": 0,
+        "topOffset": -24.53125,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 158
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "light",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 157.046875,
+        "h": 157.046875,
+        "left": 791.8671875,
+        "top": 520.75,
+        "pe": "none",
+        "canvas": {
+          "w": 157.046875,
+          "h": 157.046875,
+          "bufferW": 157,
+          "bufferH": 157,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "157x157",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 815.390625,
+        "y": 545.28125,
+        "w": 110,
+        "h": 107.59375,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 1001,
+        "h": 1256.421875,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 1001
+    }
+  },
+  {
+    "width": 1001,
+    "height": 900,
+    "dpr": 1,
+    "theme": "dark",
+    "info": {
+      "viewport": {
+        "w": 1001,
+        "h": 900,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 1001,
+        "docW": 1001
+      },
+      "theme": "dark",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 815.390625,
+        "y": 545.28125,
+        "w": 110,
+        "h": 107.59375,
+        "right": 925.390625,
+        "top": 545.28125,
+        "cssRight": "30px",
+        "cssTop": "-59.9314px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 45.609375,
+        "y": 605.203125,
+        "w": 909.78125,
+        "h": 568.609375,
+        "right": 955.390625,
+        "marginTop": "75.9314px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(41, 38, 37)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 791.8671875,
+        "y": 520.75,
+        "w": 157.046875,
+        "h": 157.046875,
+        "centerDelta": 0,
+        "topOffset": -24.53125,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 158
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "dark",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 157.046875,
+        "h": 157.046875,
+        "left": 791.8671875,
+        "top": 520.75,
+        "pe": "none",
+        "canvas": {
+          "w": 157.046875,
+          "h": 157.046875,
+          "bufferW": 157,
+          "bufferH": 157,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "157x157",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 815.390625,
+        "y": 545.28125,
+        "w": 110,
+        "h": 107.59375,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 1001,
+        "h": 1256.421875,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 1001
+    }
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1,
+    "theme": "light",
+    "info": {
+      "viewport": {
+        "w": 1440,
+        "h": 900,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "docW": 1440
+      },
+      "theme": "light",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 1200,
+        "y": 633.65625,
+        "w": 110,
+        "h": 107.59375,
+        "right": 1310,
+        "top": 633.65625,
+        "cssRight": "30px",
+        "cssTop": "-80px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 100,
+        "y": 713.640625,
+        "w": 1240,
+        "h": 775,
+        "right": 1340,
+        "marginTop": "96px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(253, 251, 248)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 1176.4765625,
+        "y": 609.125,
+        "w": 157.046875,
+        "h": 157.046875,
+        "centerDelta": 0,
+        "topOffset": -24.53125,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 158
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "light",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 157.046875,
+        "h": 157.046875,
+        "left": 1176.4765625,
+        "top": 609.125,
+        "pe": "none",
+        "canvas": {
+          "w": 157.046875,
+          "h": 157.046875,
+          "bufferW": 157,
+          "bufferH": 157,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "157x157",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 1200,
+        "y": 633.65625,
+        "w": 110,
+        "h": 107.59375,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 1440,
+        "h": 1584.640625,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 1440
+    }
+  },
+  {
+    "width": 1440,
+    "height": 900,
+    "dpr": 1,
+    "theme": "dark",
+    "info": {
+      "viewport": {
+        "w": 1440,
+        "h": 900,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "docW": 1440
+      },
+      "theme": "dark",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 1200,
+        "y": 633.65625,
+        "w": 110,
+        "h": 107.59375,
+        "right": 1310,
+        "top": 633.65625,
+        "cssRight": "30px",
+        "cssTop": "-80px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 100,
+        "y": 713.640625,
+        "w": 1240,
+        "h": 775,
+        "right": 1340,
+        "marginTop": "96px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(41, 38, 37)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 1176.4765625,
+        "y": 609.125,
+        "w": 157.046875,
+        "h": 157.046875,
+        "centerDelta": 0,
+        "topOffset": -24.53125,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 158
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "dark",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 157.046875,
+        "h": 157.046875,
+        "left": 1176.4765625,
+        "top": 609.125,
+        "pe": "none",
+        "canvas": {
+          "w": 157.046875,
+          "h": 157.046875,
+          "bufferW": 157,
+          "bufferH": 157,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "157x157",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 1200,
+        "y": 633.65625,
+        "w": 110,
+        "h": 107.59375,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 1440,
+        "h": 1584.640625,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 1440
+    }
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "dpr": 1,
+    "theme": "light",
+    "info": {
+      "viewport": {
+        "w": 1920,
+        "h": 1080,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "docW": 1920
+      },
+      "theme": "light",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 1440,
+        "y": 633.671875,
+        "w": 110,
+        "h": 107.59375,
+        "right": 1550,
+        "top": 633.671875,
+        "cssRight": "30px",
+        "cssTop": "-80px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 340,
+        "y": 713.671875,
+        "w": 1240,
+        "h": 775,
+        "right": 1580,
+        "marginTop": "96px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(253, 251, 248)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 1416.4765625,
+        "y": 609.140625,
+        "w": 157.046875,
+        "h": 157.046875,
+        "centerDelta": 0,
+        "topOffset": -24.53125,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 158
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "light",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 157.046875,
+        "h": 157.046875,
+        "left": 1416.4765625,
+        "top": 609.140625,
+        "pe": "none",
+        "canvas": {
+          "w": 157.046875,
+          "h": 157.046875,
+          "bufferW": 157,
+          "bufferH": 157,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "157x157",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 1440,
+        "y": 633.671875,
+        "w": 110,
+        "h": 107.59375,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 1920,
+        "h": 1584.671875,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 1920
+    }
+  },
+  {
+    "width": 1920,
+    "height": 1080,
+    "dpr": 1,
+    "theme": "dark",
+    "info": {
+      "viewport": {
+        "w": 1920,
+        "h": 1080,
+        "dpr": 1
+      },
+      "scroll": {
+        "x": 0,
+        "y": 0,
+        "w": 1920,
+        "docW": 1920
+      },
+      "theme": "dark",
+      "mode": "expressive",
+      "heroState": "webgl",
+      "state": "live",
+      "reason": null,
+      "anchor": {
+        "x": 1440,
+        "y": 633.671875,
+        "w": 110,
+        "h": 107.59375,
+        "right": 1550,
+        "top": 633.671875,
+        "cssRight": "30px",
+        "cssTop": "-80px",
+        "pe": "none"
+      },
+      "preview": {
+        "x": 340,
+        "y": 713.671875,
+        "w": 1240,
+        "h": 775,
+        "right": 1580,
+        "marginTop": "96px",
+        "text": "",
+        "label": "Blank reserved product preview",
+        "role": "img",
+        "bg": "rgb(41, 38, 37)",
+        "border": "solid"
+      },
+      "stage": {
+        "x": 1416.4765625,
+        "y": 609.140625,
+        "w": 157.046875,
+        "h": 157.046875,
+        "centerDelta": 0,
+        "topOffset": -24.53125,
+        "overflow": "visible",
+        "pe": "none"
+      },
+      "img": {
+        "display": "none",
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "wAttr": "512",
+        "hAttr": "512",
+        "alt": "",
+        "complete": true,
+        "naturalWidth": 158
+      },
+      "runtime": {
+        "mode": "live",
+        "theme": "dark",
+        "ariaHidden": "true",
+        "tabIndex": null,
+        "w": 157.046875,
+        "h": 157.046875,
+        "left": 1416.4765625,
+        "top": 609.140625,
+        "pe": "none",
+        "canvas": {
+          "w": 157.046875,
+          "h": 157.046875,
+          "bufferW": 157,
+          "bufferH": 157,
+          "pe": "none",
+          "display": "block"
+        },
+        "buffer": "157x157",
+        "rootMatchesStage": true
+      },
+      "runtimeCount": 1,
+      "btn": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "x": 1440,
+        "y": 633.671875,
+        "w": 110,
+        "h": 107.59375,
+        "label": "Make the Lunes mascot hop",
+        "tag": "BUTTON",
+        "type": "button",
+        "tabIndex": 0
+      },
+      "stageAriaHidden": "true",
+      "anchorAriaHidden": null,
+      "pause": {
+        "hidden": false,
+        "w": 107.484375,
+        "h": 44,
+        "text": "Pause motion",
+        "pressed": "false"
+      },
+      "bg": {
+        "w": 1920,
+        "h": 1584.671875,
+        "canvas": true,
+        "renderer": "webgl",
+        "running": "true"
+      },
+      "copy": {
+        "h1": "Make themlook.",
+        "badge": "Brand DNA · AI Campaign Strategist",
+        "ctaText": "Explore Lunes",
+        "ctaHref": "/#product",
+        "ctaVisible": true
+      },
+      "heroW": 1920
+    }
+  }
+]

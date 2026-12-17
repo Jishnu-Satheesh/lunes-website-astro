@@ -1,3 +1,4 @@
+import { createHeroMascotAdapter } from '../mascot/hero-mascot-adapter';
 import { CursorFollower } from './cursor-follower';
 import { MoltenHorizonRenderer } from './molten-horizon';
 import { MotionCoordinator } from './motion-coordinator';
@@ -19,6 +20,7 @@ function createHeroMotion(): HeroMotionController | null {
     if (!disposed) coordinator.setRendererBackend(backend);
   });
   const cursor = cursorMount ? new CursorFollower(cursorMount) : null;
+  const mascot = createHeroMascotAdapter(coordinator);
   const unsubscribers: Array<() => void> = [];
 
   let lastRenderer = '';
@@ -48,7 +50,8 @@ function createHeroMotion(): HeroMotionController | null {
     const show =
       state.renderer === 'webgl' ||
       state.renderer === 'canvas2d' ||
-      state.renderer === 'paused';
+      state.renderer === 'paused' ||
+      state.auxiliaryMotion;
     if (lastControlHidden !== show) {
       lastControlHidden = show;
       control.hidden = !show;
@@ -90,6 +93,7 @@ function createHeroMotion(): HeroMotionController | null {
       }
       for (const unsubscribe of unsubscribers) unsubscribe();
       unsubscribers.length = 0;
+      mascot?.dispose();
       cursor?.dispose();
       renderer.dispose();
       coordinator.dispose();
