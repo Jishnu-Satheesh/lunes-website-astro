@@ -51,7 +51,6 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
           decoding="async"
           draggable="false"
         />
-        <div class="hero-mascot-runtime" data-hero-mascot-runtime></div>
       </div>
       <button
         type="button"
@@ -291,29 +290,16 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
     pointer-events: none;
   }
 
-  .hero-mascot-static,
-  .hero-mascot-runtime {
+  .hero-mascot-static {
     position: absolute;
     inset: 0;
     display: block;
     width: 100%;
     height: 100%;
     pointer-events: none;
-  }
-
-  .hero-mascot-static {
     object-fit: contain;
     user-select: none;
     -webkit-user-drag: none;
-  }
-
-  .hero-mascot-runtime :global(.lunes-runtime) {
-    position: absolute !important;
-    inset: 0 !important;
-    width: 100% !important;
-    height: 100% !important;
-    max-width: none !important;
-    pointer-events: none !important;
   }
 
   .hero-mascot-anchor[data-hero-mascot-state="live"] .hero-mascot-static,

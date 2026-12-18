@@ -1,0 +1,2112 @@
+{
+  "checks": [
+    {
+      "name": "Ember Grid: 4 static informational cards",
+      "pass": true
+    },
+    {
+      "name": "Ember Grid: each card has aria-hidden CSS-only 4×4 grid",
+      "pass": true
+    },
+    {
+      "name": "Ember Grid: exact Concept 04 tile delay/peak pairs in order",
+      "pass": true
+    },
+    {
+      "name": "Ember Grid: tile palette + alternating 3n accent",
+      "pass": true
+    },
+    {
+      "name": "Ember Grid: 3.6s ease-in-out infinite paused animation, mask, radial glow",
+      "pass": true
+    },
+    {
+      "name": "Ember Grid: no canvas/iframe/SVG or rendering context added",
+      "pass": true
+    },
+    {
+      "name": "Ember Grid: grid fills card without layout shift",
+      "pass": true
+    },
+    {
+      "name": "Ember Grid: all 64 tile animations start paused/hidden",
+      "pass": true,
+      "detail": {
+        "paused": 64
+      }
+    },
+    {
+      "name": "Illumination: at hero top all four lines start at emphasis 0",
+      "pass": true
+    },
+    {
+      "name": "Illumination: base colors readable (#C9B9B0, last #D6B4A1)",
+      "pass": true,
+      "detail": [
+        "color(srgb 0.788235 0.72549 0.690196)",
+        "color(srgb 0.788235 0.72549 0.690196)",
+        "color(srgb 0.788235 0.72549 0.690196)",
+        "color(srgb 0.839216 0.705882 0.631373)"
+      ]
+    },
+    {
+      "name": "Illumination: inline --emphasis matches smoothstep scroll formula at every sample",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "name": "Illumination: line 1 continuous monotonic interpolation (17 distinct, max step 0.0967)",
+      "pass": true
+    },
+    {
+      "name": "Illumination: line 2 continuous monotonic interpolation (17 distinct, max step 0.0965)",
+      "pass": true
+    },
+    {
+      "name": "Illumination: line 3 continuous monotonic interpolation (18 distinct, max step 0.0967)",
+      "pass": true
+    },
+    {
+      "name": "Illumination: line 4 continuous monotonic interpolation (18 distinct, max step 0.0968)",
+      "pass": true
+    },
+    {
+      "name": "Illumination: no transform or per-line pins",
+      "pass": true
+    },
+    {
+      "name": "Illumination: no scroll snapping/overflow hijack",
+      "pass": true
+    },
+    {
+      "name": "Illumination: mid-scroll computed colors include continuous intermediate blends",
+      "pass": true,
+      "detail": [
+        "color(srgb 0.881078 0.836902 0.807178)",
+        "color(srgb 0.833098 0.779325 0.746723)",
+        "color(srgb 0.798373 0.737655 0.702969)",
+        "color(srgb 0.839216 0.705882 0.631373)"
+      ]
+    },
+    {
+      "name": "Illumination: fully emphasized readable state reached",
+      "pass": true,
+      "detail": [
+        {
+          "e": "1.0000",
+          "c": "color(srgb 0.984314 0.960784 0.937255)"
+        },
+        {
+          "e": "1.0000",
+          "c": "color(srgb 0.984314 0.960784 0.937255)"
+        },
+        {
+          "e": "1.0000",
+          "c": "color(srgb 0.984314 0.960784 0.937255)"
+        },
+        {
+          "e": "1.0000",
+          "c": "color(srgb 0.968627 0.717647 0.560784)"
+        }
+      ]
+    },
+    {
+      "name": "Illumination: all line states readable (min contrast >= 4.5:1)",
+      "pass": true,
+      "detail": {
+        "background": "#3C3330 (darkest region behind statement top)",
+        "baseLine1": 6.47,
+        "fullLine1": 11.36,
+        "baseLast": 6.38,
+        "fullLast": 7.1
+      }
+    },
+    {
+      "name": "Illumination: native wheel scrolling unaffected",
+      "pass": true,
+      "detail": {
+        "beforeWheel": 1500,
+        "afterWheel": 1820
+      }
+    },
+    {
+      "name": "Ember Grid: in-view fine-hover cards eligible; none animating without hover",
+      "pass": true
+    },
+    {
+      "name": "Ember Grid: hovered Discover card only has running tiles + glow + border/shadow",
+      "pass": true
+    },
+    {
+      "name": "Ember Grid: exactly 16 running CSS animations (one card), 48 paused",
+      "pass": true,
+      "detail": {
+        "paused": 48,
+        "running": 16
+      }
+    },
+    {
+      "name": "Ember Grid: hovered tile opacities progress over time; non-hovered stay frozen",
+      "pass": true,
+      "detail": {
+        "maxChangeA": 0.0726809,
+        "maxChangeB": 0
+      }
+    },
+    {
+      "name": "Ember Grid: moving hover to Learn suspends Discover and runs Learn only",
+      "pass": true
+    },
+    {
+      "name": "Ember Grid: hover end suspends animation and fades grid out",
+      "pass": true
+    },
+    {
+      "name": "Ember Grid: hover animation creates no new canvas/context",
+      "pass": true,
+      "detail": {
+        "totalCanvasesBefore": 2,
+        "totalCanvasesAfter": 2
+      }
+    },
+    {
+      "name": "Pause setup: Discover hovered/running",
+      "pass": true
+    },
+    {
+      "name": "Pause: shared Pause motion control mirrors root paused state",
+      "pass": true,
+      "detail": {
+        "paused": "true",
+        "toggleText": "Resume motion",
+        "pressed": "true"
+      }
+    },
+    {
+      "name": "Pause: Ember Grid suspends (inactive, hidden, all 64 paused)",
+      "pass": true,
+      "detail": {
+        "paused": 64
+      }
+    },
+    {
+      "name": "Pause: frozen hovered tile phase does not advance",
+      "pass": true
+    },
+    {
+      "name": "Pause: Resume restores hover animation on the same card",
+      "pass": true,
+      "detail": {
+        "states": {
+          "active": "true",
+          "gridOpacity": 1,
+          "gridDisplay": "block",
+          "animationName": "ember-grid-tile",
+          "playState": "running",
+          "borderColor": "rgba(247, 183, 143, 0.314)",
+          "boxShadow": "rgba(0, 0, 0, 0.208) 0px 9px 24px 0px, rgba(247, 183, 143, 0.05) 0px 1px 0px 0px inset",
+          "hover": true
+        },
+        "resumedAnim": {
+          "paused": 48,
+          "running": 16
+        }
+      }
+    },
+    {
+      "name": "Offscreen setup: running",
+      "pass": true
+    },
+    {
+      "name": "Offscreen: scrolling cards out suspends grid eligibility and pauses tiles",
+      "pass": true,
+      "detail": {
+        "paused": 64
+      }
+    },
+    {
+      "name": "Offscreen: returning in view re-enables hover animation",
+      "pass": true
+    },
+    {
+      "name": "Hidden document: Ember Grid suspends grid and pauses tiles",
+      "pass": true,
+      "detail": {
+        "paused": 64
+      }
+    },
+    {
+      "name": "Hidden document: restoring visibility resumes hovered card",
+      "pass": true
+    },
+    {
+      "name": "Touch pointer on hybrid device keeps cards static",
+      "pass": true
+    },
+    {
+      "name": "Fine pointer input restores hover eligibility after touch",
+      "pass": true
+    },
+    {
+      "name": "Quiet mode: restrained journey still allows hovered Ember Grid",
+      "pass": true
+    },
+    {
+      "name": "Reduced motion: static fallback grid (display none, animation none, no tile animations, inactive)",
+      "pass": true,
+      "detail": {
+        "reduceMatches": true,
+        "active": [
+          "false",
+          "false",
+          "false",
+          "false"
+        ],
+        "gridDisplay": "none",
+        "tileAnimation": "none",
+        "emberAnimations": 0,
+        "spans": [
+          {
+            "inline": "1.0000",
+            "computed": "1",
+            "color": "color(srgb 0.984314 0.960784 0.937255)",
+            "transition": "0s"
+          },
+          {
+            "inline": "1.0000",
+            "computed": "1",
+            "color": "color(srgb 0.984314 0.960784 0.937255)",
+            "transition": "0s"
+          },
+          {
+            "inline": "1.0000",
+            "computed": "1",
+            "color": "color(srgb 0.984314 0.960784 0.937255)",
+            "transition": "0s"
+          },
+          {
+            "inline": "1.0000",
+            "computed": "1",
+            "color": "color(srgb 0.968627 0.717647 0.560784)",
+            "transition": "0s"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Reduced motion: statement fully emphasized + readable, transitions off",
+      "pass": true,
+      "detail": [
+        {
+          "inline": "1.0000",
+          "computed": "1",
+          "color": "color(srgb 0.984314 0.960784 0.937255)",
+          "transition": "0s"
+        },
+        {
+          "inline": "1.0000",
+          "computed": "1",
+          "color": "color(srgb 0.984314 0.960784 0.937255)",
+          "transition": "0s"
+        },
+        {
+          "inline": "1.0000",
+          "computed": "1",
+          "color": "color(srgb 0.984314 0.960784 0.937255)",
+          "transition": "0s"
+        },
+        {
+          "inline": "1.0000",
+          "computed": "1",
+          "color": "color(srgb 0.968627 0.717647 0.560784)",
+          "transition": "0s"
+        }
+      ]
+    },
+    {
+      "name": "Reduced motion: scrolling triggers zero statement mutations and zero rAF requests",
+      "pass": true,
+      "detail": {
+        "mutations": 0,
+        "rafCount": 0,
+        "scrollY": 1850,
+        "inline": [
+          "1.0000",
+          "1.0000",
+          "1.0000",
+          "1.0000"
+        ]
+      }
+    },
+    {
+      "name": "Reduced wins over off: static grid + emphasized text remain",
+      "pass": true,
+      "detail": {
+        "gridDisplay": "none",
+        "tileAnimation": "none",
+        "spans": [
+          {
+            "inline": "1.0000",
+            "color": "color(srgb 0.984314 0.960784 0.937255)"
+          },
+          {
+            "inline": "1.0000",
+            "color": "color(srgb 0.984314 0.960784 0.937255)"
+          },
+          {
+            "inline": "1.0000",
+            "color": "color(srgb 0.984314 0.960784 0.937255)"
+          },
+          {
+            "inline": "1.0000",
+            "color": "color(srgb 0.968627 0.717647 0.560784)"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Off motion: static fallback grid and fully emphasized readable statement",
+      "pass": true,
+      "detail": {
+        "reduceMatches": false,
+        "mobileQuery": 1440,
+        "gridDisplay": "none",
+        "tileAnimation": "none",
+        "active": [
+          "false",
+          "false",
+          "false",
+          "false"
+        ],
+        "spans": [
+          {
+            "inline": "1.0000",
+            "color": "color(srgb 0.984314 0.960784 0.937255)",
+            "transition": "0s"
+          },
+          {
+            "inline": "1.0000",
+            "color": "color(srgb 0.984314 0.960784 0.937255)",
+            "transition": "0s"
+          },
+          {
+            "inline": "1.0000",
+            "color": "color(srgb 0.984314 0.960784 0.937255)",
+            "transition": "0s"
+          },
+          {
+            "inline": "1.0000",
+            "color": "color(srgb 0.968627 0.717647 0.560784)",
+            "transition": "0s"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Clearing off resumes live scroll illumination and CSS grid",
+      "pass": true,
+      "detail": {
+        "emphasis": [
+          "0.2685",
+          "0.0751",
+          "0.0000",
+          "0.0000"
+        ],
+        "computedGridDisplay": "block"
+      }
+    },
+    {
+      "name": "No-JS: statement fully emphasized via CSS default",
+      "pass": true,
+      "detail": [
+        {
+          "style": null,
+          "computedEmphasis": "1",
+          "color": "color(srgb 0.984314 0.960784 0.937255)"
+        },
+        {
+          "style": null,
+          "computedEmphasis": "1",
+          "color": "color(srgb 0.984314 0.960784 0.937255)"
+        },
+        {
+          "style": null,
+          "computedEmphasis": "1",
+          "color": "color(srgb 0.984314 0.960784 0.937255)"
+        },
+        {
+          "style": null,
+          "computedEmphasis": "1",
+          "color": "color(srgb 0.968627 0.717647 0.560784)"
+        }
+      ]
+    },
+    {
+      "name": "No-JS: 16-tile grids are static/inactive, paused, no JS class",
+      "pass": true,
+      "detail": {
+        "hasJsClass": false,
+        "scrollHeight": 2827,
+        "spans": [
+          {
+            "style": null,
+            "computedEmphasis": "1",
+            "color": "color(srgb 0.984314 0.960784 0.937255)"
+          },
+          {
+            "style": null,
+            "computedEmphasis": "1",
+            "color": "color(srgb 0.984314 0.960784 0.937255)"
+          },
+          {
+            "style": null,
+            "computedEmphasis": "1",
+            "color": "color(srgb 0.984314 0.960784 0.937255)"
+          },
+          {
+            "style": null,
+            "computedEmphasis": "1",
+            "color": "color(srgb 0.968627 0.717647 0.560784)"
+          }
+        ],
+        "cards": [
+          {
+            "active": null,
+            "tiles": 16
+          },
+          {
+            "active": null,
+            "tiles": 16
+          },
+          {
+            "active": null,
+            "tiles": 16
+          },
+          {
+            "active": null,
+            "tiles": 16
+          }
+        ],
+        "gridOpacity": "0",
+        "tilePlay": "paused",
+        "tileAnim": "ember-grid-tile"
+      }
+    },
+    {
+      "name": "No-JS: layout height unchanged (no JS-injected layout)",
+      "pass": true,
+      "detail": {
+        "noJs": 2827,
+        "enabledScrollHeight": 2827
+      }
+    },
+    {
+      "name": "No-JS: scrolling never changes emphasized statement",
+      "pass": true,
+      "detail": {
+        "colors": [
+          "color(srgb 0.984314 0.960784 0.937255)",
+          "color(srgb 0.984314 0.960784 0.937255)",
+          "color(srgb 0.984314 0.960784 0.937255)",
+          "color(srgb 0.968627 0.717647 0.560784)"
+        ],
+        "emphases": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ]
+      }
+    },
+    {
+      "name": "No-JS: hovering cards leaves Ember Grid static",
+      "pass": true,
+      "detail": [
+        {
+          "opacity": "0",
+          "play": "paused",
+          "border": "rgba(255, 255, 255, 0.13)",
+          "hover": false
+        },
+        {
+          "opacity": "0",
+          "play": "paused",
+          "border": "rgba(255, 255, 255, 0.13)",
+          "hover": true
+        },
+        {
+          "opacity": "0",
+          "play": "paused",
+          "border": "rgba(255, 255, 255, 0.13)",
+          "hover": false
+        },
+        {
+          "opacity": "0",
+          "play": "paused",
+          "border": "rgba(255, 255, 255, 0.13)",
+          "hover": false
+        }
+      ]
+    },
+    {
+      "name": "Touch/mobile: no fine-hover capability and no overflow; grids stay static",
+      "pass": true,
+      "detail": {
+        "media": {
+          "fineHover": false,
+          "hover": false,
+          "pointerFine": false,
+          "coarse": true
+        },
+        "before": {
+          "active": [
+            "false",
+            "false",
+            "false",
+            "false"
+          ],
+          "opacity": "0",
+          "play": "paused",
+          "border": "rgba(255, 255, 255, 0.13)",
+          "point": {
+            "x": 285.5,
+            "y": 348.859375
+          },
+          "overflow": false,
+          "tiles": [
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "after": {
+          "active": [
+            "false",
+            "false",
+            "false",
+            "false"
+          ],
+          "opacity": "0",
+          "play": "paused",
+          "border": "rgba(255, 255, 255, 0.13)",
+          "emberAnims": {
+            "paused": 64
+          }
+        }
+      }
+    }
+  ],
+  "screenshots": [
+    "checkpoint-03-desktop-emphasis-mid.png",
+    "checkpoint-03-desktop-emphasis-full.png",
+    "checkpoint-03-desktop-hover-discover.png",
+    "checkpoint-03-desktop-hover-learn.png",
+    "checkpoint-03-desktop-paused.png",
+    "checkpoint-03-desktop-reduced.png",
+    "checkpoint-03-desktop-off.png",
+    "checkpoint-03-nojs-desktop.png",
+    "checkpoint-03-touch-mobile.png"
+  ],
+  "notes": {
+    "initialEmberAnimations": {
+      "paused": 64
+    },
+    "wheel": {
+      "before": 1500,
+      "after": 1820
+    }
+  },
+  "structure": {
+    "cardCount": 4,
+    "cards": [
+      {
+        "hasGrid": true,
+        "gridAriaHidden": "true",
+        "gridPointerEvents": "none",
+        "gridPosition": "absolute",
+        "gridMask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 23%, rgba(0, 0, 0, 0.733) 46%, rgba(0, 0, 0, 0) 88%)",
+        "gridBackground": "radial-gradient(at 8% 0px, rgba(230, 106, 54, 0.09), rgba(0, 0, 0, 0) 70%)",
+        "gridOpacity": "0",
+        "gridBox": {
+          "w": 296,
+          "h": 162
+        },
+        "cardBox": {
+          "w": 298,
+          "h": 164
+        },
+        "columns": 4,
+        "rows": 4,
+        "tiles": [
+          {
+            "delay": "-0.9s",
+            "peak": "0.18",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.7s",
+            "peak": "0.1",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.4s",
+            "peak": "0.13",
+            "tag": "I"
+          },
+          {
+            "delay": "-3.1s",
+            "peak": "0.08",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.5s",
+            "peak": "0.1",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.3s",
+            "peak": "0.14",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.15s",
+            "peak": "0.19",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.1s",
+            "peak": "0.12",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.6s",
+            "peak": "0.08",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.9s",
+            "peak": "0.15",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.9s",
+            "peak": "0.1",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.1s",
+            "peak": "0.07",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.2s",
+            "peak": "0.11",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.8s",
+            "peak": "0.07",
+            "tag": "I"
+          },
+          {
+            "delay": "-3.3s",
+            "peak": "0.09",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.65s",
+            "peak": "0.06",
+            "tag": "I"
+          }
+        ],
+        "backgrounds": [
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)"
+        ],
+        "firstTile": {
+          "animName": "ember-grid-tile",
+          "animDuration": "3.6s",
+          "animTiming": "ease-in-out",
+          "animIteration": "infinite",
+          "animDelay": "-0.9s",
+          "animPlay": "paused",
+          "opacity": "0.134757",
+          "borderRight": "rgba(247, 183, 143, 0.075)",
+          "borderBottom": "rgba(247, 183, 143, 0.075)"
+        },
+        "focusableDescendants": 0,
+        "tabIndex": -1,
+        "article": "LI"
+      },
+      {
+        "hasGrid": true,
+        "gridAriaHidden": "true",
+        "gridPointerEvents": "none",
+        "gridPosition": "absolute",
+        "gridMask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 23%, rgba(0, 0, 0, 0.733) 46%, rgba(0, 0, 0, 0) 88%)",
+        "gridBackground": "radial-gradient(at 8% 0px, rgba(230, 106, 54, 0.09), rgba(0, 0, 0, 0) 70%)",
+        "gridOpacity": "0",
+        "gridBox": {
+          "w": 296,
+          "h": 162
+        },
+        "cardBox": {
+          "w": 298,
+          "h": 164
+        },
+        "columns": 4,
+        "rows": 4,
+        "tiles": [
+          {
+            "delay": "-0.9s",
+            "peak": "0.18",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.7s",
+            "peak": "0.1",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.4s",
+            "peak": "0.13",
+            "tag": "I"
+          },
+          {
+            "delay": "-3.1s",
+            "peak": "0.08",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.5s",
+            "peak": "0.1",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.3s",
+            "peak": "0.14",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.15s",
+            "peak": "0.19",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.1s",
+            "peak": "0.12",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.6s",
+            "peak": "0.08",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.9s",
+            "peak": "0.15",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.9s",
+            "peak": "0.1",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.1s",
+            "peak": "0.07",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.2s",
+            "peak": "0.11",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.8s",
+            "peak": "0.07",
+            "tag": "I"
+          },
+          {
+            "delay": "-3.3s",
+            "peak": "0.09",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.65s",
+            "peak": "0.06",
+            "tag": "I"
+          }
+        ],
+        "backgrounds": [
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)"
+        ],
+        "firstTile": {
+          "animName": "ember-grid-tile",
+          "animDuration": "3.6s",
+          "animTiming": "ease-in-out",
+          "animIteration": "infinite",
+          "animDelay": "-0.9s",
+          "animPlay": "paused",
+          "opacity": "0.134757",
+          "borderRight": "rgba(247, 183, 143, 0.075)",
+          "borderBottom": "rgba(247, 183, 143, 0.075)"
+        },
+        "focusableDescendants": 0,
+        "tabIndex": -1,
+        "article": "LI"
+      },
+      {
+        "hasGrid": true,
+        "gridAriaHidden": "true",
+        "gridPointerEvents": "none",
+        "gridPosition": "absolute",
+        "gridMask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 23%, rgba(0, 0, 0, 0.733) 46%, rgba(0, 0, 0, 0) 88%)",
+        "gridBackground": "radial-gradient(at 8% 0px, rgba(230, 106, 54, 0.09), rgba(0, 0, 0, 0) 70%)",
+        "gridOpacity": "0",
+        "gridBox": {
+          "w": 296,
+          "h": 162
+        },
+        "cardBox": {
+          "w": 298,
+          "h": 164
+        },
+        "columns": 4,
+        "rows": 4,
+        "tiles": [
+          {
+            "delay": "-0.9s",
+            "peak": "0.18",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.7s",
+            "peak": "0.1",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.4s",
+            "peak": "0.13",
+            "tag": "I"
+          },
+          {
+            "delay": "-3.1s",
+            "peak": "0.08",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.5s",
+            "peak": "0.1",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.3s",
+            "peak": "0.14",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.15s",
+            "peak": "0.19",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.1s",
+            "peak": "0.12",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.6s",
+            "peak": "0.08",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.9s",
+            "peak": "0.15",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.9s",
+            "peak": "0.1",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.1s",
+            "peak": "0.07",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.2s",
+            "peak": "0.11",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.8s",
+            "peak": "0.07",
+            "tag": "I"
+          },
+          {
+            "delay": "-3.3s",
+            "peak": "0.09",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.65s",
+            "peak": "0.06",
+            "tag": "I"
+          }
+        ],
+        "backgrounds": [
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)"
+        ],
+        "firstTile": {
+          "animName": "ember-grid-tile",
+          "animDuration": "3.6s",
+          "animTiming": "ease-in-out",
+          "animIteration": "infinite",
+          "animDelay": "-0.9s",
+          "animPlay": "paused",
+          "opacity": "0.134757",
+          "borderRight": "rgba(247, 183, 143, 0.075)",
+          "borderBottom": "rgba(247, 183, 143, 0.075)"
+        },
+        "focusableDescendants": 0,
+        "tabIndex": -1,
+        "article": "LI"
+      },
+      {
+        "hasGrid": true,
+        "gridAriaHidden": "true",
+        "gridPointerEvents": "none",
+        "gridPosition": "absolute",
+        "gridMask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 23%, rgba(0, 0, 0, 0.733) 46%, rgba(0, 0, 0, 0) 88%)",
+        "gridBackground": "radial-gradient(at 8% 0px, rgba(230, 106, 54, 0.09), rgba(0, 0, 0, 0) 70%)",
+        "gridOpacity": "0",
+        "gridBox": {
+          "w": 296,
+          "h": 162
+        },
+        "cardBox": {
+          "w": 298,
+          "h": 164
+        },
+        "columns": 4,
+        "rows": 4,
+        "tiles": [
+          {
+            "delay": "-0.9s",
+            "peak": "0.18",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.7s",
+            "peak": "0.1",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.4s",
+            "peak": "0.13",
+            "tag": "I"
+          },
+          {
+            "delay": "-3.1s",
+            "peak": "0.08",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.5s",
+            "peak": "0.1",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.3s",
+            "peak": "0.14",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.15s",
+            "peak": "0.19",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.1s",
+            "peak": "0.12",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.6s",
+            "peak": "0.08",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.9s",
+            "peak": "0.15",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.9s",
+            "peak": "0.1",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.1s",
+            "peak": "0.07",
+            "tag": "I"
+          },
+          {
+            "delay": "-2.2s",
+            "peak": "0.11",
+            "tag": "I"
+          },
+          {
+            "delay": "-0.8s",
+            "peak": "0.07",
+            "tag": "I"
+          },
+          {
+            "delay": "-3.3s",
+            "peak": "0.09",
+            "tag": "I"
+          },
+          {
+            "delay": "-1.65s",
+            "peak": "0.06",
+            "tag": "I"
+          }
+        ],
+        "backgrounds": [
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)",
+          "rgb(230, 106, 54)",
+          "rgb(247, 183, 143)",
+          "rgb(230, 106, 54)"
+        ],
+        "firstTile": {
+          "animName": "ember-grid-tile",
+          "animDuration": "3.6s",
+          "animTiming": "ease-in-out",
+          "animIteration": "infinite",
+          "animDelay": "-0.9s",
+          "animPlay": "paused",
+          "opacity": "0.134757",
+          "borderRight": "rgba(247, 183, 143, 0.075)",
+          "borderBottom": "rgba(247, 183, 143, 0.075)"
+        },
+        "focusableDescendants": 0,
+        "tabIndex": -1,
+        "article": "LI"
+      }
+    ],
+    "shiftCanvasCount": 0,
+    "shiftIframeCount": 0,
+    "shiftSvgCount": 0,
+    "totalCanvasCount": 2,
+    "tabOrder": 0
+  },
+  "illumination": {
+    "initial": {
+      "scrollY": 0,
+      "viewportHeight": 900,
+      "spans": [
+        {
+          "top": 1980.328125,
+          "right": 1210,
+          "width": 1110,
+          "inlineEmphasis": "0.0000",
+          "computedEmphasis": "0.0000",
+          "color": "color(srgb 0.788235 0.72549 0.690196)",
+          "position": "static",
+          "transform": "none",
+          "styleAttr": "--emphasis: 0.0000;"
+        },
+        {
+          "top": 2047.015625,
+          "right": 1210,
+          "width": 1110,
+          "inlineEmphasis": "0.0000",
+          "computedEmphasis": "0.0000",
+          "color": "color(srgb 0.788235 0.72549 0.690196)",
+          "position": "static",
+          "transform": "none",
+          "styleAttr": "--emphasis: 0.0000;"
+        },
+        {
+          "top": 2113.703125,
+          "right": 1210,
+          "width": 1110,
+          "inlineEmphasis": "0.0000",
+          "computedEmphasis": "0.0000",
+          "color": "color(srgb 0.788235 0.72549 0.690196)",
+          "position": "static",
+          "transform": "none",
+          "styleAttr": "--emphasis: 0.0000;"
+        },
+        {
+          "top": 2189.5,
+          "right": 1210,
+          "width": 1110,
+          "inlineEmphasis": "0.0000",
+          "computedEmphasis": "0.0000",
+          "color": "color(srgb 0.839216 0.705882 0.631373)",
+          "position": "static",
+          "transform": "none",
+          "styleAttr": "--emphasis: 0.0000;"
+        }
+      ],
+      "shiftPosition": "relative",
+      "statementTransform": "none",
+      "htmlScrollSnap": "none",
+      "bodyScrollSnap": "none",
+      "htmlOverflow": "visible",
+      "bodyOverflow": "visible",
+      "scrollHeight": 2827
+    },
+    "sweep": {
+      "maxDiff": 0,
+      "sampleCount": 41,
+      "first": {
+        "y": 900,
+        "lines": [
+          {
+            "top": 1080.33,
+            "emphasis": 0,
+            "expected": 0,
+            "transform": "none"
+          },
+          {
+            "top": 1147.02,
+            "emphasis": 0,
+            "expected": 0,
+            "transform": "none"
+          },
+          {
+            "top": 1213.7,
+            "emphasis": 0,
+            "expected": 0,
+            "transform": "none"
+          },
+          {
+            "top": 1289.5,
+            "emphasis": 0,
+            "expected": 0,
+            "transform": "none"
+          }
+        ]
+      },
+      "last": {
+        "y": 1900,
+        "lines": [
+          {
+            "top": 80.33,
+            "emphasis": 1,
+            "expected": 1,
+            "transform": "none"
+          },
+          {
+            "top": 147.02,
+            "emphasis": 1,
+            "expected": 1,
+            "transform": "none"
+          },
+          {
+            "top": 213.7,
+            "emphasis": 1,
+            "expected": 1,
+            "transform": "none"
+          },
+          {
+            "top": 289.5,
+            "emphasis": 1,
+            "expected": 1,
+            "transform": "none"
+          }
+        ]
+      },
+      "mid": {
+        "y": 1400,
+        "lines": [
+          {
+            "top": 580.33,
+            "emphasis": 0.5702,
+            "expected": 0.5702,
+            "transform": "none"
+          },
+          {
+            "top": 647.02,
+            "emphasis": 0.3159,
+            "expected": 0.3159,
+            "transform": "none"
+          },
+          {
+            "top": 713.7,
+            "emphasis": 0.1062,
+            "expected": 0.1062,
+            "transform": "none"
+          },
+          {
+            "top": 789.5,
+            "emphasis": 0.0001,
+            "expected": 0.0001,
+            "transform": "none"
+          }
+        ]
+      }
+    },
+    "line1": {
+      "distinct": 17,
+      "maxStep": 0.0967,
+      "min": 0,
+      "max": 1
+    },
+    "line2": {
+      "distinct": 17,
+      "maxStep": 0.0965,
+      "min": 0,
+      "max": 1
+    },
+    "line3": {
+      "distinct": 18,
+      "maxStep": 0.0967,
+      "min": 0,
+      "max": 1
+    },
+    "line4": {
+      "distinct": 18,
+      "maxStep": 0.0968,
+      "min": 0,
+      "max": 1
+    },
+    "midState": [
+      {
+        "emphasis": "0.4735",
+        "color": "color(srgb 0.881078 0.836902 0.807178)",
+        "top": 605.3
+      },
+      {
+        "emphasis": "0.2288",
+        "color": "color(srgb 0.833098 0.779325 0.746723)",
+        "top": 672
+      },
+      {
+        "emphasis": "0.0517",
+        "color": "color(srgb 0.798373 0.737655 0.702969)",
+        "top": 738.7
+      },
+      {
+        "emphasis": "0.0000",
+        "color": "color(srgb 0.839216 0.705882 0.631373)",
+        "top": 814.5
+      }
+    ],
+    "fullState": [
+      {
+        "emphasis": "1.0000",
+        "color": "color(srgb 0.984314 0.960784 0.937255)",
+        "top": 130.3
+      },
+      {
+        "emphasis": "1.0000",
+        "color": "color(srgb 0.984314 0.960784 0.937255)",
+        "top": 197
+      },
+      {
+        "emphasis": "1.0000",
+        "color": "color(srgb 0.984314 0.960784 0.937255)",
+        "top": 263.7
+      },
+      {
+        "emphasis": "1.0000",
+        "color": "color(srgb 0.968627 0.717647 0.560784)",
+        "top": 339.5
+      }
+    ],
+    "contrast": {
+      "background": "#3C3330 (darkest region behind statement top)",
+      "baseLine1": 6.47,
+      "fullLine1": 11.36,
+      "baseLast": 6.38,
+      "fullLast": 7.1
+    }
+  },
+  "hover": {
+    "idle": [
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      }
+    ],
+    "discover": [
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 1,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "running",
+        "borderColor": "rgba(247, 183, 143, 0.314)",
+        "boxShadow": "rgba(0, 0, 0, 0.208) 0px 9px 24px 0px, rgba(247, 183, 143, 0.05) 0px 1px 0px 0px inset",
+        "hover": true
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      }
+    ],
+    "discoverAnimations": {
+      "paused": 48,
+      "running": 16
+    },
+    "tileProgress": {
+      "hoveredMaxChange": 0.0727,
+      "pausedMaxChange": 0,
+      "hoveredSample": [
+        0.101655,
+        0,
+        0.0317256,
+        0.00528819
+      ],
+      "hoveredSampleLater": [
+        0.0644619,
+        0.00528819,
+        0,
+        0.0225031
+      ]
+    },
+    "learn": [
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 1,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "running",
+        "borderColor": "rgba(247, 183, 143, 0.314)",
+        "boxShadow": "rgba(0, 0, 0, 0.208) 0px 9px 24px 0px, rgba(247, 183, 143, 0.05) 0px 1px 0px 0px inset",
+        "hover": true
+      }
+    ],
+    "afterLeave": [
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      }
+    ]
+  },
+  "pause": {
+    "pausedAttr": {
+      "paused": "true",
+      "toggleText": "Resume motion",
+      "pressed": "true"
+    },
+    "states": [
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": true
+      },
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      }
+    ],
+    "animations": {
+      "paused": 64
+    },
+    "resumed": [
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 1,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "running",
+        "borderColor": "rgba(247, 183, 143, 0.314)",
+        "boxShadow": "rgba(0, 0, 0, 0.208) 0px 9px 24px 0px, rgba(247, 183, 143, 0.05) 0px 1px 0px 0px inset",
+        "hover": true
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      }
+    ]
+  },
+  "offscreen": {
+    "states": [
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      }
+    ],
+    "animations": {
+      "paused": 64
+    }
+  },
+  "hidden": {
+    "states": [
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": true
+      },
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      }
+    ],
+    "animations": {
+      "paused": 64
+    }
+  },
+  "hybridTouch": {
+    "afterTouch": [
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": true
+      },
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "false",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      }
+    ],
+    "afterMouse": [
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 1,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "running",
+        "borderColor": "rgba(247, 183, 143, 0.314)",
+        "boxShadow": "rgba(0, 0, 0, 0.208) 0px 9px 24px 0px, rgba(247, 183, 143, 0.05) 0px 1px 0px 0px inset",
+        "hover": true
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      }
+    ]
+  },
+  "quiet": {
+    "states": [
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      },
+      {
+        "active": "true",
+        "gridOpacity": 1,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "running",
+        "borderColor": "rgba(247, 183, 143, 0.314)",
+        "boxShadow": "rgba(0, 0, 0, 0.208) 0px 9px 24px 0px, rgba(247, 183, 143, 0.05) 0px 1px 0px 0px inset",
+        "hover": true
+      },
+      {
+        "active": "true",
+        "gridOpacity": 0,
+        "gridDisplay": "block",
+        "animationName": "ember-grid-tile",
+        "playState": "paused",
+        "borderColor": "rgba(255, 255, 255, 0.13)",
+        "boxShadow": "none",
+        "hover": false
+      }
+    ]
+  },
+  "reduced": {
+    "state": {
+      "reduceMatches": true,
+      "active": [
+        "false",
+        "false",
+        "false",
+        "false"
+      ],
+      "gridDisplay": "none",
+      "tileAnimation": "none",
+      "emberAnimations": 0,
+      "spans": [
+        {
+          "inline": "1.0000",
+          "computed": "1",
+          "color": "color(srgb 0.984314 0.960784 0.937255)",
+          "transition": "0s"
+        },
+        {
+          "inline": "1.0000",
+          "computed": "1",
+          "color": "color(srgb 0.984314 0.960784 0.937255)",
+          "transition": "0s"
+        },
+        {
+          "inline": "1.0000",
+          "computed": "1",
+          "color": "color(srgb 0.984314 0.960784 0.937255)",
+          "transition": "0s"
+        },
+        {
+          "inline": "1.0000",
+          "computed": "1",
+          "color": "color(srgb 0.968627 0.717647 0.560784)",
+          "transition": "0s"
+        }
+      ]
+    },
+    "staticScrollProbe": {
+      "mutations": 0,
+      "rafCount": 0,
+      "scrollY": 1850,
+      "inline": [
+        "1.0000",
+        "1.0000",
+        "1.0000",
+        "1.0000"
+      ]
+    }
+  },
+  "off": {
+    "state": {
+      "reduceMatches": false,
+      "mobileQuery": 1440,
+      "gridDisplay": "none",
+      "tileAnimation": "none",
+      "active": [
+        "false",
+        "false",
+        "false",
+        "false"
+      ],
+      "spans": [
+        {
+          "inline": "1.0000",
+          "color": "color(srgb 0.984314 0.960784 0.937255)",
+          "transition": "0s"
+        },
+        {
+          "inline": "1.0000",
+          "color": "color(srgb 0.984314 0.960784 0.937255)",
+          "transition": "0s"
+        },
+        {
+          "inline": "1.0000",
+          "color": "color(srgb 0.984314 0.960784 0.937255)",
+          "transition": "0s"
+        },
+        {
+          "inline": "1.0000",
+          "color": "color(srgb 0.968627 0.717647 0.560784)",
+          "transition": "0s"
+        }
+      ]
+    },
+    "resumed": {
+      "emphasis": [
+        "0.2685",
+        "0.0751",
+        "0.0000",
+        "0.0000"
+      ],
+      "computedGridDisplay": "block"
+    }
+  },
+  "noJs": {
+    "initial": {
+      "hasJsClass": false,
+      "scrollHeight": 2827,
+      "spans": [
+        {
+          "style": null,
+          "computedEmphasis": "1",
+          "color": "color(srgb 0.984314 0.960784 0.937255)"
+        },
+        {
+          "style": null,
+          "computedEmphasis": "1",
+          "color": "color(srgb 0.984314 0.960784 0.937255)"
+        },
+        {
+          "style": null,
+          "computedEmphasis": "1",
+          "color": "color(srgb 0.984314 0.960784 0.937255)"
+        },
+        {
+          "style": null,
+          "computedEmphasis": "1",
+          "color": "color(srgb 0.968627 0.717647 0.560784)"
+        }
+      ],
+      "cards": [
+        {
+          "active": null,
+          "tiles": 16
+        },
+        {
+          "active": null,
+          "tiles": 16
+        },
+        {
+          "active": null,
+          "tiles": 16
+        },
+        {
+          "active": null,
+          "tiles": 16
+        }
+      ],
+      "gridOpacity": "0",
+      "tilePlay": "paused",
+      "tileAnim": "ember-grid-tile"
+    },
+    "hover": [
+      {
+        "opacity": "0",
+        "play": "paused",
+        "border": "rgba(255, 255, 255, 0.13)",
+        "hover": false
+      },
+      {
+        "opacity": "0",
+        "play": "paused",
+        "border": "rgba(255, 255, 255, 0.13)",
+        "hover": true
+      },
+      {
+        "opacity": "0",
+        "play": "paused",
+        "border": "rgba(255, 255, 255, 0.13)",
+        "hover": false
+      },
+      {
+        "opacity": "0",
+        "play": "paused",
+        "border": "rgba(255, 255, 255, 0.13)",
+        "hover": false
+      }
+    ]
+  },
+  "touch": {
+    "media": {
+      "fineHover": false,
+      "hover": false,
+      "pointerFine": false,
+      "coarse": true
+    },
+    "before": {
+      "active": [
+        "false",
+        "false",
+        "false",
+        "false"
+      ],
+      "opacity": "0",
+      "play": "paused",
+      "border": "rgba(255, 255, 255, 0.13)",
+      "point": {
+        "x": 285.5,
+        "y": 348.859375
+      },
+      "overflow": false,
+      "tiles": [
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    "after": {
+      "active": [
+        "false",
+        "false",
+        "false",
+        "false"
+      ],
+      "opacity": "0",
+      "play": "paused",
+      "border": "rgba(255, 255, 255, 0.13)",
+      "emberAnims": {
+        "paused": 64
+      }
+    }
+  },
+  "pass": true,
+  "failed": []
+}

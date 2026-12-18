@@ -1,0 +1,260 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  mascot?: boolean;
+}
+
+const { title, description, mascot = false } = Astro.props;
+const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
+const mascotFallback256 = `${mascotBase}/lunes-fallback-256.png`;
+const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
+
+/** Concept 04 Ember Grid: 16 staggered CSS-only tiles (delay, peak). */
+const tiles = [
+  ['-0.9s', '0.18'],
+  ['-2.7s', '0.1'],
+  ['-1.4s', '0.13'],
+  ['-3.1s', '0.08'],
+  ['-2.5s', '0.1'],
+  ['-0.3s', '0.14'],
+  ['-1.15s', '0.19'],
+  ['-2.1s', '0.12'],
+  ['-0.6s', '0.08'],
+  ['-2.9s', '0.15'],
+  ['-1.9s', '0.1'],
+  ['-0.1s', '0.07'],
+  ['-2.2s', '0.11'],
+  ['-0.8s', '0.07'],
+  ['-3.3s', '0.09'],
+  ['-1.65s', '0.06'],
+] as const;
+---
+<li class="capability-card" data-shift-card data-learn-card={mascot ? '' : undefined}>
+  <div class="card-grid" data-card-grid aria-hidden="true">
+    <div class="card-grid-tiles">
+      {tiles.map(([delay, peak]) => (
+        <i class="card-grid-tile" style={`--tile-delay:${delay};--tile-peak:${peak}`}></i>
+      ))}
+    </div>
+  </div>
+  <h3>{title}</h3>
+  <p>{description}</p>
+  {mascot && (
+    <div
+      class="capability-card-mascot"
+      data-shift-mascot
+      data-shift-mascot-state="static"
+      aria-hidden="true"
+    >
+      <img
+        class="shift-mascot-static"
+        data-shift-mascot-static
+        src={mascotFallback512}
+        srcset={`${mascotFallback256} 256w, ${mascotFallback512} 512w`}
+        sizes="(max-width: 640px) 115px, 158px"
+        width="512"
+        height="512"
+        alt=""
+        decoding="async"
+        draggable="false"
+      />
+    </div>
+  )}
+</li>
+
+<style lang="scss">
+  @use '../../styles/abstracts' as a;
+
+  .capability-card {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 164px;
+    padding: 30px 24px 28px;
+    border: 1px solid #ffffff21;
+    border-radius: 24px;
+    background: linear-gradient(155deg, #ffffff10, #ffffff06);
+    transition:
+      border-color 340ms ease,
+      box-shadow 420ms ease;
+  }
+
+  h3,
+  p {
+    position: relative;
+    z-index: 1;
+  }
+
+  h3 {
+    margin: 0 0 9px;
+    color: #FBF5EF;
+    font-family: var(--display);
+    font-size: clamp(22px, 2.35vw, 34px);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -.035em;
+  }
+
+  p {
+    margin: 0;
+    color: #E0D2CA;
+    font-size: 15px;
+    line-height: 1.45;
+  }
+
+  /* Concept 04 Ember Grid. Original CSS interpretation of the approved card motion. */
+  .card-grid {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 420ms cubic-bezier(.22, .61, .36, 1);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 23%, #000b 46%, transparent 88%);
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 23%, #000b 46%, transparent 88%);
+    background: radial-gradient(ellipse at 8% 0%, #E66A3617, transparent 70%);
+  }
+
+  .card-grid-tiles {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -12%;
+    aspect-ratio: 1;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(4, minmax(0, 1fr));
+  }
+
+  .card-grid-tile {
+    position: relative;
+    display: block;
+    min-width: 0;
+    min-height: 0;
+    border-right: 1px solid #F7B78F13;
+    border-bottom: 1px solid #F7B78F13;
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: #E66A36;
+      opacity: 0;
+      animation: ember-grid-tile 3.6s ease-in-out infinite;
+      animation-delay: var(--tile-delay, 0s);
+      animation-play-state: paused;
+    }
+
+    &:nth-child(3n)::before {
+      background: #F7B78F;
+    }
+  }
+
+  @keyframes ember-grid-tile {
+    0%, 100% { opacity: 0; }
+    13% { opacity: .02; }
+    32% { opacity: var(--tile-peak, .12); }
+    48% { opacity: calc(var(--tile-peak, .12) * .48); }
+    67% { opacity: 0; }
+  }
+
+  @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    :global(html:not([data-motion='off'])) .capability-card[data-card-grid-active='true']:hover {
+      border-color: #F7B78F50;
+      box-shadow: 0 9px 24px #00000035, inset 0 1px 0 #F7B78F0d;
+
+      .card-grid {
+        opacity: 1;
+      }
+
+      .card-grid-tile::before {
+        animation-play-state: running;
+      }
+    }
+  }
+
+  :global(html[data-motion='off']) .card-grid {
+    display: none !important;
+  }
+
+  :global(html[data-motion='off']) .card-grid-tile::before {
+    animation: none !important;
+  }
+
+  .capability-card-mascot {
+    position: absolute;
+    right: 18px;
+    bottom: 100%;
+    z-index: 2;
+    width: var(--shift-mascot-width, 110px);
+    height: calc(var(--shift-mascot-width, 110px) * 0.9782126885656006);
+    pointer-events: none;
+  }
+
+  .capability-card-mascot[data-shift-mascot-state='live'] .shift-mascot-static,
+  .capability-card-mascot[data-shift-mascot-state='runtime-fallback'] .shift-mascot-static {
+    display: none;
+  }
+
+  .shift-mascot-static {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    user-select: none;
+    -webkit-user-drag: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .capability-card {
+      transition: none;
+    }
+
+    .card-grid {
+      display: none !important;
+    }
+
+    .card-grid-tile::before {
+      animation: none !important;
+    }
+  }
+
+  @media (max-width: a.$tablet) {
+    .capability-card {
+      min-height: 136px;
+    }
+
+    .capability-card-mascot {
+      top: calc(100% + 10px);
+      right: 12px;
+      bottom: auto;
+    }
+  }
+
+  @media (max-width: a.$mobile) {
+    .capability-card {
+      min-height: 145px;
+      padding: 20px 16px;
+      border-radius: 20px;
+    }
+
+    h3 {
+      font-size: 22px;
+    }
+
+    p {
+      font-size: 14px;
+    }
+  }
+
+  @media (max-width: 359px) {
+    .capability-card {
+      min-height: 110px;
+    }
+  }
+</style>

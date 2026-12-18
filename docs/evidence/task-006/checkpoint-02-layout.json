@@ -1,0 +1,1122 @@
+{
+  "desktop-1440": {
+    "viewport": {
+      "w": 1440,
+      "h": 900,
+      "scrollWidth": 1440,
+      "scrollHeight": 2827
+    },
+    "shift": {
+      "x": 0,
+      "y": 1584.6,
+      "w": 1440,
+      "h": 1132.9,
+      "top": 1584.6,
+      "bottom": 2717.5
+    },
+    "content": {
+      "x": 100,
+      "y": 1934.6,
+      "w": 1240,
+      "h": 653.3,
+      "top": 1934.6,
+      "bottom": 2587.9
+    },
+    "eyebrow": "The shift",
+    "lines": [
+      {
+        "text": "Running a business is already a full-time job.",
+        "x": 100,
+        "y": 1980.3,
+        "w": 1110,
+        "h": 66.7,
+        "top": 1980.3,
+        "bottom": 2047,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "57px",
+        "lh": "66.69px",
+        "tracking": "-2.394px"
+      },
+      {
+        "text": "Marketing shouldn’t be another.",
+        "x": 100,
+        "y": 2047,
+        "w": 1110,
+        "h": 66.7,
+        "top": 2047,
+        "bottom": 2113.7,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "57px",
+        "lh": "66.69px",
+        "tracking": "-2.394px"
+      },
+      {
+        "text": "Lunes is designed to bring the work together.",
+        "x": 100,
+        "y": 2113.7,
+        "w": 1110,
+        "h": 66.7,
+        "top": 2113.7,
+        "bottom": 2180.4,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "57px",
+        "lh": "66.69px",
+        "tracking": "-2.394px"
+      },
+      {
+        "text": "You stay in control.",
+        "x": 100,
+        "y": 2189.5,
+        "w": 1110,
+        "h": 66.7,
+        "top": 2189.5,
+        "bottom": 2256.2,
+        "color": "rgb(247, 183, 143)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "57px",
+        "lh": "66.69px",
+        "tracking": "-2.394px"
+      }
+    ],
+    "label": "A connected marketing loop",
+    "cards": [
+      {
+        "title": "Understand",
+        "description": "Start with your Brand DNA.",
+        "x": 100,
+        "y": 2423.9,
+        "w": 298,
+        "h": 164,
+        "top": 2423.9,
+        "bottom": 2587.9,
+        "cols": "298px 298px 298px 298px",
+        "radius": "24px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Discover",
+        "description": "Find opportunities in sources you authorize.",
+        "x": 414,
+        "y": 2423.9,
+        "w": 298,
+        "h": 164,
+        "top": 2423.9,
+        "bottom": 2587.9,
+        "cols": "298px 298px 298px 298px",
+        "radius": "24px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Create",
+        "description": "Plan and prepare campaigns for your review.",
+        "x": 728,
+        "y": 2423.9,
+        "w": 298,
+        "h": 164,
+        "top": 2423.9,
+        "bottom": 2587.9,
+        "cols": "298px 298px 298px 298px",
+        "radius": "24px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Learn",
+        "description": "Use available performance insights to guide what’s next.",
+        "x": 1042,
+        "y": 2423.9,
+        "w": 298,
+        "h": 164,
+        "top": 2423.9,
+        "bottom": 2587.9,
+        "cols": "298px 298px 298px 298px",
+        "radius": "24px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      }
+    ],
+    "learnMascot": {
+      "x": 1211,
+      "y": 2317.3,
+      "w": 110,
+      "h": 107.6,
+      "top": "-107.594px",
+      "bottom": "162px",
+      "state": "static",
+      "position": "absolute",
+      "right": "18px",
+      "width": "110px",
+      "height": "107.594px"
+    },
+    "footer": {
+      "x": 0,
+      "y": 2717.5,
+      "w": 1440,
+      "h": 109,
+      "top": 2717.5,
+      "bottom": 2826.5
+    },
+    "horizontalOverflow": false
+  },
+  "laptop-1000": {
+    "viewport": {
+      "w": 1000,
+      "h": 900,
+      "scrollWidth": 1000,
+      "scrollHeight": 2490
+    },
+    "shift": {
+      "x": 0,
+      "y": 1255.6,
+      "w": 1000,
+      "h": 1125.4,
+      "top": 1255.6,
+      "bottom": 2381
+    },
+    "content": {
+      "x": 45.5,
+      "y": 1505.6,
+      "w": 908.9,
+      "h": 675.4,
+      "top": 1505.6,
+      "bottom": 2181
+    },
+    "eyebrow": "The shift",
+    "lines": [
+      {
+        "text": "Running a business is already a full-time job.",
+        "x": 45.5,
+        "y": 1551.3,
+        "w": 900,
+        "h": 46.8,
+        "top": 1551.3,
+        "bottom": 1598.1,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "40px",
+        "lh": "46.8px",
+        "tracking": "-1.68px"
+      },
+      {
+        "text": "Marketing shouldn’t be another.",
+        "x": 45.5,
+        "y": 1598.1,
+        "w": 900,
+        "h": 46.8,
+        "top": 1598.1,
+        "bottom": 1644.9,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "40px",
+        "lh": "46.8px",
+        "tracking": "-1.68px"
+      },
+      {
+        "text": "Lunes is designed to bring the work together.",
+        "x": 45.5,
+        "y": 1644.9,
+        "w": 900,
+        "h": 46.8,
+        "top": 1644.9,
+        "bottom": 1691.7,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "40px",
+        "lh": "46.8px",
+        "tracking": "-1.68px"
+      },
+      {
+        "text": "You stay in control.",
+        "x": 45.5,
+        "y": 1698,
+        "w": 900,
+        "h": 46.8,
+        "top": 1698,
+        "bottom": 1744.8,
+        "color": "rgb(247, 183, 143)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "40px",
+        "lh": "46.8px",
+        "tracking": "-1.68px"
+      }
+    ],
+    "label": "A connected marketing loop",
+    "cards": [
+      {
+        "title": "Understand",
+        "description": "Start with your Brand DNA.",
+        "x": 45.5,
+        "y": 1893,
+        "w": 446.5,
+        "h": 136,
+        "top": 1893,
+        "bottom": 2029,
+        "cols": "446.453px 446.453px",
+        "radius": "24px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Discover",
+        "description": "Find opportunities in sources you authorize.",
+        "x": 508,
+        "y": 1893,
+        "w": 446.5,
+        "h": 136,
+        "top": 1893,
+        "bottom": 2029,
+        "cols": "446.453px 446.453px",
+        "radius": "24px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Create",
+        "description": "Plan and prepare campaigns for your review.",
+        "x": 45.5,
+        "y": 2045,
+        "w": 446.5,
+        "h": 136,
+        "top": 2045,
+        "bottom": 2181,
+        "cols": "446.453px 446.453px",
+        "radius": "24px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Learn",
+        "description": "Use available performance insights to guide what’s next.",
+        "x": 508,
+        "y": 2045,
+        "w": 446.5,
+        "h": 136,
+        "top": 2045,
+        "bottom": 2181,
+        "cols": "446.453px 446.453px",
+        "radius": "24px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      }
+    ],
+    "learnMascot": {
+      "x": 831.5,
+      "y": 2190,
+      "w": 110,
+      "h": 107.6,
+      "top": "144px",
+      "bottom": "-117.594px",
+      "state": "static",
+      "position": "absolute",
+      "right": "12px",
+      "width": "110px",
+      "height": "107.594px"
+    },
+    "footer": {
+      "x": 0,
+      "y": 2381,
+      "w": 1000,
+      "h": 109,
+      "top": 2381,
+      "bottom": 2490
+    },
+    "horizontalOverflow": false
+  },
+  "tablet-641": {
+    "viewport": {
+      "w": 641,
+      "h": 900,
+      "scrollWidth": 641,
+      "scrollHeight": 2171
+    },
+    "shift": {
+      "x": 0,
+      "y": 954.3,
+      "w": 641,
+      "h": 1107.7,
+      "top": 954.3,
+      "bottom": 2062
+    },
+    "content": {
+      "x": 30.5,
+      "y": 1204.3,
+      "w": 580,
+      "h": 671.7,
+      "top": 1204.3,
+      "bottom": 1876
+    },
+    "eyebrow": "The shift",
+    "lines": [
+      {
+        "text": "Running a business is already a full-time job.",
+        "x": 30.5,
+        "y": 1250,
+        "w": 580,
+        "h": 36.3,
+        "top": 1250,
+        "bottom": 1286.2,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "31px",
+        "lh": "36.27px",
+        "tracking": "-1.302px"
+      },
+      {
+        "text": "Marketing shouldn’t be another.",
+        "x": 30.5,
+        "y": 1286.2,
+        "w": 580,
+        "h": 36.3,
+        "top": 1286.2,
+        "bottom": 1322.5,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "31px",
+        "lh": "36.27px",
+        "tracking": "-1.302px"
+      },
+      {
+        "text": "Lunes is designed to bring the work together.",
+        "x": 30.5,
+        "y": 1322.5,
+        "w": 580,
+        "h": 72.5,
+        "top": 1322.5,
+        "bottom": 1395,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "31px",
+        "lh": "36.27px",
+        "tracking": "-1.302px"
+      },
+      {
+        "text": "You stay in control.",
+        "x": 30.5,
+        "y": 1400,
+        "w": 580,
+        "h": 36.3,
+        "top": 1400,
+        "bottom": 1436.3,
+        "color": "rgb(247, 183, 143)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "31px",
+        "lh": "36.27px",
+        "tracking": "-1.302px"
+      }
+    ],
+    "label": "A connected marketing loop",
+    "cards": [
+      {
+        "title": "Understand",
+        "description": "Start with your Brand DNA.",
+        "x": 30.5,
+        "y": 1584.4,
+        "w": 282,
+        "h": 137.8,
+        "top": 1584.4,
+        "bottom": 1722.2,
+        "cols": "281.984px 281.984px",
+        "radius": "24px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Discover",
+        "description": "Find opportunities in sources you authorize.",
+        "x": 328.5,
+        "y": 1584.4,
+        "w": 282,
+        "h": 137.8,
+        "top": 1584.4,
+        "bottom": 1722.2,
+        "cols": "281.984px 281.984px",
+        "radius": "24px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Create",
+        "description": "Plan and prepare campaigns for your review.",
+        "x": 30.5,
+        "y": 1738.2,
+        "w": 282,
+        "h": 137.8,
+        "top": 1738.2,
+        "bottom": 1876,
+        "cols": "281.984px 281.984px",
+        "radius": "24px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Learn",
+        "description": "Use available performance insights to guide what’s next.",
+        "x": 328.5,
+        "y": 1738.2,
+        "w": 282,
+        "h": 137.8,
+        "top": 1738.2,
+        "bottom": 1876,
+        "cols": "281.984px 281.984px",
+        "radius": "24px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      }
+    ],
+    "learnMascot": {
+      "x": 487.5,
+      "y": 1885,
+      "w": 110,
+      "h": 107.6,
+      "top": "145.797px",
+      "bottom": "-117.594px",
+      "state": "static",
+      "position": "absolute",
+      "right": "12px",
+      "width": "110px",
+      "height": "107.594px"
+    },
+    "footer": {
+      "x": 0,
+      "y": 2062,
+      "w": 641,
+      "h": 109,
+      "top": 2062,
+      "bottom": 2171
+    },
+    "horizontalOverflow": false
+  },
+  "mobile-640": {
+    "viewport": {
+      "w": 640,
+      "h": 900,
+      "scrollWidth": 640,
+      "scrollHeight": 2250
+    },
+    "shift": {
+      "x": 0,
+      "y": 1019.4,
+      "w": 640,
+      "h": 1121.3,
+      "top": 1019.4,
+      "bottom": 2140.8
+    },
+    "content": {
+      "x": 20,
+      "y": 1239.4,
+      "w": 600,
+      "h": 757.3,
+      "top": 1239.4,
+      "bottom": 1996.8
+    },
+    "eyebrow": "The shift",
+    "lines": [
+      {
+        "text": "Running a business is already a full-time job.",
+        "x": 20,
+        "y": 1279.1,
+        "w": 600,
+        "h": 93.5,
+        "top": 1279.1,
+        "bottom": 1372.6,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "38px",
+        "lh": "46.74px",
+        "tracking": "-1.596px"
+      },
+      {
+        "text": "Marketing shouldn’t be another.",
+        "x": 20,
+        "y": 1372.6,
+        "w": 600,
+        "h": 46.7,
+        "top": 1372.6,
+        "bottom": 1419.3,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "38px",
+        "lh": "46.74px",
+        "tracking": "-1.596px"
+      },
+      {
+        "text": "Lunes is designed to bring the work together.",
+        "x": 20,
+        "y": 1419.3,
+        "w": 600,
+        "h": 93.5,
+        "top": 1419.3,
+        "bottom": 1512.8,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "38px",
+        "lh": "46.74px",
+        "tracking": "-1.596px"
+      },
+      {
+        "text": "You stay in control.",
+        "x": 20,
+        "y": 1518.9,
+        "w": 600,
+        "h": 46.7,
+        "top": 1518.9,
+        "bottom": 1565.6,
+        "color": "rgb(247, 183, 143)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "38px",
+        "lh": "46.74px",
+        "tracking": "-1.596px"
+      }
+    ],
+    "label": "A connected marketing loop",
+    "cards": [
+      {
+        "title": "Understand",
+        "description": "Start with your Brand DNA.",
+        "x": 20,
+        "y": 1694.8,
+        "w": 294,
+        "h": 145,
+        "top": 1694.8,
+        "bottom": 1839.8,
+        "cols": "294px 294px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Discover",
+        "description": "Find opportunities in sources you authorize.",
+        "x": 326,
+        "y": 1694.8,
+        "w": 294,
+        "h": 145,
+        "top": 1694.8,
+        "bottom": 1839.8,
+        "cols": "294px 294px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Create",
+        "description": "Plan and prepare campaigns for your review.",
+        "x": 20,
+        "y": 1851.8,
+        "w": 294,
+        "h": 145,
+        "top": 1851.8,
+        "bottom": 1996.8,
+        "cols": "294px 294px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Learn",
+        "description": "Use available performance insights to guide what’s next.",
+        "x": 326,
+        "y": 1851.8,
+        "w": 294,
+        "h": 145,
+        "top": 1851.8,
+        "bottom": 1996.8,
+        "cols": "294px 294px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      }
+    ],
+    "learnMascot": {
+      "x": 527,
+      "y": 2005.8,
+      "w": 80,
+      "h": 78.3,
+      "top": "153px",
+      "bottom": "-88.25px",
+      "state": "static",
+      "position": "absolute",
+      "right": "12px",
+      "width": "80px",
+      "height": "78.25px"
+    },
+    "footer": {
+      "x": 0,
+      "y": 2140.8,
+      "w": 640,
+      "h": 109,
+      "top": 2140.8,
+      "bottom": 2249.8
+    },
+    "horizontalOverflow": false
+  },
+  "mobile-390": {
+    "viewport": {
+      "w": 390,
+      "h": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 2020
+    },
+    "shift": {
+      "x": 0,
+      "y": 810.5,
+      "w": 390,
+      "h": 1100.3,
+      "top": 810.5,
+      "bottom": 1910.8
+    },
+    "content": {
+      "x": 20,
+      "y": 1030.5,
+      "w": 350,
+      "h": 736.3,
+      "top": 1030.5,
+      "bottom": 1766.8
+    },
+    "eyebrow": "The shift",
+    "lines": [
+      {
+        "text": "Running a business is already a full-time job.",
+        "x": 20,
+        "y": 1070.2,
+        "w": 350,
+        "h": 71,
+        "top": 1070.2,
+        "bottom": 1141.2,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "28.86px",
+        "lh": "35.4978px",
+        "tracking": "-1.21212px"
+      },
+      {
+        "text": "Marketing shouldn’t be another.",
+        "x": 20,
+        "y": 1141.2,
+        "w": 350,
+        "h": 71,
+        "top": 1141.2,
+        "bottom": 1212.2,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "28.86px",
+        "lh": "35.4978px",
+        "tracking": "-1.21212px"
+      },
+      {
+        "text": "Lunes is designed to bring the work together.",
+        "x": 20,
+        "y": 1212.2,
+        "w": 350,
+        "h": 71,
+        "top": 1212.2,
+        "bottom": 1283.1,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "28.86px",
+        "lh": "35.4978px",
+        "tracking": "-1.21212px"
+      },
+      {
+        "text": "You stay in control.",
+        "x": 20,
+        "y": 1287.7,
+        "w": 350,
+        "h": 35.5,
+        "top": 1287.7,
+        "bottom": 1323.2,
+        "color": "rgb(247, 183, 143)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "28.86px",
+        "lh": "35.4978px",
+        "tracking": "-1.21212px"
+      }
+    ],
+    "label": "A connected marketing loop",
+    "cards": [
+      {
+        "title": "Understand",
+        "description": "Start with your Brand DNA.",
+        "x": 20,
+        "y": 1452.4,
+        "w": 169,
+        "h": 145,
+        "top": 1452.4,
+        "bottom": 1597.4,
+        "cols": "169px 169px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Discover",
+        "description": "Find opportunities in sources you authorize.",
+        "x": 201,
+        "y": 1452.4,
+        "w": 169,
+        "h": 145,
+        "top": 1452.4,
+        "bottom": 1597.4,
+        "cols": "169px 169px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Create",
+        "description": "Plan and prepare campaigns for your review.",
+        "x": 20,
+        "y": 1609.4,
+        "w": 169,
+        "h": 157.5,
+        "top": 1609.4,
+        "bottom": 1766.8,
+        "cols": "169px 169px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Learn",
+        "description": "Use available performance insights to guide what’s next.",
+        "x": 201,
+        "y": 1609.4,
+        "w": 169,
+        "h": 157.5,
+        "top": 1609.4,
+        "bottom": 1766.8,
+        "cols": "169px 169px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      }
+    ],
+    "learnMascot": {
+      "x": 277,
+      "y": 1775.8,
+      "w": 80,
+      "h": 78.3,
+      "top": "165.484px",
+      "bottom": "-88.25px",
+      "state": "static",
+      "position": "absolute",
+      "right": "12px",
+      "width": "80px",
+      "height": "78.25px"
+    },
+    "footer": {
+      "x": 0,
+      "y": 1910.8,
+      "w": 390,
+      "h": 109,
+      "top": 1910.8,
+      "bottom": 2019.8
+    },
+    "horizontalOverflow": false
+  },
+  "mobile-359": {
+    "viewport": {
+      "w": 359,
+      "h": 760,
+      "scrollWidth": 359,
+      "scrollHeight": 2148
+    },
+    "shift": {
+      "x": 0,
+      "y": 780,
+      "w": 359,
+      "h": 1259.3,
+      "top": 780,
+      "bottom": 2039.4
+    },
+    "content": {
+      "x": 20,
+      "y": 1000,
+      "w": 319,
+      "h": 895.3,
+      "top": 1000,
+      "bottom": 1895.4
+    },
+    "eyebrow": "The shift",
+    "lines": [
+      {
+        "text": "Running a business is already a full-time job.",
+        "x": 20,
+        "y": 1039.7,
+        "w": 319,
+        "h": 66.4,
+        "top": 1039.7,
+        "bottom": 1106.1,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "27px",
+        "lh": "33.21px",
+        "tracking": "-1.134px"
+      },
+      {
+        "text": "Marketing shouldn’t be another.",
+        "x": 20,
+        "y": 1106.1,
+        "w": 319,
+        "h": 66.4,
+        "top": 1106.1,
+        "bottom": 1172.5,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "27px",
+        "lh": "33.21px",
+        "tracking": "-1.134px"
+      },
+      {
+        "text": "Lunes is designed to bring the work together.",
+        "x": 20,
+        "y": 1172.5,
+        "w": 319,
+        "h": 66.4,
+        "top": 1172.5,
+        "bottom": 1238.9,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "27px",
+        "lh": "33.21px",
+        "tracking": "-1.134px"
+      },
+      {
+        "text": "You stay in control.",
+        "x": 20,
+        "y": 1243.2,
+        "w": 319,
+        "h": 33.2,
+        "top": 1243.2,
+        "bottom": 1276.4,
+        "color": "rgb(247, 183, 143)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "27px",
+        "lh": "33.21px",
+        "tracking": "-1.134px"
+      }
+    ],
+    "label": "A connected marketing loop",
+    "cards": [
+      {
+        "title": "Understand",
+        "description": "Start with your Brand DNA.",
+        "x": 20,
+        "y": 1405.6,
+        "w": 319,
+        "h": 110,
+        "top": 1405.6,
+        "bottom": 1515.6,
+        "cols": "319px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Discover",
+        "description": "Find opportunities in sources you authorize.",
+        "x": 20,
+        "y": 1527.6,
+        "w": 319,
+        "h": 110,
+        "top": 1527.6,
+        "bottom": 1637.6,
+        "cols": "319px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Create",
+        "description": "Plan and prepare campaigns for your review.",
+        "x": 20,
+        "y": 1649.6,
+        "w": 319,
+        "h": 116.9,
+        "top": 1649.6,
+        "bottom": 1766.5,
+        "cols": "319px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Learn",
+        "description": "Use available performance insights to guide what’s next.",
+        "x": 20,
+        "y": 1778.5,
+        "w": 319,
+        "h": 116.9,
+        "top": 1778.5,
+        "bottom": 1895.4,
+        "cols": "319px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      }
+    ],
+    "learnMascot": {
+      "x": 246,
+      "y": 1904.4,
+      "w": 80,
+      "h": 78.3,
+      "top": "124.891px",
+      "bottom": "-88.25px",
+      "state": "static",
+      "position": "absolute",
+      "right": "12px",
+      "width": "80px",
+      "height": "78.25px"
+    },
+    "footer": {
+      "x": 0,
+      "y": 2039.4,
+      "w": 359,
+      "h": 109,
+      "top": 2039.4,
+      "bottom": 2148.4
+    },
+    "horizontalOverflow": false
+  },
+  "mobile-320": {
+    "viewport": {
+      "w": 320,
+      "h": 760,
+      "scrollWidth": 320,
+      "scrollHeight": 2231
+    },
+    "shift": {
+      "x": 0,
+      "y": 801.6,
+      "w": 320,
+      "h": 1286.4,
+      "top": 801.6,
+      "bottom": 2088
+    },
+    "content": {
+      "x": 20,
+      "y": 1021.6,
+      "w": 280,
+      "h": 922.4,
+      "top": 1021.6,
+      "bottom": 1944
+    },
+    "eyebrow": "The shift",
+    "lines": [
+      {
+        "text": "Running a business is already a full-time job.",
+        "x": 20,
+        "y": 1061.3,
+        "w": 280,
+        "h": 66.4,
+        "top": 1061.3,
+        "bottom": 1127.7,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "27px",
+        "lh": "33.21px",
+        "tracking": "-1.134px"
+      },
+      {
+        "text": "Marketing shouldn’t be another.",
+        "x": 20,
+        "y": 1127.7,
+        "w": 280,
+        "h": 66.4,
+        "top": 1127.7,
+        "bottom": 1194.1,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "27px",
+        "lh": "33.21px",
+        "tracking": "-1.134px"
+      },
+      {
+        "text": "Lunes is designed to bring the work together.",
+        "x": 20,
+        "y": 1194.1,
+        "w": 280,
+        "h": 66.4,
+        "top": 1194.1,
+        "bottom": 1260.5,
+        "color": "rgb(251, 245, 239)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "27px",
+        "lh": "33.21px",
+        "tracking": "-1.134px"
+      },
+      {
+        "text": "You stay in control.",
+        "x": 20,
+        "y": 1264.9,
+        "w": 280,
+        "h": 33.2,
+        "top": 1264.9,
+        "bottom": 1298.1,
+        "color": "rgb(247, 183, 143)",
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "size": "27px",
+        "lh": "33.21px",
+        "tracking": "-1.134px"
+      }
+    ],
+    "label": "A connected marketing loop",
+    "cards": [
+      {
+        "title": "Understand",
+        "description": "Start with your Brand DNA.",
+        "x": 20,
+        "y": 1447.3,
+        "w": 280,
+        "h": 110,
+        "top": 1447.3,
+        "bottom": 1557.3,
+        "cols": "280px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Discover",
+        "description": "Find opportunities in sources you authorize.",
+        "x": 20,
+        "y": 1569.3,
+        "w": 280,
+        "h": 116.9,
+        "top": 1569.3,
+        "bottom": 1686.2,
+        "cols": "280px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Create",
+        "description": "Plan and prepare campaigns for your review.",
+        "x": 20,
+        "y": 1698.2,
+        "w": 280,
+        "h": 116.9,
+        "top": 1698.2,
+        "bottom": 1815.1,
+        "cols": "280px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      },
+      {
+        "title": "Learn",
+        "description": "Use available performance insights to guide what’s next.",
+        "x": 20,
+        "y": 1827.1,
+        "w": 280,
+        "h": 116.9,
+        "top": 1827.1,
+        "bottom": 1944,
+        "cols": "280px",
+        "radius": "20px",
+        "border": "rgba(255, 255, 255, 0.13)"
+      }
+    ],
+    "learnMascot": {
+      "x": 207,
+      "y": 1953,
+      "w": 80,
+      "h": 78.3,
+      "top": "124.891px",
+      "bottom": "-88.25px",
+      "state": "static",
+      "position": "absolute",
+      "right": "12px",
+      "width": "80px",
+      "height": "78.25px"
+    },
+    "footer": {
+      "x": 0,
+      "y": 2088,
+      "w": 320,
+      "h": 143.2,
+      "top": 2088,
+      "bottom": 2231.2
+    },
+    "horizontalOverflow": false
+  }
+}

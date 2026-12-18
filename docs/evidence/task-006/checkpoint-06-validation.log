@@ -1,0 +1,55 @@
+PASS desktop anticipation lift and down gaze
+PASS desktop progressive bottom clip
+PASS desktop invisible suspended passage
+PASS desktop Learn clip tracks card edge
+PASS desktop up, left, curious before eligibility
+PASS desktop authored arrival, one settle and blink; hero renderer stopped
+PASS desktop runtime markers
+PASS desktop reverse through same plane and passage
+PASS desktop same runtime throughout / no static doubles
+PASS desktop one runtime chunk, GLB, rig, clips
+PASS desktop hero activation cancelled on departure
+PASS desktop pause mid-arrival
+PASS desktop threshold jitter cannot replay
+PASS desktop Learn pointer follows both directions
+PASS desktop simulated hidden tab stops Learn frames
+PASS desktop resume without replay
+PASS desktop context fallback at Learn
+PASS desktop context restoration preserves consumed eligibility
+PASS desktop interrupted arrivals leave no stale settle/blink or clip
+PASS desktop paused placement follows scroll without new hop
+PASS desktop one eligible hop on resume
+PASS desktop quiet suppresses arrival
+PASS desktop resize 1001
+PASS desktop resize 1000
+PASS desktop resize 641
+PASS desktop resize 640
+PASS desktop resize 359
+PASS desktop resize 320
+PASS desktop resize 1440
+PASS desktop off disposes at Learn
+PASS desktop reduced wins over off
+PASS desktop fresh live start at Learn without Hero in view
+PASS desktop no exceptions or overflow
+PASS mobile anticipation lift and down gaze
+PASS mobile progressive bottom clip
+PASS mobile invisible suspended passage
+PASS mobile Learn clip tracks card edge
+PASS mobile up, left, curious before eligibility
+PASS mobile authored arrival, one settle and blink; hero renderer stopped
+PASS mobile runtime markers
+PASS mobile reverse through same plane and passage
+PASS mobile same runtime throughout / no static doubles
+PASS mobile one runtime chunk, GLB, rig, clips
+PASS mobile no exceptions or overflow
+PASS tablet anticipation lift and down gaze
+PASS tablet progressive bottom clip
+PASS tablet invisible suspended passage
+PASS tablet Learn clip tracks card edge
+PASS tablet up, left, curious before eligibility
+PASS tablet authored arrival, one settle and blink; hero renderer stopped
+PASS tablet runtime markers
+PASS tablet reverse through same plane and passage
+PASS tablet same runtime throughout / no static doubles
+PASS tablet one runtime chunk, GLB, rig, clips
+PASS tablet no exceptions or overflow

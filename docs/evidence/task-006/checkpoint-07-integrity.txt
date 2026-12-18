@@ -1,0 +1,7 @@
+232/236 baseline files identical. Expected differences only:
+0870436033555378fcd5409d4a9bac41a34072b851436d906b3e6af90ab40744  src/components/sections/Hero.astro
+removed  src/lib/mascot/hero-mascot-adapter.ts
+f71b58bf93c376a851d92c24023b68aea9b49702fbaaeba33fac4af5134b946b  src/lib/motion/hero-motion.ts
+e538b026c1f9800764805c6958f5c3f55782ca3d6a173d15a4cdc7a50c29f1fe  src/pages/index.astro
+cec92080b150ed014c514124f9d13a880b7c4f6a9823d6351fbf08be9137f800  references/lunes-shift-concept-04.html (unchanged)
+git diff --check passed

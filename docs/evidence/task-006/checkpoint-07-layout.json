@@ -1,0 +1,121 @@
+[
+  {
+    "time": 2775.5,
+    "score": 0.007054039137517147,
+    "scrollY": 0,
+    "sources": [
+      null,
+      null,
+      null,
+      "hero-badge",
+      "site-nav"
+    ]
+  },
+  {
+    "time": 4416.30000000447,
+    "score": 0.0042390021178948046,
+    "scrollY": 450,
+    "sources": [
+      "site-header is-floating",
+      "header-actions"
+    ]
+  },
+  {
+    "time": 4482.39999999851,
+    "score": 0.014024822252898876,
+    "scrollY": 650,
+    "sources": [
+      "site-header is-floating",
+      "header-actions"
+    ]
+  },
+  {
+    "time": 4515.20000000298,
+    "score": 0.0021223281169624486,
+    "scrollY": 650,
+    "sources": [
+      "site-header is-floating"
+    ]
+  },
+  {
+    "time": 4588.60000000149,
+    "score": 0.0017558437017746913,
+    "scrollY": 1000,
+    "sources": [
+      "site-header is-floating"
+    ]
+  },
+  {
+    "time": 4614.30000000447,
+    "score": 0.00001764282728909465,
+    "scrollY": 1000,
+    "sources": [
+      "header-actions"
+    ]
+  },
+  {
+    "time": 4654.39999999851,
+    "score": 0.00001140307516718107,
+    "scrollY": 1730,
+    "sources": [
+      "header-actions"
+    ]
+  },
+  {
+    "time": 4922.30000000447,
+    "score": 0.014348259066358025,
+    "scrollY": 0,
+    "sources": [
+      "site-header",
+      "wordmark"
+    ]
+  },
+  {
+    "time": 4937.5,
+    "score": 0.002294917052469136,
+    "scrollY": 0,
+    "sources": [
+      "site-header"
+    ]
+  },
+  {
+    "time": 4973.10000000149,
+    "score": 0.0025097786022965965,
+    "scrollY": 0,
+    "sources": [
+      "site-header"
+    ]
+  },
+  {
+    "time": 5011,
+    "score": 0.0011692256221064816,
+    "scrollY": 0,
+    "sources": [
+      "site-header"
+    ]
+  },
+  {
+    "time": 5044.39999999851,
+    "score": 0.0003531619057570302,
+    "scrollY": 0,
+    "sources": [
+      "site-header"
+    ]
+  },
+  {
+    "time": 5092,
+    "score": 0.0006049795310356653,
+    "scrollY": 0,
+    "sources": [
+      "site-header"
+    ]
+  },
+  {
+    "time": 5205.39999999851,
+    "score": 0.000013863168724279835,
+    "scrollY": 0,
+    "sources": [
+      "header-actions"
+    ]
+  }
+]

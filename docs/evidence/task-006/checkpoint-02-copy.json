@@ -1,0 +1,83 @@
+{
+  "data": {
+    "eyebrow": "The shift",
+    "lines": [
+      "Running a business is already a full-time job.",
+      "Marketing shouldn’t be another.",
+      "Lunes is designed to bring the work together.",
+      "You stay in control."
+    ],
+    "sequenceLabel": "A connected marketing loop",
+    "cards": [
+      {
+        "title": "Understand",
+        "description": "Start with your Brand DNA."
+      },
+      {
+        "title": "Discover",
+        "description": "Find opportunities in sources you authorize."
+      },
+      {
+        "title": "Create",
+        "description": "Plan and prepare campaigns for your review."
+      },
+      {
+        "title": "Learn",
+        "description": "Use available performance insights to guide what’s next."
+      }
+    ],
+    "includesApproval": false,
+    "sections": [
+      "hero",
+      "shift"
+    ],
+    "order": {
+      "heroTop": 0,
+      "shiftTop": 1584.640625,
+      "shiftAfterHero": true
+    },
+    "shiftAriaLabel": "shift-heading",
+    "headingExists": true,
+    "headingTag": "H2",
+    "cardInteractive": false
+  },
+  "expected": {
+    "eyebrow": "The shift",
+    "lines": [
+      "Running a business is already a full-time job.",
+      "Marketing shouldn’t be another.",
+      "Lunes is designed to bring the work together.",
+      "You stay in control."
+    ],
+    "sequenceLabel": "A connected marketing loop",
+    "cards": [
+      {
+        "title": "Understand",
+        "description": "Start with your Brand DNA."
+      },
+      {
+        "title": "Discover",
+        "description": "Find opportunities in sources you authorize."
+      },
+      {
+        "title": "Create",
+        "description": "Plan and prepare campaigns for your review."
+      },
+      {
+        "title": "Learn",
+        "description": "Use available performance insights to guide what’s next."
+      }
+    ]
+  },
+  "checks": {
+    "eyebrow": true,
+    "lines": true,
+    "sequenceLabel": true,
+    "cards": true,
+    "noExtraApprovalCopy": true,
+    "shiftAfterHero": true,
+    "h2Labelled": true,
+    "cardsInformationalOnly": true
+  },
+  "pass": true
+}

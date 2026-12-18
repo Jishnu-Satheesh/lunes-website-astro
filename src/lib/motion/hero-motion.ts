@@ -1,4 +1,4 @@
-import { createHeroMascotAdapter } from '../mascot/hero-mascot-adapter';
+import { createMascotJourneyController } from '../mascot/mascot-journey-controller';
 import { CursorFollower } from './cursor-follower';
 import { MoltenHorizonRenderer } from './molten-horizon';
 import { MotionCoordinator } from './motion-coordinator';
@@ -20,7 +20,7 @@ function createHeroMotion(): HeroMotionController | null {
     if (!disposed) coordinator.setRendererBackend(backend);
   });
   const cursor = cursorMount ? new CursorFollower(cursorMount) : null;
-  const mascot = createHeroMascotAdapter(coordinator);
+  const mascot = createMascotJourneyController(coordinator);
   const unsubscribers: Array<() => void> = [];
 
   let lastRenderer = '';
@@ -29,8 +29,17 @@ function createHeroMotion(): HeroMotionController | null {
   let lastControlHidden: boolean | null = null;
   let lastControlPressed: boolean | null = null;
   let lastControlText = '';
+  let lastPaused: boolean | null = null;
 
   const syncUi = (state: Readonly<MotionSnapshot>): void => {
+    if (lastPaused !== state.paused) {
+      lastPaused = state.paused;
+      if (state.paused) {
+        document.documentElement.dataset.motionPaused = 'true';
+      } else {
+        delete document.documentElement.dataset.motionPaused;
+      }
+    }
     if (lastRenderer !== state.renderer) {
       lastRenderer = state.renderer;
       background.dataset.rendererState = state.renderer;
@@ -91,6 +100,7 @@ function createHeroMotion(): HeroMotionController | null {
         control.setAttribute('aria-pressed', 'false');
         control.textContent = 'Pause motion';
       }
+      delete document.documentElement.dataset.motionPaused;
       for (const unsubscribe of unsubscribers) unsubscribe();
       unsubscribers.length = 0;
       mascot?.dispose();

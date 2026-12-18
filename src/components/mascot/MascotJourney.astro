@@ -1,0 +1,66 @@
+---
+/**
+ * Single page-level live mascot host.
+ *
+ * The live MascotRuntime is mounted once here, above the Hero and The Shift
+ * sections and below the sticky site header. Scroll-driven placement/clipping
+ * and anchor geometry are applied by mascot-journey-controller.ts; the static
+ * fallback artwork stays at the Hero and Learn anchors and is hidden whenever
+ * this host owns the visible live character.
+ */
+---
+<div
+  class="mascot-journey-layer"
+  data-mascot-journey
+  data-mascot-journey-state="static"
+  aria-hidden="true"
+>
+  <div class="mascot-journey-stage" data-mascot-journey-stage aria-hidden="true">
+    <div class="mascot-journey-runtime" data-mascot-journey-runtime></div>
+  </div>
+</div>
+
+<style lang="scss">
+  .mascot-journey-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 5;
+    width: 100%;
+    height: 0;
+    pointer-events: none;
+  }
+
+  .mascot-journey-stage {
+    position: absolute;
+    top: 0;
+    left: 0;
+    overflow: visible;
+    pointer-events: none;
+    visibility: hidden;
+    will-change: transform;
+  }
+
+  .mascot-journey-layer[data-mascot-journey-state='live'] .mascot-journey-stage,
+  .mascot-journey-layer[data-mascot-journey-state='runtime-fallback'] .mascot-journey-stage {
+    visibility: visible;
+  }
+
+  .mascot-journey-runtime {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  .mascot-journey-runtime :global(.lunes-runtime) {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    pointer-events: none !important;
+  }
+</style>

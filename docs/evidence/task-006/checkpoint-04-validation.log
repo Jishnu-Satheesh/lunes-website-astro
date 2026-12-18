@@ -1,0 +1,76 @@
+live states {
+  journey: 'live',
+  journeyZone: 'hero',
+  hero: 'live',
+  heroReason: null,
+  learn: 'live',
+  learnReason: null
+} counts {
+  runtimes: 1,
+  runtimeInJourney: true,
+  runtimeInHeroAnchor: false,
+  runtimeInHeroStage: false,
+  runtimeRootsInHero: 0,
+  canvasesInHeroAnchor: 0,
+  runtimeCanvases: 1,
+  heroCanvases: 1,
+  totalCanvases: 2,
+  shiftCanvases: 0,
+  hopButtons: 1,
+  shiftButtons: 0,
+  visibleMascots: [ 'lunes-runtime', 'lunes-runtime__canvas' ],
+  visibleStaticFallbacks: []
+} buffer 157x157
+PASS Live: single MascotRuntime mounted in page-level journey layer (not hero anchor)
+PASS Live: one mascot canvas + existing hero background canvas, no Shift canvas
+PASS Live: Hero and Learn anchors + journey layer synchronized to live
+PASS Live: one runtime chunk + one GLB/rig/clips request
+PASS Live: journey layer is zero-height absolute page overlay under main, pointer-events none, z-index 5
+PASS Live: journey stage and runtime root coincide with hero stage geometry
+PASS Live: runtime stage visible; runtime root decorative, host-controlled, non-focusable, transparent to pointer
+PASS Live: runtime buffer sized for stage (157x157 desktop DPR1)
+PASS Live: both static fallback images hidden; only the single live runtime is visible
+PASS Live: existing hero background WebGL still running
+PASS Live: single accessible hop button shown/enabled and aligned; pause control present
+PASS Live: Learn anchor retains desktop framing (110px, above card padding edge, right 18px) while static duplicate hidden
+PASS Live: static fallback markup attrs preserved at both anchors
+PASS Live: zero runtime exceptions or console errors
+PASS Pointer: decorative cursor follower active on free hero, suppressed/faded over mascot button while host attention active
+PASS Hop: hero deliberate hop preserves live runtime/background/button state
+PASS Keyboard: hop button reachable by Tab with visible focus styling; Enter activates once without navigation and stays live
+PASS Pause: shared pause freezes runtime/background/aux loop, root data-paused, button disabled, html mirror set
+PASS Pause: runtime canvas frames stay visually frozen across 280ms while paused (pixel tolerance for AA)
+PASS Resume: pause mirror cleared, runtime/background running, hop re-enabled, live frames animate again
+PASS Pause mid-hop: freezes airborne frame and loop while runtime stays mounted
+PASS Mode: quiet switches in place on same runtime (quiet=1, still live, no remount)
+PASS Mode: returning to expressive reuses same live runtime
+PASS Theme: dark theme mirrors to runtime root on same live instance
+PASS Theme: light theme restored on same runtime
+PASS Scroll transition: runtime persists (same root marker), suspends offscreen without unmount or duplicate
+PASS Scroll back: same runtime resumes animation without new runtime/asset requests
+PASS Context loss: WEBGL_lose_context extension available and triggered
+PASS Context loss: runtime-fallback state, runtime own fallback image shown, host statics stay hidden, hop hidden
+PASS Context restore: same runtime root restored to live, canvas visible, fallback hidden, hop enabled, core runtime assets not refetched
+PASS Live lifecycle: final request accounting remains single runtime/GLB/rig/clips with no additional requests after restore
+PASS Live lifecycle: zero runtime exceptions or console errors across suite
+PASS Mobile live: one runtime in journey layer, anchors live, statics hidden
+PASS Mobile live: exact 80px visible / 114.22 stage geometry, runtime matches hero stage
+PASS Mobile live: buffer 114x114, hop target >=44px, no horizontal overflow
+PASS Mobile live: Learn anchor below card padding edge (80px, 10px gap, right 12px)
+PASS Mobile live: hero background running; zero runtime exceptions
+PASS Reduced initial: zero runtime chunk/GLB/rig/clips requests, no runtime mounted
+PASS Reduced initial: both host static fallbacks visible, journey hidden, controls hidden
+PASS Reduced wins over off: stays static without runtime
+PASS Reduced lifted: single runtime activates live in journey layer, statics hidden, requests once
+PASS Reduced while live: disposes runtime to static anchors, no extra network requests
+PASS Reduced lifted again: fresh single live runtime, runtime module cached, second asset load
+PASS Reduced session: zero runtime exceptions
+PASS Off initial: zero runtime/GLB/rig/clips requests, no runtime mounted
+PASS Off initial: both static fallbacks visible, journey hidden, controls hidden, hero background static
+PASS Off lifted: single live runtime activates in journey layer, statics hidden
+PASS Off again: disposes runtime, restores both static anchors, no extra assets, layout height unchanged
+PASS Off session: zero runtime exceptions or console errors
+PASS Hidden document initial: zero runtime/assets requests, statics remain visible
+PASS Hidden document reveal: single live runtime activates, statics hidden
+PASS Hidden doc session: zero runtime exceptions
+SUMMARY 52/52 passed

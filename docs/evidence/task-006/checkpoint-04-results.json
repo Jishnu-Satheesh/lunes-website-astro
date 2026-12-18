@@ -1,0 +1,5753 @@
+{
+  "checks": [
+    {
+      "name": "Live: single MascotRuntime mounted in page-level journey layer (not hero anchor)",
+      "pass": true,
+      "detail": {
+        "runtimes": 1,
+        "runtimeInJourney": true,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 1,
+        "heroCanvases": 1,
+        "totalCanvases": 2,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "lunes-runtime",
+          "lunes-runtime__canvas"
+        ],
+        "visibleStaticFallbacks": []
+      }
+    },
+    {
+      "name": "Live: one mascot canvas + existing hero background canvas, no Shift canvas",
+      "pass": true,
+      "detail": {
+        "runtimes": 1,
+        "runtimeInJourney": true,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 1,
+        "heroCanvases": 1,
+        "totalCanvases": 2,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "lunes-runtime",
+          "lunes-runtime__canvas"
+        ],
+        "visibleStaticFallbacks": []
+      }
+    },
+    {
+      "name": "Live: Hero and Learn anchors + journey layer synchronized to live",
+      "pass": true,
+      "detail": {
+        "journey": "live",
+        "journeyZone": "hero",
+        "hero": "live",
+        "heroReason": null,
+        "learn": "live",
+        "learnReason": null
+      }
+    },
+    {
+      "name": "Live: one runtime chunk + one GLB/rig/clips request",
+      "pass": true,
+      "detail": {
+        "total": 11,
+        "runtimeChunks": [
+          "/_astro/runtime.kpecT3zi.js"
+        ],
+        "glb": [
+          "/mascot/lunes-mascot-v1.glb"
+        ],
+        "rig": [
+          "/mascot/lunes-rig-v1.json"
+        ],
+        "clips": [
+          "/mascot/lunes-clips-v1.json"
+        ],
+        "fallback": [
+          "/mascot/lunes-fallback-256.png"
+        ],
+        "fonts": [
+          "/fonts/museomoderno-latin.woff2",
+          "/fonts/tasaorbiter-latin.woff2"
+        ]
+      }
+    },
+    {
+      "name": "Live: journey layer is zero-height absolute page overlay under main, pointer-events none, z-index 5",
+      "pass": true,
+      "detail": {
+        "tag": "DIV",
+        "parentId": "main",
+        "isMainLastChild": true,
+        "ariaHidden": "true",
+        "position": "absolute",
+        "pointerEvents": "none",
+        "zIndex": "5",
+        "height": "0px",
+        "opacity": "1",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 0,
+          "top": 0,
+          "right": 1440,
+          "bottom": 0,
+          "left": 0
+        },
+        "childCount": 1
+      }
+    },
+    {
+      "name": "Live: journey stage and runtime root coincide with hero stage geometry",
+      "pass": true,
+      "detail": {
+        "stage": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "heroStage": {
+          "x": 1176.4765625,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.5234375,
+          "bottom": 766.171875,
+          "left": 1176.4765625
+        },
+        "root": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "canvas": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        }
+      }
+    },
+    {
+      "name": "Live: runtime stage visible; runtime root decorative, host-controlled, non-focusable, transparent to pointer",
+      "pass": true,
+      "detail": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "mode": "live",
+        "interactive": "false",
+        "reducedMotion": "false",
+        "quiet": "false",
+        "paused": "false",
+        "suspended": "false",
+        "context": null,
+        "theme": "light",
+        "buffer": "157x157",
+        "fallbackReason": null,
+        "ariaHidden": "true",
+        "role": null,
+        "tabindexAttr": null,
+        "pointerEvents": "none",
+        "visibility": "visible",
+        "testMarker": null
+      }
+    },
+    {
+      "name": "Live: runtime buffer sized for stage (157x157 desktop DPR1)",
+      "pass": true,
+      "detail": {
+        "buffer": "157x157",
+        "canvas": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "display": "block",
+          "widthAttr": 157,
+          "heightAttr": 157,
+          "pointerEvents": "none"
+        }
+      }
+    },
+    {
+      "name": "Live: both static fallback images hidden; only the single live runtime is visible",
+      "pass": true,
+      "detail": {
+        "heroDisplay": "none",
+        "learnDisplay": "none",
+        "runtimeFallback": "none",
+        "visibleMascots": [
+          "lunes-runtime",
+          "lunes-runtime__canvas"
+        ],
+        "visibleStaticFallbacks": []
+      }
+    },
+    {
+      "name": "Live: existing hero background WebGL still running",
+      "pass": true,
+      "detail": {
+        "dataHeroMotionState": "webgl",
+        "dataHeroMotionRunning": "true",
+        "dataHeroMotionMode": "expressive",
+        "bgRendererState": "webgl",
+        "bgRendererRunning": "true",
+        "bgCanvas": {
+          "width": 1065,
+          "height": 1172,
+          "display": "block"
+        }
+      }
+    },
+    {
+      "name": "Live: single accessible hop button shown/enabled and aligned; pause control present",
+      "pass": true,
+      "detail": {
+        "hop": {
+          "hidden": false,
+          "disabled": false,
+          "display": "block",
+          "label": "Make the Lunes mascot hop",
+          "type": "button",
+          "rect": {
+            "x": 1200,
+            "y": 633.65625,
+            "w": 110,
+            "h": 107.59375,
+            "top": 633.65625,
+            "right": 1310,
+            "bottom": 741.25,
+            "left": 1200
+          },
+          "pointerEvents": "auto",
+          "tabIndex": 0,
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "pause": {
+          "hidden": false,
+          "disabled": false,
+          "display": "flex",
+          "text": "Pause motion",
+          "pressed": "false",
+          "rect": {
+            "x": 1268.515625,
+            "y": 1528.640625,
+            "w": 107.484375,
+            "h": 44,
+            "top": 1528.640625,
+            "right": 1376,
+            "bottom": 1572.640625,
+            "left": 1268.515625
+          }
+        },
+        "anchor": {
+          "rect": {
+            "x": 1200,
+            "y": 633.65625,
+            "w": 110,
+            "h": 107.59375,
+            "top": 633.65625,
+            "right": 1310,
+            "bottom": 741.25,
+            "left": 1200
+          },
+          "ariaHidden": null
+        }
+      }
+    },
+    {
+      "name": "Live: Learn anchor retains desktop framing (110px, above card padding edge, right 18px) while static duplicate hidden",
+      "pass": true,
+      "detail": {
+        "rect": {
+          "x": 1211,
+          "y": 2317.328125,
+          "w": 110,
+          "h": 107.59375,
+          "top": 2317.328125,
+          "right": 1321,
+          "bottom": 2424.921875,
+          "left": 1211
+        },
+        "rectToCard": {
+          "rightGap": 18,
+          "topGap": -269.59375,
+          "bottomOffset": 0,
+          "aboveCard": true,
+          "belowCard": false,
+          "cardRect": {
+            "x": 1042,
+            "y": 2423.921875,
+            "w": 298,
+            "h": 164,
+            "top": 2423.921875,
+            "right": 1340,
+            "bottom": 2587.921875,
+            "left": 1042
+          },
+          "cardBorder": {
+            "top": 1,
+            "right": 1,
+            "bottom": 1,
+            "left": 1
+          },
+          "cardPadRect": {
+            "top": 2424.921875,
+            "right": 1339,
+            "bottom": 2586.921875,
+            "left": 1043
+          }
+        },
+        "shiftWidthVar": "110px"
+      }
+    },
+    {
+      "name": "Live: static fallback markup attrs preserved at both anchors",
+      "pass": true,
+      "detail": {
+        "hero": {
+          "display": "none",
+          "visibility": "visible",
+          "complete": true,
+          "naturalW": 158,
+          "src": "/mascot/lunes-fallback-512.png",
+          "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+          "sizes": "(max-width: 640px) 115px, 158px",
+          "alt": "",
+          "widthAttr": "512",
+          "heightAttr": "512",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        "learn": {
+          "display": "none",
+          "visibility": "visible",
+          "complete": true,
+          "naturalW": 158,
+          "src": "/mascot/lunes-fallback-512.png",
+          "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+          "sizes": "(max-width: 640px) 115px, 158px",
+          "alt": "",
+          "widthAttr": "512",
+          "heightAttr": "512",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "Live: zero runtime exceptions or console errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Pointer: decorative cursor follower active on free hero, suppressed/faded over mascot button while host attention active",
+      "pass": true,
+      "detail": {
+        "freePoint": {
+          "x": 60,
+          "y": 120,
+          "target": "hero"
+        },
+        "mascotCenter": {
+          "x": 1255,
+          "y": 687.453125
+        },
+        "mascotHit": {
+          "tag": "BUTTON",
+          "cls": "hero-mascot-hop",
+          "isHop": true
+        },
+        "freeCursor": {
+          "active": "true",
+          "opacity": 0.414,
+          "inline": "0.414",
+          "transform": "translate3d(46px, 106px, 0px) scale(1)"
+        },
+        "freeWaitMs": 87,
+        "mascotCursor": {
+          "active": "false",
+          "opacity": 0.004,
+          "inline": "0.004",
+          "transform": "translate3d(1215.6px, 661.39px, 0px) scale(1.456)"
+        },
+        "mascotWaitMs": 340
+      }
+    },
+    {
+      "name": "Hop: hero deliberate hop preserves live runtime/background/button state",
+      "pass": true,
+      "detail": {
+        "states": {
+          "journey": "live",
+          "journeyZone": "hero",
+          "hero": "live",
+          "heroReason": null,
+          "learn": "live",
+          "learnReason": null
+        },
+        "root": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "mode": "live",
+          "interactive": "false",
+          "reducedMotion": "false",
+          "quiet": "false",
+          "paused": "false",
+          "suspended": "false",
+          "context": null,
+          "theme": "light",
+          "buffer": "157x157",
+          "fallbackReason": null,
+          "ariaHidden": "true",
+          "role": null,
+          "tabindexAttr": null,
+          "pointerEvents": "none",
+          "visibility": "visible",
+          "testMarker": null
+        },
+        "hero": {
+          "dataHeroMotionState": "webgl",
+          "dataHeroMotionRunning": "true",
+          "dataHeroMotionMode": "expressive",
+          "bgRendererState": "webgl",
+          "bgRendererRunning": "true",
+          "bgCanvas": {
+            "width": 905,
+            "height": 996,
+            "display": "block"
+          }
+        },
+        "hopButton": {
+          "hidden": false,
+          "disabled": false,
+          "display": "block",
+          "label": "Make the Lunes mascot hop",
+          "type": "button",
+          "rect": {
+            "x": 1200,
+            "y": 633.65625,
+            "w": 110,
+            "h": 107.59375,
+            "top": 633.65625,
+            "right": 1310,
+            "bottom": 741.25,
+            "left": 1200
+          },
+          "pointerEvents": "auto",
+          "tabIndex": 0,
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      }
+    },
+    {
+      "name": "Keyboard: hop button reachable by Tab with visible focus styling; Enter activates once without navigation and stays live",
+      "pass": true,
+      "detail": {
+        "focused": {
+          "tag": "BUTTON",
+          "cls": "hero-mascot-hop",
+          "label": "Make the Lunes mascot hop",
+          "isHop": true,
+          "active": true,
+          "id": "",
+          "hopDisabled": false,
+          "scrollY": 0
+        },
+        "focusStyle": {
+          "outlineStyle": "solid",
+          "outlineWidth": "2px",
+          "outlineColor": "rgb(135, 61, 32)",
+          "outlineOffset": "3px",
+          "focusVisible": true,
+          "disabled": false,
+          "visibility": "visible"
+        },
+        "tabs": 5,
+        "focusTrail": [
+          {
+            "tag": "A",
+            "cls": "wordmark",
+            "label": null,
+            "isHop": false,
+            "active": false,
+            "id": "",
+            "hopDisabled": false,
+            "scrollY": 0
+          },
+          {
+            "tag": "A",
+            "cls": "nav-link",
+            "label": null,
+            "isHop": false,
+            "active": false,
+            "id": "",
+            "hopDisabled": false,
+            "scrollY": 0
+          },
+          {
+            "tag": "A",
+            "cls": "button primary header-cta",
+            "label": null,
+            "isHop": false,
+            "active": false,
+            "id": "",
+            "hopDisabled": false,
+            "scrollY": 0
+          },
+          {
+            "tag": "A",
+            "cls": "button primary hero-cta-primary",
+            "label": null,
+            "isHop": false,
+            "active": false,
+            "id": "",
+            "hopDisabled": false,
+            "scrollY": 0
+          },
+          {
+            "tag": "BUTTON",
+            "cls": "hero-mascot-hop",
+            "label": "Make the Lunes mascot hop",
+            "isHop": true,
+            "active": true,
+            "id": "",
+            "hopDisabled": false,
+            "scrollY": 0
+          }
+        ],
+        "afterEnter": {
+          "hopClicks": 1,
+          "path": "/",
+          "pathBeforeEnter": "/",
+          "states": {
+            "journey": "live",
+            "journeyZone": "hero",
+            "hero": "live",
+            "heroReason": null,
+            "learn": "live",
+            "learnReason": null
+          },
+          "hopDisabled": false
+        }
+      }
+    },
+    {
+      "name": "Pause: shared pause freezes runtime/background/aux loop, root data-paused, button disabled, html mirror set",
+      "pass": true,
+      "detail": {
+        "states": {
+          "journey": "live",
+          "journeyZone": "hero",
+          "hero": "live",
+          "heroReason": null,
+          "learn": "live",
+          "learnReason": null
+        },
+        "root": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "mode": "live",
+          "interactive": "false",
+          "reducedMotion": "false",
+          "quiet": "false",
+          "paused": "true",
+          "suspended": "false",
+          "context": null,
+          "theme": "light",
+          "buffer": "157x157",
+          "fallbackReason": null,
+          "ariaHidden": "true",
+          "role": null,
+          "tabindexAttr": null,
+          "pointerEvents": "none",
+          "visibility": "visible",
+          "testMarker": null
+        },
+        "pauseButton": {
+          "hidden": false,
+          "disabled": false,
+          "display": "flex",
+          "text": "Resume motion",
+          "pressed": "true",
+          "rect": {
+            "x": 1256.4375,
+            "y": 1528.640625,
+            "w": 119.5625,
+            "h": 44,
+            "top": 1528.640625,
+            "right": 1376,
+            "bottom": 1572.640625,
+            "left": 1256.4375
+          }
+        },
+        "attrs": {
+          "motion": null,
+          "theme": "light",
+          "motionPaused": "true"
+        },
+        "hero": {
+          "dataHeroMotionState": "paused",
+          "dataHeroMotionRunning": "false",
+          "dataHeroMotionMode": "expressive",
+          "bgRendererState": "paused",
+          "bgRendererRunning": "false",
+          "bgCanvas": {
+            "width": 654,
+            "height": 720,
+            "display": "block"
+          }
+        },
+        "hopButton": {
+          "hidden": false,
+          "disabled": true,
+          "display": "block",
+          "label": "Make the Lunes mascot hop",
+          "type": "button",
+          "rect": {
+            "x": 1200,
+            "y": 633.65625,
+            "w": 110,
+            "h": 107.59375,
+            "top": 633.65625,
+            "right": 1310,
+            "bottom": 741.25,
+            "left": 1200
+          },
+          "pointerEvents": "auto",
+          "tabIndex": 0,
+          "bg": "rgba(0, 0, 0, 0)"
+        }
+      }
+    },
+    {
+      "name": "Pause: runtime canvas frames stay visually frozen across 280ms while paused (pixel tolerance for AA)",
+      "pass": true,
+      "detail": {
+        "sameSize": true,
+        "width": 178,
+        "height": 178,
+        "maxDelta": 4,
+        "meanDelta": 0.3777,
+        "changedPixels": 10061,
+        "changedPixelsOver4": 0,
+        "changedRatio": 0.317542,
+        "changedRatioOver4": 0
+      }
+    },
+    {
+      "name": "Resume: pause mirror cleared, runtime/background running, hop re-enabled, live frames animate again",
+      "pass": true,
+      "detail": {
+        "states": {
+          "journey": "live",
+          "journeyZone": "hero",
+          "hero": "live",
+          "heroReason": null,
+          "learn": "live",
+          "learnReason": null
+        },
+        "root": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "mode": "live",
+          "interactive": "false",
+          "reducedMotion": "false",
+          "quiet": "false",
+          "paused": "false",
+          "suspended": "false",
+          "context": null,
+          "theme": "light",
+          "buffer": "157x157",
+          "fallbackReason": null,
+          "ariaHidden": "true",
+          "role": null,
+          "tabindexAttr": null,
+          "pointerEvents": "none",
+          "visibility": "visible",
+          "testMarker": null
+        },
+        "pauseButton": {
+          "hidden": false,
+          "disabled": false,
+          "display": "flex",
+          "text": "Pause motion",
+          "pressed": "false",
+          "rect": {
+            "x": 1268.515625,
+            "y": 1528.640625,
+            "w": 107.484375,
+            "h": 44,
+            "top": 1528.640625,
+            "right": 1376,
+            "bottom": 1572.640625,
+            "left": 1268.515625
+          }
+        },
+        "attrs": {
+          "motion": null,
+          "theme": "light",
+          "motionPaused": null
+        },
+        "hero": {
+          "dataHeroMotionState": "webgl",
+          "dataHeroMotionRunning": "true",
+          "dataHeroMotionMode": "expressive",
+          "bgRendererState": "webgl",
+          "bgRendererRunning": "true",
+          "bgCanvas": {
+            "width": 1065,
+            "height": 1172,
+            "display": "block"
+          }
+        },
+        "hopButton": {
+          "hidden": false,
+          "disabled": false,
+          "display": "block",
+          "label": "Make the Lunes mascot hop",
+          "type": "button",
+          "rect": {
+            "x": 1200,
+            "y": 633.65625,
+            "w": 110,
+            "h": 107.59375,
+            "top": 633.65625,
+            "right": 1310,
+            "bottom": 741.25,
+            "left": 1200
+          },
+          "pointerEvents": "auto",
+          "tabIndex": 0,
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "diff": {
+          "sameSize": true,
+          "width": 178,
+          "height": 178,
+          "maxDelta": 88,
+          "meanDelta": 1.6325,
+          "changedPixels": 18872,
+          "changedPixelsOver4": 1109,
+          "changedRatio": 0.595632,
+          "changedRatioOver4": 0.035002
+        }
+      }
+    },
+    {
+      "name": "Pause mid-hop: freezes airborne frame and loop while runtime stays mounted",
+      "pass": true,
+      "detail": {
+        "states": {
+          "journey": "live",
+          "journeyZone": "hero",
+          "hero": "live",
+          "heroReason": null,
+          "learn": "live",
+          "learnReason": null
+        },
+        "root": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "mode": "live",
+          "interactive": "false",
+          "reducedMotion": "false",
+          "quiet": "false",
+          "paused": "true",
+          "suspended": "false",
+          "context": null,
+          "theme": "light",
+          "buffer": "157x157",
+          "fallbackReason": null,
+          "ariaHidden": "true",
+          "role": null,
+          "tabindexAttr": null,
+          "pointerEvents": "none",
+          "visibility": "visible",
+          "testMarker": null
+        },
+        "diff": {
+          "sameSize": true,
+          "width": 178,
+          "height": 178,
+          "maxDelta": 3,
+          "meanDelta": 0.2754,
+          "changedPixels": 8133,
+          "changedPixelsOver4": 0,
+          "changedRatio": 0.256691,
+          "changedRatioOver4": 0
+        }
+      }
+    },
+    {
+      "name": "Mode: quiet switches in place on same runtime (quiet=1, still live, no remount)",
+      "pass": true,
+      "detail": {
+        "root": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "mode": "live",
+          "interactive": "false",
+          "reducedMotion": "false",
+          "quiet": "true",
+          "paused": "false",
+          "suspended": "false",
+          "context": null,
+          "theme": "light",
+          "buffer": "157x157",
+          "fallbackReason": null,
+          "ariaHidden": "true",
+          "role": null,
+          "tabindexAttr": null,
+          "pointerEvents": "none",
+          "visibility": "visible",
+          "testMarker": "primary"
+        },
+        "attrs": {
+          "motion": "quiet",
+          "theme": "light",
+          "motionPaused": null
+        }
+      }
+    },
+    {
+      "name": "Mode: returning to expressive reuses same live runtime",
+      "pass": true,
+      "detail": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "mode": "live",
+        "interactive": "false",
+        "reducedMotion": "false",
+        "quiet": "false",
+        "paused": "false",
+        "suspended": "false",
+        "context": null,
+        "theme": "light",
+        "buffer": "157x157",
+        "fallbackReason": null,
+        "ariaHidden": "true",
+        "role": null,
+        "tabindexAttr": null,
+        "pointerEvents": "none",
+        "visibility": "visible",
+        "testMarker": "primary"
+      }
+    },
+    {
+      "name": "Theme: dark theme mirrors to runtime root on same live instance",
+      "pass": true,
+      "detail": {
+        "root": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "mode": "live",
+          "interactive": "false",
+          "reducedMotion": "false",
+          "quiet": "false",
+          "paused": "false",
+          "suspended": "false",
+          "context": null,
+          "theme": "dark",
+          "buffer": "157x157",
+          "fallbackReason": null,
+          "ariaHidden": "true",
+          "role": null,
+          "tabindexAttr": null,
+          "pointerEvents": "none",
+          "visibility": "visible",
+          "testMarker": "primary"
+        },
+        "attrs": {
+          "motion": null,
+          "theme": "dark",
+          "motionPaused": null
+        }
+      }
+    },
+    {
+      "name": "Theme: light theme restored on same runtime",
+      "pass": true,
+      "detail": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "mode": "live",
+        "interactive": "false",
+        "reducedMotion": "false",
+        "quiet": "false",
+        "paused": "false",
+        "suspended": "false",
+        "context": null,
+        "theme": "light",
+        "buffer": "157x157",
+        "fallbackReason": null,
+        "ariaHidden": "true",
+        "role": null,
+        "tabindexAttr": null,
+        "pointerEvents": "none",
+        "visibility": "visible",
+        "testMarker": "primary"
+      }
+    },
+    {
+      "name": "Scroll transition: runtime persists (same root marker), suspends offscreen without unmount or duplicate",
+      "pass": true,
+      "detail": {
+        "scrollY": 1927,
+        "states": {
+          "journey": "live",
+          "journeyZone": "hero",
+          "hero": "live",
+          "heroReason": null,
+          "learn": "live",
+          "learnReason": null
+        },
+        "counts": {
+          "runtimes": 1,
+          "runtimeInJourney": true,
+          "runtimeInHeroAnchor": false,
+          "runtimeInHeroStage": false,
+          "runtimeRootsInHero": 0,
+          "canvasesInHeroAnchor": 0,
+          "runtimeCanvases": 1,
+          "heroCanvases": 1,
+          "totalCanvases": 2,
+          "shiftCanvases": 0,
+          "hopButtons": 1,
+          "shiftButtons": 0,
+          "visibleMascots": [
+            "lunes-runtime",
+            "lunes-runtime__canvas"
+          ],
+          "visibleStaticFallbacks": []
+        },
+        "root": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": -1317.875,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": -1317.875,
+            "right": 1333.52392578125,
+            "bottom": -1160.828125,
+            "left": 1176.47705078125
+          },
+          "mode": "live",
+          "interactive": "false",
+          "reducedMotion": "false",
+          "quiet": "false",
+          "paused": "false",
+          "suspended": "true",
+          "context": null,
+          "theme": "light",
+          "buffer": "157x157",
+          "fallbackReason": null,
+          "ariaHidden": "true",
+          "role": null,
+          "tabindexAttr": null,
+          "pointerEvents": "none",
+          "visibility": "visible",
+          "testMarker": "primary"
+        },
+        "stage": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": -1317.875,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": -1317.875,
+            "right": 1333.52392578125,
+            "bottom": -1160.828125,
+            "left": 1176.47705078125
+          },
+          "style": {
+            "width": "157.047px",
+            "height": "157.047px",
+            "transform": "translate3d(1176.48px, 609.125px, 0px)"
+          },
+          "visibility": "visible",
+          "pointerEvents": "none",
+          "ariaHidden": "true",
+          "clipPath": "none",
+          "overflow": "visible"
+        },
+        "heroStage": {
+          "rect": {
+            "x": 1176.4765625,
+            "y": -1317.875,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": -1317.875,
+            "right": 1333.5234375,
+            "bottom": -1160.828125,
+            "left": 1176.4765625
+          },
+          "visibility": "visible",
+          "ariaHidden": "true",
+          "overflow": "visible"
+        },
+        "statics": {
+          "hero": "none",
+          "learn": "none"
+        },
+        "journey": {
+          "tag": "DIV",
+          "parentId": "main",
+          "isMainLastChild": true,
+          "ariaHidden": "true",
+          "position": "absolute",
+          "pointerEvents": "none",
+          "zIndex": "5",
+          "height": "0px",
+          "opacity": "1",
+          "rect": {
+            "x": 0,
+            "y": -1927,
+            "w": 1440,
+            "h": 0,
+            "top": -1927,
+            "right": 1440,
+            "bottom": -1927,
+            "left": 0
+          },
+          "childCount": 1
+        }
+      }
+    },
+    {
+      "name": "Scroll back: same runtime resumes animation without new runtime/asset requests",
+      "pass": true,
+      "detail": {
+        "scrollY": 0,
+        "states": {
+          "journey": "live",
+          "journeyZone": "hero",
+          "hero": "live",
+          "heroReason": null,
+          "learn": "live",
+          "learnReason": null
+        },
+        "root": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "mode": "live",
+          "interactive": "false",
+          "reducedMotion": "false",
+          "quiet": "false",
+          "paused": "false",
+          "suspended": "false",
+          "context": null,
+          "theme": "light",
+          "buffer": "157x157",
+          "fallbackReason": null,
+          "ariaHidden": "true",
+          "role": null,
+          "tabindexAttr": null,
+          "pointerEvents": "none",
+          "visibility": "visible",
+          "testMarker": "primary"
+        },
+        "stats": {
+          "total": 11,
+          "runtimeChunks": [
+            "/_astro/runtime.kpecT3zi.js"
+          ],
+          "glb": [
+            "/mascot/lunes-mascot-v1.glb"
+          ],
+          "rig": [
+            "/mascot/lunes-rig-v1.json"
+          ],
+          "clips": [
+            "/mascot/lunes-clips-v1.json"
+          ],
+          "fallback": [
+            "/mascot/lunes-fallback-256.png"
+          ],
+          "fonts": [
+            "/fonts/museomoderno-latin.woff2",
+            "/fonts/tasaorbiter-latin.woff2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Context loss: WEBGL_lose_context extension available and triggered",
+      "pass": true,
+      "detail": {
+        "ok": true
+      }
+    },
+    {
+      "name": "Context loss: runtime-fallback state, runtime own fallback image shown, host statics stay hidden, hop hidden",
+      "pass": true,
+      "detail": {
+        "states": {
+          "journey": "runtime-fallback",
+          "journeyZone": "hero",
+          "hero": "runtime-fallback",
+          "heroReason": "context-lost",
+          "learn": "runtime-fallback",
+          "learnReason": "context-lost"
+        },
+        "counts": {
+          "runtimes": 1,
+          "runtimeInJourney": true,
+          "runtimeInHeroAnchor": false,
+          "runtimeInHeroStage": false,
+          "runtimeRootsInHero": 0,
+          "canvasesInHeroAnchor": 0,
+          "runtimeCanvases": 1,
+          "heroCanvases": 1,
+          "totalCanvases": 2,
+          "shiftCanvases": 0,
+          "hopButtons": 1,
+          "shiftButtons": 0,
+          "visibleMascots": [
+            "lunes-runtime",
+            "lunes-runtime__fallback"
+          ],
+          "visibleStaticFallbacks": []
+        },
+        "root": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "mode": "fallback",
+          "interactive": "false",
+          "reducedMotion": "false",
+          "quiet": "false",
+          "paused": "false",
+          "suspended": "false",
+          "context": "lost",
+          "theme": "light",
+          "buffer": "157x157",
+          "fallbackReason": "context-lost",
+          "ariaHidden": "true",
+          "role": null,
+          "tabindexAttr": null,
+          "pointerEvents": "none",
+          "visibility": "visible",
+          "testMarker": "primary"
+        },
+        "runtimeFallback": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "display": "block",
+          "complete": true,
+          "naturalW": 157,
+          "src": "/mascot/lunes-fallback-512.png",
+          "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+          "sizes": "157px",
+          "alt": ""
+        },
+        "runtimeCanvas": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "display": "none",
+          "widthAttr": 157,
+          "heightAttr": 157,
+          "pointerEvents": "none"
+        },
+        "statics": {
+          "hero": "none",
+          "learn": "none"
+        },
+        "stage": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "style": {
+            "width": "157.047px",
+            "height": "157.047px",
+            "transform": "translate3d(1176.48px, 609.125px, 0px)"
+          },
+          "visibility": "visible",
+          "pointerEvents": "none",
+          "ariaHidden": "true",
+          "clipPath": "none",
+          "overflow": "visible"
+        },
+        "hopButton": {
+          "hidden": true,
+          "disabled": true,
+          "display": "none",
+          "label": "Make the Lunes mascot hop",
+          "type": "button",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "pointerEvents": "auto",
+          "tabIndex": 0,
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "pauseButton": {
+          "hidden": false,
+          "disabled": false,
+          "display": "flex",
+          "text": "Pause motion",
+          "pressed": "false",
+          "rect": {
+            "x": 1268.515625,
+            "y": 1528.640625,
+            "w": 107.484375,
+            "h": 44,
+            "top": 1528.640625,
+            "right": 1376,
+            "bottom": 1572.640625,
+            "left": 1268.515625
+          }
+        },
+        "hero": {
+          "dataHeroMotionState": "webgl",
+          "dataHeroMotionRunning": "true",
+          "dataHeroMotionMode": "expressive",
+          "bgRendererState": "webgl",
+          "bgRendererRunning": "true",
+          "bgCanvas": {
+            "width": 770,
+            "height": 847,
+            "display": "block"
+          }
+        }
+      }
+    },
+    {
+      "name": "Context restore: same runtime root restored to live, canvas visible, fallback hidden, hop enabled, core runtime assets not refetched",
+      "pass": true,
+      "detail": {
+        "states": {
+          "journey": "live",
+          "journeyZone": "hero",
+          "hero": "live",
+          "heroReason": null,
+          "learn": "live",
+          "learnReason": null
+        },
+        "counts": {
+          "runtimes": 1,
+          "runtimeInJourney": true,
+          "runtimeInHeroAnchor": false,
+          "runtimeInHeroStage": false,
+          "runtimeRootsInHero": 0,
+          "canvasesInHeroAnchor": 0,
+          "runtimeCanvases": 1,
+          "heroCanvases": 1,
+          "totalCanvases": 2,
+          "shiftCanvases": 0,
+          "hopButtons": 1,
+          "shiftButtons": 0,
+          "visibleMascots": [
+            "lunes-runtime",
+            "lunes-runtime__canvas"
+          ],
+          "visibleStaticFallbacks": []
+        },
+        "root": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "mode": "live",
+          "interactive": "false",
+          "reducedMotion": "false",
+          "quiet": "false",
+          "paused": "false",
+          "suspended": "false",
+          "context": null,
+          "theme": "light",
+          "buffer": "157x157",
+          "fallbackReason": null,
+          "ariaHidden": "true",
+          "role": null,
+          "tabindexAttr": null,
+          "pointerEvents": "none",
+          "visibility": "visible",
+          "testMarker": "primary"
+        },
+        "runtimeFallback": {
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "display": "none",
+          "complete": true,
+          "naturalW": 157,
+          "src": "/mascot/lunes-fallback-512.png",
+          "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+          "sizes": "157px",
+          "alt": ""
+        },
+        "runtimeCanvas": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "display": "block",
+          "widthAttr": 157,
+          "heightAttr": 157,
+          "pointerEvents": "none"
+        },
+        "hopButton": {
+          "hidden": false,
+          "disabled": false,
+          "display": "block",
+          "label": "Make the Lunes mascot hop",
+          "type": "button",
+          "rect": {
+            "x": 1200,
+            "y": 633.65625,
+            "w": 110,
+            "h": 107.59375,
+            "top": 633.65625,
+            "right": 1310,
+            "bottom": 741.25,
+            "left": 1200
+          },
+          "pointerEvents": "auto",
+          "tabIndex": 0,
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "hero": {
+          "dataHeroMotionState": "webgl",
+          "dataHeroMotionRunning": "true",
+          "dataHeroMotionMode": "expressive",
+          "bgRendererState": "webgl",
+          "bgRendererRunning": "true",
+          "bgCanvas": {
+            "width": 770,
+            "height": 847,
+            "display": "block"
+          }
+        },
+        "http": {
+          "total": 11,
+          "runtimeChunks": [
+            "/_astro/runtime.kpecT3zi.js"
+          ],
+          "glb": [
+            "/mascot/lunes-mascot-v1.glb"
+          ],
+          "rig": [
+            "/mascot/lunes-rig-v1.json"
+          ],
+          "clips": [
+            "/mascot/lunes-clips-v1.json"
+          ],
+          "fallback": [
+            "/mascot/lunes-fallback-256.png"
+          ],
+          "fonts": [
+            "/fonts/museomoderno-latin.woff2",
+            "/fonts/tasaorbiter-latin.woff2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Live lifecycle: final request accounting remains single runtime/GLB/rig/clips with no additional requests after restore",
+      "pass": true,
+      "detail": {
+        "initial": {
+          "total": 11,
+          "runtimeChunks": [
+            "/_astro/runtime.kpecT3zi.js"
+          ],
+          "glb": [
+            "/mascot/lunes-mascot-v1.glb"
+          ],
+          "rig": [
+            "/mascot/lunes-rig-v1.json"
+          ],
+          "clips": [
+            "/mascot/lunes-clips-v1.json"
+          ],
+          "fallback": [
+            "/mascot/lunes-fallback-256.png"
+          ],
+          "fonts": [
+            "/fonts/museomoderno-latin.woff2",
+            "/fonts/tasaorbiter-latin.woff2"
+          ]
+        },
+        "restored": {
+          "total": 11,
+          "runtimeChunks": [
+            "/_astro/runtime.kpecT3zi.js"
+          ],
+          "glb": [
+            "/mascot/lunes-mascot-v1.glb"
+          ],
+          "rig": [
+            "/mascot/lunes-rig-v1.json"
+          ],
+          "clips": [
+            "/mascot/lunes-clips-v1.json"
+          ],
+          "fallback": [
+            "/mascot/lunes-fallback-256.png"
+          ],
+          "fonts": [
+            "/fonts/museomoderno-latin.woff2",
+            "/fonts/tasaorbiter-latin.woff2"
+          ]
+        },
+        "final": {
+          "total": 11,
+          "runtimeChunks": [
+            "/_astro/runtime.kpecT3zi.js"
+          ],
+          "glb": [
+            "/mascot/lunes-mascot-v1.glb"
+          ],
+          "rig": [
+            "/mascot/lunes-rig-v1.json"
+          ],
+          "clips": [
+            "/mascot/lunes-clips-v1.json"
+          ],
+          "fallback": [
+            "/mascot/lunes-fallback-256.png"
+          ],
+          "fonts": [
+            "/fonts/museomoderno-latin.woff2",
+            "/fonts/tasaorbiter-latin.woff2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Live lifecycle: zero runtime exceptions or console errors across suite",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Mobile live: one runtime in journey layer, anchors live, statics hidden",
+      "pass": true,
+      "detail": {
+        "runtimes": 1,
+        "runtimeInJourney": true,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 1,
+        "heroCanvases": 1,
+        "totalCanvases": 2,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "lunes-runtime",
+          "lunes-runtime__canvas"
+        ],
+        "visibleStaticFallbacks": []
+      }
+    },
+    {
+      "name": "Mobile live: exact 80px visible / 114.22 stage geometry, runtime matches hero stage",
+      "pass": true,
+      "detail": {
+        "anchor": {
+          "x": 277.984375,
+          "y": 444.046875,
+          "w": 80,
+          "h": 78.25,
+          "top": 444.046875,
+          "right": 357.984375,
+          "bottom": 522.296875,
+          "left": 277.984375
+        },
+        "heroStage": {
+          "x": 260.875,
+          "y": 426.203125,
+          "w": 114.21875,
+          "h": 114.21875,
+          "top": 426.203125,
+          "right": 375.09375,
+          "bottom": 540.421875,
+          "left": 260.875
+        },
+        "stage": {
+          "x": 260.875,
+          "y": 426.2030029296875,
+          "w": 114.21875,
+          "h": 114.21875,
+          "top": 426.2030029296875,
+          "right": 375.09375,
+          "bottom": 540.4217529296875,
+          "left": 260.875
+        },
+        "root": {
+          "x": 260.875,
+          "y": 426.2030029296875,
+          "w": 114.21875,
+          "h": 114.21875,
+          "top": 426.2030029296875,
+          "right": 375.09375,
+          "bottom": 540.4217529296875,
+          "left": 260.875
+        }
+      }
+    },
+    {
+      "name": "Mobile live: buffer 114x114, hop target >=44px, no horizontal overflow",
+      "pass": true,
+      "detail": {
+        "root": {
+          "rect": {
+            "x": 260.875,
+            "y": 426.2030029296875,
+            "w": 114.21875,
+            "h": 114.21875,
+            "top": 426.2030029296875,
+            "right": 375.09375,
+            "bottom": 540.4217529296875,
+            "left": 260.875
+          },
+          "mode": "live",
+          "interactive": "false",
+          "reducedMotion": "false",
+          "quiet": "false",
+          "paused": "false",
+          "suspended": "false",
+          "context": null,
+          "theme": "light",
+          "buffer": "114x114",
+          "fallbackReason": null,
+          "ariaHidden": "true",
+          "role": null,
+          "tabindexAttr": null,
+          "pointerEvents": "none",
+          "visibility": "visible",
+          "testMarker": null
+        },
+        "canvas": {
+          "rect": {
+            "x": 260.875,
+            "y": 426.2030029296875,
+            "w": 114.21875,
+            "h": 114.21875,
+            "top": 426.2030029296875,
+            "right": 375.09375,
+            "bottom": 540.4217529296875,
+            "left": 260.875
+          },
+          "display": "block",
+          "widthAttr": 114,
+          "heightAttr": 114,
+          "pointerEvents": "none"
+        },
+        "hop": {
+          "x": 277.984375,
+          "y": 444.046875,
+          "w": 80,
+          "h": 78.25,
+          "top": 444.046875,
+          "right": 357.984375,
+          "bottom": 522.296875,
+          "left": 277.984375
+        },
+        "scrollW": 390,
+        "innerW": 390
+      }
+    },
+    {
+      "name": "Mobile live: Learn anchor below card padding edge (80px, 10px gap, right 12px)",
+      "pass": true,
+      "detail": {
+        "rect": {
+          "x": 277,
+          "y": 1775.84375,
+          "w": 80,
+          "h": 78.25,
+          "top": 1775.84375,
+          "right": 357,
+          "bottom": 1854.09375,
+          "left": 277
+        },
+        "rectToCard": {
+          "rightGap": 12,
+          "topGap": 10,
+          "bottomOffset": 243.734375,
+          "aboveCard": false,
+          "belowCard": true,
+          "cardRect": {
+            "x": 201,
+            "y": 1609.359375,
+            "w": 169,
+            "h": 157.484375,
+            "top": 1609.359375,
+            "right": 370,
+            "bottom": 1766.84375,
+            "left": 201
+          },
+          "cardBorder": {
+            "top": 1,
+            "right": 1,
+            "bottom": 1,
+            "left": 1
+          },
+          "cardPadRect": {
+            "top": 1610.359375,
+            "right": 369,
+            "bottom": 1765.84375,
+            "left": 202
+          }
+        },
+        "shiftWidthVar": "80px"
+      }
+    },
+    {
+      "name": "Mobile live: hero background running; zero runtime exceptions",
+      "pass": true,
+      "detail": {
+        "hero": {
+          "dataHeroMotionState": "webgl",
+          "dataHeroMotionRunning": "true",
+          "dataHeroMotionMode": "expressive",
+          "bgRendererState": "webgl",
+          "bgRendererRunning": "true",
+          "bgCanvas": {
+            "width": 390,
+            "height": 810,
+            "display": "block"
+          }
+        },
+        "errs": []
+      }
+    },
+    {
+      "name": "Reduced initial: zero runtime chunk/GLB/rig/clips requests, no runtime mounted",
+      "pass": true,
+      "detail": {
+        "total": 7,
+        "runtimeChunks": [],
+        "glb": [],
+        "rig": [],
+        "clips": [],
+        "fallback": [
+          "/mascot/lunes-fallback-256.png"
+        ],
+        "fonts": [
+          "/fonts/tasaorbiter-latin.woff2",
+          "/fonts/museomoderno-latin.woff2"
+        ]
+      }
+    },
+    {
+      "name": "Reduced initial: both host static fallbacks visible, journey hidden, controls hidden",
+      "pass": true,
+      "detail": {
+        "states": {
+          "journey": "static",
+          "journeyZone": "hero",
+          "hero": "static",
+          "heroReason": null,
+          "learn": "static",
+          "learnReason": null
+        },
+        "counts": {
+          "runtimes": 0,
+          "runtimeInJourney": false,
+          "runtimeInHeroAnchor": false,
+          "runtimeInHeroStage": false,
+          "runtimeRootsInHero": 0,
+          "canvasesInHeroAnchor": 0,
+          "runtimeCanvases": 0,
+          "heroCanvases": 1,
+          "totalCanvases": 1,
+          "shiftCanvases": 0,
+          "hopButtons": 1,
+          "shiftButtons": 0,
+          "visibleMascots": [
+            "hero-mascot-static",
+            "shift-mascot-static"
+          ],
+          "visibleStaticFallbacks": [
+            "hero-mascot-static",
+            "shift-mascot-static"
+          ]
+        },
+        "statics": {
+          "hero": {
+            "display": "block",
+            "visibility": "visible",
+            "complete": true,
+            "naturalW": 158,
+            "src": "/mascot/lunes-fallback-512.png",
+            "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+            "sizes": "(max-width: 640px) 115px, 158px",
+            "alt": "",
+            "widthAttr": "512",
+            "heightAttr": "512",
+            "rect": {
+              "x": 1176.4765625,
+              "y": 609.125,
+              "w": 157.046875,
+              "h": 157.046875,
+              "top": 609.125,
+              "right": 1333.5234375,
+              "bottom": 766.171875,
+              "left": 1176.4765625
+            }
+          },
+          "learn": {
+            "display": "block",
+            "visibility": "visible",
+            "complete": true,
+            "naturalW": 158,
+            "src": "/mascot/lunes-fallback-512.png",
+            "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+            "sizes": "(max-width: 640px) 115px, 158px",
+            "alt": "",
+            "widthAttr": "512",
+            "heightAttr": "512",
+            "rect": {
+              "x": 1211,
+              "y": 2317.328125,
+              "w": 110,
+              "h": 107.59375,
+              "top": 2317.328125,
+              "right": 1321,
+              "bottom": 2424.921875,
+              "left": 1211
+            }
+          }
+        },
+        "stage": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "style": {
+            "width": "157.047px",
+            "height": "157.047px",
+            "transform": "translate3d(1176.48px, 609.125px, 0px)"
+          },
+          "visibility": "hidden",
+          "pointerEvents": "none",
+          "ariaHidden": "true",
+          "clipPath": "none",
+          "overflow": "visible"
+        },
+        "journey": {
+          "tag": "DIV",
+          "parentId": "main",
+          "isMainLastChild": true,
+          "ariaHidden": "true",
+          "position": "absolute",
+          "pointerEvents": "none",
+          "zIndex": "5",
+          "height": "0px",
+          "opacity": "1",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 0,
+            "top": 0,
+            "right": 1440,
+            "bottom": 0,
+            "left": 0
+          },
+          "childCount": 1
+        },
+        "hopButton": {
+          "hidden": true,
+          "disabled": true,
+          "display": "none",
+          "label": "Make the Lunes mascot hop",
+          "type": "button",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "pointerEvents": "auto",
+          "tabIndex": 0,
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "pauseButton": {
+          "hidden": true,
+          "disabled": false,
+          "display": "none",
+          "text": "Pause motion",
+          "pressed": "false",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        "hero": {
+          "dataHeroMotionState": "static",
+          "dataHeroMotionRunning": "false",
+          "dataHeroMotionMode": "reduced",
+          "bgRendererState": "static",
+          "bgRendererRunning": "false",
+          "bgCanvas": {
+            "width": 300,
+            "height": 150,
+            "display": "block"
+          }
+        }
+      }
+    },
+    {
+      "name": "Reduced wins over off: stays static without runtime",
+      "pass": true,
+      "detail": {
+        "journey": "static",
+        "journeyZone": "hero",
+        "hero": "static",
+        "heroReason": null,
+        "learn": "static",
+        "learnReason": null
+      }
+    },
+    {
+      "name": "Reduced lifted: single runtime activates live in journey layer, statics hidden, requests once",
+      "pass": true,
+      "detail": {
+        "states": {
+          "journey": "live",
+          "journeyZone": "hero",
+          "hero": "live",
+          "heroReason": null,
+          "learn": "live",
+          "learnReason": null
+        },
+        "counts": {
+          "runtimes": 1,
+          "runtimeInJourney": true,
+          "runtimeInHeroAnchor": false,
+          "runtimeInHeroStage": false,
+          "runtimeRootsInHero": 0,
+          "canvasesInHeroAnchor": 0,
+          "runtimeCanvases": 1,
+          "heroCanvases": 1,
+          "totalCanvases": 2,
+          "shiftCanvases": 0,
+          "hopButtons": 1,
+          "shiftButtons": 0,
+          "visibleMascots": [
+            "lunes-runtime",
+            "lunes-runtime__canvas"
+          ],
+          "visibleStaticFallbacks": []
+        },
+        "root": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "mode": "live",
+          "interactive": "false",
+          "reducedMotion": "false",
+          "quiet": "false",
+          "paused": "false",
+          "suspended": "false",
+          "context": null,
+          "theme": "light",
+          "buffer": "157x157",
+          "fallbackReason": null,
+          "ariaHidden": "true",
+          "role": null,
+          "tabindexAttr": null,
+          "pointerEvents": "none",
+          "visibility": "visible",
+          "testMarker": null
+        },
+        "statics": {
+          "hero": "none",
+          "learn": "none"
+        },
+        "http": {
+          "total": 11,
+          "runtimeChunks": [
+            "/_astro/runtime.kpecT3zi.js"
+          ],
+          "glb": [
+            "/mascot/lunes-mascot-v1.glb"
+          ],
+          "rig": [
+            "/mascot/lunes-rig-v1.json"
+          ],
+          "clips": [
+            "/mascot/lunes-clips-v1.json"
+          ],
+          "fallback": [
+            "/mascot/lunes-fallback-256.png"
+          ],
+          "fonts": [
+            "/fonts/tasaorbiter-latin.woff2",
+            "/fonts/museomoderno-latin.woff2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Reduced while live: disposes runtime to static anchors, no extra network requests",
+      "pass": true,
+      "detail": {
+        "states": {
+          "journey": "static",
+          "journeyZone": "hero",
+          "hero": "static",
+          "heroReason": null,
+          "learn": "static",
+          "learnReason": null
+        },
+        "counts": {
+          "runtimes": 0,
+          "runtimeInJourney": false,
+          "runtimeInHeroAnchor": false,
+          "runtimeInHeroStage": false,
+          "runtimeRootsInHero": 0,
+          "canvasesInHeroAnchor": 0,
+          "runtimeCanvases": 0,
+          "heroCanvases": 1,
+          "totalCanvases": 1,
+          "shiftCanvases": 0,
+          "hopButtons": 1,
+          "shiftButtons": 0,
+          "visibleMascots": [
+            "hero-mascot-static",
+            "shift-mascot-static"
+          ],
+          "visibleStaticFallbacks": [
+            "hero-mascot-static",
+            "shift-mascot-static"
+          ]
+        },
+        "statics": {
+          "hero": "block",
+          "learn": "block"
+        },
+        "stage": "hidden",
+        "hopButton": {
+          "hidden": true,
+          "disabled": true,
+          "display": "none",
+          "label": "Make the Lunes mascot hop",
+          "type": "button",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "pointerEvents": "auto",
+          "tabIndex": 0,
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "http": {
+          "total": 11,
+          "runtimeChunks": [
+            "/_astro/runtime.kpecT3zi.js"
+          ],
+          "glb": [
+            "/mascot/lunes-mascot-v1.glb"
+          ],
+          "rig": [
+            "/mascot/lunes-rig-v1.json"
+          ],
+          "clips": [
+            "/mascot/lunes-clips-v1.json"
+          ],
+          "fallback": [
+            "/mascot/lunes-fallback-256.png"
+          ],
+          "fonts": [
+            "/fonts/tasaorbiter-latin.woff2",
+            "/fonts/museomoderno-latin.woff2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Reduced lifted again: fresh single live runtime, runtime module cached, second asset load",
+      "pass": true,
+      "detail": {
+        "states": {
+          "journey": "live",
+          "journeyZone": "hero",
+          "hero": "live",
+          "heroReason": null,
+          "learn": "live",
+          "learnReason": null
+        },
+        "counts": {
+          "runtimes": 1,
+          "runtimeInJourney": true,
+          "runtimeInHeroAnchor": false,
+          "runtimeInHeroStage": false,
+          "runtimeRootsInHero": 0,
+          "canvasesInHeroAnchor": 0,
+          "runtimeCanvases": 1,
+          "heroCanvases": 1,
+          "totalCanvases": 2,
+          "shiftCanvases": 0,
+          "hopButtons": 1,
+          "shiftButtons": 0,
+          "visibleMascots": [
+            "lunes-runtime",
+            "lunes-runtime__canvas"
+          ],
+          "visibleStaticFallbacks": []
+        },
+        "http": {
+          "total": 14,
+          "runtimeChunks": [
+            "/_astro/runtime.kpecT3zi.js"
+          ],
+          "glb": [
+            "/mascot/lunes-mascot-v1.glb",
+            "/mascot/lunes-mascot-v1.glb"
+          ],
+          "rig": [
+            "/mascot/lunes-rig-v1.json",
+            "/mascot/lunes-rig-v1.json"
+          ],
+          "clips": [
+            "/mascot/lunes-clips-v1.json",
+            "/mascot/lunes-clips-v1.json"
+          ],
+          "fallback": [
+            "/mascot/lunes-fallback-256.png"
+          ],
+          "fonts": [
+            "/fonts/tasaorbiter-latin.woff2",
+            "/fonts/museomoderno-latin.woff2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Reduced session: zero runtime exceptions",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Off initial: zero runtime/GLB/rig/clips requests, no runtime mounted",
+      "pass": true
+    },
+    {
+      "name": "Off initial: both static fallbacks visible, journey hidden, controls hidden, hero background static",
+      "pass": true,
+      "detail": {
+        "states": {
+          "journey": "static",
+          "journeyZone": "hero",
+          "hero": "static",
+          "heroReason": null,
+          "learn": "static",
+          "learnReason": null
+        },
+        "counts": {
+          "runtimes": 0,
+          "runtimeInJourney": false,
+          "runtimeInHeroAnchor": false,
+          "runtimeInHeroStage": false,
+          "runtimeRootsInHero": 0,
+          "canvasesInHeroAnchor": 0,
+          "runtimeCanvases": 0,
+          "heroCanvases": 1,
+          "totalCanvases": 1,
+          "shiftCanvases": 0,
+          "hopButtons": 1,
+          "shiftButtons": 0,
+          "visibleMascots": [
+            "hero-mascot-static",
+            "shift-mascot-static"
+          ],
+          "visibleStaticFallbacks": [
+            "hero-mascot-static",
+            "shift-mascot-static"
+          ]
+        },
+        "attrs": {
+          "motion": "off",
+          "theme": "light",
+          "motionPaused": null
+        },
+        "statics": {
+          "hero": {
+            "display": "block",
+            "visibility": "visible",
+            "complete": true,
+            "naturalW": 158,
+            "src": "/mascot/lunes-fallback-512.png",
+            "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+            "sizes": "(max-width: 640px) 115px, 158px",
+            "alt": "",
+            "widthAttr": "512",
+            "heightAttr": "512",
+            "rect": {
+              "x": 1176.4765625,
+              "y": 609.125,
+              "w": 157.046875,
+              "h": 157.046875,
+              "top": 609.125,
+              "right": 1333.5234375,
+              "bottom": 766.171875,
+              "left": 1176.4765625
+            }
+          },
+          "learn": {
+            "display": "block",
+            "visibility": "visible",
+            "complete": true,
+            "naturalW": 158,
+            "src": "/mascot/lunes-fallback-512.png",
+            "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+            "sizes": "(max-width: 640px) 115px, 158px",
+            "alt": "",
+            "widthAttr": "512",
+            "heightAttr": "512",
+            "rect": {
+              "x": 1211,
+              "y": 2317.328125,
+              "w": 110,
+              "h": 107.59375,
+              "top": 2317.328125,
+              "right": 1321,
+              "bottom": 2424.921875,
+              "left": 1211
+            }
+          }
+        },
+        "stage": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "style": {
+            "width": "157.047px",
+            "height": "157.047px",
+            "transform": "translate3d(1176.48px, 609.125px, 0px)"
+          },
+          "visibility": "hidden",
+          "pointerEvents": "none",
+          "ariaHidden": "true",
+          "clipPath": "none",
+          "overflow": "visible"
+        },
+        "journey": {
+          "tag": "DIV",
+          "parentId": "main",
+          "isMainLastChild": true,
+          "ariaHidden": "true",
+          "position": "absolute",
+          "pointerEvents": "none",
+          "zIndex": "5",
+          "height": "0px",
+          "opacity": "1",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 0,
+            "top": 0,
+            "right": 1440,
+            "bottom": 0,
+            "left": 0
+          },
+          "childCount": 1
+        },
+        "hopButton": {
+          "hidden": true,
+          "disabled": true,
+          "display": "none",
+          "label": "Make the Lunes mascot hop",
+          "type": "button",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "pointerEvents": "auto",
+          "tabIndex": 0,
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "pauseButton": {
+          "hidden": true,
+          "disabled": false,
+          "display": "none",
+          "text": "Pause motion",
+          "pressed": "false",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        "hero": {
+          "dataHeroMotionState": "static",
+          "dataHeroMotionRunning": "false",
+          "dataHeroMotionMode": "off",
+          "bgRendererState": "static",
+          "bgRendererRunning": "false",
+          "bgCanvas": {
+            "width": 300,
+            "height": 150,
+            "display": "block"
+          }
+        },
+        "scrollH": 2827
+      }
+    },
+    {
+      "name": "Off lifted: single live runtime activates in journey layer, statics hidden",
+      "pass": true,
+      "detail": {
+        "states": {
+          "journey": "live",
+          "journeyZone": "hero",
+          "hero": "live",
+          "heroReason": null,
+          "learn": "live",
+          "learnReason": null
+        },
+        "counts": {
+          "runtimes": 1,
+          "runtimeInJourney": true,
+          "runtimeInHeroAnchor": false,
+          "runtimeInHeroStage": false,
+          "runtimeRootsInHero": 0,
+          "canvasesInHeroAnchor": 0,
+          "runtimeCanvases": 1,
+          "heroCanvases": 1,
+          "totalCanvases": 2,
+          "shiftCanvases": 0,
+          "hopButtons": 1,
+          "shiftButtons": 0,
+          "visibleMascots": [
+            "lunes-runtime",
+            "lunes-runtime__canvas"
+          ],
+          "visibleStaticFallbacks": []
+        },
+        "root": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "mode": "live",
+          "interactive": "false",
+          "reducedMotion": "false",
+          "quiet": "false",
+          "paused": "false",
+          "suspended": "false",
+          "context": null,
+          "theme": "light",
+          "buffer": "157x157",
+          "fallbackReason": null,
+          "ariaHidden": "true",
+          "role": null,
+          "tabindexAttr": null,
+          "pointerEvents": "none",
+          "visibility": "visible",
+          "testMarker": null
+        },
+        "statics": {
+          "hero": "none",
+          "learn": "none"
+        },
+        "attrs": {
+          "motion": null,
+          "theme": "light",
+          "motionPaused": null
+        },
+        "http": {
+          "total": 11,
+          "runtimeChunks": [
+            "/_astro/runtime.kpecT3zi.js"
+          ],
+          "glb": [
+            "/mascot/lunes-mascot-v1.glb"
+          ],
+          "rig": [
+            "/mascot/lunes-rig-v1.json"
+          ],
+          "clips": [
+            "/mascot/lunes-clips-v1.json"
+          ],
+          "fallback": [
+            "/mascot/lunes-fallback-256.png"
+          ],
+          "fonts": [
+            "/fonts/tasaorbiter-latin.woff2",
+            "/fonts/museomoderno-latin.woff2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Off again: disposes runtime, restores both static anchors, no extra assets, layout height unchanged",
+      "pass": true,
+      "detail": {
+        "states": {
+          "journey": "static",
+          "journeyZone": "hero",
+          "hero": "static",
+          "heroReason": null,
+          "learn": "static",
+          "learnReason": null
+        },
+        "counts": {
+          "runtimes": 0,
+          "runtimeInJourney": false,
+          "runtimeInHeroAnchor": false,
+          "runtimeInHeroStage": false,
+          "runtimeRootsInHero": 0,
+          "canvasesInHeroAnchor": 0,
+          "runtimeCanvases": 0,
+          "heroCanvases": 1,
+          "totalCanvases": 1,
+          "shiftCanvases": 0,
+          "hopButtons": 1,
+          "shiftButtons": 0,
+          "visibleMascots": [
+            "hero-mascot-static",
+            "shift-mascot-static"
+          ],
+          "visibleStaticFallbacks": [
+            "hero-mascot-static",
+            "shift-mascot-static"
+          ]
+        },
+        "attrs": {
+          "motion": "off",
+          "theme": "light",
+          "motionPaused": null
+        },
+        "statics": {
+          "hero": "block",
+          "learn": "block"
+        },
+        "stage": "hidden",
+        "journey": {
+          "tag": "DIV",
+          "parentId": "main",
+          "isMainLastChild": true,
+          "ariaHidden": "true",
+          "position": "absolute",
+          "pointerEvents": "none",
+          "zIndex": "5",
+          "height": "0px",
+          "opacity": "1",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 0,
+            "top": 0,
+            "right": 1440,
+            "bottom": 0,
+            "left": 0
+          },
+          "childCount": 1
+        },
+        "hopButton": {
+          "hidden": true,
+          "disabled": true,
+          "display": "none",
+          "label": "Make the Lunes mascot hop",
+          "type": "button",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "pointerEvents": "auto",
+          "tabIndex": 0,
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "pauseButton": {
+          "hidden": true,
+          "disabled": false,
+          "display": "none",
+          "text": "Pause motion",
+          "pressed": "false",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          }
+        },
+        "hero": {
+          "dataHeroMotionState": "static",
+          "dataHeroMotionRunning": "false",
+          "dataHeroMotionMode": "off",
+          "bgRendererState": "static",
+          "bgRendererRunning": "false",
+          "bgCanvas": {
+            "width": 1065,
+            "height": 1172,
+            "display": "block"
+          }
+        },
+        "scrollH": 2827,
+        "http": {
+          "total": 11,
+          "runtimeChunks": [
+            "/_astro/runtime.kpecT3zi.js"
+          ],
+          "glb": [
+            "/mascot/lunes-mascot-v1.glb"
+          ],
+          "rig": [
+            "/mascot/lunes-rig-v1.json"
+          ],
+          "clips": [
+            "/mascot/lunes-clips-v1.json"
+          ],
+          "fallback": [
+            "/mascot/lunes-fallback-256.png"
+          ],
+          "fonts": [
+            "/fonts/tasaorbiter-latin.woff2",
+            "/fonts/museomoderno-latin.woff2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Off session: zero runtime exceptions or console errors",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "Hidden document initial: zero runtime/assets requests, statics remain visible",
+      "pass": true,
+      "detail": {
+        "docHidden": true,
+        "states": {
+          "journey": "static",
+          "journeyZone": "hero",
+          "hero": "static",
+          "heroReason": null,
+          "learn": "static",
+          "learnReason": null
+        },
+        "counts": {
+          "runtimes": 0,
+          "runtimeInJourney": false,
+          "runtimeInHeroAnchor": false,
+          "runtimeInHeroStage": false,
+          "runtimeRootsInHero": 0,
+          "canvasesInHeroAnchor": 0,
+          "runtimeCanvases": 0,
+          "heroCanvases": 1,
+          "totalCanvases": 1,
+          "shiftCanvases": 0,
+          "hopButtons": 1,
+          "shiftButtons": 0,
+          "visibleMascots": [
+            "hero-mascot-static",
+            "shift-mascot-static"
+          ],
+          "visibleStaticFallbacks": [
+            "hero-mascot-static",
+            "shift-mascot-static"
+          ]
+        },
+        "statics": {
+          "hero": "block",
+          "learn": "block"
+        },
+        "journey": {
+          "tag": "DIV",
+          "parentId": "main",
+          "isMainLastChild": true,
+          "ariaHidden": "true",
+          "position": "absolute",
+          "pointerEvents": "none",
+          "zIndex": "5",
+          "height": "0px",
+          "opacity": "1",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 0,
+            "top": 0,
+            "right": 1440,
+            "bottom": 0,
+            "left": 0
+          },
+          "childCount": 1
+        },
+        "hopButton": {
+          "hidden": true,
+          "disabled": true,
+          "display": "none",
+          "label": "Make the Lunes mascot hop",
+          "type": "button",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0,
+            "top": 0,
+            "right": 0,
+            "bottom": 0,
+            "left": 0
+          },
+          "pointerEvents": "auto",
+          "tabIndex": 0,
+          "bg": "rgba(0, 0, 0, 0)"
+        },
+        "pauseButton": {
+          "hidden": false,
+          "disabled": false,
+          "display": "flex",
+          "text": "Pause motion",
+          "pressed": "false",
+          "rect": {
+            "x": 1268.515625,
+            "y": 1528.640625,
+            "w": 107.484375,
+            "h": 44,
+            "top": 1528.640625,
+            "right": 1376,
+            "bottom": 1572.640625,
+            "left": 1268.515625
+          }
+        },
+        "hero": {
+          "dataHeroMotionState": "webgl",
+          "dataHeroMotionRunning": "false",
+          "dataHeroMotionMode": "expressive",
+          "bgRendererState": "webgl",
+          "bgRendererRunning": "false",
+          "bgCanvas": {
+            "width": 1065,
+            "height": 1172,
+            "display": "block"
+          }
+        },
+        "http": {
+          "total": 7,
+          "runtimeChunks": [],
+          "glb": [],
+          "rig": [],
+          "clips": [],
+          "fallback": [
+            "/mascot/lunes-fallback-256.png"
+          ],
+          "fonts": [
+            "/fonts/tasaorbiter-latin.woff2",
+            "/fonts/museomoderno-latin.woff2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Hidden document reveal: single live runtime activates, statics hidden",
+      "pass": true,
+      "detail": {
+        "visibleNow": {
+          "hidden": false,
+          "vis": "visible"
+        },
+        "states": {
+          "journey": "live",
+          "journeyZone": "hero",
+          "hero": "live",
+          "heroReason": null,
+          "learn": "live",
+          "learnReason": null
+        },
+        "counts": {
+          "runtimes": 1,
+          "runtimeInJourney": true,
+          "runtimeInHeroAnchor": false,
+          "runtimeInHeroStage": false,
+          "runtimeRootsInHero": 0,
+          "canvasesInHeroAnchor": 0,
+          "runtimeCanvases": 1,
+          "heroCanvases": 1,
+          "totalCanvases": 2,
+          "shiftCanvases": 0,
+          "hopButtons": 1,
+          "shiftButtons": 0,
+          "visibleMascots": [
+            "lunes-runtime",
+            "lunes-runtime__canvas"
+          ],
+          "visibleStaticFallbacks": []
+        },
+        "root": {
+          "rect": {
+            "x": 1176.47705078125,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.52392578125,
+            "bottom": 766.171875,
+            "left": 1176.47705078125
+          },
+          "mode": "live",
+          "interactive": "false",
+          "reducedMotion": "false",
+          "quiet": "false",
+          "paused": "false",
+          "suspended": "false",
+          "context": null,
+          "theme": "light",
+          "buffer": "157x157",
+          "fallbackReason": null,
+          "ariaHidden": "true",
+          "role": null,
+          "tabindexAttr": null,
+          "pointerEvents": "none",
+          "visibility": "visible",
+          "testMarker": null
+        },
+        "statics": {
+          "hero": "none",
+          "learn": "none"
+        },
+        "http": {
+          "total": 11,
+          "runtimeChunks": [
+            "/_astro/runtime.kpecT3zi.js"
+          ],
+          "glb": [
+            "/mascot/lunes-mascot-v1.glb"
+          ],
+          "rig": [
+            "/mascot/lunes-rig-v1.json"
+          ],
+          "clips": [
+            "/mascot/lunes-clips-v1.json"
+          ],
+          "fallback": [
+            "/mascot/lunes-fallback-256.png"
+          ],
+          "fonts": [
+            "/fonts/tasaorbiter-latin.woff2",
+            "/fonts/museomoderno-latin.woff2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Hidden doc session: zero runtime exceptions",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "screenshots": [
+    "checkpoint-04-desktop-live-hero.png",
+    "checkpoint-04-desktop-live-full.png",
+    "checkpoint-04-desktop-pointer-attention.png",
+    "checkpoint-04-desktop-hop-apex.png",
+    "checkpoint-04-desktop-hop-landing.png",
+    "checkpoint-04-desktop-hop-focus.png",
+    "checkpoint-04-desktop-paused.png",
+    "checkpoint-04-desktop-paused-midhop.png",
+    "checkpoint-04-desktop-dark-live.png",
+    "checkpoint-04-desktop-scrolled-shift.png",
+    "checkpoint-04-desktop-context-fallback.png",
+    "checkpoint-04-desktop-context-restored.png",
+    "checkpoint-04-mobile-live.png",
+    "checkpoint-04-mobile-live-full.png",
+    "checkpoint-04-desktop-reduced-static-full.png",
+    "checkpoint-04-desktop-off-static.png"
+  ],
+  "http": {
+    "live": {
+      "total": 11,
+      "runtimeChunks": [
+        "/_astro/runtime.kpecT3zi.js"
+      ],
+      "glb": [
+        "/mascot/lunes-mascot-v1.glb"
+      ],
+      "rig": [
+        "/mascot/lunes-rig-v1.json"
+      ],
+      "clips": [
+        "/mascot/lunes-clips-v1.json"
+      ],
+      "fallback": [
+        "/mascot/lunes-fallback-256.png"
+      ],
+      "fonts": [
+        "/fonts/museomoderno-latin.woff2",
+        "/fonts/tasaorbiter-latin.woff2"
+      ]
+    },
+    "liveFinal": {
+      "total": 11,
+      "runtimeChunks": [
+        "/_astro/runtime.kpecT3zi.js"
+      ],
+      "glb": [
+        "/mascot/lunes-mascot-v1.glb"
+      ],
+      "rig": [
+        "/mascot/lunes-rig-v1.json"
+      ],
+      "clips": [
+        "/mascot/lunes-clips-v1.json"
+      ],
+      "fallback": [
+        "/mascot/lunes-fallback-256.png"
+      ],
+      "fonts": [
+        "/fonts/museomoderno-latin.woff2",
+        "/fonts/tasaorbiter-latin.woff2"
+      ]
+    },
+    "mobile": {
+      "total": 11,
+      "runtimeChunks": [
+        "/_astro/runtime.kpecT3zi.js"
+      ],
+      "glb": [
+        "/mascot/lunes-mascot-v1.glb"
+      ],
+      "rig": [
+        "/mascot/lunes-rig-v1.json"
+      ],
+      "clips": [
+        "/mascot/lunes-clips-v1.json"
+      ],
+      "fallback": [
+        "/mascot/lunes-fallback-256.png"
+      ],
+      "fonts": [
+        "/fonts/tasaorbiter-latin.woff2",
+        "/fonts/museomoderno-latin.woff2"
+      ]
+    }
+  },
+  "notes": {},
+  "liveState": {
+    "readyState": "complete",
+    "scrollY": 0,
+    "innerW": 1440,
+    "innerH": 900,
+    "scrollW": 1440,
+    "scrollH": 2827,
+    "docHidden": false,
+    "states": {
+      "journey": "live",
+      "journeyZone": "hero",
+      "hero": "live",
+      "heroReason": null,
+      "learn": "live",
+      "learnReason": null
+    },
+    "counts": {
+      "runtimes": 1,
+      "runtimeInJourney": true,
+      "runtimeInHeroAnchor": false,
+      "runtimeInHeroStage": false,
+      "runtimeRootsInHero": 0,
+      "canvasesInHeroAnchor": 0,
+      "runtimeCanvases": 1,
+      "heroCanvases": 1,
+      "totalCanvases": 2,
+      "shiftCanvases": 0,
+      "hopButtons": 1,
+      "shiftButtons": 0,
+      "visibleMascots": [
+        "lunes-runtime",
+        "lunes-runtime__canvas"
+      ],
+      "visibleStaticFallbacks": []
+    },
+    "journey": {
+      "tag": "DIV",
+      "parentId": "main",
+      "isMainLastChild": true,
+      "ariaHidden": "true",
+      "position": "absolute",
+      "pointerEvents": "none",
+      "zIndex": "5",
+      "height": "0px",
+      "opacity": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 0,
+        "top": 0,
+        "right": 1440,
+        "bottom": 0,
+        "left": 0
+      },
+      "childCount": 1
+    },
+    "stage": {
+      "rect": {
+        "x": 1176.47705078125,
+        "y": 609.125,
+        "w": 157.046875,
+        "h": 157.046875,
+        "top": 609.125,
+        "right": 1333.52392578125,
+        "bottom": 766.171875,
+        "left": 1176.47705078125
+      },
+      "style": {
+        "width": "157.047px",
+        "height": "157.047px",
+        "transform": "translate3d(1176.48px, 609.125px, 0px)"
+      },
+      "visibility": "visible",
+      "pointerEvents": "none",
+      "ariaHidden": "true",
+      "clipPath": "none",
+      "overflow": "visible"
+    },
+    "mount": {
+      "rect": {
+        "x": 1176.47705078125,
+        "y": 609.125,
+        "w": 157.046875,
+        "h": 157.046875,
+        "top": 609.125,
+        "right": 1333.52392578125,
+        "bottom": 766.171875,
+        "left": 1176.47705078125
+      },
+      "childCount": 1
+    },
+    "heroStage": {
+      "rect": {
+        "x": 1176.4765625,
+        "y": 609.125,
+        "w": 157.046875,
+        "h": 157.046875,
+        "top": 609.125,
+        "right": 1333.5234375,
+        "bottom": 766.171875,
+        "left": 1176.4765625
+      },
+      "visibility": "visible",
+      "ariaHidden": "true",
+      "overflow": "visible"
+    },
+    "runtimeRoot": {
+      "rect": {
+        "x": 1176.47705078125,
+        "y": 609.125,
+        "w": 157.046875,
+        "h": 157.046875,
+        "top": 609.125,
+        "right": 1333.52392578125,
+        "bottom": 766.171875,
+        "left": 1176.47705078125
+      },
+      "mode": "live",
+      "interactive": "false",
+      "reducedMotion": "false",
+      "quiet": "false",
+      "paused": "false",
+      "suspended": "false",
+      "context": null,
+      "theme": "light",
+      "buffer": "157x157",
+      "fallbackReason": null,
+      "ariaHidden": "true",
+      "role": null,
+      "tabindexAttr": null,
+      "pointerEvents": "none",
+      "visibility": "visible",
+      "testMarker": null
+    },
+    "runtimeCanvas": {
+      "rect": {
+        "x": 1176.47705078125,
+        "y": 609.125,
+        "w": 157.046875,
+        "h": 157.046875,
+        "top": 609.125,
+        "right": 1333.52392578125,
+        "bottom": 766.171875,
+        "left": 1176.47705078125
+      },
+      "display": "block",
+      "widthAttr": 157,
+      "heightAttr": 157,
+      "pointerEvents": "none"
+    },
+    "runtimeFallback": {
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "display": "none",
+      "complete": true,
+      "naturalW": 0,
+      "src": null,
+      "srcset": null,
+      "sizes": null,
+      "alt": ""
+    },
+    "statics": {
+      "hero": {
+        "display": "none",
+        "visibility": "visible",
+        "complete": true,
+        "naturalW": 158,
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "alt": "",
+        "widthAttr": "512",
+        "heightAttr": "512",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "learn": {
+        "display": "none",
+        "visibility": "visible",
+        "complete": true,
+        "naturalW": 158,
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "alt": "",
+        "widthAttr": "512",
+        "heightAttr": "512",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    "heroAnchor": {
+      "rect": {
+        "x": 1200,
+        "y": 633.65625,
+        "w": 110,
+        "h": 107.59375,
+        "top": 633.65625,
+        "right": 1310,
+        "bottom": 741.25,
+        "left": 1200
+      },
+      "ariaHidden": null
+    },
+    "learnAnchor": {
+      "rect": {
+        "x": 1211,
+        "y": 2317.328125,
+        "w": 110,
+        "h": 107.59375,
+        "top": 2317.328125,
+        "right": 1321,
+        "bottom": 2424.921875,
+        "left": 1211
+      },
+      "rectToCard": {
+        "rightGap": 18,
+        "topGap": -269.59375,
+        "bottomOffset": 0,
+        "aboveCard": true,
+        "belowCard": false,
+        "cardRect": {
+          "x": 1042,
+          "y": 2423.921875,
+          "w": 298,
+          "h": 164,
+          "top": 2423.921875,
+          "right": 1340,
+          "bottom": 2587.921875,
+          "left": 1042
+        },
+        "cardBorder": {
+          "top": 1,
+          "right": 1,
+          "bottom": 1,
+          "left": 1
+        },
+        "cardPadRect": {
+          "top": 2424.921875,
+          "right": 1339,
+          "bottom": 2586.921875,
+          "left": 1043
+        }
+      },
+      "shiftWidthVar": "110px"
+    },
+    "shift": {
+      "rect": {
+        "x": 0,
+        "y": 1584.640625,
+        "w": 1440,
+        "h": 1132.875,
+        "top": 1584.640625,
+        "right": 1440,
+        "bottom": 2717.515625,
+        "left": 0
+      },
+      "radius": "32px",
+      "cardCount": 4,
+      "focusable": 0
+    },
+    "hopButton": {
+      "hidden": false,
+      "disabled": false,
+      "display": "block",
+      "label": "Make the Lunes mascot hop",
+      "type": "button",
+      "rect": {
+        "x": 1200,
+        "y": 633.65625,
+        "w": 110,
+        "h": 107.59375,
+        "top": 633.65625,
+        "right": 1310,
+        "bottom": 741.25,
+        "left": 1200
+      },
+      "pointerEvents": "auto",
+      "tabIndex": 0,
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    "pauseButton": {
+      "hidden": false,
+      "disabled": false,
+      "display": "flex",
+      "text": "Pause motion",
+      "pressed": "false",
+      "rect": {
+        "x": 1268.515625,
+        "y": 1528.640625,
+        "w": 107.484375,
+        "h": 44,
+        "top": 1528.640625,
+        "right": 1376,
+        "bottom": 1572.640625,
+        "left": 1268.515625
+      }
+    },
+    "cursor": {
+      "exists": true,
+      "active": "false",
+      "opacity": 0,
+      "inlineOpacity": "0",
+      "display": "block"
+    },
+    "attrs": {
+      "motion": null,
+      "theme": "light",
+      "motionPaused": null
+    },
+    "hero": {
+      "dataHeroMotionState": "webgl",
+      "dataHeroMotionRunning": "true",
+      "dataHeroMotionMode": "expressive",
+      "bgRendererState": "webgl",
+      "bgRendererRunning": "true",
+      "bgCanvas": {
+        "width": 1065,
+        "height": 1172,
+        "display": "block"
+      }
+    }
+  },
+  "pointer": {
+    "freePoint": {
+      "x": 60,
+      "y": 120,
+      "target": "hero"
+    },
+    "mascotCenter": {
+      "x": 1255,
+      "y": 687.453125
+    },
+    "mascotHit": {
+      "tag": "BUTTON",
+      "cls": "hero-mascot-hop",
+      "isHop": true
+    },
+    "freeCursor": {
+      "active": "true",
+      "opacity": 0.414,
+      "inline": "0.414",
+      "transform": "translate3d(46px, 106px, 0px) scale(1)"
+    },
+    "freeWaitMs": 87,
+    "mascotCursor": {
+      "active": "false",
+      "opacity": 0.004,
+      "inline": "0.004",
+      "transform": "translate3d(1215.6px, 661.39px, 0px) scale(1.456)"
+    },
+    "mascotWaitMs": 340
+  },
+  "hop": {
+    "clip": {
+      "x": 1035,
+      "y": 457,
+      "width": 430,
+      "height": 390
+    },
+    "mascotCenter": {
+      "x": 1255,
+      "y": 687.453125
+    },
+    "frames": [
+      {
+        "i": 0,
+        "targetMs": 55,
+        "elapsedMs": 317,
+        "file": "/tmp/opencode/cp04-hop-00.png"
+      },
+      {
+        "i": 1,
+        "targetMs": 115,
+        "elapsedMs": 611,
+        "file": "/tmp/opencode/cp04-hop-01.png"
+      },
+      {
+        "i": 2,
+        "targetMs": 175,
+        "elapsedMs": 862,
+        "file": "/tmp/opencode/cp04-hop-02.png"
+      },
+      {
+        "i": 3,
+        "targetMs": 235,
+        "elapsedMs": 1116,
+        "file": "/tmp/opencode/cp04-hop-03.png"
+      },
+      {
+        "i": 4,
+        "targetMs": 295,
+        "elapsedMs": 1405,
+        "file": "/tmp/opencode/cp04-hop-04.png"
+      },
+      {
+        "i": 5,
+        "targetMs": 355,
+        "elapsedMs": 1682,
+        "file": "/tmp/opencode/cp04-hop-05.png"
+      },
+      {
+        "i": 6,
+        "targetMs": 415,
+        "elapsedMs": 1941,
+        "file": "/tmp/opencode/cp04-hop-06.png"
+      },
+      {
+        "i": 7,
+        "targetMs": 475,
+        "elapsedMs": 2193,
+        "file": "/tmp/opencode/cp04-hop-07.png"
+      },
+      {
+        "i": 8,
+        "targetMs": 535,
+        "elapsedMs": 2473,
+        "file": "/tmp/opencode/cp04-hop-08.png"
+      },
+      {
+        "i": 9,
+        "targetMs": 595,
+        "elapsedMs": 2754,
+        "file": "/tmp/opencode/cp04-hop-09.png"
+      },
+      {
+        "i": 10,
+        "targetMs": 655,
+        "elapsedMs": 3022,
+        "file": "/tmp/opencode/cp04-hop-10.png"
+      },
+      {
+        "i": 11,
+        "targetMs": 715,
+        "elapsedMs": 3294,
+        "file": "/tmp/opencode/cp04-hop-11.png"
+      },
+      {
+        "i": 12,
+        "targetMs": 790,
+        "elapsedMs": 3563,
+        "file": "/tmp/opencode/cp04-hop-12.png"
+      },
+      {
+        "i": 13,
+        "targetMs": 870,
+        "elapsedMs": 3826,
+        "file": "/tmp/opencode/cp04-hop-13.png"
+      },
+      {
+        "i": 14,
+        "targetMs": 980,
+        "elapsedMs": 4159,
+        "file": "/tmp/opencode/cp04-hop-14.png"
+      }
+    ],
+    "after": {
+      "states": {
+        "journey": "live",
+        "journeyZone": "hero",
+        "hero": "live",
+        "heroReason": null,
+        "learn": "live",
+        "learnReason": null
+      },
+      "root": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "mode": "live",
+        "interactive": "false",
+        "reducedMotion": "false",
+        "quiet": "false",
+        "paused": "false",
+        "suspended": "false",
+        "context": null,
+        "theme": "light",
+        "buffer": "157x157",
+        "fallbackReason": null,
+        "ariaHidden": "true",
+        "role": null,
+        "tabindexAttr": null,
+        "pointerEvents": "none",
+        "visibility": "visible",
+        "testMarker": null
+      },
+      "hero": {
+        "dataHeroMotionState": "webgl",
+        "dataHeroMotionRunning": "true",
+        "dataHeroMotionMode": "expressive",
+        "bgRendererState": "webgl",
+        "bgRendererRunning": "true",
+        "bgCanvas": {
+          "width": 905,
+          "height": 996,
+          "display": "block"
+        }
+      },
+      "hopButton": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "label": "Make the Lunes mascot hop",
+        "type": "button",
+        "rect": {
+          "x": 1200,
+          "y": 633.65625,
+          "w": 110,
+          "h": 107.59375,
+          "top": 633.65625,
+          "right": 1310,
+          "bottom": 741.25,
+          "left": 1200
+        },
+        "pointerEvents": "auto",
+        "tabIndex": 0,
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    }
+  },
+  "focus": {
+    "focused": {
+      "tag": "BUTTON",
+      "cls": "hero-mascot-hop",
+      "label": "Make the Lunes mascot hop",
+      "isHop": true,
+      "active": true,
+      "id": "",
+      "hopDisabled": false,
+      "scrollY": 0
+    },
+    "focusStyle": {
+      "outlineStyle": "solid",
+      "outlineWidth": "2px",
+      "outlineColor": "rgb(135, 61, 32)",
+      "outlineOffset": "3px",
+      "focusVisible": true,
+      "disabled": false,
+      "visibility": "visible"
+    },
+    "tabs": 5,
+    "focusTrail": [
+      {
+        "tag": "A",
+        "cls": "wordmark",
+        "label": null,
+        "isHop": false,
+        "active": false,
+        "id": "",
+        "hopDisabled": false,
+        "scrollY": 0
+      },
+      {
+        "tag": "A",
+        "cls": "nav-link",
+        "label": null,
+        "isHop": false,
+        "active": false,
+        "id": "",
+        "hopDisabled": false,
+        "scrollY": 0
+      },
+      {
+        "tag": "A",
+        "cls": "button primary header-cta",
+        "label": null,
+        "isHop": false,
+        "active": false,
+        "id": "",
+        "hopDisabled": false,
+        "scrollY": 0
+      },
+      {
+        "tag": "A",
+        "cls": "button primary hero-cta-primary",
+        "label": null,
+        "isHop": false,
+        "active": false,
+        "id": "",
+        "hopDisabled": false,
+        "scrollY": 0
+      },
+      {
+        "tag": "BUTTON",
+        "cls": "hero-mascot-hop",
+        "label": "Make the Lunes mascot hop",
+        "isHop": true,
+        "active": true,
+        "id": "",
+        "hopDisabled": false,
+        "scrollY": 0
+      }
+    ],
+    "afterEnter": {
+      "hopClicks": 1,
+      "path": "/",
+      "pathBeforeEnter": "/",
+      "states": {
+        "journey": "live",
+        "journeyZone": "hero",
+        "hero": "live",
+        "heroReason": null,
+        "learn": "live",
+        "learnReason": null
+      },
+      "hopDisabled": false
+    }
+  },
+  "pause": {
+    "paused": {
+      "states": {
+        "journey": "live",
+        "journeyZone": "hero",
+        "hero": "live",
+        "heroReason": null,
+        "learn": "live",
+        "learnReason": null
+      },
+      "root": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "mode": "live",
+        "interactive": "false",
+        "reducedMotion": "false",
+        "quiet": "false",
+        "paused": "true",
+        "suspended": "false",
+        "context": null,
+        "theme": "light",
+        "buffer": "157x157",
+        "fallbackReason": null,
+        "ariaHidden": "true",
+        "role": null,
+        "tabindexAttr": null,
+        "pointerEvents": "none",
+        "visibility": "visible",
+        "testMarker": null
+      },
+      "pauseButton": {
+        "hidden": false,
+        "disabled": false,
+        "display": "flex",
+        "text": "Resume motion",
+        "pressed": "true",
+        "rect": {
+          "x": 1256.4375,
+          "y": 1528.640625,
+          "w": 119.5625,
+          "h": 44,
+          "top": 1528.640625,
+          "right": 1376,
+          "bottom": 1572.640625,
+          "left": 1256.4375
+        }
+      },
+      "attrs": {
+        "motion": null,
+        "theme": "light",
+        "motionPaused": "true"
+      },
+      "hero": {
+        "dataHeroMotionState": "paused",
+        "dataHeroMotionRunning": "false",
+        "dataHeroMotionMode": "expressive",
+        "bgRendererState": "paused",
+        "bgRendererRunning": "false",
+        "bgCanvas": {
+          "width": 654,
+          "height": 720,
+          "display": "block"
+        }
+      },
+      "hopButton": {
+        "hidden": false,
+        "disabled": true,
+        "display": "block",
+        "label": "Make the Lunes mascot hop",
+        "type": "button",
+        "rect": {
+          "x": 1200,
+          "y": 633.65625,
+          "w": 110,
+          "h": 107.59375,
+          "top": 633.65625,
+          "right": 1310,
+          "bottom": 741.25,
+          "left": 1200
+        },
+        "pointerEvents": "auto",
+        "tabIndex": 0,
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    },
+    "frozenDiff": {
+      "sameSize": true,
+      "width": 178,
+      "height": 178,
+      "maxDelta": 4,
+      "meanDelta": 0.3777,
+      "changedPixels": 10061,
+      "changedPixelsOver4": 0,
+      "changedRatio": 0.317542,
+      "changedRatioOver4": 0
+    },
+    "resumed": {
+      "states": {
+        "journey": "live",
+        "journeyZone": "hero",
+        "hero": "live",
+        "heroReason": null,
+        "learn": "live",
+        "learnReason": null
+      },
+      "root": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "mode": "live",
+        "interactive": "false",
+        "reducedMotion": "false",
+        "quiet": "false",
+        "paused": "false",
+        "suspended": "false",
+        "context": null,
+        "theme": "light",
+        "buffer": "157x157",
+        "fallbackReason": null,
+        "ariaHidden": "true",
+        "role": null,
+        "tabindexAttr": null,
+        "pointerEvents": "none",
+        "visibility": "visible",
+        "testMarker": null
+      },
+      "pauseButton": {
+        "hidden": false,
+        "disabled": false,
+        "display": "flex",
+        "text": "Pause motion",
+        "pressed": "false",
+        "rect": {
+          "x": 1268.515625,
+          "y": 1528.640625,
+          "w": 107.484375,
+          "h": 44,
+          "top": 1528.640625,
+          "right": 1376,
+          "bottom": 1572.640625,
+          "left": 1268.515625
+        }
+      },
+      "attrs": {
+        "motion": null,
+        "theme": "light",
+        "motionPaused": null
+      },
+      "hero": {
+        "dataHeroMotionState": "webgl",
+        "dataHeroMotionRunning": "true",
+        "dataHeroMotionMode": "expressive",
+        "bgRendererState": "webgl",
+        "bgRendererRunning": "true",
+        "bgCanvas": {
+          "width": 1065,
+          "height": 1172,
+          "display": "block"
+        }
+      },
+      "hopButton": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "label": "Make the Lunes mascot hop",
+        "type": "button",
+        "rect": {
+          "x": 1200,
+          "y": 633.65625,
+          "w": 110,
+          "h": 107.59375,
+          "top": 633.65625,
+          "right": 1310,
+          "bottom": 741.25,
+          "left": 1200
+        },
+        "pointerEvents": "auto",
+        "tabIndex": 0,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "diff": {
+        "sameSize": true,
+        "width": 178,
+        "height": 178,
+        "maxDelta": 88,
+        "meanDelta": 1.6325,
+        "changedPixels": 18872,
+        "changedPixelsOver4": 1109,
+        "changedRatio": 0.595632,
+        "changedRatioOver4": 0.035002
+      }
+    },
+    "mid": {
+      "states": {
+        "journey": "live",
+        "journeyZone": "hero",
+        "hero": "live",
+        "heroReason": null,
+        "learn": "live",
+        "learnReason": null
+      },
+      "root": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "mode": "live",
+        "interactive": "false",
+        "reducedMotion": "false",
+        "quiet": "false",
+        "paused": "true",
+        "suspended": "false",
+        "context": null,
+        "theme": "light",
+        "buffer": "157x157",
+        "fallbackReason": null,
+        "ariaHidden": "true",
+        "role": null,
+        "tabindexAttr": null,
+        "pointerEvents": "none",
+        "visibility": "visible",
+        "testMarker": null
+      },
+      "diff": {
+        "sameSize": true,
+        "width": 178,
+        "height": 178,
+        "maxDelta": 3,
+        "meanDelta": 0.2754,
+        "changedPixels": 8133,
+        "changedPixelsOver4": 0,
+        "changedRatio": 0.256691,
+        "changedRatioOver4": 0
+      }
+    }
+  },
+  "scroll": {
+    "scrolled": {
+      "scrollY": 1927,
+      "states": {
+        "journey": "live",
+        "journeyZone": "hero",
+        "hero": "live",
+        "heroReason": null,
+        "learn": "live",
+        "learnReason": null
+      },
+      "counts": {
+        "runtimes": 1,
+        "runtimeInJourney": true,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 1,
+        "heroCanvases": 1,
+        "totalCanvases": 2,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "lunes-runtime",
+          "lunes-runtime__canvas"
+        ],
+        "visibleStaticFallbacks": []
+      },
+      "root": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": -1317.875,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": -1317.875,
+          "right": 1333.52392578125,
+          "bottom": -1160.828125,
+          "left": 1176.47705078125
+        },
+        "mode": "live",
+        "interactive": "false",
+        "reducedMotion": "false",
+        "quiet": "false",
+        "paused": "false",
+        "suspended": "true",
+        "context": null,
+        "theme": "light",
+        "buffer": "157x157",
+        "fallbackReason": null,
+        "ariaHidden": "true",
+        "role": null,
+        "tabindexAttr": null,
+        "pointerEvents": "none",
+        "visibility": "visible",
+        "testMarker": "primary"
+      },
+      "stage": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": -1317.875,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": -1317.875,
+          "right": 1333.52392578125,
+          "bottom": -1160.828125,
+          "left": 1176.47705078125
+        },
+        "style": {
+          "width": "157.047px",
+          "height": "157.047px",
+          "transform": "translate3d(1176.48px, 609.125px, 0px)"
+        },
+        "visibility": "visible",
+        "pointerEvents": "none",
+        "ariaHidden": "true",
+        "clipPath": "none",
+        "overflow": "visible"
+      },
+      "heroStage": {
+        "rect": {
+          "x": 1176.4765625,
+          "y": -1317.875,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": -1317.875,
+          "right": 1333.5234375,
+          "bottom": -1160.828125,
+          "left": 1176.4765625
+        },
+        "visibility": "visible",
+        "ariaHidden": "true",
+        "overflow": "visible"
+      },
+      "statics": {
+        "hero": "none",
+        "learn": "none"
+      },
+      "journey": {
+        "tag": "DIV",
+        "parentId": "main",
+        "isMainLastChild": true,
+        "ariaHidden": "true",
+        "position": "absolute",
+        "pointerEvents": "none",
+        "zIndex": "5",
+        "height": "0px",
+        "opacity": "1",
+        "rect": {
+          "x": 0,
+          "y": -1927,
+          "w": 1440,
+          "h": 0,
+          "top": -1927,
+          "right": 1440,
+          "bottom": -1927,
+          "left": 0
+        },
+        "childCount": 1
+      }
+    },
+    "back": {
+      "scrollY": 0,
+      "states": {
+        "journey": "live",
+        "journeyZone": "hero",
+        "hero": "live",
+        "heroReason": null,
+        "learn": "live",
+        "learnReason": null
+      },
+      "root": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "mode": "live",
+        "interactive": "false",
+        "reducedMotion": "false",
+        "quiet": "false",
+        "paused": "false",
+        "suspended": "false",
+        "context": null,
+        "theme": "light",
+        "buffer": "157x157",
+        "fallbackReason": null,
+        "ariaHidden": "true",
+        "role": null,
+        "tabindexAttr": null,
+        "pointerEvents": "none",
+        "visibility": "visible",
+        "testMarker": "primary"
+      },
+      "stats": {
+        "total": 11,
+        "runtimeChunks": [
+          "/_astro/runtime.kpecT3zi.js"
+        ],
+        "glb": [
+          "/mascot/lunes-mascot-v1.glb"
+        ],
+        "rig": [
+          "/mascot/lunes-rig-v1.json"
+        ],
+        "clips": [
+          "/mascot/lunes-clips-v1.json"
+        ],
+        "fallback": [
+          "/mascot/lunes-fallback-256.png"
+        ],
+        "fonts": [
+          "/fonts/museomoderno-latin.woff2",
+          "/fonts/tasaorbiter-latin.woff2"
+        ]
+      }
+    }
+  },
+  "contextLoss": {
+    "lost": {
+      "ok": true
+    },
+    "fallback": {
+      "states": {
+        "journey": "runtime-fallback",
+        "journeyZone": "hero",
+        "hero": "runtime-fallback",
+        "heroReason": "context-lost",
+        "learn": "runtime-fallback",
+        "learnReason": "context-lost"
+      },
+      "counts": {
+        "runtimes": 1,
+        "runtimeInJourney": true,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 1,
+        "heroCanvases": 1,
+        "totalCanvases": 2,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "lunes-runtime",
+          "lunes-runtime__fallback"
+        ],
+        "visibleStaticFallbacks": []
+      },
+      "root": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "mode": "fallback",
+        "interactive": "false",
+        "reducedMotion": "false",
+        "quiet": "false",
+        "paused": "false",
+        "suspended": "false",
+        "context": "lost",
+        "theme": "light",
+        "buffer": "157x157",
+        "fallbackReason": "context-lost",
+        "ariaHidden": "true",
+        "role": null,
+        "tabindexAttr": null,
+        "pointerEvents": "none",
+        "visibility": "visible",
+        "testMarker": "primary"
+      },
+      "runtimeFallback": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "display": "block",
+        "complete": true,
+        "naturalW": 157,
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "157px",
+        "alt": ""
+      },
+      "runtimeCanvas": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "display": "none",
+        "widthAttr": 157,
+        "heightAttr": 157,
+        "pointerEvents": "none"
+      },
+      "statics": {
+        "hero": "none",
+        "learn": "none"
+      },
+      "stage": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "style": {
+          "width": "157.047px",
+          "height": "157.047px",
+          "transform": "translate3d(1176.48px, 609.125px, 0px)"
+        },
+        "visibility": "visible",
+        "pointerEvents": "none",
+        "ariaHidden": "true",
+        "clipPath": "none",
+        "overflow": "visible"
+      },
+      "hopButton": {
+        "hidden": true,
+        "disabled": true,
+        "display": "none",
+        "label": "Make the Lunes mascot hop",
+        "type": "button",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "pointerEvents": "auto",
+        "tabIndex": 0,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "pauseButton": {
+        "hidden": false,
+        "disabled": false,
+        "display": "flex",
+        "text": "Pause motion",
+        "pressed": "false",
+        "rect": {
+          "x": 1268.515625,
+          "y": 1528.640625,
+          "w": 107.484375,
+          "h": 44,
+          "top": 1528.640625,
+          "right": 1376,
+          "bottom": 1572.640625,
+          "left": 1268.515625
+        }
+      },
+      "hero": {
+        "dataHeroMotionState": "webgl",
+        "dataHeroMotionRunning": "true",
+        "dataHeroMotionMode": "expressive",
+        "bgRendererState": "webgl",
+        "bgRendererRunning": "true",
+        "bgCanvas": {
+          "width": 770,
+          "height": 847,
+          "display": "block"
+        }
+      }
+    },
+    "restored": {
+      "states": {
+        "journey": "live",
+        "journeyZone": "hero",
+        "hero": "live",
+        "heroReason": null,
+        "learn": "live",
+        "learnReason": null
+      },
+      "counts": {
+        "runtimes": 1,
+        "runtimeInJourney": true,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 1,
+        "heroCanvases": 1,
+        "totalCanvases": 2,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "lunes-runtime",
+          "lunes-runtime__canvas"
+        ],
+        "visibleStaticFallbacks": []
+      },
+      "root": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "mode": "live",
+        "interactive": "false",
+        "reducedMotion": "false",
+        "quiet": "false",
+        "paused": "false",
+        "suspended": "false",
+        "context": null,
+        "theme": "light",
+        "buffer": "157x157",
+        "fallbackReason": null,
+        "ariaHidden": "true",
+        "role": null,
+        "tabindexAttr": null,
+        "pointerEvents": "none",
+        "visibility": "visible",
+        "testMarker": "primary"
+      },
+      "runtimeFallback": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "display": "none",
+        "complete": true,
+        "naturalW": 157,
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "157px",
+        "alt": ""
+      },
+      "runtimeCanvas": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "display": "block",
+        "widthAttr": 157,
+        "heightAttr": 157,
+        "pointerEvents": "none"
+      },
+      "hopButton": {
+        "hidden": false,
+        "disabled": false,
+        "display": "block",
+        "label": "Make the Lunes mascot hop",
+        "type": "button",
+        "rect": {
+          "x": 1200,
+          "y": 633.65625,
+          "w": 110,
+          "h": 107.59375,
+          "top": 633.65625,
+          "right": 1310,
+          "bottom": 741.25,
+          "left": 1200
+        },
+        "pointerEvents": "auto",
+        "tabIndex": 0,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "hero": {
+        "dataHeroMotionState": "webgl",
+        "dataHeroMotionRunning": "true",
+        "dataHeroMotionMode": "expressive",
+        "bgRendererState": "webgl",
+        "bgRendererRunning": "true",
+        "bgCanvas": {
+          "width": 770,
+          "height": 847,
+          "display": "block"
+        }
+      },
+      "http": {
+        "total": 11,
+        "runtimeChunks": [
+          "/_astro/runtime.kpecT3zi.js"
+        ],
+        "glb": [
+          "/mascot/lunes-mascot-v1.glb"
+        ],
+        "rig": [
+          "/mascot/lunes-rig-v1.json"
+        ],
+        "clips": [
+          "/mascot/lunes-clips-v1.json"
+        ],
+        "fallback": [
+          "/mascot/lunes-fallback-256.png"
+        ],
+        "fonts": [
+          "/fonts/museomoderno-latin.woff2",
+          "/fonts/tasaorbiter-latin.woff2"
+        ]
+      }
+    }
+  },
+  "mobileLive": {
+    "readyState": "complete",
+    "scrollY": 0,
+    "innerW": 390,
+    "innerH": 844,
+    "scrollW": 390,
+    "scrollH": 2020,
+    "docHidden": false,
+    "states": {
+      "journey": "live",
+      "journeyZone": "hero",
+      "hero": "live",
+      "heroReason": null,
+      "learn": "live",
+      "learnReason": null
+    },
+    "counts": {
+      "runtimes": 1,
+      "runtimeInJourney": true,
+      "runtimeInHeroAnchor": false,
+      "runtimeInHeroStage": false,
+      "runtimeRootsInHero": 0,
+      "canvasesInHeroAnchor": 0,
+      "runtimeCanvases": 1,
+      "heroCanvases": 1,
+      "totalCanvases": 2,
+      "shiftCanvases": 0,
+      "hopButtons": 1,
+      "shiftButtons": 0,
+      "visibleMascots": [
+        "lunes-runtime",
+        "lunes-runtime__canvas"
+      ],
+      "visibleStaticFallbacks": []
+    },
+    "journey": {
+      "tag": "DIV",
+      "parentId": "main",
+      "isMainLastChild": true,
+      "ariaHidden": "true",
+      "position": "absolute",
+      "pointerEvents": "none",
+      "zIndex": "5",
+      "height": "0px",
+      "opacity": "1",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 390,
+        "h": 0,
+        "top": 0,
+        "right": 390,
+        "bottom": 0,
+        "left": 0
+      },
+      "childCount": 1
+    },
+    "stage": {
+      "rect": {
+        "x": 260.875,
+        "y": 426.2030029296875,
+        "w": 114.21875,
+        "h": 114.21875,
+        "top": 426.2030029296875,
+        "right": 375.09375,
+        "bottom": 540.4217529296875,
+        "left": 260.875
+      },
+      "style": {
+        "width": "114.219px",
+        "height": "114.219px",
+        "transform": "translate3d(260.875px, 426.203px, 0px)"
+      },
+      "visibility": "visible",
+      "pointerEvents": "none",
+      "ariaHidden": "true",
+      "clipPath": "none",
+      "overflow": "visible"
+    },
+    "mount": {
+      "rect": {
+        "x": 260.875,
+        "y": 426.2030029296875,
+        "w": 114.21875,
+        "h": 114.21875,
+        "top": 426.2030029296875,
+        "right": 375.09375,
+        "bottom": 540.4217529296875,
+        "left": 260.875
+      },
+      "childCount": 1
+    },
+    "heroStage": {
+      "rect": {
+        "x": 260.875,
+        "y": 426.203125,
+        "w": 114.21875,
+        "h": 114.21875,
+        "top": 426.203125,
+        "right": 375.09375,
+        "bottom": 540.421875,
+        "left": 260.875
+      },
+      "visibility": "visible",
+      "ariaHidden": "true",
+      "overflow": "visible"
+    },
+    "runtimeRoot": {
+      "rect": {
+        "x": 260.875,
+        "y": 426.2030029296875,
+        "w": 114.21875,
+        "h": 114.21875,
+        "top": 426.2030029296875,
+        "right": 375.09375,
+        "bottom": 540.4217529296875,
+        "left": 260.875
+      },
+      "mode": "live",
+      "interactive": "false",
+      "reducedMotion": "false",
+      "quiet": "false",
+      "paused": "false",
+      "suspended": "false",
+      "context": null,
+      "theme": "light",
+      "buffer": "114x114",
+      "fallbackReason": null,
+      "ariaHidden": "true",
+      "role": null,
+      "tabindexAttr": null,
+      "pointerEvents": "none",
+      "visibility": "visible",
+      "testMarker": null
+    },
+    "runtimeCanvas": {
+      "rect": {
+        "x": 260.875,
+        "y": 426.2030029296875,
+        "w": 114.21875,
+        "h": 114.21875,
+        "top": 426.2030029296875,
+        "right": 375.09375,
+        "bottom": 540.4217529296875,
+        "left": 260.875
+      },
+      "display": "block",
+      "widthAttr": 114,
+      "heightAttr": 114,
+      "pointerEvents": "none"
+    },
+    "runtimeFallback": {
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0,
+        "left": 0
+      },
+      "display": "none",
+      "complete": true,
+      "naturalW": 0,
+      "src": null,
+      "srcset": null,
+      "sizes": null,
+      "alt": ""
+    },
+    "statics": {
+      "hero": {
+        "display": "none",
+        "visibility": "visible",
+        "complete": true,
+        "naturalW": 115,
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "alt": "",
+        "widthAttr": "512",
+        "heightAttr": "512",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "learn": {
+        "display": "none",
+        "visibility": "visible",
+        "complete": true,
+        "naturalW": 115,
+        "src": "/mascot/lunes-fallback-512.png",
+        "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+        "sizes": "(max-width: 640px) 115px, 158px",
+        "alt": "",
+        "widthAttr": "512",
+        "heightAttr": "512",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      }
+    },
+    "heroAnchor": {
+      "rect": {
+        "x": 277.984375,
+        "y": 444.046875,
+        "w": 80,
+        "h": 78.25,
+        "top": 444.046875,
+        "right": 357.984375,
+        "bottom": 522.296875,
+        "left": 277.984375
+      },
+      "ariaHidden": null
+    },
+    "learnAnchor": {
+      "rect": {
+        "x": 277,
+        "y": 1775.84375,
+        "w": 80,
+        "h": 78.25,
+        "top": 1775.84375,
+        "right": 357,
+        "bottom": 1854.09375,
+        "left": 277
+      },
+      "rectToCard": {
+        "rightGap": 12,
+        "topGap": 10,
+        "bottomOffset": 243.734375,
+        "aboveCard": false,
+        "belowCard": true,
+        "cardRect": {
+          "x": 201,
+          "y": 1609.359375,
+          "w": 169,
+          "h": 157.484375,
+          "top": 1609.359375,
+          "right": 370,
+          "bottom": 1766.84375,
+          "left": 201
+        },
+        "cardBorder": {
+          "top": 1,
+          "right": 1,
+          "bottom": 1,
+          "left": 1
+        },
+        "cardPadRect": {
+          "top": 1610.359375,
+          "right": 369,
+          "bottom": 1765.84375,
+          "left": 202
+        }
+      },
+      "shiftWidthVar": "80px"
+    },
+    "shift": {
+      "rect": {
+        "x": 0,
+        "y": 810.53125,
+        "w": 390,
+        "h": 1100.3125,
+        "top": 810.53125,
+        "right": 390,
+        "bottom": 1910.84375,
+        "left": 0
+      },
+      "radius": "24px",
+      "cardCount": 4,
+      "focusable": 0
+    },
+    "hopButton": {
+      "hidden": false,
+      "disabled": false,
+      "display": "block",
+      "label": "Make the Lunes mascot hop",
+      "type": "button",
+      "rect": {
+        "x": 277.984375,
+        "y": 444.046875,
+        "w": 80,
+        "h": 78.25,
+        "top": 444.046875,
+        "right": 357.984375,
+        "bottom": 522.296875,
+        "left": 277.984375
+      },
+      "pointerEvents": "auto",
+      "tabIndex": 0,
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    "pauseButton": {
+      "hidden": false,
+      "disabled": false,
+      "display": "flex",
+      "text": "Pause motion",
+      "pressed": "false",
+      "rect": {
+        "x": 262.515625,
+        "y": 758.53125,
+        "w": 107.484375,
+        "h": 44,
+        "top": 758.53125,
+        "right": 370,
+        "bottom": 802.53125,
+        "left": 262.515625
+      }
+    },
+    "cursor": {
+      "exists": true,
+      "active": "false",
+      "opacity": 0,
+      "inlineOpacity": "0",
+      "display": "none"
+    },
+    "attrs": {
+      "motion": null,
+      "theme": "light",
+      "motionPaused": null
+    },
+    "hero": {
+      "dataHeroMotionState": "webgl",
+      "dataHeroMotionRunning": "true",
+      "dataHeroMotionMode": "expressive",
+      "bgRendererState": "webgl",
+      "bgRendererRunning": "true",
+      "bgCanvas": {
+        "width": 390,
+        "height": 810,
+        "display": "block"
+      }
+    }
+  },
+  "reduced": {
+    "initial": {
+      "states": {
+        "journey": "static",
+        "journeyZone": "hero",
+        "hero": "static",
+        "heroReason": null,
+        "learn": "static",
+        "learnReason": null
+      },
+      "counts": {
+        "runtimes": 0,
+        "runtimeInJourney": false,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 0,
+        "heroCanvases": 1,
+        "totalCanvases": 1,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "hero-mascot-static",
+          "shift-mascot-static"
+        ],
+        "visibleStaticFallbacks": [
+          "hero-mascot-static",
+          "shift-mascot-static"
+        ]
+      },
+      "statics": {
+        "hero": {
+          "display": "block",
+          "visibility": "visible",
+          "complete": true,
+          "naturalW": 158,
+          "src": "/mascot/lunes-fallback-512.png",
+          "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+          "sizes": "(max-width: 640px) 115px, 158px",
+          "alt": "",
+          "widthAttr": "512",
+          "heightAttr": "512",
+          "rect": {
+            "x": 1176.4765625,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.5234375,
+            "bottom": 766.171875,
+            "left": 1176.4765625
+          }
+        },
+        "learn": {
+          "display": "block",
+          "visibility": "visible",
+          "complete": true,
+          "naturalW": 158,
+          "src": "/mascot/lunes-fallback-512.png",
+          "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+          "sizes": "(max-width: 640px) 115px, 158px",
+          "alt": "",
+          "widthAttr": "512",
+          "heightAttr": "512",
+          "rect": {
+            "x": 1211,
+            "y": 2317.328125,
+            "w": 110,
+            "h": 107.59375,
+            "top": 2317.328125,
+            "right": 1321,
+            "bottom": 2424.921875,
+            "left": 1211
+          }
+        }
+      },
+      "stage": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "style": {
+          "width": "157.047px",
+          "height": "157.047px",
+          "transform": "translate3d(1176.48px, 609.125px, 0px)"
+        },
+        "visibility": "hidden",
+        "pointerEvents": "none",
+        "ariaHidden": "true",
+        "clipPath": "none",
+        "overflow": "visible"
+      },
+      "journey": {
+        "tag": "DIV",
+        "parentId": "main",
+        "isMainLastChild": true,
+        "ariaHidden": "true",
+        "position": "absolute",
+        "pointerEvents": "none",
+        "zIndex": "5",
+        "height": "0px",
+        "opacity": "1",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 0,
+          "top": 0,
+          "right": 1440,
+          "bottom": 0,
+          "left": 0
+        },
+        "childCount": 1
+      },
+      "hopButton": {
+        "hidden": true,
+        "disabled": true,
+        "display": "none",
+        "label": "Make the Lunes mascot hop",
+        "type": "button",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "pointerEvents": "auto",
+        "tabIndex": 0,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "pauseButton": {
+        "hidden": true,
+        "disabled": false,
+        "display": "none",
+        "text": "Pause motion",
+        "pressed": "false",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "hero": {
+        "dataHeroMotionState": "static",
+        "dataHeroMotionRunning": "false",
+        "dataHeroMotionMode": "reduced",
+        "bgRendererState": "static",
+        "bgRendererRunning": "false",
+        "bgCanvas": {
+          "width": 300,
+          "height": 150,
+          "display": "block"
+        }
+      }
+    },
+    "http": {
+      "total": 7,
+      "runtimeChunks": [],
+      "glb": [],
+      "rig": [],
+      "clips": [],
+      "fallback": [
+        "/mascot/lunes-fallback-256.png"
+      ],
+      "fonts": [
+        "/fonts/tasaorbiter-latin.woff2",
+        "/fonts/museomoderno-latin.woff2"
+      ]
+    },
+    "live": {
+      "states": {
+        "journey": "live",
+        "journeyZone": "hero",
+        "hero": "live",
+        "heroReason": null,
+        "learn": "live",
+        "learnReason": null
+      },
+      "counts": {
+        "runtimes": 1,
+        "runtimeInJourney": true,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 1,
+        "heroCanvases": 1,
+        "totalCanvases": 2,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "lunes-runtime",
+          "lunes-runtime__canvas"
+        ],
+        "visibleStaticFallbacks": []
+      },
+      "root": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "mode": "live",
+        "interactive": "false",
+        "reducedMotion": "false",
+        "quiet": "false",
+        "paused": "false",
+        "suspended": "false",
+        "context": null,
+        "theme": "light",
+        "buffer": "157x157",
+        "fallbackReason": null,
+        "ariaHidden": "true",
+        "role": null,
+        "tabindexAttr": null,
+        "pointerEvents": "none",
+        "visibility": "visible",
+        "testMarker": null
+      },
+      "statics": {
+        "hero": "none",
+        "learn": "none"
+      },
+      "http": {
+        "total": 11,
+        "runtimeChunks": [
+          "/_astro/runtime.kpecT3zi.js"
+        ],
+        "glb": [
+          "/mascot/lunes-mascot-v1.glb"
+        ],
+        "rig": [
+          "/mascot/lunes-rig-v1.json"
+        ],
+        "clips": [
+          "/mascot/lunes-clips-v1.json"
+        ],
+        "fallback": [
+          "/mascot/lunes-fallback-256.png"
+        ],
+        "fonts": [
+          "/fonts/tasaorbiter-latin.woff2",
+          "/fonts/museomoderno-latin.woff2"
+        ]
+      }
+    },
+    "back": {
+      "states": {
+        "journey": "static",
+        "journeyZone": "hero",
+        "hero": "static",
+        "heroReason": null,
+        "learn": "static",
+        "learnReason": null
+      },
+      "counts": {
+        "runtimes": 0,
+        "runtimeInJourney": false,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 0,
+        "heroCanvases": 1,
+        "totalCanvases": 1,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "hero-mascot-static",
+          "shift-mascot-static"
+        ],
+        "visibleStaticFallbacks": [
+          "hero-mascot-static",
+          "shift-mascot-static"
+        ]
+      },
+      "statics": {
+        "hero": "block",
+        "learn": "block"
+      },
+      "stage": "hidden",
+      "hopButton": {
+        "hidden": true,
+        "disabled": true,
+        "display": "none",
+        "label": "Make the Lunes mascot hop",
+        "type": "button",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "pointerEvents": "auto",
+        "tabIndex": 0,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "http": {
+        "total": 11,
+        "runtimeChunks": [
+          "/_astro/runtime.kpecT3zi.js"
+        ],
+        "glb": [
+          "/mascot/lunes-mascot-v1.glb"
+        ],
+        "rig": [
+          "/mascot/lunes-rig-v1.json"
+        ],
+        "clips": [
+          "/mascot/lunes-clips-v1.json"
+        ],
+        "fallback": [
+          "/mascot/lunes-fallback-256.png"
+        ],
+        "fonts": [
+          "/fonts/tasaorbiter-latin.woff2",
+          "/fonts/museomoderno-latin.woff2"
+        ]
+      }
+    },
+    "third": {
+      "states": {
+        "journey": "live",
+        "journeyZone": "hero",
+        "hero": "live",
+        "heroReason": null,
+        "learn": "live",
+        "learnReason": null
+      },
+      "counts": {
+        "runtimes": 1,
+        "runtimeInJourney": true,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 1,
+        "heroCanvases": 1,
+        "totalCanvases": 2,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "lunes-runtime",
+          "lunes-runtime__canvas"
+        ],
+        "visibleStaticFallbacks": []
+      },
+      "http": {
+        "total": 14,
+        "runtimeChunks": [
+          "/_astro/runtime.kpecT3zi.js"
+        ],
+        "glb": [
+          "/mascot/lunes-mascot-v1.glb",
+          "/mascot/lunes-mascot-v1.glb"
+        ],
+        "rig": [
+          "/mascot/lunes-rig-v1.json",
+          "/mascot/lunes-rig-v1.json"
+        ],
+        "clips": [
+          "/mascot/lunes-clips-v1.json",
+          "/mascot/lunes-clips-v1.json"
+        ],
+        "fallback": [
+          "/mascot/lunes-fallback-256.png"
+        ],
+        "fonts": [
+          "/fonts/tasaorbiter-latin.woff2",
+          "/fonts/museomoderno-latin.woff2"
+        ]
+      }
+    }
+  },
+  "off": {
+    "initial": {
+      "states": {
+        "journey": "static",
+        "journeyZone": "hero",
+        "hero": "static",
+        "heroReason": null,
+        "learn": "static",
+        "learnReason": null
+      },
+      "counts": {
+        "runtimes": 0,
+        "runtimeInJourney": false,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 0,
+        "heroCanvases": 1,
+        "totalCanvases": 1,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "hero-mascot-static",
+          "shift-mascot-static"
+        ],
+        "visibleStaticFallbacks": [
+          "hero-mascot-static",
+          "shift-mascot-static"
+        ]
+      },
+      "attrs": {
+        "motion": "off",
+        "theme": "light",
+        "motionPaused": null
+      },
+      "statics": {
+        "hero": {
+          "display": "block",
+          "visibility": "visible",
+          "complete": true,
+          "naturalW": 158,
+          "src": "/mascot/lunes-fallback-512.png",
+          "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+          "sizes": "(max-width: 640px) 115px, 158px",
+          "alt": "",
+          "widthAttr": "512",
+          "heightAttr": "512",
+          "rect": {
+            "x": 1176.4765625,
+            "y": 609.125,
+            "w": 157.046875,
+            "h": 157.046875,
+            "top": 609.125,
+            "right": 1333.5234375,
+            "bottom": 766.171875,
+            "left": 1176.4765625
+          }
+        },
+        "learn": {
+          "display": "block",
+          "visibility": "visible",
+          "complete": true,
+          "naturalW": 158,
+          "src": "/mascot/lunes-fallback-512.png",
+          "srcset": "/mascot/lunes-fallback-256.png 256w, /mascot/lunes-fallback-512.png 512w",
+          "sizes": "(max-width: 640px) 115px, 158px",
+          "alt": "",
+          "widthAttr": "512",
+          "heightAttr": "512",
+          "rect": {
+            "x": 1211,
+            "y": 2317.328125,
+            "w": 110,
+            "h": 107.59375,
+            "top": 2317.328125,
+            "right": 1321,
+            "bottom": 2424.921875,
+            "left": 1211
+          }
+        }
+      },
+      "stage": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "style": {
+          "width": "157.047px",
+          "height": "157.047px",
+          "transform": "translate3d(1176.48px, 609.125px, 0px)"
+        },
+        "visibility": "hidden",
+        "pointerEvents": "none",
+        "ariaHidden": "true",
+        "clipPath": "none",
+        "overflow": "visible"
+      },
+      "journey": {
+        "tag": "DIV",
+        "parentId": "main",
+        "isMainLastChild": true,
+        "ariaHidden": "true",
+        "position": "absolute",
+        "pointerEvents": "none",
+        "zIndex": "5",
+        "height": "0px",
+        "opacity": "1",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 0,
+          "top": 0,
+          "right": 1440,
+          "bottom": 0,
+          "left": 0
+        },
+        "childCount": 1
+      },
+      "hopButton": {
+        "hidden": true,
+        "disabled": true,
+        "display": "none",
+        "label": "Make the Lunes mascot hop",
+        "type": "button",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "pointerEvents": "auto",
+        "tabIndex": 0,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "pauseButton": {
+        "hidden": true,
+        "disabled": false,
+        "display": "none",
+        "text": "Pause motion",
+        "pressed": "false",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "hero": {
+        "dataHeroMotionState": "static",
+        "dataHeroMotionRunning": "false",
+        "dataHeroMotionMode": "off",
+        "bgRendererState": "static",
+        "bgRendererRunning": "false",
+        "bgCanvas": {
+          "width": 300,
+          "height": 150,
+          "display": "block"
+        }
+      },
+      "scrollH": 2827
+    },
+    "http": {
+      "total": 7,
+      "runtimeChunks": [],
+      "glb": [],
+      "rig": [],
+      "clips": [],
+      "fallback": [
+        "/mascot/lunes-fallback-256.png"
+      ],
+      "fonts": [
+        "/fonts/tasaorbiter-latin.woff2",
+        "/fonts/museomoderno-latin.woff2"
+      ]
+    },
+    "enabled": {
+      "states": {
+        "journey": "live",
+        "journeyZone": "hero",
+        "hero": "live",
+        "heroReason": null,
+        "learn": "live",
+        "learnReason": null
+      },
+      "counts": {
+        "runtimes": 1,
+        "runtimeInJourney": true,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 1,
+        "heroCanvases": 1,
+        "totalCanvases": 2,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "lunes-runtime",
+          "lunes-runtime__canvas"
+        ],
+        "visibleStaticFallbacks": []
+      },
+      "root": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "mode": "live",
+        "interactive": "false",
+        "reducedMotion": "false",
+        "quiet": "false",
+        "paused": "false",
+        "suspended": "false",
+        "context": null,
+        "theme": "light",
+        "buffer": "157x157",
+        "fallbackReason": null,
+        "ariaHidden": "true",
+        "role": null,
+        "tabindexAttr": null,
+        "pointerEvents": "none",
+        "visibility": "visible",
+        "testMarker": null
+      },
+      "statics": {
+        "hero": "none",
+        "learn": "none"
+      },
+      "attrs": {
+        "motion": null,
+        "theme": "light",
+        "motionPaused": null
+      },
+      "http": {
+        "total": 11,
+        "runtimeChunks": [
+          "/_astro/runtime.kpecT3zi.js"
+        ],
+        "glb": [
+          "/mascot/lunes-mascot-v1.glb"
+        ],
+        "rig": [
+          "/mascot/lunes-rig-v1.json"
+        ],
+        "clips": [
+          "/mascot/lunes-clips-v1.json"
+        ],
+        "fallback": [
+          "/mascot/lunes-fallback-256.png"
+        ],
+        "fonts": [
+          "/fonts/tasaorbiter-latin.woff2",
+          "/fonts/museomoderno-latin.woff2"
+        ]
+      }
+    },
+    "disabled": {
+      "states": {
+        "journey": "static",
+        "journeyZone": "hero",
+        "hero": "static",
+        "heroReason": null,
+        "learn": "static",
+        "learnReason": null
+      },
+      "counts": {
+        "runtimes": 0,
+        "runtimeInJourney": false,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 0,
+        "heroCanvases": 1,
+        "totalCanvases": 1,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "hero-mascot-static",
+          "shift-mascot-static"
+        ],
+        "visibleStaticFallbacks": [
+          "hero-mascot-static",
+          "shift-mascot-static"
+        ]
+      },
+      "attrs": {
+        "motion": "off",
+        "theme": "light",
+        "motionPaused": null
+      },
+      "statics": {
+        "hero": "block",
+        "learn": "block"
+      },
+      "stage": "hidden",
+      "journey": {
+        "tag": "DIV",
+        "parentId": "main",
+        "isMainLastChild": true,
+        "ariaHidden": "true",
+        "position": "absolute",
+        "pointerEvents": "none",
+        "zIndex": "5",
+        "height": "0px",
+        "opacity": "1",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 0,
+          "top": 0,
+          "right": 1440,
+          "bottom": 0,
+          "left": 0
+        },
+        "childCount": 1
+      },
+      "hopButton": {
+        "hidden": true,
+        "disabled": true,
+        "display": "none",
+        "label": "Make the Lunes mascot hop",
+        "type": "button",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "pointerEvents": "auto",
+        "tabIndex": 0,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "pauseButton": {
+        "hidden": true,
+        "disabled": false,
+        "display": "none",
+        "text": "Pause motion",
+        "pressed": "false",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "hero": {
+        "dataHeroMotionState": "static",
+        "dataHeroMotionRunning": "false",
+        "dataHeroMotionMode": "off",
+        "bgRendererState": "static",
+        "bgRendererRunning": "false",
+        "bgCanvas": {
+          "width": 1065,
+          "height": 1172,
+          "display": "block"
+        }
+      },
+      "scrollH": 2827,
+      "http": {
+        "total": 11,
+        "runtimeChunks": [
+          "/_astro/runtime.kpecT3zi.js"
+        ],
+        "glb": [
+          "/mascot/lunes-mascot-v1.glb"
+        ],
+        "rig": [
+          "/mascot/lunes-rig-v1.json"
+        ],
+        "clips": [
+          "/mascot/lunes-clips-v1.json"
+        ],
+        "fallback": [
+          "/mascot/lunes-fallback-256.png"
+        ],
+        "fonts": [
+          "/fonts/tasaorbiter-latin.woff2",
+          "/fonts/museomoderno-latin.woff2"
+        ]
+      }
+    }
+  },
+  "hiddenDoc": {
+    "initial": {
+      "docHidden": true,
+      "states": {
+        "journey": "static",
+        "journeyZone": "hero",
+        "hero": "static",
+        "heroReason": null,
+        "learn": "static",
+        "learnReason": null
+      },
+      "counts": {
+        "runtimes": 0,
+        "runtimeInJourney": false,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 0,
+        "heroCanvases": 1,
+        "totalCanvases": 1,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "hero-mascot-static",
+          "shift-mascot-static"
+        ],
+        "visibleStaticFallbacks": [
+          "hero-mascot-static",
+          "shift-mascot-static"
+        ]
+      },
+      "statics": {
+        "hero": "block",
+        "learn": "block"
+      },
+      "journey": {
+        "tag": "DIV",
+        "parentId": "main",
+        "isMainLastChild": true,
+        "ariaHidden": "true",
+        "position": "absolute",
+        "pointerEvents": "none",
+        "zIndex": "5",
+        "height": "0px",
+        "opacity": "1",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 0,
+          "top": 0,
+          "right": 1440,
+          "bottom": 0,
+          "left": 0
+        },
+        "childCount": 1
+      },
+      "hopButton": {
+        "hidden": true,
+        "disabled": true,
+        "display": "none",
+        "label": "Make the Lunes mascot hop",
+        "type": "button",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "pointerEvents": "auto",
+        "tabIndex": 0,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "pauseButton": {
+        "hidden": false,
+        "disabled": false,
+        "display": "flex",
+        "text": "Pause motion",
+        "pressed": "false",
+        "rect": {
+          "x": 1268.515625,
+          "y": 1528.640625,
+          "w": 107.484375,
+          "h": 44,
+          "top": 1528.640625,
+          "right": 1376,
+          "bottom": 1572.640625,
+          "left": 1268.515625
+        }
+      },
+      "hero": {
+        "dataHeroMotionState": "webgl",
+        "dataHeroMotionRunning": "false",
+        "dataHeroMotionMode": "expressive",
+        "bgRendererState": "webgl",
+        "bgRendererRunning": "false",
+        "bgCanvas": {
+          "width": 1065,
+          "height": 1172,
+          "display": "block"
+        }
+      },
+      "http": {
+        "total": 7,
+        "runtimeChunks": [],
+        "glb": [],
+        "rig": [],
+        "clips": [],
+        "fallback": [
+          "/mascot/lunes-fallback-256.png"
+        ],
+        "fonts": [
+          "/fonts/tasaorbiter-latin.woff2",
+          "/fonts/museomoderno-latin.woff2"
+        ]
+      }
+    },
+    "revealed": {
+      "visibleNow": {
+        "hidden": false,
+        "vis": "visible"
+      },
+      "states": {
+        "journey": "live",
+        "journeyZone": "hero",
+        "hero": "live",
+        "heroReason": null,
+        "learn": "live",
+        "learnReason": null
+      },
+      "counts": {
+        "runtimes": 1,
+        "runtimeInJourney": true,
+        "runtimeInHeroAnchor": false,
+        "runtimeInHeroStage": false,
+        "runtimeRootsInHero": 0,
+        "canvasesInHeroAnchor": 0,
+        "runtimeCanvases": 1,
+        "heroCanvases": 1,
+        "totalCanvases": 2,
+        "shiftCanvases": 0,
+        "hopButtons": 1,
+        "shiftButtons": 0,
+        "visibleMascots": [
+          "lunes-runtime",
+          "lunes-runtime__canvas"
+        ],
+        "visibleStaticFallbacks": []
+      },
+      "root": {
+        "rect": {
+          "x": 1176.47705078125,
+          "y": 609.125,
+          "w": 157.046875,
+          "h": 157.046875,
+          "top": 609.125,
+          "right": 1333.52392578125,
+          "bottom": 766.171875,
+          "left": 1176.47705078125
+        },
+        "mode": "live",
+        "interactive": "false",
+        "reducedMotion": "false",
+        "quiet": "false",
+        "paused": "false",
+        "suspended": "false",
+        "context": null,
+        "theme": "light",
+        "buffer": "157x157",
+        "fallbackReason": null,
+        "ariaHidden": "true",
+        "role": null,
+        "tabindexAttr": null,
+        "pointerEvents": "none",
+        "visibility": "visible",
+        "testMarker": null
+      },
+      "statics": {
+        "hero": "none",
+        "learn": "none"
+      },
+      "http": {
+        "total": 11,
+        "runtimeChunks": [
+          "/_astro/runtime.kpecT3zi.js"
+        ],
+        "glb": [
+          "/mascot/lunes-mascot-v1.glb"
+        ],
+        "rig": [
+          "/mascot/lunes-rig-v1.json"
+        ],
+        "clips": [
+          "/mascot/lunes-clips-v1.json"
+        ],
+        "fallback": [
+          "/mascot/lunes-fallback-256.png"
+        ],
+        "fonts": [
+          "/fonts/tasaorbiter-latin.woff2",
+          "/fonts/museomoderno-latin.woff2"
+        ]
+      }
+    }
+  }
+}

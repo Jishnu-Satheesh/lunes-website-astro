@@ -1,0 +1,222 @@
+---
+import CapabilityCard from '../ui/CapabilityCard.astro';
+
+const cards = [
+  { title: 'Understand', description: 'Start with your Brand DNA.' },
+  { title: 'Discover', description: 'Find opportunities in sources you authorize.' },
+  { title: 'Create', description: 'Plan and prepare campaigns for your review.' },
+  { title: 'Learn', description: 'Use available performance insights to guide what’s next.', mascot: true },
+];
+---
+<section class="shift" id="shift" data-shift aria-labelledby="shift-heading">
+  <div class="shift-inner" id="shift-content">
+    <p class="shift-eyebrow">The shift</p>
+    <h2 class="shift-statement" id="shift-heading" data-shift-statement>
+      <span>Running a business is already a full-time job.</span>
+      <span>Marketing shouldn’t be another.</span>
+      <span>Lunes is designed to bring the work together.</span>
+      <span>You stay in control.</span>
+    </h2>
+    <div class="shift-sequence" data-shift-sequence>
+      <p class="shift-sequence-label">A connected marketing loop</p>
+      <ul class="shift-cards" data-shift-cards>
+        {cards.map((card) => (
+          <CapabilityCard title={card.title} description={card.description} mascot={card.mascot} />
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style lang="scss">
+  @use '../../styles/abstracts' as a;
+
+  .shift {
+    --shift-mascot-width: 110px;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: clamp(250px, 25vw, 350px) var(--gutter) clamp(76px, 9vw, 132px);
+    border-radius: 0 0 32px 32px;
+    background: linear-gradient(180deg, var(--canvas) 0px, #9c7465 110px, #503a33 220px, #3C3330 340px, #1D1D1E 90%);
+    color: #FBF5EF;
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 160px 0 0;
+      z-index: -1;
+      pointer-events: none;
+      background: radial-gradient(ellipse at 94% 20%, rgba(230, 106, 54, .15), transparent 48%);
+      opacity: .9;
+    }
+  }
+
+  :global(html[data-theme='dark']) .shift {
+    background: linear-gradient(180deg, var(--canvas) 0px, #503a33 145px, #3C3330 290px, #1D1D1E 90%);
+  }
+
+  .shift-inner {
+    max-width: 1240px;
+    margin-inline: auto;
+  }
+
+  .shift-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0 0 24px;
+    color: #E0D2CA;
+    font-size: 14px;
+    font-weight: 600;
+
+    &::before {
+      content: '';
+      flex: none;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #E66A36;
+    }
+  }
+
+  .shift-statement {
+    max-width: min(1110px, calc(100% - 100px));
+    margin: 0;
+    color: #FBF5EF;
+    font-family: var(--ui);
+    font-size: clamp(31px, 4vw, 57px);
+    font-weight: 550;
+    line-height: 1.17;
+    letter-spacing: -.042em;
+    text-wrap: pretty;
+
+    span {
+      --emphasis: 1;
+      display: block;
+      color: color-mix(in srgb, #C9B9B0 calc((1 - var(--emphasis)) * 100%), #FBF5EF);
+      transition: color 520ms cubic-bezier(.2, .65, .25, 1);
+    }
+
+    span:last-child {
+      margin-top: .16em;
+      color: color-mix(in srgb, #D6B4A1 calc((1 - var(--emphasis)) * 100%), #F7B78F);
+    }
+  }
+
+  :global(html[data-motion='off']) .shift-statement span {
+    --emphasis: 1 !important;
+    transition: none;
+  }
+
+  .shift-sequence {
+    position: relative;
+    margin-top: clamp(84px, 9vw, 132px);
+  }
+
+  .shift-sequence-label {
+    margin: 0 0 18px;
+    color: #E0D2CA;
+    font-size: 13px;
+    font-weight: 550;
+    letter-spacing: .01em;
+  }
+
+  .shift-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  @media (max-width: a.$tablet) {
+    .shift {
+      padding-bottom: calc(clamp(76px, 9vw, 132px) + var(--shift-mascot-width));
+    }
+
+    .shift-statement {
+      max-width: 900px;
+    }
+
+    .shift-sequence {
+      margin-top: 110px;
+    }
+
+    .shift-cards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: a.$mobile) {
+    .shift {
+      --shift-mascot-width: 80px;
+      padding: 220px 20px calc(64px + var(--shift-mascot-width));
+      border-radius: 0 0 24px 24px;
+      background: linear-gradient(180deg, var(--canvas), #9c7465 60px, #503a33 135px, #3C3330 220px, #1D1D1E 90%);
+    }
+
+    :global(html[data-theme='dark']) .shift {
+      background: linear-gradient(180deg, var(--canvas), #503a33 100px, #3C3330 220px, #1D1D1E 90%);
+    }
+
+    .shift-eyebrow {
+      margin-bottom: 18px;
+    }
+
+    .shift-statement {
+      font-size: clamp(27px, 7.4vw, 38px);
+      line-height: 1.23;
+    }
+
+    .shift-sequence {
+      margin-top: 95px;
+    }
+
+    .shift-sequence-label {
+      max-width: 60%;
+      margin-bottom: 14px;
+    }
+
+    .shift-cards {
+      gap: 12px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .shift-statement span {
+      --emphasis: 1 !important;
+      transition: none !important;
+    }
+  }
+
+  @media (max-width: 359px) {
+    .shift-cards {
+      grid-template-columns: 1fr;
+    }
+
+    .shift-statement {
+      font-size: 27px;
+    }
+  }
+</style>
+
+<script>
+  import { initEmberGrid } from '../../lib/motion/ember-grid';
+  import { initShiftIllumination } from '../../lib/motion/shift-illumination';
+
+  const initShift = (): void => {
+    const section = document.querySelector<HTMLElement>('[data-shift]');
+    const statement = document.querySelector<HTMLElement>('[data-shift-statement]');
+    if (!section || !statement) return;
+    initShiftIllumination(statement);
+    initEmberGrid(section);
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initShift, { once: true });
+  } else {
+    initShift();
+  }
+</script>
