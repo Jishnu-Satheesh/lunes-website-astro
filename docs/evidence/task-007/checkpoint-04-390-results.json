@@ -1,0 +1,491 @@
+[
+  {
+    "name": "learn",
+    "t": 4200.70000000298,
+    "phase": "learn",
+    "clip": "",
+    "card": "1",
+    "hop": "idle",
+    "target": "1",
+    "x": 0,
+    "left": 259.8909912109375,
+    "top": 455,
+    "plane": 569.21875,
+    "edge": 1011.921875,
+    "root": 0,
+    "look": 0.12960303005341894,
+    "stats": {
+      "mode": "live",
+      "ready": true,
+      "paused": false,
+      "reducedMotion": false,
+      "suspended": false,
+      "contextLost": false,
+      "fps": 47.88168979938177,
+      "frameMs": 20.884810126582284,
+      "frameMsP95": 16.800000000000182,
+      "frameCount": 79,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "geometries": 9,
+      "textures": 8,
+      "programs": 8,
+      "canvasWidth": 114,
+      "canvasHeight": 114,
+      "pixelRatio": 1,
+      "jsHeapMB": 9.16067886352539,
+      "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "activeLoops": 1,
+      "gl": {
+        "textures": 8,
+        "geometries": 9,
+        "programs": 8
+      }
+    },
+    "same": true,
+    "static": "none"
+  },
+  {
+    "name": "departure",
+    "t": 4695.20000000298,
+    "phase": "learn-departure",
+    "clip": "",
+    "card": "1",
+    "hop": "idle",
+    "target": "1",
+    "x": 0,
+    "left": 259.8909912109375,
+    "top": 135.927978515625,
+    "plane": 250.146728515625,
+    "edge": 733.921875,
+    "root": 0,
+    "look": -0.5473534374878074,
+    "stats": {
+      "mode": "live",
+      "ready": true,
+      "paused": false,
+      "reducedMotion": false,
+      "suspended": false,
+      "contextLost": false,
+      "fps": 50.23489464626261,
+      "frameMs": 19.906481481481485,
+      "frameMsP95": 16.800000000000182,
+      "frameCount": 108,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "geometries": 9,
+      "textures": 8,
+      "programs": 8,
+      "canvasWidth": 114,
+      "canvasHeight": 114,
+      "pixelRatio": 1,
+      "jsHeapMB": 7.939670562744141,
+      "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "activeLoops": 1,
+      "gl": {
+        "textures": 8,
+        "geometries": 9,
+        "programs": 8
+      }
+    },
+    "same": true,
+    "static": "none"
+  },
+  {
+    "name": "hidden",
+    "t": 5114.70000000298,
+    "phase": "gallery-hidden",
+    "clip": "",
+    "card": "1",
+    "hop": "idle",
+    "target": "1",
+    "x": 0,
+    "left": -10114.21875,
+    "top": -1692,
+    "plane": -1577.78125,
+    "edge": 622.921875,
+    "root": 0,
+    "look": -0.6427100508876599,
+    "stats": {
+      "mode": "live",
+      "ready": true,
+      "paused": false,
+      "reducedMotion": false,
+      "suspended": true,
+      "contextLost": false,
+      "fps": 50.9389164688107,
+      "frameMs": 19.63135593220339,
+      "frameMsP95": 16.800000000000182,
+      "frameCount": 118,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "geometries": 9,
+      "textures": 8,
+      "programs": 8,
+      "canvasWidth": 114,
+      "canvasHeight": 114,
+      "pixelRatio": 1,
+      "jsHeapMB": 8.581460952758789,
+      "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "activeLoops": 0,
+      "gl": {
+        "textures": 8,
+        "geometries": 9,
+        "programs": 8
+      }
+    },
+    "same": true,
+    "static": "none"
+  },
+  {
+    "name": "reveal",
+    "t": 5841.20000000298,
+    "phase": "gallery-reveal",
+    "clip": "",
+    "card": "1",
+    "hop": "idle",
+    "target": "1",
+    "x": 0,
+    "left": 106.89099884033203,
+    "top": 400.093994140625,
+    "plane": 456.921744140625,
+    "edge": 456.921875,
+    "root": 0,
+    "look": -0.5431446662191963,
+    "stats": {
+      "mode": "live",
+      "ready": true,
+      "paused": false,
+      "reducedMotion": false,
+      "suspended": false,
+      "contextLost": false,
+      "fps": 59.50905033473842,
+      "frameMs": 16.804166666666664,
+      "frameMsP95": 16.700000000000728,
+      "frameCount": 133,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "geometries": 9,
+      "textures": 8,
+      "programs": 8,
+      "canvasWidth": 114,
+      "canvasHeight": 114,
+      "pixelRatio": 1,
+      "jsHeapMB": 7.999747276306152,
+      "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "activeLoops": 1,
+      "gl": {
+        "textures": 8,
+        "geometries": 9,
+        "programs": 8
+      }
+    },
+    "same": true,
+    "static": "none"
+  },
+  {
+    "name": "arrival",
+    "t": 6378.20000000298,
+    "phase": "gallery-arrival",
+    "clip": "A05_HOP_780",
+    "card": "1",
+    "hop": "idle",
+    "target": "1",
+    "x": 0,
+    "left": 106.81300354003906,
+    "top": 85.906005859375,
+    "plane": 181.999755859375,
+    "edge": 182,
+    "root": 0.2793808243835121,
+    "look": 0,
+    "stats": {
+      "mode": "live",
+      "ready": true,
+      "paused": false,
+      "reducedMotion": false,
+      "suspended": false,
+      "contextLost": false,
+      "fps": 59.50905033473843,
+      "frameMs": 16.80416666666666,
+      "frameMsP95": 16.700000000000728,
+      "frameCount": 165,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "geometries": 9,
+      "textures": 8,
+      "programs": 8,
+      "canvasWidth": 114,
+      "canvasHeight": 114,
+      "pixelRatio": 1,
+      "jsHeapMB": 8.441831588745117,
+      "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "activeLoops": 1,
+      "gl": {
+        "textures": 8,
+        "geometries": 9,
+        "programs": 8
+      }
+    },
+    "same": true,
+    "static": "none"
+  },
+  {
+    "name": "gallery",
+    "t": 8625.90000000596,
+    "phase": "gallery",
+    "clip": "",
+    "card": "1",
+    "hop": "idle",
+    "target": "1",
+    "x": 0,
+    "left": 106.81300354003906,
+    "top": 85.906005859375,
+    "plane": 181.999755859375,
+    "edge": 182,
+    "root": 0,
+    "look": 0.49020723847251585,
+    "stats": {
+      "mode": "live",
+      "ready": true,
+      "paused": false,
+      "reducedMotion": false,
+      "suspended": false,
+      "contextLost": false,
+      "fps": 60.00300015000748,
+      "frameMs": 16.66583333333334,
+      "frameMsP95": 16.799999999999272,
+      "frameCount": 300,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "geometries": 9,
+      "textures": 8,
+      "programs": 8,
+      "canvasWidth": 114,
+      "canvasHeight": 114,
+      "pixelRatio": 1,
+      "jsHeapMB": 9.117391586303711,
+      "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "activeLoops": 1,
+      "gl": {
+        "textures": 8,
+        "geometries": 9,
+        "programs": 8
+      }
+    },
+    "same": true,
+    "static": "none"
+  },
+  {
+    "name": "reverse",
+    "t": 9125.90000000596,
+    "phase": "learn",
+    "clip": "",
+    "card": "1",
+    "hop": "idle",
+    "target": "1",
+    "x": 0,
+    "left": 259.8909912109375,
+    "top": 455,
+    "plane": 569.21875,
+    "edge": 1011.921875,
+    "root": 0,
+    "look": 0.0655314647328301,
+    "stats": {
+      "mode": "live",
+      "ready": true,
+      "paused": false,
+      "reducedMotion": false,
+      "suspended": false,
+      "contextLost": false,
+      "fps": 60.00300015000748,
+      "frameMs": 16.66583333333334,
+      "frameMsP95": 16.799999999999272,
+      "frameCount": 330,
+      "drawCalls": 18,
+      "triangles": 130784,
+      "geometries": 9,
+      "textures": 8,
+      "programs": 8,
+      "canvasWidth": 114,
+      "canvasHeight": 114,
+      "pixelRatio": 1,
+      "jsHeapMB": 9.004359245300293,
+      "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+      "webglVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "activeLoops": 1,
+      "gl": {
+        "textures": 8,
+        "geometries": 9,
+        "programs": 8
+      }
+    },
+    "same": true,
+    "static": "none"
+  },
+  {
+    "assets": [
+      {
+        "url": "http://127.0.0.1:4173/_astro/runtime.4eS0kT3Z.js",
+        "type": "Script",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+        "type": "Fetch",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+        "type": "Fetch",
+        "method": "GET"
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+        "type": "Fetch",
+        "method": "GET"
+      }
+    ],
+    "events": [
+      {
+        "type": "hopstart",
+        "timeMs": 266.5999999999999,
+        "clipId": "A05_HOP_780"
+      },
+      {
+        "type": "clipstart",
+        "timeMs": 266.5999999999999,
+        "clipId": "A05_HOP_780",
+        "reason": "hop"
+      },
+      {
+        "type": "expressionchange",
+        "timeMs": 266.5999999999999,
+        "expression": "curious"
+      },
+      {
+        "type": "takeoff",
+        "timeMs": 383.2999999999997,
+        "clipId": "A05_HOP_780",
+        "reason": "hop"
+      },
+      {
+        "type": "apex",
+        "timeMs": 616.5999999999999,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "rootZ": 0.29925382815312607
+      },
+      {
+        "type": "landing",
+        "timeMs": 849.8999999999996,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "rootZ": 0
+      },
+      {
+        "type": "settled",
+        "timeMs": 1049.8999999999996,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "rootZ": 0
+      },
+      {
+        "type": "clipend",
+        "timeMs": 1049.8999999999996,
+        "clipId": "A05_HOP_780",
+        "reason": "hop"
+      },
+      {
+        "type": "expressionchange",
+        "timeMs": 1199.8999999999996,
+        "expression": "neutral"
+      },
+      {
+        "type": "expressionchange",
+        "timeMs": 1733.1999999999994,
+        "expression": "focused"
+      },
+      {
+        "type": "reaction",
+        "timeMs": 2083.1999999999994,
+        "reason": "blink-both"
+      },
+      {
+        "type": "suspended",
+        "reason": "offscreen",
+        "timeMs": 2166.4999999999995
+      },
+      {
+        "type": "expressionchange",
+        "timeMs": 2166.4999999999995,
+        "expression": "discovery"
+      },
+      {
+        "type": "resumed",
+        "reason": "visible",
+        "timeMs": 2166.4999999999995
+      },
+      {
+        "type": "hopstart",
+        "timeMs": 2666.399999999999,
+        "clipId": "A05_HOP_780"
+      },
+      {
+        "type": "clipstart",
+        "timeMs": 2666.399999999999,
+        "clipId": "A05_HOP_780",
+        "reason": "hop"
+      },
+      {
+        "type": "expressionchange",
+        "timeMs": 2666.399999999999,
+        "expression": "neutral"
+      },
+      {
+        "type": "takeoff",
+        "timeMs": 2783.099999999999,
+        "clipId": "A05_HOP_780",
+        "reason": "hop"
+      },
+      {
+        "type": "apex",
+        "timeMs": 3016.399999999999,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "rootZ": 0.2992538281531262
+      },
+      {
+        "type": "landing",
+        "timeMs": 3249.799999999999,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "rootZ": 0
+      },
+      {
+        "type": "settled",
+        "timeMs": 3449.6999999999994,
+        "clipId": "A05_HOP_780",
+        "reason": "hop",
+        "rootZ": 0
+      },
+      {
+        "type": "clipend",
+        "timeMs": 3449.6999999999994,
+        "clipId": "A05_HOP_780",
+        "reason": "hop"
+      },
+      {
+        "type": "reaction",
+        "timeMs": 5882.999999999999,
+        "reason": "blink-both"
+      }
+    ],
+    "errors": []
+  }
+]

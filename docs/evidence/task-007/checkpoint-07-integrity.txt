@@ -1,0 +1,6 @@
+342 tracked files checked; 337 identical. Dependencies and approved reference verified. Changed:
+src/lib/mascot/mascot-journey-controller.ts
+src/lib/mascot/runtime/motion.ts
+src/lib/mascot/runtime/runtime.ts
+src/lib/motion/hero-motion.ts
+src/pages/index.astro

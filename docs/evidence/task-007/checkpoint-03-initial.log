@@ -1,0 +1,151 @@
+base {
+  trackTop: 3227.078125,
+  stageTop: 3227.078125,
+  top: 228,
+  trackH: '1558px'
+}
+{ startY: 2999.078125, endY: 4009.078125 }
+mid {
+  scrollY: 3499,
+  stageRect: {
+    x: 0,
+    y: 228,
+    width: 1440,
+    height: 548.25,
+    top: 228,
+    right: 1440,
+    bottom: 776.25,
+    left: 0
+  },
+  railLeft: 480,
+  ds: {
+    gallery: '',
+    featureCarousel: '',
+    astroCidGsm6lhjm: '',
+    galleryCard: '1',
+    galleryRequestedCard: '3',
+    galleryHop: 'idle',
+    galleryHopping: 'false',
+    galleryMode: 'expressive',
+    galleryPaused: 'false',
+    galleryDocumentVisible: 'true',
+    galleryLinked: 'true',
+    galleryPinned: 'true',
+    galleryRailMax: '1010',
+    galleryStageTop: '228',
+    galleryReady: 'true'
+  }
+}
+end {
+  scrollY: 4009,
+  railLeft: 1010,
+  prev: false,
+  next: true,
+  ds: {
+    gallery: '',
+    featureCarousel: '',
+    astroCidGsm6lhjm: '',
+    galleryCard: '1',
+    galleryRequestedCard: '6',
+    galleryHop: 'idle',
+    galleryHopping: 'false',
+    galleryMode: 'expressive',
+    galleryPaused: 'false',
+    galleryDocumentVisible: 'true',
+    galleryLinked: 'true',
+    galleryPinned: 'true',
+    galleryRailMax: '1010',
+    galleryStageTop: '228',
+    galleryReady: 'true'
+  }
+}
+after prev 60ms {
+  scrollY: 4009,
+  railLeft: 921,
+  prev: false,
+  next: false,
+  ds: {
+    gallery: '',
+    featureCarousel: '',
+    astroCidGsm6lhjm: '',
+    galleryCard: '1',
+    galleryRequestedCard: '5',
+    galleryHop: 'idle',
+    galleryHopping: 'false',
+    galleryMode: 'expressive',
+    galleryPaused: 'false',
+    galleryDocumentVisible: 'true',
+    galleryLinked: 'true',
+    galleryPinned: 'true',
+    galleryRailMax: '1010',
+    galleryStageTop: '228',
+    galleryReady: 'true'
+  }
+}
+after prev settled {
+  scrollY: 4009,
+  railLeft: 808,
+  prev: false,
+  next: false,
+  ds: {
+    gallery: '',
+    featureCarousel: '',
+    astroCidGsm6lhjm: '',
+    galleryCard: '1',
+    galleryRequestedCard: '5',
+    galleryHop: 'idle',
+    galleryHopping: 'false',
+    galleryMode: 'expressive',
+    galleryPaused: 'false',
+    galleryDocumentVisible: 'true',
+    galleryLinked: 'true',
+    galleryPinned: 'true',
+    galleryRailMax: '1010',
+    galleryStageTop: '228',
+    galleryReady: 'true'
+  }
+}
+rapid 5 after 100ms {
+  railLeft: 664,
+  req: '6',
+  next: true,
+  ds: {
+    gallery: '',
+    featureCarousel: '',
+    astroCidGsm6lhjm: '',
+    galleryCard: '1',
+    galleryRequestedCard: '6',
+    galleryHop: 'idle',
+    galleryHopping: 'false',
+    galleryMode: 'expressive',
+    galleryPaused: 'false',
+    galleryDocumentVisible: 'true',
+    galleryLinked: 'true',
+    galleryPinned: 'true',
+    galleryRailMax: '1010',
+    galleryStageTop: '228',
+    galleryReady: 'true'
+  }
+}
+rapid 5 settled {
+  railLeft: 1010,
+  req: '6',
+  next: true,
+  ds: {
+    gallery: '',
+    featureCarousel: '',
+    astroCidGsm6lhjm: '',
+    galleryCard: '1',
+    galleryRequestedCard: '6',
+    galleryHop: 'idle',
+    galleryHopping: 'false',
+    galleryMode: 'expressive',
+    galleryPaused: 'false',
+    galleryDocumentVisible: 'true',
+    galleryLinked: 'true',
+    galleryPinned: 'true',
+    galleryRailMax: '1010',
+    galleryStageTop: '228',
+    galleryReady: 'true'
+  }
+}

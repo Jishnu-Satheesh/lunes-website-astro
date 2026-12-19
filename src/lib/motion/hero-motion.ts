@@ -121,7 +121,16 @@ function createHeroMotion(): HeroMotionController | null {
 export function initHeroMotion(): HeroMotionController | null {
   if (activeController) return activeController;
   const controller = createHeroMotion();
-  if (controller) activeController = controller;
+  if (controller) {
+    activeController = controller;
+    if (typeof window !== 'undefined') {
+      window.dispatchEvent(
+        new CustomEvent('lunes:motion-ready', {
+          detail: { coordinator: controller.coordinator },
+        }),
+      );
+    }
+  }
   return controller;
 }
 

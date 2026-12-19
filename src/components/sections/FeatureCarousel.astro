@@ -1,0 +1,531 @@
+---
+const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
+const mascotFallback256 = `${mascotBase}/lunes-fallback-256.png`;
+const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
+
+const cards = [
+  {
+    number: '01',
+    tone: 0,
+    title: 'Know your brand.',
+    description: 'Start with your Brand DNA, so the work reflects your business.',
+  },
+  {
+    number: '02',
+    tone: 1,
+    title: 'Find the next opportunity.',
+    description: 'Explore relevant signals from sources you authorize.',
+  },
+  {
+    number: '03',
+    tone: 2,
+    title: 'Give ideas a direction.',
+    description: 'Turn opportunities into a proposed marketing plan.',
+  },
+  {
+    number: '04',
+    tone: 0,
+    title: 'Create with purpose.',
+    description: 'Prepare campaign content and creative assets in your brand context.',
+  },
+  {
+    number: '05',
+    tone: 1,
+    title: 'Review before it goes live.',
+    description: 'Review the work and approve publication where supported.',
+  },
+  {
+    number: '06',
+    tone: 2,
+    title: 'Make the next move smarter.',
+    description: 'Use available performance insights to inform future work.',
+  },
+] as const;
+---
+<section
+  class="gallery"
+  id="feature-carousel"
+  data-gallery
+  data-feature-carousel
+  role="region"
+  aria-roledescription="carousel"
+  aria-labelledby="gallery-heading"
+>
+  <div class="gallery-head">
+    <div>
+      <p class="gallery-kicker">Inside Lunes</p>
+      <h2 id="gallery-heading">
+        <span class="soft">From brand to action.</span><br />One connected workflow.
+      </h2>
+    </div>
+    <p class="gallery-intro">
+      Understand your brand, discover opportunities and turn strategy into work you can review.
+    </p>
+  </div>
+
+  <div class="gallery-track" data-gallery-track>
+    <div class="gallery-stage" data-gallery-stage>
+      <div class="gallery-nav" data-gallery-nav role="group" aria-label="Gallery navigation">
+        <button
+          class="gallery-arrow"
+          type="button"
+          data-gallery-prev
+          aria-label="Previous cards"
+          disabled
+        >
+          <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true">
+            <path d="m14.5 6-6 6 6 6"></path>
+          </svg>
+        </button>
+        <button
+          class="gallery-arrow"
+          type="button"
+          data-gallery-next
+          aria-label="Next cards"
+          disabled
+        >
+          <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true">
+            <path d="m9.5 6 6 6-6 6"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div
+        class="gallery-anchor"
+        data-gallery-anchor
+        data-gallery-mascot-state="static"
+        aria-hidden="true"
+      >
+        <img
+          class="gallery-mascot-static"
+          data-gallery-mascot-static
+          src={mascotFallback512}
+          srcset={`${mascotFallback256} 256w, ${mascotFallback512} 512w`}
+          sizes="(max-width: 640px) 115px, 158px"
+          width="512"
+          height="512"
+          alt=""
+          decoding="async"
+          draggable="false"
+        />
+      </div>
+
+      <ol class="rail" data-gallery-rail tabindex="0" aria-label="Marketing workflow gallery">
+        {cards.map((card, index) => (
+          <li class="feature" data-gallery-card aria-label={`${index + 1} of ${cards.length}`}>
+            <div
+              class={`demo tone-${card.tone}`}
+              role="img"
+              aria-label="Blank product demonstration surface"
+            ></div>
+            <div class="feature-caption">
+              <span class="number">{card.number}</span>
+              <div>
+                <h3>{card.title}</h3>
+                <p>{card.description}</p>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </div>
+</section>
+
+<style lang="scss">
+  @use '../../styles/abstracts' as a;
+
+  .gallery {
+    --gallery-card: clamp(285px, 25vw, 365px);
+    --gallery-gap: 18px;
+    --gallery-inset: max(var(--gutter), calc((100vw - 1240px) / 2));
+    --gallery-mascot: 110px;
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+    overflow-clip-margin: 0;
+    padding: clamp(80px, 10vw, 144px) 0 110px;
+  }
+
+  .gallery-head {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    align-items: end;
+    gap: 50px;
+    width: min(1240px, 100% - 2 * var(--gutter));
+    margin-inline: auto;
+  }
+
+  .gallery-kicker {
+    margin: 0 0 18px;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 550;
+  }
+
+  .gallery h2 {
+    max-width: 720px;
+    margin: 0;
+    color: var(--ink);
+    font-family: var(--display);
+    font-size: clamp(34px, 4.3vw, 62px);
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+
+  .gallery h2 .soft {
+    color: var(--muted);
+    font-weight: 550;
+  }
+
+  .gallery-intro {
+    justify-self: end;
+    max-width: 330px;
+    margin: 0 0 6px;
+    color: var(--muted);
+    font-size: 17px;
+    line-height: 1.55;
+  }
+
+  .gallery-track {
+    position: relative;
+    margin-top: clamp(112px, 13vw, 188px);
+  }
+
+  .gallery-stage {
+    position: relative;
+    margin-top: 0;
+  }
+
+  .gallery.is-pinned .gallery-track {
+    height: var(--track-height);
+  }
+
+  .gallery.is-pinned .gallery-stage {
+    position: sticky;
+    top: var(--stage-top);
+  }
+
+  .gallery-nav {
+    position: absolute;
+    right: var(--gallery-inset);
+    top: -62px;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .gallery:not([data-gallery-ready='true']) .gallery-nav {
+    display: none;
+  }
+
+  .gallery-arrow {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: color 240ms ease;
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 6px 1px;
+      z-index: -1;
+      border: 1px solid #B9A79B99;
+      border-top-color: #FFFDF5;
+      border-bottom-color: #C9B4A6;
+      border-radius: 50%;
+      background: linear-gradient(155deg, #FFFFFF75, #E8E1DA8C 60%, #FDFBF8);
+      box-shadow: inset 0 1px 1px #FFFFFFB0, 0 3px 9px #49301F0F;
+      transition:
+        background 250ms,
+        border-color 250ms,
+        box-shadow 250ms,
+        transform 150ms;
+    }
+
+    svg {
+      display: block;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.55;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    &:disabled {
+      opacity: 0.42;
+      cursor: default;
+    }
+
+    &:active:not(:disabled)::before {
+      transform: scale(0.94);
+    }
+  }
+
+  :global(html[data-theme='dark']) .gallery-arrow::before {
+    border-color: #68584C;
+    border-top-color: #A38A79;
+    border-bottom-color: #42372F;
+    background: linear-gradient(155deg, #35302C, #242120 60%, #2D2825);
+    box-shadow: inset 0 1px 1px #FFFFFF12, 0 3px 9px #0005;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .gallery-arrow:hover:not(:disabled) {
+      color: #9D411B;
+
+      &::before {
+        border-color: #E66A36;
+        background: linear-gradient(155deg, #FDFBF8, #F7D3BE);
+        box-shadow: 0 3px 12px #E66A3620, inset 0 1px 1px #FFF8;
+      }
+    }
+
+    :global(html[data-theme='dark']) .gallery-arrow:hover:not(:disabled) {
+      color: #F7B78F;
+
+      &::before {
+        border-color: #B87954;
+        background: linear-gradient(155deg, #513B30, #302720);
+      }
+    }
+  }
+
+  .gallery-anchor {
+    position: absolute;
+    left: calc(
+      var(--gallery-inset) + var(--gallery-card) * 0.5 - var(--gallery-mascot) * 0.5
+    );
+    bottom: 100%;
+    width: var(--gallery-mascot);
+    height: calc(var(--gallery-mascot) * 0.9782126885656006);
+    pointer-events: none;
+  }
+
+  .gallery-mascot-static {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    user-select: none;
+    -webkit-user-drag: none;
+  }
+
+  .gallery-anchor[data-gallery-mascot-state='live'] .gallery-mascot-static,
+  .gallery-anchor[data-gallery-mascot-state='runtime-fallback'] .gallery-mascot-static {
+    display: none;
+  }
+
+  .rail {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--gallery-gap);
+    margin: 0;
+    padding: 0 var(--gallery-inset) 8px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-padding-inline: var(--gallery-inset);
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    list-style: none;
+  }
+
+  .rail::-webkit-scrollbar {
+    display: none;
+  }
+
+  .rail:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: -3px;
+  }
+
+  .gallery[data-gallery-ready] .rail {
+    scroll-snap-type: none;
+    scroll-behavior: auto;
+  }
+
+  .feature {
+    flex: 0 0 var(--gallery-card);
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+
+  .demo {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 4 / 5;
+    border: 1px solid #b88d7126;
+    border-radius: 24px;
+    background: linear-gradient(160deg, #F1C5AA 0%, #F7E4D7 42%, #FDFBF8 100%);
+    transition: none;
+  }
+
+  .demo.tone-1 {
+    background: linear-gradient(160deg, #E8E1DA, #F5EEE7 45%, #FDFBF8);
+  }
+
+  .demo.tone-2 {
+    background: linear-gradient(150deg, #F7B78F, #F4E8DF 54%, #FDFBF8);
+  }
+
+  :global(html[data-theme='dark']) .demo {
+    border-color: #f7b78f20;
+    background: linear-gradient(160deg, #663D2D, #342A27 48%, #292625);
+  }
+
+  :global(html[data-theme='dark']) .demo.tone-1 {
+    background: linear-gradient(160deg, #514944, #342A27 54%, #292625);
+  }
+
+  :global(html[data-theme='dark']) .demo.tone-2 {
+    background: linear-gradient(160deg, #754533, #3C3330 50%, #292625);
+  }
+
+  .feature-caption {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding: 18px 4px 0;
+  }
+
+  .number {
+    flex: none;
+    color: var(--muted);
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.5;
+  }
+
+  .feature-caption h3 {
+    margin: 0 0 6px;
+    color: var(--ink);
+    font-family: var(--ui);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+  }
+
+  .feature-caption p {
+    margin: 0;
+    color: var(--muted);
+    font-family: var(--ui);
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+
+  @media (max-width: a.$tablet) {
+    .gallery-head {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .gallery-intro {
+      justify-self: start;
+      max-width: 520px;
+    }
+
+    .gallery-track {
+      margin-top: 132px;
+    }
+  }
+
+  @media (max-width: a.$mobile) {
+    .gallery {
+      --gallery-card: min(80vw, 340px);
+      --gallery-gap: 12px;
+      --gallery-inset: 20px;
+      --gallery-mascot: 80px;
+      padding: 72px 0 76px;
+    }
+
+    .gallery h2 {
+      font-size: clamp(32px, 9vw, 42px);
+    }
+
+    .gallery-intro {
+      font-size: 15px;
+    }
+
+    .gallery-track {
+      margin-top: 104px;
+    }
+
+    .gallery-nav {
+      top: -56px;
+    }
+
+    .gallery-anchor {
+      left: calc(
+        var(--gallery-inset) + var(--gallery-card) * 0.5 - var(--gallery-mascot) * 0.5 - 12px
+      );
+    }
+
+    .demo {
+      border-radius: 20px;
+    }
+
+    .feature-caption {
+      gap: 9px;
+      padding-top: 14px;
+    }
+
+    .feature-caption h3 {
+      font-size: 16px;
+    }
+
+    .feature-caption p {
+      font-size: 14px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gallery-arrow,
+    .gallery-arrow::before {
+      transition: none !important;
+    }
+
+    .gallery.is-pinned .gallery-track {
+      height: auto !important;
+    }
+
+    .gallery.is-pinned .gallery-stage {
+      position: relative !important;
+      top: auto !important;
+    }
+
+    .rail {
+      scroll-behavior: auto !important;
+    }
+  }
+</style>
+
+<script>
+  import { initFeatureCarousel } from '../../lib/motion/feature-carousel';
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => initFeatureCarousel(), { once: true });
+  } else {
+    initFeatureCarousel();
+  }
+</script>

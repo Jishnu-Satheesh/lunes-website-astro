@@ -23,6 +23,7 @@
 import type { MotionCoordinator } from '../motion/motion-coordinator';
 import type { MotionSnapshot } from '../motion/types';
 import type { ExpressionName, MascotEvent, MascotRuntime } from './runtime/index';
+import { getGalleryAdapter } from './gallery-adapter';
 
 /** Approved framing: neutral silhouette width / orthographic view width. */
 const NEUTRAL_VISIBLE_FRACTION = 1.99612 / 2.85;
@@ -51,9 +52,10 @@ const DEPARTURE_LEFT_RAW = 0.72;
 
 type AnchorState = 'static' | 'loading' | 'live' | 'fallback' | 'runtime-fallback';
 type StartPhase = 'idle' | 'importing' | 'mounting' | 'blocked';
-type HopKind = 'hero' | 'arrival';
-type JourneyPhase = 'hero' | 'departure' | 'hidden' | 'arrival' | 'arrival-hop' | 'learn';
-type JourneyZone = 'hero' | 'passage' | 'learn';
+type HopKind = 'hero' | 'arrival' | 'gallery' | 'card';
+type JourneyPhase = 'hero' | 'departure' | 'hidden' | 'arrival' | 'arrival-hop' | 'learn'
+  | 'learn-departure' | 'gallery-hidden' | 'gallery-reveal' | 'gallery-arrival' | 'gallery' | 'card-hop';
+type JourneyZone = 'hero' | 'passage' | 'learn' | 'gallery';
 type ClipSide = '' | 'top' | 'bottom' | 'none';
 
 interface MascotGeometry {
@@ -147,6 +149,8 @@ export function createMascotJourneyController(
   const shift = document.querySelector<HTMLElement>('[data-shift]');
   const learnCard = document.querySelector<HTMLElement>('[data-learn-card]');
   const learnAnchor = document.querySelector<HTMLElement>('[data-shift-mascot]');
+  const galleryHost = document.querySelector<HTMLElement>('[data-feature-carousel]');
+  const galleryAnchor = document.querySelector<HTMLElement>('[data-gallery-anchor]');
   const journeyLayer = document.querySelector<HTMLElement>('[data-mascot-journey]');
   const journeyStage =
     journeyLayer?.querySelector<HTMLElement>('[data-mascot-journey-stage]') ?? null;
@@ -227,6 +231,22 @@ export function createMascotJourneyController(
   let arrivalBlinks = 0;
   let arrivalIdleTimer = 0;
   let arrivalCycle = 0;
+  let galleryArrived = false;
+  let gallerySettleTimer = 0;
+  const clearGallerySettle = (): void => {
+    window.clearTimeout(gallerySettleTimer);
+    gallerySettleTimer = 0;
+  };
+  let cardInFlight = false;
+  let galleryTimer = 0;
+  let galleryPointer: { x: number; y: number } | null = null;
+  let idleGlance = false;
+
+  const clearGalleryTimer = (): void => {
+    window.clearTimeout(galleryTimer);
+    galleryTimer = 0;
+    idleGlance = false;
+  };
 
   let layoutObserver: ResizeObserver | null = null;
 
@@ -306,6 +326,8 @@ export function createMascotJourneyController(
   };
 
   const setAnchorState = (state: AnchorState, reason?: string): void => {
+    if (galleryAnchor) setData(galleryAnchor, 'galleryMascotState', state);
+    if (state !== 'live') getGalleryAdapter()?.setJourneyState(null, false);
     if (heroAnchor.dataset.heroMascotState !== state) {
       heroAnchor.dataset.heroMascotState = state;
     }
@@ -353,7 +375,9 @@ export function createMascotJourneyController(
     if (snapshot.paused) return false;
     if (!snapshot.documentVisible || document.hidden) return false;
     if (!(snapshot.heroSize.width > 0 && snapshot.heroSize.height > 0)) return false;
-    return (snapshot.heroVisible && inViewport(hero)) || inViewport(learnCard) || inViewport(learnAnchor);
+    const gallery = getGalleryAdapter();
+    return (snapshot.heroVisible && inViewport(hero)) || inViewport(learnCard) ||
+      inViewport(learnAnchor) || (!!gallery && inViewport(gallery.stage));
   };
 
   const canActivateRuntime = (
@@ -505,6 +529,12 @@ export function createMascotJourneyController(
   };
 
   const resetJourneyVisuals = (): void => {
+    clearGalleryTimer();
+    clearGallerySettle();
+    galleryArrived = false;
+    cardInFlight = false;
+    galleryPointer = null;
+    runtimeMount.style.transform = '';
     if (journeyRaf) {
       cancelAnimationFrame(journeyRaf);
       journeyRaf = 0;
@@ -668,7 +698,7 @@ export function createMascotJourneyController(
     ) {
       return;
     }
-    if (state.phase === 'hidden') return;
+    if (!state.visible || snapshot.paused) return;
     const layout = journeyLayout;
     if (!layout) return;
 
@@ -676,7 +706,25 @@ export function createMascotJourneyController(
     let attentionX: number | null = null;
     let attentionY = 0;
 
-    if (state.phase === 'departure') {
+    if (state.phase === 'learn-departure') {
+      expression = 'focused';
+      attentionX = 0;
+      attentionY = layout.small ? 1 : -1;
+    } else if (state.phase === 'gallery-reveal') {
+      expression = state.q < .76 ? 'discovery' : 'curious';
+      attentionX = state.q < .38 ? 0 : -1;
+      attentionY = state.q < .38 ? 1 : 0;
+    } else if (state.phase === 'card-hop') {
+      const hop = getGalleryAdapter()?.getHopVisual(performance.now());
+      if (hop && hop.progress < .46) attentionX = Math.sign(hop.to - hop.from);
+      else if (hop && hop.progress < .78) {
+        attentionX = 0;
+        attentionY = -1;
+      }
+    } else if (state.phase === 'gallery' && idleGlance && !galleryPointer) {
+      attentionX = .85;
+      attentionY = -.45;
+    } else if (state.phase === 'departure') {
       expression = 'focused';
       const leftPhase =
         state.raw >= DEPARTURE_BOUNCE_RAW && state.raw < DEPARTURE_LEFT_RAW;
@@ -704,11 +752,12 @@ export function createMascotJourneyController(
 
     applyExpression(instance, expression);
 
-    if (state.phase === 'hero' || state.phase === 'learn') {
+    if (state.phase === 'hero' || state.phase === 'learn' ||
+        (state.phase === 'gallery' && !idleGlance)) {
       // The coordinator's coordinates and input listeners are Hero-local.
       // Learn uses viewport input from The Shift, even when Hero has stopped.
-      const isLearn = state.phase === 'learn';
-      const pointer = isLearn ? learnPointer :
+      const isLearn = state.phase !== 'hero';
+      const pointer = state.phase === 'gallery' ? galleryPointer : isLearn ? learnPointer :
         snapshot.pointerInside && (snapshot.pointerType === 'mouse' || snapshot.pointerType === 'pen')
           ? snapshot.rawPosition : null;
       if (pointer) {
@@ -744,12 +793,12 @@ export function createMascotJourneyController(
     }
   };
 
-  const requestHop = (instance: MascotRuntime, kind: HopKind): boolean => {
+  const requestHop = (instance: MascotRuntime, kind: HopKind, duration = 780): boolean => {
     const previousRequest = requestedHopKind;
     requestedHopKind = kind;
     let ok = false;
     try {
-      ok = instance.hop();
+      ok = instance.hop({ playbackRate: 780 / duration, followGaze: kind === 'card' });
     } catch {
       ok = false;
     }
@@ -871,7 +920,11 @@ export function createMascotJourneyController(
       0,
       1,
     );
-    const q = smoothstepValue(qRaw);
+    let q = smoothstepValue(qRaw);
+    const gallery = getGalleryAdapter();
+    const g = gallery?.getGeometry();
+    const departure = clamp((layout.vh * .42 - edgeViewport) / Math.max(180, layout.vh * .32), 0, 1);
+    const onward = gallery && g && raw >= 1 && departure > DEPARTURE_EPSILON;
 
     const side = layout.side;
     const heroAnchorLeft = layout.heroAnchorDocLeft;
@@ -890,7 +943,45 @@ export function createMascotJourneyController(
     let plane: number | null = null;
     let visible = true;
 
-    if (raw < 1) {
+    let tilt = 0;
+    if (onward) {
+      const edge = gallery.getStageDocTop(scrollY);
+      // On tall screens the two reference intervals can overlap. Finish
+      // concealment before opening the second plane, even on reverse scroll.
+      const concealedAt = layout.arrivalEdgeDoc - layout.vh * .42 + Math.max(180, layout.vh * .32);
+      const begin = Math.max(concealedAt + 24, g.trackDocTop - layout.vh * .95);
+      const span = Math.min(layout.vh * (g.pinned ? .36 : .13), Math.max(1, g.startY - begin));
+      q = smoothstepValue((scrollY - begin) / span);
+      if (departure < 1) {
+        phaseNow = 'learn-departure';
+        const sign = layout.small ? -1 : 1;
+        const conceal = smoothstepValue((departure - .30) / .70);
+        stageLeft = learnAnchorLeft - (side - heroWidth) / 2;
+        stageTop = learnAnchorTop + layout.stageTopOffset + sign * (heroHeight + 14) * conceal;
+        if (lastSnapshotMode === 'expressive') {
+          tilt = sign * 3 * Math.sin(Math.PI * departure);
+          stageTop -= heroHeight * .1 * Math.sin(Math.PI * clamp((departure - .12) / .18, 0, 1));
+        }
+        clipSide = layout.small ? 'top' : 'bottom';
+        if (layout.small) clipTop = clamp(layout.arrivalEdgeDoc - stageTop, 0, side);
+        else clipBottom = clamp(stageTop + side - layout.arrivalEdgeDoc, 0, side);
+        q = 1 - conceal;
+      } else if (q > 0 && edge - scrollY > g.headerHeight) {
+        phaseNow = 'gallery-reveal';
+        const visual = gallery.getHopVisual(now);
+        stageLeft = gallery.getCardAnchorDocLeft(visual.position, heroWidth) - (side - heroWidth) / 2;
+        stageTop = edge - heroHeight * q + layout.stageTopOffset;
+        clipSide = 'bottom';
+        clipBottom = clamp(stageTop + side - edge, 0, side);
+      } else {
+        phaseNow = 'gallery-hidden';
+        visible = false;
+        stageLeft = OFFSCREEN_STAGE_X - side;
+        stageTop = 0;
+        clipTop = side;
+        q = 0;
+      }
+    } else if (raw < 1) {
       if (raw > DEPARTURE_EPSILON) {
         phaseNow = 'departure';
         const d = smoothstepValue(
@@ -955,7 +1046,7 @@ export function createMascotJourneyController(
 
     // Move/place the stage before any runtime reset or arrival hop trigger so
     // offscreen passage placement and Learn relocation are already coherent.
-    applyStagePlacement(stageLeft, stageTop, side);
+    if (!onward) applyStagePlacement(stageLeft, stageTop, side);
 
     const snapshot = coordinator.getSnapshot();
     const runtimeLiveNow =
@@ -965,7 +1056,34 @@ export function createMascotJourneyController(
     const prevPhase = journeyState?.phase ?? null;
     let resetRuntimeNow = false;
 
-    if (raw < 1) {
+    const expressive = runtimeLiveNow && snapshot.motionMode === 'expressive';
+    const playing = expressive && !snapshot.paused && snapshot.documentVisible;
+    if (phaseNow !== 'gallery-reveal' || q < ARRIVAL_RESET_Q) {
+      clearGallerySettle();
+      galleryArrived = false;
+      if (activeHopKind === 'gallery' || activeHopKind === 'card') resetRuntimeNow = true;
+    }
+    if (onward) {
+      if (!arrived || arrivalPending || activeHopKind === 'arrival' || activeHopKind === 'hero') {
+        resetArrivalCycleState();
+        // Scrolling back to Learn must not replay its consumed arrival.
+        arrived = arrivalSuppressed = true;
+        arrivalStart = now - ARRIVAL_HOP_PHASE_MS;
+        if (runtimeLiveNow) resetLiveRuntimeState(instance);
+      }
+      if (phaseNow === 'gallery-reveal' && q >= ARRIVAL_RESET_Q) {
+        if (!expressive) {
+          galleryArrived = true;
+          if (activeHopKind) resetRuntimeNow = true;
+        }
+        if (!galleryArrived && q >= ARRIVAL_TRIGGER_Q && playing &&
+            instance.root.dataset.suspended !== 'true') {
+          galleryArrived = requestHop(instance, 'gallery');
+        }
+        if (galleryArrived) phaseNow = (activeHopKind === 'gallery' || gallerySettleTimer) && expressive
+          ? 'gallery-arrival' : 'gallery';
+      }
+    } else if (raw < 1) {
       if (phaseNow === 'departure' && activeHopKind === 'hero') resetRuntimeNow = true;
       const wasArrival =
         prevPhase === 'arrival' ||
@@ -1053,6 +1171,37 @@ export function createMascotJourneyController(
       }
     }
 
+    const hop = gallery?.hop;
+    if (phaseNow === 'gallery' && hop && expressive && gallery) {
+      phaseNow = 'card-hop';
+      if (!cardInFlight && playing) cardInFlight = requestHop(instance, 'card', hop.duration);
+      const visual = gallery.getHopVisual(now);
+      // The clip already lifts the root in orthographic world units. Supply
+      // only the remainder of the target silhouette-height parabola.
+      const authored = (instance.getPose()?.rootZ ?? 0) * side / 2.85;
+      stageTop -= Math.max(0, visual.lift * heroHeight - authored);
+      tilt = visual.tilt;
+      clipBottom = clamp(stageTop + side - gallery.getStageDocTop(scrollY), 0, side);
+    } else {
+      cardInFlight = false;
+      if (activeHopKind === 'card' && (phaseNow !== 'gallery' || snapshot.paused))
+        resetLiveRuntimeState(instance);
+    }
+    if (onward) applyStagePlacement(stageLeft, stageTop, side);
+    if (phaseNow !== 'gallery' || !playing) {
+      clearGalleryTimer();
+      galleryPointer = null;
+    } else if (!galleryTimer) {
+      galleryTimer = window.setTimeout(() => {
+        galleryTimer = 0;
+        galleryPointer = null;
+        idleGlance = !idleGlance;
+        scheduleJourney();
+      }, idleGlance ? 700 : galleryPointer ? 2000 : 1600);
+    }
+    runtimeMount.style.transformOrigin = `50% ${GROUND_FRACTION_FROM_TOP * 100}%`;
+    runtimeMount.style.transform = tilt ? `rotate(${roundPx(tilt)}deg)` : '';
+    gallery?.setJourneyState(phaseNow, runtimeLiveNow);
     // Keep the stage geometrically clipped to the occluding edge and hidden
     // during the offscreen suspended passage.
     const showStage = visible && phaseNow !== 'hidden';
@@ -1062,9 +1211,9 @@ export function createMascotJourneyController(
     const zone: JourneyZone =
       phaseNow === 'hero' || phaseNow === 'departure'
         ? 'hero'
-        : phaseNow === 'hidden'
+        : phaseNow === 'hidden' || phaseNow === 'gallery-hidden'
           ? 'passage'
-          : 'learn';
+          : onward && phaseNow !== 'learn-departure' ? 'gallery' : 'learn';
     const reveal =
       phaseNow === 'hidden'
         ? 0
@@ -1342,6 +1491,17 @@ export function createMascotJourneyController(
           syncArrivalCounts();
           setArrivalHopState('settled');
           maybeRequestArrivalBlink(instance);
+          scheduleJourney();
+        } else if (kind === 'gallery' || kind === 'card') {
+          instance.requestBlink('both');
+          if (kind === 'gallery') {
+            // Leave the final 120ms of the 900ms entrance for the blink.
+            clearGallerySettle();
+            gallerySettleTimer = window.setTimeout(() => {
+              gallerySettleTimer = 0;
+              if (eventGeneration === generation && galleryArrived) scheduleJourney();
+            }, ARRIVAL_HOP_PHASE_MS - 780);
+          }
           scheduleJourney();
         } else if (arrivalPending) {
           // A deliberate hero hop was still airborne when Learn eligibility was
@@ -1629,6 +1789,26 @@ export function createMascotJourneyController(
   };
 
   const pointerEvents = ['pointermove', 'pointerleave', 'pointercancel', 'pointerdown'] as const;
+  const onGalleryPointer = (event: PointerEvent): void => {
+    if (journeyState?.phase !== 'gallery') return;
+    clearGalleryTimer();
+    galleryPointer = event.type === 'pointermove' && event.pointerType !== 'touch'
+      ? { x: event.clientX, y: event.clientY } : null;
+    scheduleJourney();
+  };
+  let unsubscribeGallery: (() => void) | undefined;
+  const bindGallery = (): void => {
+    unsubscribeGallery?.();
+    unsubscribeGallery = getGalleryAdapter()?.subscribe(() => {
+      if (window.devicePixelRatio !== lastDevicePixelRatio) syncDevicePixelRatio();
+      if (runtime && journeyLayout && window.scrollY > journeyLayout.arrivalEdgeDoc - journeyLayout.vh * .45)
+        updateJourney(performance.now());
+    });
+    scheduleJourney();
+  };
+  bindGallery();
+  window.addEventListener('lunes:gallery-ready', bindGallery);
+  for (const type of pointerEvents) galleryHost?.addEventListener(type, onGalleryPointer, { passive: true });
   for (const type of pointerEvents) shift.addEventListener(type, onShiftPointer, { passive: true });
   button.addEventListener('click', onHopClick);
   window.addEventListener('resize', onWindowResize, { passive: true });
@@ -1669,6 +1849,9 @@ export function createMascotJourneyController(
     dispose(): void {
       if (disposed) return;
       disposed = true;
+      unsubscribeGallery?.();
+      window.removeEventListener('lunes:gallery-ready', bindGallery);
+      for (const type of pointerEvents) galleryHost?.removeEventListener(type, onGalleryPointer);
       for (const type of pointerEvents) shift.removeEventListener(type, onShiftPointer);
       button.removeEventListener('click', onHopClick);
       window.removeEventListener('resize', onWindowResize);

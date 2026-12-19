@@ -1,0 +1,4 @@
+docs/evidence/task-007/checkpoint-07-desktop-journey.mp4 {'programs': [], 'streams': [{'width': 1440, 'height': 900, 'avg_frame_rate': '25/1', 'duration': '27.760000'}]}
+['1>2', '2>3', '3>4', '4>5', '5>6', '6>5', '5>4', '4>3']
+docs/evidence/task-007/checkpoint-07-mobile-journey.mp4 {'programs': [], 'streams': [{'width': 390, 'height': 844, 'avg_frame_rate': '25/1', 'duration': '27.240000'}]}
+['1>2', '2>3', '3>4', '4>5', '5>6', '6>5', '5>4', '4>3']

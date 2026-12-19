@@ -293,10 +293,10 @@ export class MascotRuntime {
     this.renderIfStaticLive();
   }
 
-  /** Trigger the 780 ms playful hop. Returns false while a hop arc is still in flight. */
-  hop(): boolean {
+  /** Trigger the 780 ms authored hop (optionally at a bounded playback rate). */
+  hop(options: { playbackRate?: number; followGaze?: boolean } = {}): boolean {
     if (!this.motion) return false;
-    const ok = this.motion.hop();
+    const ok = this.motion.hop(options);
     this.renderIfStaticLive();
     return ok;
   }

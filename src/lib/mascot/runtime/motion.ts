@@ -33,6 +33,9 @@ interface ActiveClip {
   clip: ClipTrack;
   /** Clip-local time in ms (unclamped; one-shots complete when >= durationMs). */
   timeMs: number;
+  /** Bounded clip-local playback rate (1 = authored 780 ms timing). */
+  playbackRate: number;
+  followGaze?: boolean;
   fadeInMs: number;
   exitFadeMs: number;
   /** Playback source tag, e.g. 'api' | 'hop' | 'reaction' | 'proximity'. */
@@ -43,6 +46,7 @@ interface ActiveClip {
 interface PhysicalCarry {
   clip: ClipTrack;
   timeMs: number;
+  playbackRate: number;
   endMs: number;
   source: string;
   landingEmitted: boolean;
@@ -346,13 +350,20 @@ export class MotionCoordinator {
   }
 
   /** Trigger the playful hop. Returns false while a hop arc is still in progress. */
-  hop(): boolean {
+  hop(options: { playbackRate?: number; followGaze?: boolean } = {}): boolean {
     if (this.isHopArcActive()) return false;
     const clip = this.library.byId.get('A05_HOP_780');
     if (!clip) return false;
     this.hopCount += 1;
     this.onEvent({ type: 'hopstart', timeMs: this.timeMs, clipId: clip.id });
-    this.startClip(clip, { fadeMs: 100, exitFadeMs: 140, reason: 'hop' });
+    const rate = Number.isFinite(options.playbackRate) ? clamp(options.playbackRate ?? 1, .25, 4) : 1;
+    this.startClip(clip, {
+      fadeMs: 100 / rate,
+      exitFadeMs: 140,
+      reason: 'hop',
+      playbackRate: rate,
+      followGaze: options.followGaze,
+    });
     return true;
   }
 
@@ -452,6 +463,7 @@ export class MotionCoordinator {
     this.carry = {
       clip: outgoing.clip,
       timeMs: outgoing.timeMs,
+      playbackRate: outgoing.playbackRate,
       endMs,
       source: outgoing.reason,
       landingEmitted: landingMs !== null && outgoing.timeMs >= landingMs,
@@ -459,13 +471,18 @@ export class MotionCoordinator {
     };
   }
 
-  private startClip(clip: ClipTrack, opts: { fadeMs: number; exitFadeMs: number; reason: string }): void {
+  private startClip(
+    clip: ClipTrack,
+    opts: { fadeMs: number; exitFadeMs: number; reason: string; playbackRate?: number; followGaze?: boolean },
+  ): void {
     if (this.active) this.captureCarry(this.active);
     this.snapshotOutput();
     this.beginTransition(opts.fadeMs);
     this.active = {
       clip,
       timeMs: 0,
+      playbackRate: opts.playbackRate ?? 1,
+      followGaze: opts.followGaze,
       fadeInMs: opts.fadeMs,
       exitFadeMs: opts.exitFadeMs,
       reason: opts.reason,
@@ -520,7 +537,7 @@ export class MotionCoordinator {
   private advanceCarry(dtMs: number): void {
     if (!this.carry) return;
     const c = this.carry;
-    c.timeMs = Math.min(c.endMs, c.timeMs + dtMs);
+    c.timeMs = Math.min(c.endMs, c.timeMs + dtMs * c.playbackRate);
     const landingMs = this.markerMs(c.clip, 'landing');
     const settledMs = this.markerMs(c.clip, 'settled');
     if (!c.landingEmitted && landingMs !== null && c.timeMs >= landingMs) {
@@ -565,7 +582,7 @@ export class MotionCoordinator {
     if (this.active) {
       const a = this.active;
       const prev = a.timeMs;
-      a.timeMs += dt;
+      a.timeMs += dt * a.playbackRate;
       let carryEnded = false;
       if (this.carry) {
         this.advanceCarry(dt);
@@ -595,6 +612,11 @@ export class MotionCoordinator {
 
     if (usingClip && this.active) {
       this.library.sample(this.active.clip, this.active.timeMs, this.targetPose);
+      // Opt-in host gaze leaves authored root, squash and secondary motion intact.
+      if (this.active.followGaze) {
+        this.targetPose.lookX = clamp(this.gazeX * ATTENTION_GAZE_X, -1, 1);
+        this.targetPose.lookY = clamp(this.targetPose.lookY + this.gazeY * .5, -1, 1);
+      }
       this.applyPhysicalCarry(this.targetPose);
     } else if (usingClip) {
       // Completion frame: targetPose already holds the final clip pose.
