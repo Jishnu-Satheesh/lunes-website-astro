@@ -1,0 +1,55 @@
+PASS Ember Grid: 4 static informational cards
+PASS Ember Grid: each card has aria-hidden CSS-only 4×4 grid
+PASS Ember Grid: exact Concept 04 tile delay/peak pairs in order
+PASS Ember Grid: tile palette + alternating 3n accent
+PASS Ember Grid: 3.6s ease-in-out infinite paused animation, mask, radial glow
+PASS Ember Grid: no canvas/iframe/SVG or rendering context added
+PASS Ember Grid: grid fills card without layout shift
+PASS Ember Grid: all 64 tile animations start paused/hidden
+PASS Illumination: at hero top all four lines start at emphasis 0
+PASS Illumination: base colors readable (#C9B9B0, last #D6B4A1)
+PASS Illumination: inline --emphasis matches smoothstep scroll formula at every sample
+PASS Illumination: line 1 continuous monotonic interpolation (17 distinct, max step 0.0967)
+PASS Illumination: line 2 continuous monotonic interpolation (17 distinct, max step 0.0965)
+PASS Illumination: line 3 continuous monotonic interpolation (18 distinct, max step 0.0967)
+PASS Illumination: line 4 continuous monotonic interpolation (18 distinct, max step 0.0968)
+PASS Illumination: no transform or per-line pins
+PASS Illumination: no scroll snapping/overflow hijack
+PASS Illumination: mid-scroll computed colors include continuous intermediate blends
+PASS Illumination: fully emphasized readable state reached
+PASS Illumination: all line states readable (min contrast >= 4.5:1)
+PASS Illumination: native wheel scrolling unaffected
+PASS Ember Grid: in-view fine-hover cards eligible; none animating without hover
+PASS Ember Grid: hovered Discover card only has running tiles + glow + border/shadow
+PASS Ember Grid: exactly 16 running CSS animations (one card), 48 paused
+PASS Ember Grid: hovered tile opacities progress over time; non-hovered stay frozen
+PASS Ember Grid: moving hover to Learn suspends Discover and runs Learn only
+PASS Ember Grid: hover end suspends animation and fades grid out
+PASS Ember Grid: hover animation creates no new canvas/context
+PASS Pause setup: Discover hovered/running
+PASS Pause: shared Pause motion control mirrors root paused state
+PASS Pause: Ember Grid suspends (inactive, hidden, all 64 paused)
+PASS Pause: frozen hovered tile phase does not advance
+PASS Pause: Resume restores hover animation on the same card
+PASS Offscreen setup: running
+PASS Offscreen: scrolling cards out suspends grid eligibility and pauses tiles
+PASS Offscreen: returning in view re-enables hover animation
+PASS Hidden document: Ember Grid suspends grid and pauses tiles
+PASS Hidden document: restoring visibility resumes hovered card
+PASS Touch pointer on hybrid device keeps cards static
+PASS Fine pointer input restores hover eligibility after touch
+PASS Quiet mode: restrained journey still allows hovered Ember Grid
+PASS Reduced motion: static fallback grid (display none, animation none, no tile animations, inactive)
+PASS Reduced motion: statement fully emphasized + readable, transitions off
+PASS Reduced motion: scrolling triggers zero statement mutations and zero rAF requests
+PASS Reduced wins over off: static grid + emphasized text remain
+PASS Off motion: static fallback grid and fully emphasized readable statement
+PASS Clearing off resumes live scroll illumination and CSS grid
+PASS No-JS: statement fully emphasized via CSS default
+PASS No-JS: 16-tile grids are static/inactive, paused, no JS class
+PASS No-JS: Shift height unchanged (no JS-injected layout)
+PASS No-JS: scrolling never changes emphasized statement
+PASS No-JS: hovering cards leaves Ember Grid static
+PASS Touch/mobile: no fine-hover capability and no overflow; grids stay static
+
+ALL PASS (53/53)

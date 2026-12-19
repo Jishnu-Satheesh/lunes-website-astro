@@ -1,0 +1,5 @@
+protected-baseline: 416/423 identical; changed ['src/components/mascot/MascotJourney.astro', 'src/components/sections/FeatureCarousel.astro', 'src/lib/mascot/gallery-adapter.ts', 'src/lib/mascot/mascot-journey-controller.ts', 'src/lib/motion/butterflow-controller.ts', 'src/lib/motion/feature-carousel.ts', 'src/pages/index.astro']
+baseline-assets: 17/17 identical; changed []
+reference: 1/1 identical; changed []
+public reference matches: []
+dist reference matches: []

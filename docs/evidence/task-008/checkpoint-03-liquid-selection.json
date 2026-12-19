@@ -1,0 +1,543 @@
+{
+  "results": [
+    {
+      "label": "enhanced class/data",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "labelled tablist, 4 native buttons",
+      "pass": true,
+      "detail": {
+        "hidden": false,
+        "role": "tablist",
+        "label": "Explore Lunes capabilities",
+        "display": "grid",
+        "rows": 1,
+        "borderLeft": 1,
+        "borderTop": 1
+      }
+    },
+    {
+      "label": "unique ids and wiring",
+      "pass": true,
+      "detail": {
+        "ids": [
+          "lens-heading",
+          "product-tabs-tab-0",
+          "product-tabs-tab-1",
+          "product-tabs-tab-2",
+          "product-tabs-tab-3",
+          "product-tabs-panel-0",
+          "product-tabs-panel-1",
+          "product-tabs-panel-2",
+          "product-tabs-panel-3"
+        ]
+      }
+    },
+    {
+      "label": "initial selected state/roving tabindex",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "inactive panels hidden, active visible, panel focusable",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "decorative pill/frame excluded",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "initial pill measured incl borders & aligned",
+      "pass": true,
+      "detail": {
+        "pill": {
+          "ariaHidden": "true",
+          "x": 476.3125,
+          "y": 5269.875,
+          "w": 115.78125,
+          "h": 44,
+          "tabX": 476.3125,
+          "tabY": 5269.875,
+          "tabW": 115.78125,
+          "tabH": 44,
+          "listX": 470.3125,
+          "listY": 5263.875,
+          "transitionProperty": "transform, width, height",
+          "transitionDuration": "0.42s, 0.42s, 0.42s",
+          "transitionTimingFunction": "cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1)",
+          "animations": 0
+        },
+        "list": {
+          "hidden": false,
+          "role": "tablist",
+          "label": "Explore Lunes capabilities",
+          "display": "grid",
+          "rows": 1,
+          "borderLeft": 1,
+          "borderTop": 1
+        }
+      }
+    },
+    {
+      "label": "initial alignment instant (no animation)",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "label": "pill motion exact 420ms cubic-bezier",
+      "pass": false,
+      "detail": {
+        "d": "0.42s, 0.42s, 0.42s",
+        "tf": "cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1), cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "p": "transform, width, height"
+      }
+    },
+    {
+      "label": "label motion exact 220ms color",
+      "pass": true,
+      "detail": {
+        "duration": "0.22s",
+        "prop": "color",
+        "color0": "rgb(34, 33, 32)"
+      }
+    },
+    {
+      "label": "caption reservation 110 desktop",
+      "pass": true,
+      "detail": {
+        "minHeight": "110px",
+        "height": 110
+      }
+    },
+    {
+      "label": "section labelled by heading",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "click selects tab 1 semantics",
+      "pass": true,
+      "detail": {
+        "sel": "1",
+        "tabIndex": [
+          -1,
+          0,
+          -1,
+          -1
+        ],
+        "hidden": [
+          true,
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "label": "caption animation 340ms exact easing",
+      "pass": false,
+      "detail": {
+        "animCount": 1,
+        "target": true,
+        "dur": 340,
+        "ease": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "kf": [
+          {
+            "opacity": "0",
+            "transform": "translateY(5px)"
+          },
+          {
+            "opacity": "1",
+            "transform": "translateY(0px)"
+          }
+        ]
+      }
+    },
+    {
+      "label": "frame stationary during selection",
+      "pass": true,
+      "detail": {
+        "before": {
+          "x": 200,
+          "y": 140.46875,
+          "w": 1040,
+          "h": 657.5
+        },
+        "after": {
+          "x": 200,
+          "y": 140.46875,
+          "w": 1040,
+          "h": 657.5
+        }
+      }
+    },
+    {
+      "label": "pill settles aligned to tab 1",
+      "pass": true,
+      "detail": {
+        "pill": {
+          "x": 595.09375,
+          "y": -39.125,
+          "w": 118.421875,
+          "h": 44
+        },
+        "tab": {
+          "x": 595.09375,
+          "y": -39.125,
+          "w": 118.421875,
+          "h": 44
+        },
+        "animations": 0,
+        "capAnims": 0,
+        "colors": [
+          "rgb(85, 80, 76)",
+          "rgb(34, 33, 32)",
+          "rgb(85, 80, 76)",
+          "rgb(85, 80, 76)"
+        ]
+      }
+    },
+    {
+      "label": "pill transition finished & caption finished",
+      "pass": true,
+      "detail": {
+        "pill": 0,
+        "cap": 0
+      }
+    },
+    {
+      "label": "label colors update selected",
+      "pass": true,
+      "detail": [
+        "rgb(85, 80, 76)",
+        "rgb(34, 33, 32)",
+        "rgb(85, 80, 76)",
+        "rgb(85, 80, 76)"
+      ]
+    },
+    {
+      "label": "latest selection wins during retarget",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "retarget starts from current presentation (no snap)",
+      "pass": false,
+      "detail": {
+        "before": 499.653076171875,
+        "after40ms": 603.6238403320312
+      }
+    },
+    {
+      "label": "stale caption cancelled (<=1 active)",
+      "pass": false,
+      "detail": [
+        {
+          "target": "product-tabs-panel-3",
+          "playState": "running"
+        }
+      ]
+    },
+    {
+      "label": "rapid latest result settles on tab 3",
+      "pass": true,
+      "detail": {
+        "dx": 0,
+        "dy": 0,
+        "dw": 0,
+        "dh": 0,
+        "selected": "3",
+        "capAnims": 0
+      }
+    },
+    {
+      "label": "all caption animations settled",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "label": "ArrowRight auto-activates and focuses tab 1",
+      "pass": true,
+      "detail": {
+        "selected": "1",
+        "active": 1,
+        "aria": [
+          "false",
+          "true",
+          "false",
+          "false"
+        ],
+        "tabIndex": [
+          -1,
+          0,
+          -1,
+          -1
+        ]
+      }
+    },
+    {
+      "label": "End selects/focuses last tab",
+      "pass": true,
+      "detail": {
+        "selected": "3",
+        "active": 3
+      }
+    },
+    {
+      "label": "ArrowRight wraps to first tab",
+      "pass": true,
+      "detail": {
+        "selected": "0",
+        "active": 0
+      }
+    },
+    {
+      "label": "ArrowDown ignored/not navigating on desktop single-row",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "label": "ordinary Tab exits tab selector",
+      "pass": true,
+      "detail": {
+        "isTab": false,
+        "tag": "ARTICLE",
+        "cls": "lens-panel",
+        "id": "product-tabs-panel-0",
+        "panel": true
+      }
+    },
+    {
+      "label": "mobile 2-row grid + pill realigned instantly",
+      "pass": false,
+      "detail": {
+        "w": 390,
+        "selected": "1",
+        "rows": 2,
+        "grid": "167.5px 167.5px",
+        "pill": {
+          "x": 196.5,
+          "y": 17.734375,
+          "w": 167.5,
+          "h": 44
+        },
+        "tab": {
+          "x": 196.5,
+          "y": 17.734375,
+          "w": 167.5,
+          "h": 44
+        },
+        "pillAnims": 0,
+        "minH": "140px",
+        "panelsHeight": 140,
+        "overflow": 0,
+        "listBorder": 1,
+        "lrX": 20,
+        "tabXRel": 175.5
+      }
+    },
+    {
+      "label": "mobile caption reservation 140",
+      "pass": true,
+      "detail": {
+        "minH": "140px",
+        "height": 140
+      }
+    },
+    {
+      "label": "mobile no horizontal overflow",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "label": "mobile all captions fit reserved 140px",
+      "pass": true,
+      "detail": {
+        "0": {
+          "panelH": 140,
+          "boxH": 140,
+          "captionH": 76.78125
+        },
+        "1": {
+          "panelH": 140,
+          "boxH": 140,
+          "captionH": 99.171875
+        },
+        "2": {
+          "panelH": 140,
+          "boxH": 140,
+          "captionH": 76.78125
+        },
+        "3": {
+          "panelH": 140,
+          "boxH": 140,
+          "captionH": 76.78125
+        }
+      }
+    },
+    {
+      "label": "mobile ArrowDown changes selection/focus",
+      "pass": true,
+      "detail": {
+        "selected": "1",
+        "active": 1,
+        "dx": 0,
+        "dy": 0
+      }
+    },
+    {
+      "label": "mobile ArrowUp moves previous",
+      "pass": true,
+      "detail": {
+        "selected": "0",
+        "active": 0
+      }
+    },
+    {
+      "label": "reduced motion: immediate tab change, no animation",
+      "pass": true,
+      "detail": {
+        "redBefore": {
+          "mode": "reduced",
+          "trans": "0s"
+        },
+        "red": {
+          "mode": "reduced",
+          "selected": "2",
+          "dx": 0,
+          "dy": 0,
+          "anims": 0,
+          "pillAnims": 0,
+          "color": "rgb(34, 33, 32)",
+          "transition": "0s"
+        }
+      }
+    },
+    {
+      "label": "motion restored after reduced emulation clears",
+      "pass": true,
+      "detail": {
+        "mode": "expressive",
+        "cap": 1,
+        "pill": 2
+      }
+    },
+    {
+      "label": "motion off: immediate tabs, usable",
+      "pass": true,
+      "detail": {
+        "mode": "off",
+        "selected": "3",
+        "dx": 0,
+        "dy": 0,
+        "cap": 0,
+        "pillAnims": 0,
+        "trans": "0s",
+        "color": "0s"
+      }
+    },
+    {
+      "label": "pause control info",
+      "detail": {
+        "text": "Pause motion",
+        "label": null,
+        "id": "",
+        "data": "type=button data-hero-motion-toggle=true aria-pressed=false data-astro-cid-yodha2z4=true data-astro-cid-j6ocf6pu=true class=button secondary hero-motion-toggle"
+      }
+    },
+    {
+      "label": "paused (button) tabs usable immediately",
+      "pass": true,
+      "detail": {
+        "pauseStateBefore": {
+          "paused": "true",
+          "mode": "expressive",
+          "html": "true"
+        },
+        "paused": {
+          "paused": "true",
+          "selected": "0",
+          "dx": 0,
+          "dy": 0,
+          "cap": 0,
+          "pillAnims": 0,
+          "trans": "0s"
+        }
+      }
+    },
+    {
+      "label": "resumed motion restores animated tab change",
+      "pass": true,
+      "detail": {
+        "paused": "false",
+        "mode": "expressive",
+        "selected": "2",
+        "cap": 1
+      }
+    },
+    {
+      "label": "idle after selection: no active animations",
+      "pass": false,
+      "detail": {
+        "anims": 64,
+        "labels": 4
+      }
+    },
+    {
+      "label": "desktop all captions fit reserved 110px",
+      "pass": true,
+      "detail": {
+        "0": {
+          "boxH": 110,
+          "captionH": 83
+        },
+        "1": {
+          "boxH": 110,
+          "captionH": 83
+        },
+        "2": {
+          "boxH": 110,
+          "captionH": 83
+        },
+        "3": {
+          "boxH": 110,
+          "captionH": 59
+        }
+      }
+    },
+    {
+      "label": "all four panels have meaningful h3 headings",
+      "pass": true,
+      "detail": [
+        {
+          "tag": "H3",
+          "text": "Start with your business, not a blank prompt."
+        },
+        {
+          "tag": "H3",
+          "text": "Discover what deserves your attention."
+        },
+        {
+          "tag": "H3",
+          "text": "Turn a direction into work you can review."
+        },
+        {
+          "tag": "H3",
+          "text": "Make learning part of the next move."
+        }
+      ]
+    }
+  ],
+  "fails": [
+    "pill motion exact 420ms cubic-bezier",
+    "caption animation 340ms exact easing",
+    "retarget starts from current presentation (no snap)",
+    "stale caption cancelled (<=1 active)",
+    "mobile 2-row grid + pill realigned instantly",
+    "idle after selection: no active animations"
+  ]
+}

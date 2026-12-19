@@ -1,0 +1,5 @@
+{ nav: 'none', js: false, captions: 6, overflow: 'auto' }
+{ y: 2133, x: 291, card: '2', hop: 'idle' }
+PASS keyboard focus-visible and Tab exit
+before reload { y: 2803, x: 670, card: '3' }
+restored { y: 2803, x: 670, card: '3' }

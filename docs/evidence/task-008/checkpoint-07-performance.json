@@ -1,0 +1,4994 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "hidden": {
+      "phase": "lens-hidden",
+      "canvas": 1,
+      "allCanvases": 2,
+      "buffers": [
+        [
+          1065,
+          1172
+        ],
+        [
+          157,
+          157
+        ]
+      ],
+      "activeLoops": 0,
+      "heroRunning": "false",
+      "frame": 7,
+      "paused": false,
+      "suspended": true
+    },
+    "still": {
+      "phase": "lens-hidden",
+      "canvas": 1,
+      "allCanvases": 2,
+      "buffers": [
+        [
+          1065,
+          1172
+        ],
+        [
+          157,
+          157
+        ]
+      ],
+      "activeLoops": 0,
+      "heroRunning": "false",
+      "frame": 7,
+      "paused": false,
+      "suspended": true
+    },
+    "paused": {
+      "phase": "lens-idle",
+      "canvas": 1,
+      "allCanvases": 2,
+      "buffers": [
+        [
+          1065,
+          1172
+        ],
+        [
+          157,
+          157
+        ]
+      ],
+      "activeLoops": 0,
+      "heroRunning": "false",
+      "frame": 370,
+      "paused": true,
+      "suspended": false
+    },
+    "active": {
+      "samples": 205,
+      "fps": 56.3,
+      "p95": 27.9
+    },
+    "idle": {
+      "samples": 67,
+      "fps": 57.7,
+      "p95": 26.6
+    },
+    "rows": [
+      {
+        "t": 15.199999988079071,
+        "phase": "lens-reveal",
+        "reaction": "idle",
+        "frame": 40,
+        "loops": 1
+      },
+      {
+        "t": 31.099999994039536,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 41,
+        "loops": 1
+      },
+      {
+        "t": 46.599999994039536,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 42,
+        "loops": 1
+      },
+      {
+        "t": 63.400000005960464,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 43,
+        "loops": 1
+      },
+      {
+        "t": 80.09999999403954,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 44,
+        "loops": 1
+      },
+      {
+        "t": 96.69999998807907,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 45,
+        "loops": 1
+      },
+      {
+        "t": 113.69999998807907,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 46,
+        "loops": 1
+      },
+      {
+        "t": 136.7999999821186,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 47,
+        "loops": 1
+      },
+      {
+        "t": 164.2999999821186,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 48,
+        "loops": 1
+      },
+      {
+        "t": 187.59999999403954,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 49,
+        "loops": 1
+      },
+      {
+        "t": 212.5,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 50,
+        "loops": 1
+      },
+      {
+        "t": 219.7999999821186,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 51,
+        "loops": 1
+      },
+      {
+        "t": 231.5,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 52,
+        "loops": 1
+      },
+      {
+        "t": 248.2999999821186,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 53,
+        "loops": 1
+      },
+      {
+        "t": 269.59999999403954,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 54,
+        "loops": 1
+      },
+      {
+        "t": 282.90000000596046,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 55,
+        "loops": 1
+      },
+      {
+        "t": 297.09999999403954,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 56,
+        "loops": 1
+      },
+      {
+        "t": 314.90000000596046,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 57,
+        "loops": 1
+      },
+      {
+        "t": 331.69999998807907,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 58,
+        "loops": 1
+      },
+      {
+        "t": 347,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 59,
+        "loops": 1
+      },
+      {
+        "t": 366.7999999821186,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 60,
+        "loops": 1
+      },
+      {
+        "t": 390.90000000596046,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 61,
+        "loops": 1
+      },
+      {
+        "t": 409.40000000596046,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 62,
+        "loops": 1
+      },
+      {
+        "t": 427,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 63,
+        "loops": 1
+      },
+      {
+        "t": 438.09999999403954,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 64,
+        "loops": 1
+      },
+      {
+        "t": 447.59999999403954,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 65,
+        "loops": 1
+      },
+      {
+        "t": 466.09999999403954,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 66,
+        "loops": 1
+      },
+      {
+        "t": 480.2999999821186,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 67,
+        "loops": 1
+      },
+      {
+        "t": 497.59999999403954,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 68,
+        "loops": 1
+      },
+      {
+        "t": 513.5,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 69,
+        "loops": 1
+      },
+      {
+        "t": 530,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 70,
+        "loops": 1
+      },
+      {
+        "t": 546.6999999880791,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 71,
+        "loops": 1
+      },
+      {
+        "t": 563.1999999880791,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 72,
+        "loops": 1
+      },
+      {
+        "t": 586.4000000059605,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 73,
+        "loops": 1
+      },
+      {
+        "t": 609.7999999821186,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 74,
+        "loops": 1
+      },
+      {
+        "t": 639.0999999940395,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 75,
+        "loops": 1
+      },
+      {
+        "t": 656.4000000059605,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 76,
+        "loops": 1
+      },
+      {
+        "t": 672.1999999880791,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 77,
+        "loops": 1
+      },
+      {
+        "t": 686.7999999821186,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 78,
+        "loops": 1
+      },
+      {
+        "t": 697.1999999880791,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 79,
+        "loops": 1
+      },
+      {
+        "t": 712.9000000059605,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 80,
+        "loops": 1
+      },
+      {
+        "t": 730.9000000059605,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 81,
+        "loops": 1
+      },
+      {
+        "t": 746.9000000059605,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 82,
+        "loops": 1
+      },
+      {
+        "t": 763.1999999880791,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 83,
+        "loops": 1
+      },
+      {
+        "t": 780.9000000059605,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 84,
+        "loops": 1
+      },
+      {
+        "t": 798.6999999880791,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 85,
+        "loops": 1
+      },
+      {
+        "t": 814.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 86,
+        "loops": 1
+      },
+      {
+        "t": 830.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 87,
+        "loops": 1
+      },
+      {
+        "t": 847.6999999880791,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 88,
+        "loops": 1
+      },
+      {
+        "t": 864.1999999880791,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 89,
+        "loops": 1
+      },
+      {
+        "t": 880.6999999880791,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 90,
+        "loops": 1
+      },
+      {
+        "t": 897.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 91,
+        "loops": 1
+      },
+      {
+        "t": 913.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 92,
+        "loops": 1
+      },
+      {
+        "t": 936.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 93,
+        "loops": 1
+      },
+      {
+        "t": 955.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 94,
+        "loops": 1
+      },
+      {
+        "t": 994.1999999880791,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 95,
+        "loops": 1
+      },
+      {
+        "t": 1004,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 96,
+        "loops": 1
+      },
+      {
+        "t": 1025.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 97,
+        "loops": 1
+      },
+      {
+        "t": 1034,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 98,
+        "loops": 1
+      },
+      {
+        "t": 1047.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 99,
+        "loops": 1
+      },
+      {
+        "t": 1064.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 100,
+        "loops": 1
+      },
+      {
+        "t": 1079.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 101,
+        "loops": 1
+      },
+      {
+        "t": 1096.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 102,
+        "loops": 1
+      },
+      {
+        "t": 1114.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 103,
+        "loops": 1
+      },
+      {
+        "t": 1129.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 104,
+        "loops": 1
+      },
+      {
+        "t": 1146.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 105,
+        "loops": 1
+      },
+      {
+        "t": 1163,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 106,
+        "loops": 1
+      },
+      {
+        "t": 1180.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 107,
+        "loops": 1
+      },
+      {
+        "t": 1196.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 108,
+        "loops": 1
+      },
+      {
+        "t": 1212.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 109,
+        "loops": 1
+      },
+      {
+        "t": 1230.699999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 110,
+        "loops": 1
+      },
+      {
+        "t": 1248.199999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 111,
+        "loops": 1
+      },
+      {
+        "t": 1264.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 112,
+        "loops": 1
+      },
+      {
+        "t": 1281.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 113,
+        "loops": 1
+      },
+      {
+        "t": 1297.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 114,
+        "loops": 1
+      },
+      {
+        "t": 1314.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 115,
+        "loops": 1
+      },
+      {
+        "t": 1330.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 116,
+        "loops": 1
+      },
+      {
+        "t": 1346.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 117,
+        "loops": 1
+      },
+      {
+        "t": 1363,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 118,
+        "loops": 1
+      },
+      {
+        "t": 1380.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 119,
+        "loops": 1
+      },
+      {
+        "t": 1397.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 120,
+        "loops": 1
+      },
+      {
+        "t": 1413.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 121,
+        "loops": 1
+      },
+      {
+        "t": 1431.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 122,
+        "loops": 1
+      },
+      {
+        "t": 1448.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 123,
+        "loops": 1
+      },
+      {
+        "t": 1467,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 124,
+        "loops": 1
+      },
+      {
+        "t": 1482.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 125,
+        "loops": 1
+      },
+      {
+        "t": 1498.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 126,
+        "loops": 1
+      },
+      {
+        "t": 1513.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 127,
+        "loops": 1
+      },
+      {
+        "t": 1534,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 128,
+        "loops": 1
+      },
+      {
+        "t": 1551.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 129,
+        "loops": 1
+      },
+      {
+        "t": 1567.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 130,
+        "loops": 1
+      },
+      {
+        "t": 1584.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 131,
+        "loops": 1
+      },
+      {
+        "t": 1604.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 132,
+        "loops": 1
+      },
+      {
+        "t": 1620.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 133,
+        "loops": 1
+      },
+      {
+        "t": 1635,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 134,
+        "loops": 1
+      },
+      {
+        "t": 1649.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 135,
+        "loops": 1
+      },
+      {
+        "t": 1663.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 136,
+        "loops": 1
+      },
+      {
+        "t": 1679.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 137,
+        "loops": 1
+      },
+      {
+        "t": 1698.199999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 138,
+        "loops": 1
+      },
+      {
+        "t": 1713.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 139,
+        "loops": 1
+      },
+      {
+        "t": 1730,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 140,
+        "loops": 1
+      },
+      {
+        "t": 1746.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 141,
+        "loops": 1
+      },
+      {
+        "t": 1763.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 142,
+        "loops": 1
+      },
+      {
+        "t": 1780.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 143,
+        "loops": 1
+      },
+      {
+        "t": 1796.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 144,
+        "loops": 1
+      },
+      {
+        "t": 1813.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 145,
+        "loops": 1
+      },
+      {
+        "t": 1835.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 146,
+        "loops": 1
+      },
+      {
+        "t": 1864.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 147,
+        "loops": 1
+      },
+      {
+        "t": 1893.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 148,
+        "loops": 1
+      },
+      {
+        "t": 1911.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 149,
+        "loops": 1
+      },
+      {
+        "t": 1935.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 150,
+        "loops": 1
+      },
+      {
+        "t": 1946.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 151,
+        "loops": 1
+      },
+      {
+        "t": 1967.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 152,
+        "loops": 1
+      },
+      {
+        "t": 1980.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 153,
+        "loops": 1
+      },
+      {
+        "t": 1996.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 154,
+        "loops": 1
+      },
+      {
+        "t": 2013.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 155,
+        "loops": 1
+      },
+      {
+        "t": 2029.199999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 156,
+        "loops": 1
+      },
+      {
+        "t": 2046.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 157,
+        "loops": 1
+      },
+      {
+        "t": 2063.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 158,
+        "loops": 1
+      },
+      {
+        "t": 2094,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 159,
+        "loops": 1
+      },
+      {
+        "t": 2112.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 160,
+        "loops": 1
+      },
+      {
+        "t": 2140.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 161,
+        "loops": 1
+      },
+      {
+        "t": 2159.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 162,
+        "loops": 1
+      },
+      {
+        "t": 2168.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 163,
+        "loops": 1
+      },
+      {
+        "t": 2183.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 164,
+        "loops": 1
+      },
+      {
+        "t": 2198,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 165,
+        "loops": 1
+      },
+      {
+        "t": 2214.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 166,
+        "loops": 1
+      },
+      {
+        "t": 2232.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 167,
+        "loops": 1
+      },
+      {
+        "t": 2248.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 168,
+        "loops": 1
+      },
+      {
+        "t": 2264.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 169,
+        "loops": 1
+      },
+      {
+        "t": 2295.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 170,
+        "loops": 1
+      },
+      {
+        "t": 2323,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 171,
+        "loops": 1
+      },
+      {
+        "t": 2347.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 172,
+        "loops": 1
+      },
+      {
+        "t": 2364.699999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 173,
+        "loops": 1
+      },
+      {
+        "t": 2381.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 174,
+        "loops": 1
+      },
+      {
+        "t": 2397.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 175,
+        "loops": 1
+      },
+      {
+        "t": 2414.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 176,
+        "loops": 1
+      },
+      {
+        "t": 2431.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 177,
+        "loops": 1
+      },
+      {
+        "t": 2448.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 178,
+        "loops": 1
+      },
+      {
+        "t": 2464.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 179,
+        "loops": 1
+      },
+      {
+        "t": 2481.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 180,
+        "loops": 1
+      },
+      {
+        "t": 2499.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 181,
+        "loops": 1
+      },
+      {
+        "t": 2514.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 182,
+        "loops": 1
+      },
+      {
+        "t": 2544.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 183,
+        "loops": 1
+      },
+      {
+        "t": 2561.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 184,
+        "loops": 1
+      },
+      {
+        "t": 2578.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 185,
+        "loops": 1
+      },
+      {
+        "t": 2594,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 186,
+        "loops": 1
+      },
+      {
+        "t": 2602,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 187,
+        "loops": 1
+      },
+      {
+        "t": 2616,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 188,
+        "loops": 1
+      },
+      {
+        "t": 2631.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 189,
+        "loops": 1
+      },
+      {
+        "t": 2647,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 190,
+        "loops": 1
+      },
+      {
+        "t": 2663.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 191,
+        "loops": 1
+      },
+      {
+        "t": 2679.699999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 192,
+        "loops": 1
+      },
+      {
+        "t": 2696.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 193,
+        "loops": 1
+      },
+      {
+        "t": 2713.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 194,
+        "loops": 1
+      },
+      {
+        "t": 2735.199999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 195,
+        "loops": 1
+      },
+      {
+        "t": 2756.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 196,
+        "loops": 1
+      },
+      {
+        "t": 2797.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 197,
+        "loops": 1
+      },
+      {
+        "t": 2808.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 198,
+        "loops": 1
+      },
+      {
+        "t": 2815.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 199,
+        "loops": 1
+      },
+      {
+        "t": 2830.199999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 200,
+        "loops": 1
+      },
+      {
+        "t": 2849.199999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 201,
+        "loops": 1
+      },
+      {
+        "t": 2863.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 202,
+        "loops": 1
+      },
+      {
+        "t": 2880.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 203,
+        "loops": 1
+      },
+      {
+        "t": 2896.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 204,
+        "loops": 1
+      },
+      {
+        "t": 2914.199999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 205,
+        "loops": 1
+      },
+      {
+        "t": 2931.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 206,
+        "loops": 1
+      },
+      {
+        "t": 2947.699999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 207,
+        "loops": 1
+      },
+      {
+        "t": 2964.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 208,
+        "loops": 1
+      },
+      {
+        "t": 2980.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 209,
+        "loops": 1
+      },
+      {
+        "t": 2997,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 210,
+        "loops": 1
+      },
+      {
+        "t": 3013.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 211,
+        "loops": 1
+      },
+      {
+        "t": 3031.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 212,
+        "loops": 1
+      },
+      {
+        "t": 3049.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 213,
+        "loops": 1
+      },
+      {
+        "t": 3072.199999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 214,
+        "loops": 1
+      },
+      {
+        "t": 3110.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 215,
+        "loops": 1
+      },
+      {
+        "t": 3138,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 216,
+        "loops": 1
+      },
+      {
+        "t": 3149.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 217,
+        "loops": 1
+      },
+      {
+        "t": 3164.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 218,
+        "loops": 1
+      },
+      {
+        "t": 3181.199999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 219,
+        "loops": 1
+      },
+      {
+        "t": 3196.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 220,
+        "loops": 1
+      },
+      {
+        "t": 3213.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 221,
+        "loops": 1
+      },
+      {
+        "t": 3231.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 222,
+        "loops": 1
+      },
+      {
+        "t": 3248.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 223,
+        "loops": 1
+      },
+      {
+        "t": 3263.199999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 224,
+        "loops": 1
+      },
+      {
+        "t": 3290.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 225,
+        "loops": 1
+      },
+      {
+        "t": 3319.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 226,
+        "loops": 1
+      },
+      {
+        "t": 3333.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 227,
+        "loops": 1
+      },
+      {
+        "t": 3348.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 228,
+        "loops": 1
+      },
+      {
+        "t": 3362.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 229,
+        "loops": 1
+      },
+      {
+        "t": 3380.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 230,
+        "loops": 1
+      },
+      {
+        "t": 3398.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 231,
+        "loops": 1
+      },
+      {
+        "t": 3413,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 232,
+        "loops": 1
+      },
+      {
+        "t": 3429.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 233,
+        "loops": 1
+      },
+      {
+        "t": 3446.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 234,
+        "loops": 1
+      },
+      {
+        "t": 3462.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 235,
+        "loops": 1
+      },
+      {
+        "t": 3479.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 236,
+        "loops": 1
+      },
+      {
+        "t": 3496.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 237,
+        "loops": 1
+      },
+      {
+        "t": 3513,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 238,
+        "loops": 1
+      },
+      {
+        "t": 3531.199999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 239,
+        "loops": 1
+      },
+      {
+        "t": 3546.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 240,
+        "loops": 1
+      },
+      {
+        "t": 3563,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 241,
+        "loops": 1
+      },
+      {
+        "t": 3580.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 242,
+        "loops": 1
+      },
+      {
+        "t": 3596.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 243,
+        "loops": 1
+      },
+      {
+        "t": 3613.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 244,
+        "loops": 1
+      },
+      {
+        "t": 3632.199999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 245,
+        "loops": 1
+      },
+      {
+        "t": 3654.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 246,
+        "loops": 1
+      },
+      {
+        "t": 3669.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 247,
+        "loops": 1
+      },
+      {
+        "t": 3686.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 248,
+        "loops": 1
+      },
+      {
+        "t": 3702.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 249,
+        "loops": 1
+      },
+      {
+        "t": 3720.699999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 250,
+        "loops": 1
+      },
+      {
+        "t": 3734.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 251,
+        "loops": 1
+      },
+      {
+        "t": 3749.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 252,
+        "loops": 1
+      },
+      {
+        "t": 3766.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 253,
+        "loops": 1
+      },
+      {
+        "t": 3782.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 254,
+        "loops": 1
+      },
+      {
+        "t": 3796.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 255,
+        "loops": 1
+      },
+      {
+        "t": 3813.699999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 256,
+        "loops": 1
+      },
+      {
+        "t": 3830.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 257,
+        "loops": 1
+      },
+      {
+        "t": 3847,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 258,
+        "loops": 1
+      },
+      {
+        "t": 3864.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 259,
+        "loops": 1
+      },
+      {
+        "t": 3880.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 260,
+        "loops": 1
+      },
+      {
+        "t": 3897,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 261,
+        "loops": 1
+      },
+      {
+        "t": 3913.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 262,
+        "loops": 1
+      },
+      {
+        "t": 3930.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 263,
+        "loops": 1
+      },
+      {
+        "t": 3947.199999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 264,
+        "loops": 1
+      },
+      {
+        "t": 3973.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 265,
+        "loops": 1
+      },
+      {
+        "t": 4006.2999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 266,
+        "loops": 1
+      },
+      {
+        "t": 4038.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 267,
+        "loops": 1
+      },
+      {
+        "t": 4052.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 268,
+        "loops": 1
+      },
+      {
+        "t": 4067.199999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 269,
+        "loops": 1
+      },
+      {
+        "t": 4084.7999999821186,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 270,
+        "loops": 1
+      },
+      {
+        "t": 4098.699999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 271,
+        "loops": 1
+      },
+      {
+        "t": 4119.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 272,
+        "loops": 1
+      },
+      {
+        "t": 4135.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 273,
+        "loops": 1
+      },
+      {
+        "t": 4147.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 274,
+        "loops": 1
+      },
+      {
+        "t": 4165.199999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 275,
+        "loops": 1
+      },
+      {
+        "t": 4179.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 276,
+        "loops": 1
+      },
+      {
+        "t": 4196.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 277,
+        "loops": 1
+      },
+      {
+        "t": 4213,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 278,
+        "loops": 1
+      },
+      {
+        "t": 4229.699999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 279,
+        "loops": 1
+      },
+      {
+        "t": 4247.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 280,
+        "loops": 1
+      },
+      {
+        "t": 4264.699999988079,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 281,
+        "loops": 1
+      },
+      {
+        "t": 4280.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 282,
+        "loops": 1
+      },
+      {
+        "t": 4297,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 283,
+        "loops": 1
+      },
+      {
+        "t": 4318.799999982119,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 284,
+        "loops": 1
+      },
+      {
+        "t": 4346,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 285,
+        "loops": 1
+      },
+      {
+        "t": 4370.799999982119,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 286,
+        "loops": 1
+      },
+      {
+        "t": 4393.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 287,
+        "loops": 1
+      },
+      {
+        "t": 4404.299999982119,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 288,
+        "loops": 1
+      },
+      {
+        "t": 4413.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 289,
+        "loops": 1
+      },
+      {
+        "t": 4432.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 290,
+        "loops": 1
+      },
+      {
+        "t": 4446.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 291,
+        "loops": 1
+      },
+      {
+        "t": 4462.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 292,
+        "loops": 1
+      },
+      {
+        "t": 4480.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 293,
+        "loops": 1
+      },
+      {
+        "t": 4495.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 294,
+        "loops": 1
+      },
+      {
+        "t": 4512.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 295,
+        "loops": 1
+      },
+      {
+        "t": 4529.199999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 296,
+        "loops": 1
+      },
+      {
+        "t": 4546.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 297,
+        "loops": 1
+      },
+      {
+        "t": 4562.799999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 298,
+        "loops": 1
+      },
+      {
+        "t": 4580.799999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 299,
+        "loops": 1
+      },
+      {
+        "t": 4596,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 300,
+        "loops": 1
+      },
+      {
+        "t": 4612.799999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 301,
+        "loops": 1
+      },
+      {
+        "t": 4629.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 302,
+        "loops": 1
+      },
+      {
+        "t": 4651.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 303,
+        "loops": 1
+      },
+      {
+        "t": 4673.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 304,
+        "loops": 1
+      },
+      {
+        "t": 4697.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 305,
+        "loops": 1
+      },
+      {
+        "t": 4713.799999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 306,
+        "loops": 1
+      },
+      {
+        "t": 4728.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 307,
+        "loops": 1
+      },
+      {
+        "t": 4740.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 308,
+        "loops": 1
+      },
+      {
+        "t": 4752.799999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 309,
+        "loops": 1
+      },
+      {
+        "t": 4764.799999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 310,
+        "loops": 1
+      },
+      {
+        "t": 4779.799999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 311,
+        "loops": 1
+      },
+      {
+        "t": 4797.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 312,
+        "loops": 1
+      },
+      {
+        "t": 4813,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 313,
+        "loops": 1
+      },
+      {
+        "t": 4829.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 314,
+        "loops": 1
+      },
+      {
+        "t": 4845.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 315,
+        "loops": 1
+      },
+      {
+        "t": 4862.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 316,
+        "loops": 1
+      },
+      {
+        "t": 4879.799999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 317,
+        "loops": 1
+      },
+      {
+        "t": 4895.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 318,
+        "loops": 1
+      },
+      {
+        "t": 4913.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 319,
+        "loops": 1
+      },
+      {
+        "t": 4930.299999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 320,
+        "loops": 1
+      },
+      {
+        "t": 4958.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 321,
+        "loops": 1
+      },
+      {
+        "t": 5011.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 322,
+        "loops": 1
+      },
+      {
+        "t": 5024.799999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 323,
+        "loops": 1
+      },
+      {
+        "t": 5035.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 324,
+        "loops": 1
+      },
+      {
+        "t": 5049.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 325,
+        "loops": 1
+      },
+      {
+        "t": 5063.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 326,
+        "loops": 1
+      },
+      {
+        "t": 5080.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 327,
+        "loops": 1
+      },
+      {
+        "t": 5097.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 328,
+        "loops": 1
+      },
+      {
+        "t": 5113.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 329,
+        "loops": 1
+      },
+      {
+        "t": 5130.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 330,
+        "loops": 1
+      },
+      {
+        "t": 5145.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 331,
+        "loops": 1
+      },
+      {
+        "t": 5163.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 332,
+        "loops": 1
+      },
+      {
+        "t": 5180.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 333,
+        "loops": 1
+      },
+      {
+        "t": 5198.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 334,
+        "loops": 1
+      },
+      {
+        "t": 5213.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 335,
+        "loops": 1
+      },
+      {
+        "t": 5230.299999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 336,
+        "loops": 1
+      },
+      {
+        "t": 5246.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 337,
+        "loops": 1
+      },
+      {
+        "t": 5263.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 338,
+        "loops": 1
+      },
+      {
+        "t": 5279.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 339,
+        "loops": 1
+      },
+      {
+        "t": 5296.199999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 340,
+        "loops": 1
+      },
+      {
+        "t": 5313.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 341,
+        "loops": 1
+      },
+      {
+        "t": 5330.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 342,
+        "loops": 1
+      },
+      {
+        "t": 5346.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 343,
+        "loops": 1
+      },
+      {
+        "t": 5364.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 344,
+        "loops": 1
+      },
+      {
+        "t": 5380.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 345,
+        "loops": 1
+      },
+      {
+        "t": 5396.299999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 346,
+        "loops": 1
+      },
+      {
+        "t": 5412.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 347,
+        "loops": 1
+      },
+      {
+        "t": 5432.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 348,
+        "loops": 1
+      },
+      {
+        "t": 5459.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 349,
+        "loops": 1
+      },
+      {
+        "t": 5488.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 350,
+        "loops": 1
+      },
+      {
+        "t": 5512,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 351,
+        "loops": 1
+      },
+      {
+        "t": 5519.299999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 352,
+        "loops": 1
+      },
+      {
+        "t": 5531.299999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 353,
+        "loops": 1
+      },
+      {
+        "t": 5546.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 354,
+        "loops": 1
+      },
+      {
+        "t": 5563,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 355,
+        "loops": 1
+      },
+      {
+        "t": 5580,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 356,
+        "loops": 1
+      },
+      {
+        "t": 5597.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 357,
+        "loops": 1
+      },
+      {
+        "t": 5613.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 358,
+        "loops": 1
+      },
+      {
+        "t": 5630.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 359,
+        "loops": 1
+      },
+      {
+        "t": 5646.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 360,
+        "loops": 1
+      },
+      {
+        "t": 5664,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 361,
+        "loops": 1
+      },
+      {
+        "t": 5681,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 362,
+        "loops": 1
+      },
+      {
+        "t": 5697.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 363,
+        "loops": 1
+      },
+      {
+        "t": 5713,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 364,
+        "loops": 1
+      },
+      {
+        "t": 5729.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 365,
+        "loops": 1
+      },
+      {
+        "t": 5746.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 366,
+        "loops": 1
+      },
+      {
+        "t": 5763.699999988079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 367,
+        "loops": 1
+      },
+      {
+        "t": 5779.799999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 368,
+        "loops": 1
+      },
+      {
+        "t": 5796.299999982119,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 369,
+        "loops": 1
+      },
+      {
+        "t": 5813,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 370,
+        "loops": 1
+      }
+    ],
+    "live": {
+      "phase": "lens-idle",
+      "canvas": 1,
+      "allCanvases": 2,
+      "buffers": [
+        [
+          1065,
+          1172
+        ],
+        [
+          157,
+          157
+        ]
+      ],
+      "activeLoops": 1,
+      "heroRunning": "false",
+      "frame": 370,
+      "paused": false,
+      "suspended": false
+    },
+    "hops": "1",
+    "settles": "1",
+    "assets": [
+      [
+        "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+        168452
+      ],
+      [
+        "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+        2360
+      ],
+      [
+        "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+        99778
+      ],
+      [
+        "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+        1344020
+      ]
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "hidden": {
+      "phase": "lens-hidden",
+      "canvas": 1,
+      "allCanvases": 2,
+      "buffers": [
+        [
+          390,
+          810
+        ],
+        [
+          114,
+          114
+        ]
+      ],
+      "activeLoops": 0,
+      "heroRunning": "false",
+      "frame": 6,
+      "paused": false,
+      "suspended": true
+    },
+    "still": {
+      "phase": "lens-hidden",
+      "canvas": 1,
+      "allCanvases": 2,
+      "buffers": [
+        [
+          390,
+          810
+        ],
+        [
+          114,
+          114
+        ]
+      ],
+      "activeLoops": 0,
+      "heroRunning": "false",
+      "frame": 6,
+      "paused": false,
+      "suspended": true
+    },
+    "paused": {
+      "phase": "lens-idle",
+      "canvas": 1,
+      "allCanvases": 2,
+      "buffers": [
+        [
+          390,
+          810
+        ],
+        [
+          114,
+          114
+        ]
+      ],
+      "activeLoops": 0,
+      "heroRunning": "false",
+      "frame": 391,
+      "paused": true,
+      "suspended": false
+    },
+    "active": {
+      "samples": 219,
+      "fps": 60,
+      "p95": 17.9
+    },
+    "idle": {
+      "samples": 69,
+      "fps": 59.9,
+      "p95": 18.8
+    },
+    "rows": [
+      {
+        "t": 14,
+        "phase": "lens-reveal",
+        "reaction": "idle",
+        "frame": 42,
+        "loops": 1
+      },
+      {
+        "t": 31.80000001192093,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 43,
+        "loops": 1
+      },
+      {
+        "t": 47.400000005960464,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 44,
+        "loops": 1
+      },
+      {
+        "t": 64.59999999403954,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 45,
+        "loops": 1
+      },
+      {
+        "t": 80.7000000178814,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 46,
+        "loops": 1
+      },
+      {
+        "t": 97.2000000178814,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 47,
+        "loops": 1
+      },
+      {
+        "t": 114.7000000178814,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 48,
+        "loops": 1
+      },
+      {
+        "t": 131.90000000596046,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 49,
+        "loops": 1
+      },
+      {
+        "t": 146.80000001192093,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 50,
+        "loops": 1
+      },
+      {
+        "t": 164.59999999403954,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 51,
+        "loops": 1
+      },
+      {
+        "t": 180.80000001192093,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 52,
+        "loops": 1
+      },
+      {
+        "t": 198.09999999403954,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 53,
+        "loops": 1
+      },
+      {
+        "t": 213.7000000178814,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 54,
+        "loops": 1
+      },
+      {
+        "t": 230.80000001192093,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 55,
+        "loops": 1
+      },
+      {
+        "t": 247.59999999403954,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 56,
+        "loops": 1
+      },
+      {
+        "t": 264,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 57,
+        "loops": 1
+      },
+      {
+        "t": 281.90000000596046,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 58,
+        "loops": 1
+      },
+      {
+        "t": 296.40000000596046,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 59,
+        "loops": 1
+      },
+      {
+        "t": 313.80000001192093,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 60,
+        "loops": 1
+      },
+      {
+        "t": 329.80000001192093,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 61,
+        "loops": 1
+      },
+      {
+        "t": 346.80000001192093,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 62,
+        "loops": 1
+      },
+      {
+        "t": 363.90000000596046,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 63,
+        "loops": 1
+      },
+      {
+        "t": 380.09999999403954,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 64,
+        "loops": 1
+      },
+      {
+        "t": 397.5,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 65,
+        "loops": 1
+      },
+      {
+        "t": 414.30000001192093,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 66,
+        "loops": 1
+      },
+      {
+        "t": 433.2000000178814,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 67,
+        "loops": 1
+      },
+      {
+        "t": 446.30000001192093,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 68,
+        "loops": 1
+      },
+      {
+        "t": 463,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 69,
+        "loops": 1
+      },
+      {
+        "t": 479.40000000596046,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 70,
+        "loops": 1
+      },
+      {
+        "t": 497.40000000596046,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 71,
+        "loops": 1
+      },
+      {
+        "t": 513.8000000119209,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 72,
+        "loops": 1
+      },
+      {
+        "t": 529.8000000119209,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 73,
+        "loops": 1
+      },
+      {
+        "t": 546.3000000119209,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 74,
+        "loops": 1
+      },
+      {
+        "t": 563.2000000178814,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 75,
+        "loops": 1
+      },
+      {
+        "t": 580.2000000178814,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 76,
+        "loops": 1
+      },
+      {
+        "t": 597.0999999940395,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 77,
+        "loops": 1
+      },
+      {
+        "t": 613.8000000119209,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 78,
+        "loops": 1
+      },
+      {
+        "t": 629.5,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 79,
+        "loops": 1
+      },
+      {
+        "t": 646.9000000059605,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 80,
+        "loops": 1
+      },
+      {
+        "t": 663.3000000119209,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 81,
+        "loops": 1
+      },
+      {
+        "t": 681.2000000178814,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 82,
+        "loops": 1
+      },
+      {
+        "t": 697.3000000119209,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 83,
+        "loops": 1
+      },
+      {
+        "t": 713.2000000178814,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 84,
+        "loops": 1
+      },
+      {
+        "t": 730.5,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 85,
+        "loops": 1
+      },
+      {
+        "t": 746.8000000119209,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 86,
+        "loops": 1
+      },
+      {
+        "t": 763.0999999940395,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 87,
+        "loops": 1
+      },
+      {
+        "t": 780.2000000178814,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 88,
+        "loops": 1
+      },
+      {
+        "t": 796.9000000059605,
+        "phase": "lens-arrival",
+        "reaction": "idle",
+        "frame": 89,
+        "loops": 1
+      },
+      {
+        "t": 813,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 90,
+        "loops": 1
+      },
+      {
+        "t": 830.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 91,
+        "loops": 1
+      },
+      {
+        "t": 846.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 92,
+        "loops": 1
+      },
+      {
+        "t": 863,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 93,
+        "loops": 1
+      },
+      {
+        "t": 880.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 94,
+        "loops": 1
+      },
+      {
+        "t": 896.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 95,
+        "loops": 1
+      },
+      {
+        "t": 915.3000000119209,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 96,
+        "loops": 1
+      },
+      {
+        "t": 929.8000000119209,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 97,
+        "loops": 1
+      },
+      {
+        "t": 946.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 98,
+        "loops": 1
+      },
+      {
+        "t": 963,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 99,
+        "loops": 1
+      },
+      {
+        "t": 980,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 100,
+        "loops": 1
+      },
+      {
+        "t": 999.3000000119209,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 101,
+        "loops": 1
+      },
+      {
+        "t": 1014.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 102,
+        "loops": 1
+      },
+      {
+        "t": 1029.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 103,
+        "loops": 1
+      },
+      {
+        "t": 1051.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 104,
+        "loops": 1
+      },
+      {
+        "t": 1064.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 105,
+        "loops": 1
+      },
+      {
+        "t": 1078.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 106,
+        "loops": 1
+      },
+      {
+        "t": 1096.800000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 107,
+        "loops": 1
+      },
+      {
+        "t": 1113.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 108,
+        "loops": 1
+      },
+      {
+        "t": 1129.300000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 109,
+        "loops": 1
+      },
+      {
+        "t": 1146.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 110,
+        "loops": 1
+      },
+      {
+        "t": 1163.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 111,
+        "loops": 1
+      },
+      {
+        "t": 1179,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 112,
+        "loops": 1
+      },
+      {
+        "t": 1195.800000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 113,
+        "loops": 1
+      },
+      {
+        "t": 1212.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 114,
+        "loops": 1
+      },
+      {
+        "t": 1231.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 115,
+        "loops": 1
+      },
+      {
+        "t": 1247.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 116,
+        "loops": 1
+      },
+      {
+        "t": 1263.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 117,
+        "loops": 1
+      },
+      {
+        "t": 1280.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 118,
+        "loops": 1
+      },
+      {
+        "t": 1297.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 119,
+        "loops": 1
+      },
+      {
+        "t": 1313.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 120,
+        "loops": 1
+      },
+      {
+        "t": 1330.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 121,
+        "loops": 1
+      },
+      {
+        "t": 1347,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 122,
+        "loops": 1
+      },
+      {
+        "t": 1363.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 123,
+        "loops": 1
+      },
+      {
+        "t": 1380,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 124,
+        "loops": 1
+      },
+      {
+        "t": 1396.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 125,
+        "loops": 1
+      },
+      {
+        "t": 1413.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 126,
+        "loops": 1
+      },
+      {
+        "t": 1429.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 127,
+        "loops": 1
+      },
+      {
+        "t": 1446.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 128,
+        "loops": 1
+      },
+      {
+        "t": 1463.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 129,
+        "loops": 1
+      },
+      {
+        "t": 1480.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 130,
+        "loops": 1
+      },
+      {
+        "t": 1496.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 131,
+        "loops": 1
+      },
+      {
+        "t": 1512.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 132,
+        "loops": 1
+      },
+      {
+        "t": 1530.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 133,
+        "loops": 1
+      },
+      {
+        "t": 1546.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 134,
+        "loops": 1
+      },
+      {
+        "t": 1563.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 135,
+        "loops": 1
+      },
+      {
+        "t": 1579.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 136,
+        "loops": 1
+      },
+      {
+        "t": 1596,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 137,
+        "loops": 1
+      },
+      {
+        "t": 1612.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 138,
+        "loops": 1
+      },
+      {
+        "t": 1629.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 139,
+        "loops": 1
+      },
+      {
+        "t": 1646,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 140,
+        "loops": 1
+      },
+      {
+        "t": 1663.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 141,
+        "loops": 1
+      },
+      {
+        "t": 1680.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 142,
+        "loops": 1
+      },
+      {
+        "t": 1696,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 143,
+        "loops": 1
+      },
+      {
+        "t": 1713.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 144,
+        "loops": 1
+      },
+      {
+        "t": 1729.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 145,
+        "loops": 1
+      },
+      {
+        "t": 1746.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 146,
+        "loops": 1
+      },
+      {
+        "t": 1762.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 147,
+        "loops": 1
+      },
+      {
+        "t": 1779.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 148,
+        "loops": 1
+      },
+      {
+        "t": 1796.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 149,
+        "loops": 1
+      },
+      {
+        "t": 1812.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 150,
+        "loops": 1
+      },
+      {
+        "t": 1829.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 151,
+        "loops": 1
+      },
+      {
+        "t": 1845.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 152,
+        "loops": 1
+      },
+      {
+        "t": 1862.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 153,
+        "loops": 1
+      },
+      {
+        "t": 1879.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 154,
+        "loops": 1
+      },
+      {
+        "t": 1895.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 155,
+        "loops": 1
+      },
+      {
+        "t": 1912.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 156,
+        "loops": 1
+      },
+      {
+        "t": 1929.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 157,
+        "loops": 1
+      },
+      {
+        "t": 1945.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 158,
+        "loops": 1
+      },
+      {
+        "t": 1963.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 159,
+        "loops": 1
+      },
+      {
+        "t": 1979.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 160,
+        "loops": 1
+      },
+      {
+        "t": 1996.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 161,
+        "loops": 1
+      },
+      {
+        "t": 2012.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 162,
+        "loops": 1
+      },
+      {
+        "t": 2028.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 163,
+        "loops": 1
+      },
+      {
+        "t": 2045.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 164,
+        "loops": 1
+      },
+      {
+        "t": 2063.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 165,
+        "loops": 1
+      },
+      {
+        "t": 2079.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 166,
+        "loops": 1
+      },
+      {
+        "t": 2096.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 167,
+        "loops": 1
+      },
+      {
+        "t": 2113.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 168,
+        "loops": 1
+      },
+      {
+        "t": 2129.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 169,
+        "loops": 1
+      },
+      {
+        "t": 2146.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 170,
+        "loops": 1
+      },
+      {
+        "t": 2163,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 171,
+        "loops": 1
+      },
+      {
+        "t": 2179.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 172,
+        "loops": 1
+      },
+      {
+        "t": 2196,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 173,
+        "loops": 1
+      },
+      {
+        "t": 2212.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 174,
+        "loops": 1
+      },
+      {
+        "t": 2229.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 175,
+        "loops": 1
+      },
+      {
+        "t": 2246.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 176,
+        "loops": 1
+      },
+      {
+        "t": 2263.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 177,
+        "loops": 1
+      },
+      {
+        "t": 2279.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 178,
+        "loops": 1
+      },
+      {
+        "t": 2296.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 179,
+        "loops": 1
+      },
+      {
+        "t": 2314.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 180,
+        "loops": 1
+      },
+      {
+        "t": 2329.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 181,
+        "loops": 1
+      },
+      {
+        "t": 2346.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 182,
+        "loops": 1
+      },
+      {
+        "t": 2363.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 183,
+        "loops": 1
+      },
+      {
+        "t": 2380.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 184,
+        "loops": 1
+      },
+      {
+        "t": 2396.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 185,
+        "loops": 1
+      },
+      {
+        "t": 2412.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 186,
+        "loops": 1
+      },
+      {
+        "t": 2429.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 187,
+        "loops": 1
+      },
+      {
+        "t": 2446.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 188,
+        "loops": 1
+      },
+      {
+        "t": 2463,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 189,
+        "loops": 1
+      },
+      {
+        "t": 2479.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 190,
+        "loops": 1
+      },
+      {
+        "t": 2496.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 191,
+        "loops": 1
+      },
+      {
+        "t": 2513.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 192,
+        "loops": 1
+      },
+      {
+        "t": 2529.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 193,
+        "loops": 1
+      },
+      {
+        "t": 2546.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 194,
+        "loops": 1
+      },
+      {
+        "t": 2562.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 195,
+        "loops": 1
+      },
+      {
+        "t": 2580.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 196,
+        "loops": 1
+      },
+      {
+        "t": 2596.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 197,
+        "loops": 1
+      },
+      {
+        "t": 2612.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 198,
+        "loops": 1
+      },
+      {
+        "t": 2630.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 199,
+        "loops": 1
+      },
+      {
+        "t": 2646.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 200,
+        "loops": 1
+      },
+      {
+        "t": 2662.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 201,
+        "loops": 1
+      },
+      {
+        "t": 2680.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 202,
+        "loops": 1
+      },
+      {
+        "t": 2696.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 203,
+        "loops": 1
+      },
+      {
+        "t": 2713.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 204,
+        "loops": 1
+      },
+      {
+        "t": 2729.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 205,
+        "loops": 1
+      },
+      {
+        "t": 2746.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 206,
+        "loops": 1
+      },
+      {
+        "t": 2764,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 207,
+        "loops": 1
+      },
+      {
+        "t": 2779.300000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 208,
+        "loops": 1
+      },
+      {
+        "t": 2796.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 209,
+        "loops": 1
+      },
+      {
+        "t": 2813.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 210,
+        "loops": 1
+      },
+      {
+        "t": 2829.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 211,
+        "loops": 1
+      },
+      {
+        "t": 2846.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 212,
+        "loops": 1
+      },
+      {
+        "t": 2862.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 213,
+        "loops": 1
+      },
+      {
+        "t": 2880.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 214,
+        "loops": 1
+      },
+      {
+        "t": 2896.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 215,
+        "loops": 1
+      },
+      {
+        "t": 2914.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 216,
+        "loops": 1
+      },
+      {
+        "t": 2929.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 217,
+        "loops": 1
+      },
+      {
+        "t": 2946.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 218,
+        "loops": 1
+      },
+      {
+        "t": 2963.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 219,
+        "loops": 1
+      },
+      {
+        "t": 2979.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 220,
+        "loops": 1
+      },
+      {
+        "t": 2996.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 221,
+        "loops": 1
+      },
+      {
+        "t": 3014.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 222,
+        "loops": 1
+      },
+      {
+        "t": 3030.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 223,
+        "loops": 1
+      },
+      {
+        "t": 3047.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 224,
+        "loops": 1
+      },
+      {
+        "t": 3064.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 225,
+        "loops": 1
+      },
+      {
+        "t": 3080.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 226,
+        "loops": 1
+      },
+      {
+        "t": 3097.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 227,
+        "loops": 1
+      },
+      {
+        "t": 3113.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 228,
+        "loops": 1
+      },
+      {
+        "t": 3129.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 229,
+        "loops": 1
+      },
+      {
+        "t": 3146.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 230,
+        "loops": 1
+      },
+      {
+        "t": 3162.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 231,
+        "loops": 1
+      },
+      {
+        "t": 3179.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 232,
+        "loops": 1
+      },
+      {
+        "t": 3197.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 233,
+        "loops": 1
+      },
+      {
+        "t": 3213.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 234,
+        "loops": 1
+      },
+      {
+        "t": 3229.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 235,
+        "loops": 1
+      },
+      {
+        "t": 3246.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 236,
+        "loops": 1
+      },
+      {
+        "t": 3263.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 237,
+        "loops": 1
+      },
+      {
+        "t": 3279.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 238,
+        "loops": 1
+      },
+      {
+        "t": 3296.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 239,
+        "loops": 1
+      },
+      {
+        "t": 3313.2000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 240,
+        "loops": 1
+      },
+      {
+        "t": 3329.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 241,
+        "loops": 1
+      },
+      {
+        "t": 3347.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 242,
+        "loops": 1
+      },
+      {
+        "t": 3363,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 243,
+        "loops": 1
+      },
+      {
+        "t": 3380.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 244,
+        "loops": 1
+      },
+      {
+        "t": 3396.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 245,
+        "loops": 1
+      },
+      {
+        "t": 3412.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 246,
+        "loops": 1
+      },
+      {
+        "t": 3429.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 247,
+        "loops": 1
+      },
+      {
+        "t": 3446.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 248,
+        "loops": 1
+      },
+      {
+        "t": 3462.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 249,
+        "loops": 1
+      },
+      {
+        "t": 3479.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 250,
+        "loops": 1
+      },
+      {
+        "t": 3498.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 251,
+        "loops": 1
+      },
+      {
+        "t": 3512.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 252,
+        "loops": 1
+      },
+      {
+        "t": 3529.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 253,
+        "loops": 1
+      },
+      {
+        "t": 3546.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 254,
+        "loops": 1
+      },
+      {
+        "t": 3562.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 255,
+        "loops": 1
+      },
+      {
+        "t": 3580.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 256,
+        "loops": 1
+      },
+      {
+        "t": 3596.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 257,
+        "loops": 1
+      },
+      {
+        "t": 3614,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 258,
+        "loops": 1
+      },
+      {
+        "t": 3629,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 259,
+        "loops": 1
+      },
+      {
+        "t": 3645.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 260,
+        "loops": 1
+      },
+      {
+        "t": 3662.800000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 261,
+        "loops": 1
+      },
+      {
+        "t": 3680.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 262,
+        "loops": 1
+      },
+      {
+        "t": 3695.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 263,
+        "loops": 1
+      },
+      {
+        "t": 3712.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 264,
+        "loops": 1
+      },
+      {
+        "t": 3728.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 265,
+        "loops": 1
+      },
+      {
+        "t": 3747.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 266,
+        "loops": 1
+      },
+      {
+        "t": 3762.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 267,
+        "loops": 1
+      },
+      {
+        "t": 3779.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 268,
+        "loops": 1
+      },
+      {
+        "t": 3796.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 269,
+        "loops": 1
+      },
+      {
+        "t": 3813.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 270,
+        "loops": 1
+      },
+      {
+        "t": 3830.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 271,
+        "loops": 1
+      },
+      {
+        "t": 3847.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 272,
+        "loops": 1
+      },
+      {
+        "t": 3862.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 273,
+        "loops": 1
+      },
+      {
+        "t": 3879.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 274,
+        "loops": 1
+      },
+      {
+        "t": 3896.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 275,
+        "loops": 1
+      },
+      {
+        "t": 3912.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 276,
+        "loops": 1
+      },
+      {
+        "t": 3930,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 277,
+        "loops": 1
+      },
+      {
+        "t": 3946.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 278,
+        "loops": 1
+      },
+      {
+        "t": 3963.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 279,
+        "loops": 1
+      },
+      {
+        "t": 3979.7000000178814,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 280,
+        "loops": 1
+      },
+      {
+        "t": 3996.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 281,
+        "loops": 1
+      },
+      {
+        "t": 4012.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 282,
+        "loops": 1
+      },
+      {
+        "t": 4029.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 283,
+        "loops": 1
+      },
+      {
+        "t": 4046.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 284,
+        "loops": 1
+      },
+      {
+        "t": 4063.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 285,
+        "loops": 1
+      },
+      {
+        "t": 4079.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 286,
+        "loops": 1
+      },
+      {
+        "t": 4096.200000017881,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 287,
+        "loops": 1
+      },
+      {
+        "t": 4114.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 288,
+        "loops": 1
+      },
+      {
+        "t": 4129.200000017881,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 289,
+        "loops": 1
+      },
+      {
+        "t": 4146.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 290,
+        "loops": 1
+      },
+      {
+        "t": 4163,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 291,
+        "loops": 1
+      },
+      {
+        "t": 4180,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 292,
+        "loops": 1
+      },
+      {
+        "t": 4196.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 293,
+        "loops": 1
+      },
+      {
+        "t": 4212.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 294,
+        "loops": 1
+      },
+      {
+        "t": 4229.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 295,
+        "loops": 1
+      },
+      {
+        "t": 4245.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 296,
+        "loops": 1
+      },
+      {
+        "t": 4262.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 297,
+        "loops": 1
+      },
+      {
+        "t": 4280,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 298,
+        "loops": 1
+      },
+      {
+        "t": 4295.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 299,
+        "loops": 1
+      },
+      {
+        "t": 4312.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 300,
+        "loops": 1
+      },
+      {
+        "t": 4330.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 301,
+        "loops": 1
+      },
+      {
+        "t": 4347.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 302,
+        "loops": 1
+      },
+      {
+        "t": 4362.5,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 303,
+        "loops": 1
+      },
+      {
+        "t": 4379.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 304,
+        "loops": 1
+      },
+      {
+        "t": 4395.800000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 305,
+        "loops": 1
+      },
+      {
+        "t": 4412.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 306,
+        "loops": 1
+      },
+      {
+        "t": 4429.300000011921,
+        "phase": "lens-idle",
+        "reaction": "active",
+        "frame": 307,
+        "loops": 1
+      },
+      {
+        "t": 4446.200000017881,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 308,
+        "loops": 1
+      },
+      {
+        "t": 4462,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 309,
+        "loops": 1
+      },
+      {
+        "t": 4479.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 310,
+        "loops": 1
+      },
+      {
+        "t": 4495.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 311,
+        "loops": 1
+      },
+      {
+        "t": 4512.300000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 312,
+        "loops": 1
+      },
+      {
+        "t": 4528.800000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 313,
+        "loops": 1
+      },
+      {
+        "t": 4545.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 314,
+        "loops": 1
+      },
+      {
+        "t": 4563,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 315,
+        "loops": 1
+      },
+      {
+        "t": 4579.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 316,
+        "loops": 1
+      },
+      {
+        "t": 4596.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 317,
+        "loops": 1
+      },
+      {
+        "t": 4612.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 318,
+        "loops": 1
+      },
+      {
+        "t": 4628.800000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 319,
+        "loops": 1
+      },
+      {
+        "t": 4646.300000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 320,
+        "loops": 1
+      },
+      {
+        "t": 4662.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 321,
+        "loops": 1
+      },
+      {
+        "t": 4679,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 322,
+        "loops": 1
+      },
+      {
+        "t": 4695.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 323,
+        "loops": 1
+      },
+      {
+        "t": 4712.800000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 324,
+        "loops": 1
+      },
+      {
+        "t": 4729.200000017881,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 325,
+        "loops": 1
+      },
+      {
+        "t": 4745.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 326,
+        "loops": 1
+      },
+      {
+        "t": 4762.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 327,
+        "loops": 1
+      },
+      {
+        "t": 4779.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 328,
+        "loops": 1
+      },
+      {
+        "t": 4795.800000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 329,
+        "loops": 1
+      },
+      {
+        "t": 4812.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 330,
+        "loops": 1
+      },
+      {
+        "t": 4829.300000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 331,
+        "loops": 1
+      },
+      {
+        "t": 4846.200000017881,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 332,
+        "loops": 1
+      },
+      {
+        "t": 4862.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 333,
+        "loops": 1
+      },
+      {
+        "t": 4879.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 334,
+        "loops": 1
+      },
+      {
+        "t": 4895.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 335,
+        "loops": 1
+      },
+      {
+        "t": 4912,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 336,
+        "loops": 1
+      },
+      {
+        "t": 4928.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 337,
+        "loops": 1
+      },
+      {
+        "t": 4947.300000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 338,
+        "loops": 1
+      },
+      {
+        "t": 4962.300000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 339,
+        "loops": 1
+      },
+      {
+        "t": 4979.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 340,
+        "loops": 1
+      },
+      {
+        "t": 4996.300000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 341,
+        "loops": 1
+      },
+      {
+        "t": 5012.300000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 342,
+        "loops": 1
+      },
+      {
+        "t": 5029.200000017881,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 343,
+        "loops": 1
+      },
+      {
+        "t": 5046.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 344,
+        "loops": 1
+      },
+      {
+        "t": 5062.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 345,
+        "loops": 1
+      },
+      {
+        "t": 5079,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 346,
+        "loops": 1
+      },
+      {
+        "t": 5095.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 347,
+        "loops": 1
+      },
+      {
+        "t": 5112.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 348,
+        "loops": 1
+      },
+      {
+        "t": 5130.5,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 349,
+        "loops": 1
+      },
+      {
+        "t": 5145.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 350,
+        "loops": 1
+      },
+      {
+        "t": 5162.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 351,
+        "loops": 1
+      },
+      {
+        "t": 5179.200000017881,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 352,
+        "loops": 1
+      },
+      {
+        "t": 5196,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 353,
+        "loops": 1
+      },
+      {
+        "t": 5212.300000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 354,
+        "loops": 1
+      },
+      {
+        "t": 5228.800000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 355,
+        "loops": 1
+      },
+      {
+        "t": 5245.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 356,
+        "loops": 1
+      },
+      {
+        "t": 5262.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 357,
+        "loops": 1
+      },
+      {
+        "t": 5278.800000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 358,
+        "loops": 1
+      },
+      {
+        "t": 5295.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 359,
+        "loops": 1
+      },
+      {
+        "t": 5312.700000017881,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 360,
+        "loops": 1
+      },
+      {
+        "t": 5328.800000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 361,
+        "loops": 1
+      },
+      {
+        "t": 5345.800000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 362,
+        "loops": 1
+      },
+      {
+        "t": 5362.200000017881,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 363,
+        "loops": 1
+      },
+      {
+        "t": 5379.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 364,
+        "loops": 1
+      },
+      {
+        "t": 5396.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 365,
+        "loops": 1
+      },
+      {
+        "t": 5412.0999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 366,
+        "loops": 1
+      },
+      {
+        "t": 5428.800000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 367,
+        "loops": 1
+      },
+      {
+        "t": 5445.700000017881,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 368,
+        "loops": 1
+      },
+      {
+        "t": 5462.200000017881,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 369,
+        "loops": 1
+      },
+      {
+        "t": 5479,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 370,
+        "loops": 1
+      },
+      {
+        "t": 5495.5999999940395,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 371,
+        "loops": 1
+      },
+      {
+        "t": 5512.300000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 372,
+        "loops": 1
+      },
+      {
+        "t": 5528.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 373,
+        "loops": 1
+      },
+      {
+        "t": 5547.800000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 374,
+        "loops": 1
+      },
+      {
+        "t": 5562.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 375,
+        "loops": 1
+      },
+      {
+        "t": 5579,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 376,
+        "loops": 1
+      },
+      {
+        "t": 5599.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 377,
+        "loops": 1
+      },
+      {
+        "t": 5612.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 378,
+        "loops": 1
+      },
+      {
+        "t": 5629,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 379,
+        "loops": 1
+      },
+      {
+        "t": 5648.300000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 380,
+        "loops": 1
+      },
+      {
+        "t": 5663.4000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 381,
+        "loops": 1
+      },
+      {
+        "t": 5679.300000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 382,
+        "loops": 1
+      },
+      {
+        "t": 5697.700000017881,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 383,
+        "loops": 1
+      },
+      {
+        "t": 5711.700000017881,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 384,
+        "loops": 1
+      },
+      {
+        "t": 5729.700000017881,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 385,
+        "loops": 1
+      },
+      {
+        "t": 5747.300000011921,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 386,
+        "loops": 1
+      },
+      {
+        "t": 5765.700000017881,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 387,
+        "loops": 1
+      },
+      {
+        "t": 5778.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 388,
+        "loops": 1
+      },
+      {
+        "t": 5795.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 389,
+        "loops": 1
+      },
+      {
+        "t": 5813.9000000059605,
+        "phase": "lens-idle",
+        "reaction": "idle",
+        "frame": 390,
+        "loops": 1
+      }
+    ],
+    "live": {
+      "phase": "lens-idle",
+      "canvas": 1,
+      "allCanvases": 2,
+      "buffers": [
+        [
+          390,
+          810
+        ],
+        [
+          114,
+          114
+        ]
+      ],
+      "activeLoops": 1,
+      "heroRunning": "false",
+      "frame": 390,
+      "paused": false,
+      "suspended": false
+    },
+    "hops": "1",
+    "settles": "1",
+    "assets": [
+      [
+        "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+        168452
+      ],
+      [
+        "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+        2360
+      ],
+      [
+        "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+        99778
+      ],
+      [
+        "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+        1344020
+      ]
+    ]
+  }
+]

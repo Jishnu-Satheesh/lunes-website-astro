@@ -1,0 +1,5 @@
+PASS pause mid-load, stale response ignored
+PASS resume at gallery with one live canvas
+PASS threshold oscillation without replay
+PASS rearmed below threshold
+PASS off during arrival

@@ -1,0 +1,1825 @@
+{
+  "results": [
+    {
+      "label": "no overflow 319",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "label": "inner max width 319",
+      "pass": true,
+      "detail": 279
+    },
+    {
+      "label": "heading max width 319",
+      "pass": true,
+      "detail": 279
+    },
+    {
+      "label": "mobile frame geometry 319",
+      "pass": true,
+      "detail": {
+        "innerW": 279,
+        "headW": 279,
+        "h2Size": "36px",
+        "h2Weight": "600",
+        "h2LH": "38.16px",
+        "h2LS": "-1.62px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 279,
+        "introSize": "15px",
+        "introLH": "24px",
+        "introMT": "22px",
+        "secPT": "76px",
+        "secPB": "88px",
+        "secPL": "20px",
+        "showW": 279,
+        "showMT": "100px",
+        "shellPad": "6px",
+        "shellRadius": "20px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.333,
+        "blankRadius": "13px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 80,
+        "anchorRight": 12,
+        "anchorBottomVsShell": 0,
+        "imgW": 114.21875,
+        "imgTopVsAnchor": -17.84,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "mobile typography 319",
+      "pass": true,
+      "detail": {
+        "h2": "36px",
+        "intro": "15px"
+      }
+    },
+    {
+      "label": "no truncated labels 319",
+      "pass": true
+    },
+    {
+      "width": 319,
+      "data": {
+        "width": 319,
+        "overflow": 0,
+        "sibling": true,
+        "nextIsJourney": true,
+        "copy": {
+          "eyebrow": "A closer look",
+          "h2": "Your marketing, in focus.",
+          "intro": "One place to bring brand understanding, marketing decisions and creative work together.",
+          "labels": [
+            "Brand DNA",
+            "Intelligence",
+            "Campaigns",
+            "Performance"
+          ],
+          "titles": [
+            "Start with your business, not a blank prompt.",
+            "Discover what deserves your attention.",
+            "Turn a direction into work you can review.",
+            "Make learning part of the next move."
+          ],
+          "descs": [
+            "Define your identity, audience, offers and voice to give future marketing work a consistent foundation.",
+            "Explore relevant market and channel signals from authorized sources, with context for your next decision.",
+            "Shape a proposed plan, prepare brand-aware assets and review them before supported publication.",
+            "Use available performance insights and reviewed context to inform what you try next."
+          ]
+        },
+        "fonts": {
+          "h2": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+          "body": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+          "h2Loaded": true,
+          "uiLoaded": true
+        },
+        "geom": {
+          "innerW": 279,
+          "headW": 279,
+          "h2Size": "36px",
+          "h2Weight": "600",
+          "h2LH": "38.16px",
+          "h2LS": "-1.62px",
+          "h2Color": "rgb(34, 33, 32)",
+          "h2Span": "rgb(85, 80, 76)",
+          "kickerSize": "13px",
+          "kickerWeight": "600",
+          "kickerMB": "18px",
+          "introW": 279,
+          "introSize": "15px",
+          "introLH": "24px",
+          "introMT": "22px",
+          "secPT": "76px",
+          "secPB": "88px",
+          "secPL": "20px",
+          "showW": 279,
+          "showMT": "100px",
+          "shellPad": "6px",
+          "shellRadius": "20px",
+          "shellBorder": "rgb(196, 185, 175)",
+          "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+          "blankRatio": 1.333,
+          "blankRadius": "13px",
+          "blankBg": "rgb(253, 251, 248)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "anchorW": 80,
+          "anchorRight": 12,
+          "anchorBottomVsShell": 0,
+          "imgW": 114.21875,
+          "imgTopVsAnchor": -17.84,
+          "anchorState": "static"
+        },
+        "blankCount": "1/1",
+        "extraInteractive": 0,
+        "tabs": {
+          "hidden": true,
+          "display": "none",
+          "role": null,
+          "buttons": 4
+        },
+        "panels": {
+          "shown": 4,
+          "hiddenAttrs": 0,
+          "minH": "0px"
+        },
+        "order": {
+          "galleryTop": 2087,
+          "lensTop": 4358,
+          "docH": 5734
+        },
+        "h3s": [
+          "H3",
+          "H3",
+          "H3",
+          "H3"
+        ]
+      }
+    },
+    {
+      "label": "copy exact 390",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "sibling order 390",
+      "pass": true
+    },
+    {
+      "label": "fonts loaded 390",
+      "pass": true,
+      "detail": {
+        "h2": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+        "body": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "h2Loaded": true,
+        "uiLoaded": true
+      }
+    },
+    {
+      "label": "one blank frame 390",
+      "pass": true,
+      "detail": "1/1"
+    },
+    {
+      "label": "no-JS selector hidden 390",
+      "pass": true,
+      "detail": {
+        "hidden": true,
+        "display": "none",
+        "role": null,
+        "buttons": 4
+      }
+    },
+    {
+      "label": "all panels visible without JS 390",
+      "pass": true,
+      "detail": {
+        "shown": 4,
+        "hiddenAttrs": 0,
+        "minH": "0px"
+      }
+    },
+    {
+      "label": "no overflow 390",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "label": "inner max width 390",
+      "pass": true,
+      "detail": 350
+    },
+    {
+      "label": "heading max width 390",
+      "pass": true,
+      "detail": 350
+    },
+    {
+      "label": "mobile frame geometry 390",
+      "pass": true,
+      "detail": {
+        "innerW": 350,
+        "headW": 350,
+        "h2Size": "36px",
+        "h2Weight": "600",
+        "h2LH": "38.16px",
+        "h2LS": "-1.62px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 350,
+        "introSize": "15px",
+        "introLH": "24px",
+        "introMT": "22px",
+        "secPT": "76px",
+        "secPB": "88px",
+        "secPL": "20px",
+        "showW": 350,
+        "showMT": "100px",
+        "shellPad": "6px",
+        "shellRadius": "20px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.333,
+        "blankRadius": "13px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 80,
+        "anchorRight": 12,
+        "anchorBottomVsShell": 0,
+        "imgW": 114.21875,
+        "imgTopVsAnchor": -17.84,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "mobile typography 390",
+      "pass": true,
+      "detail": {
+        "h2": "36px",
+        "intro": "15px"
+      }
+    },
+    {
+      "label": "no truncated labels 390",
+      "pass": true
+    },
+    {
+      "label": "dark theme values 390",
+      "pass": true,
+      "detail": {
+        "shellBorder": "rgb(98, 86, 80)",
+        "shellBg": "linear-gradient(155deg, rgb(60, 51, 48), rgb(41, 38, 37))",
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "glow": "radial-gradient(at 78% 12%, rgba(230, 106, 54, 0.17), rgba(0, 0, 0, 0) 65%)",
+        "canvas": "rgb(29, 29, 30)"
+      }
+    },
+    {
+      "width": 390,
+      "darkTheme": {
+        "shellBorder": "rgb(98, 86, 80)",
+        "shellBg": "linear-gradient(155deg, rgb(60, 51, 48), rgb(41, 38, 37))",
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "glow": "radial-gradient(at 78% 12%, rgba(230, 106, 54, 0.17), rgba(0, 0, 0, 0) 65%)",
+        "canvas": "rgb(29, 29, 30)"
+      }
+    },
+    {
+      "width": 390,
+      "data": {
+        "width": 390,
+        "overflow": 0,
+        "sibling": true,
+        "nextIsJourney": true,
+        "copy": {
+          "eyebrow": "A closer look",
+          "h2": "Your marketing, in focus.",
+          "intro": "One place to bring brand understanding, marketing decisions and creative work together.",
+          "labels": [
+            "Brand DNA",
+            "Intelligence",
+            "Campaigns",
+            "Performance"
+          ],
+          "titles": [
+            "Start with your business, not a blank prompt.",
+            "Discover what deserves your attention.",
+            "Turn a direction into work you can review.",
+            "Make learning part of the next move."
+          ],
+          "descs": [
+            "Define your identity, audience, offers and voice to give future marketing work a consistent foundation.",
+            "Explore relevant market and channel signals from authorized sources, with context for your next decision.",
+            "Shape a proposed plan, prepare brand-aware assets and review them before supported publication.",
+            "Use available performance insights and reviewed context to inform what you try next."
+          ]
+        },
+        "fonts": {
+          "h2": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+          "body": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+          "h2Loaded": true,
+          "uiLoaded": true
+        },
+        "geom": {
+          "innerW": 350,
+          "headW": 350,
+          "h2Size": "36px",
+          "h2Weight": "600",
+          "h2LH": "38.16px",
+          "h2LS": "-1.62px",
+          "h2Color": "rgb(34, 33, 32)",
+          "h2Span": "rgb(85, 80, 76)",
+          "kickerSize": "13px",
+          "kickerWeight": "600",
+          "kickerMB": "18px",
+          "introW": 350,
+          "introSize": "15px",
+          "introLH": "24px",
+          "introMT": "22px",
+          "secPT": "76px",
+          "secPB": "88px",
+          "secPL": "20px",
+          "showW": 350,
+          "showMT": "100px",
+          "shellPad": "6px",
+          "shellRadius": "20px",
+          "shellBorder": "rgb(196, 185, 175)",
+          "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+          "blankRatio": 1.333,
+          "blankRadius": "13px",
+          "blankBg": "rgb(253, 251, 248)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "anchorW": 80,
+          "anchorRight": 12,
+          "anchorBottomVsShell": 0,
+          "imgW": 114.21875,
+          "imgTopVsAnchor": -17.84,
+          "anchorState": "static"
+        },
+        "blankCount": "1/1",
+        "extraInteractive": 0,
+        "tabs": {
+          "hidden": true,
+          "display": "none",
+          "role": null,
+          "buttons": 4
+        },
+        "panels": {
+          "shown": 4,
+          "hiddenAttrs": 0,
+          "minH": "0px"
+        },
+        "order": {
+          "galleryTop": 1911,
+          "lensTop": 4453,
+          "docH": 5685
+        },
+        "h3s": [
+          "H3",
+          "H3",
+          "H3",
+          "H3"
+        ]
+      }
+    },
+    {
+      "label": "no overflow 640",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "label": "inner max width 640",
+      "pass": true,
+      "detail": 600
+    },
+    {
+      "label": "heading max width 640",
+      "pass": true,
+      "detail": 600
+    },
+    {
+      "label": "mobile frame geometry 640",
+      "pass": true,
+      "detail": {
+        "innerW": 600,
+        "headW": 600,
+        "h2Size": "46px",
+        "h2Weight": "600",
+        "h2LH": "48.76px",
+        "h2LS": "-2.07px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 530,
+        "introSize": "15px",
+        "introLH": "24px",
+        "introMT": "22px",
+        "secPT": "76px",
+        "secPB": "88px",
+        "secPL": "20px",
+        "showW": 600,
+        "showMT": "100px",
+        "shellPad": "6px",
+        "shellRadius": "20px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.333,
+        "blankRadius": "13px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 80,
+        "anchorRight": 12,
+        "anchorBottomVsShell": 0,
+        "imgW": 114.21875,
+        "imgTopVsAnchor": -17.84,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "mobile typography 640",
+      "pass": true,
+      "detail": {
+        "h2": "46px",
+        "intro": "15px"
+      }
+    },
+    {
+      "label": "no truncated labels 640",
+      "pass": true
+    },
+    {
+      "width": 640,
+      "data": {
+        "width": 640,
+        "overflow": 0,
+        "sibling": true,
+        "nextIsJourney": true,
+        "copy": {
+          "eyebrow": "A closer look",
+          "h2": "Your marketing, in focus.",
+          "intro": "One place to bring brand understanding, marketing decisions and creative work together.",
+          "labels": [
+            "Brand DNA",
+            "Intelligence",
+            "Campaigns",
+            "Performance"
+          ],
+          "titles": [
+            "Start with your business, not a blank prompt.",
+            "Discover what deserves your attention.",
+            "Turn a direction into work you can review.",
+            "Make learning part of the next move."
+          ],
+          "descs": [
+            "Define your identity, audience, offers and voice to give future marketing work a consistent foundation.",
+            "Explore relevant market and channel signals from authorized sources, with context for your next decision.",
+            "Shape a proposed plan, prepare brand-aware assets and review them before supported publication.",
+            "Use available performance insights and reviewed context to inform what you try next."
+          ]
+        },
+        "fonts": {
+          "h2": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+          "body": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+          "h2Loaded": true,
+          "uiLoaded": true
+        },
+        "geom": {
+          "innerW": 600,
+          "headW": 600,
+          "h2Size": "46px",
+          "h2Weight": "600",
+          "h2LH": "48.76px",
+          "h2LS": "-2.07px",
+          "h2Color": "rgb(34, 33, 32)",
+          "h2Span": "rgb(85, 80, 76)",
+          "kickerSize": "13px",
+          "kickerWeight": "600",
+          "kickerMB": "18px",
+          "introW": 530,
+          "introSize": "15px",
+          "introLH": "24px",
+          "introMT": "22px",
+          "secPT": "76px",
+          "secPB": "88px",
+          "secPL": "20px",
+          "showW": 600,
+          "showMT": "100px",
+          "shellPad": "6px",
+          "shellRadius": "20px",
+          "shellBorder": "rgb(196, 185, 175)",
+          "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+          "blankRatio": 1.333,
+          "blankRadius": "13px",
+          "blankBg": "rgb(253, 251, 248)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "anchorW": 80,
+          "anchorRight": 12,
+          "anchorBottomVsShell": 0,
+          "imgW": 114.21875,
+          "imgTopVsAnchor": -17.84,
+          "anchorState": "static"
+        },
+        "blankCount": "1/1",
+        "extraInteractive": 0,
+        "tabs": {
+          "hidden": true,
+          "display": "none",
+          "role": null,
+          "buttons": 4
+        },
+        "panels": {
+          "shown": 4,
+          "hiddenAttrs": 0,
+          "minH": "0px"
+        },
+        "order": {
+          "galleryTop": 2141,
+          "lensTop": 4612,
+          "docH": 5959
+        },
+        "h3s": [
+          "H3",
+          "H3",
+          "H3",
+          "H3"
+        ]
+      }
+    },
+    {
+      "label": "no overflow 641",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "label": "inner max width 641",
+      "pass": true,
+      "detail": 579.96875
+    },
+    {
+      "label": "heading max width 641",
+      "pass": true,
+      "detail": 579.96875
+    },
+    {
+      "label": "desktop frame geometry 641",
+      "pass": true,
+      "detail": {
+        "innerW": 579.96875,
+        "headW": 579.96875,
+        "h2Size": "36px",
+        "h2Weight": "600",
+        "h2LH": "38.16px",
+        "h2LS": "-1.62px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 530,
+        "introSize": "17px",
+        "introLH": "27.2px",
+        "introMT": "22px",
+        "secPT": "100px",
+        "secPB": "100px",
+        "secPL": "30.5181px",
+        "showW": 579.96875,
+        "showMT": "106px",
+        "shellPad": "9px",
+        "shellRadius": "28px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.6,
+        "blankRadius": "19px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 110,
+        "anchorRight": 30,
+        "anchorBottomVsShell": 0,
+        "imgW": 157.046875,
+        "imgTopVsAnchor": -24.53,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "desktop typography 641",
+      "pass": true,
+      "detail": {
+        "innerW": 579.96875,
+        "headW": 579.96875,
+        "h2Size": "36px",
+        "h2Weight": "600",
+        "h2LH": "38.16px",
+        "h2LS": "-1.62px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 530,
+        "introSize": "17px",
+        "introLH": "27.2px",
+        "introMT": "22px",
+        "secPT": "100px",
+        "secPB": "100px",
+        "secPL": "30.5181px",
+        "showW": 579.96875,
+        "showMT": "106px",
+        "shellPad": "9px",
+        "shellRadius": "28px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.6,
+        "blankRadius": "19px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 110,
+        "anchorRight": 30,
+        "anchorBottomVsShell": 0,
+        "imgW": 157.046875,
+        "imgTopVsAnchor": -24.53,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "desktop intro max 530 641",
+      "pass": true,
+      "detail": 530
+    },
+    {
+      "width": 641,
+      "data": {
+        "width": 641,
+        "overflow": 0,
+        "sibling": true,
+        "nextIsJourney": true,
+        "copy": {
+          "eyebrow": "A closer look",
+          "h2": "Your marketing, in focus.",
+          "intro": "One place to bring brand understanding, marketing decisions and creative work together.",
+          "labels": [
+            "Brand DNA",
+            "Intelligence",
+            "Campaigns",
+            "Performance"
+          ],
+          "titles": [
+            "Start with your business, not a blank prompt.",
+            "Discover what deserves your attention.",
+            "Turn a direction into work you can review.",
+            "Make learning part of the next move."
+          ],
+          "descs": [
+            "Define your identity, audience, offers and voice to give future marketing work a consistent foundation.",
+            "Explore relevant market and channel signals from authorized sources, with context for your next decision.",
+            "Shape a proposed plan, prepare brand-aware assets and review them before supported publication.",
+            "Use available performance insights and reviewed context to inform what you try next."
+          ]
+        },
+        "fonts": {
+          "h2": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+          "body": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+          "h2Loaded": true,
+          "uiLoaded": true
+        },
+        "geom": {
+          "innerW": 579.96875,
+          "headW": 579.96875,
+          "h2Size": "36px",
+          "h2Weight": "600",
+          "h2LH": "38.16px",
+          "h2LS": "-1.62px",
+          "h2Color": "rgb(34, 33, 32)",
+          "h2Span": "rgb(85, 80, 76)",
+          "kickerSize": "13px",
+          "kickerWeight": "600",
+          "kickerMB": "18px",
+          "introW": 530,
+          "introSize": "17px",
+          "introLH": "27.2px",
+          "introMT": "22px",
+          "secPT": "100px",
+          "secPB": "100px",
+          "secPL": "30.5181px",
+          "showW": 579.96875,
+          "showMT": "106px",
+          "shellPad": "9px",
+          "shellRadius": "28px",
+          "shellBorder": "rgb(196, 185, 175)",
+          "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+          "blankRatio": 1.6,
+          "blankRadius": "19px",
+          "blankBg": "rgb(253, 251, 248)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "anchorW": 110,
+          "anchorRight": 30,
+          "anchorBottomVsShell": 0,
+          "imgW": 157.046875,
+          "imgTopVsAnchor": -24.53,
+          "anchorState": "static"
+        },
+        "blankCount": "1/1",
+        "extraInteractive": 0,
+        "tabs": {
+          "hidden": true,
+          "display": "none",
+          "role": null,
+          "buttons": 4
+        },
+        "panels": {
+          "shown": 4,
+          "hiddenAttrs": 0,
+          "minH": "0px"
+        },
+        "order": {
+          "galleryTop": 2062,
+          "lensTop": 4274,
+          "docH": 5623
+        },
+        "h3s": [
+          "H3",
+          "H3",
+          "H3",
+          "H3"
+        ]
+      }
+    },
+    {
+      "label": "no overflow 768",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "label": "inner max width 768",
+      "pass": true,
+      "detail": 696.34375
+    },
+    {
+      "label": "heading max width 768",
+      "pass": true,
+      "detail": 696.34375
+    },
+    {
+      "label": "desktop frame geometry 768",
+      "pass": true,
+      "detail": {
+        "innerW": 696.34375,
+        "headW": 696.34375,
+        "h2Size": "36px",
+        "h2Weight": "600",
+        "h2LH": "38.16px",
+        "h2LS": "-1.62px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 530,
+        "introSize": "17px",
+        "introLH": "27.2px",
+        "introMT": "22px",
+        "secPT": "100px",
+        "secPB": "100px",
+        "secPL": "35.84px",
+        "showW": 696.34375,
+        "showMT": "106px",
+        "shellPad": "9px",
+        "shellRadius": "28px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.6,
+        "blankRadius": "19px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 110,
+        "anchorRight": 30,
+        "anchorBottomVsShell": 0,
+        "imgW": 157.046875,
+        "imgTopVsAnchor": -24.53,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "desktop typography 768",
+      "pass": true,
+      "detail": {
+        "innerW": 696.34375,
+        "headW": 696.34375,
+        "h2Size": "36px",
+        "h2Weight": "600",
+        "h2LH": "38.16px",
+        "h2LS": "-1.62px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 530,
+        "introSize": "17px",
+        "introLH": "27.2px",
+        "introMT": "22px",
+        "secPT": "100px",
+        "secPB": "100px",
+        "secPL": "35.84px",
+        "showW": 696.34375,
+        "showMT": "106px",
+        "shellPad": "9px",
+        "shellRadius": "28px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.6,
+        "blankRadius": "19px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 110,
+        "anchorRight": 30,
+        "anchorBottomVsShell": 0,
+        "imgW": 157.046875,
+        "imgTopVsAnchor": -24.53,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "desktop intro max 530 768",
+      "pass": true,
+      "detail": 530
+    },
+    {
+      "width": 768,
+      "data": {
+        "width": 768,
+        "overflow": 0,
+        "sibling": true,
+        "nextIsJourney": true,
+        "copy": {
+          "eyebrow": "A closer look",
+          "h2": "Your marketing, in focus.",
+          "intro": "One place to bring brand understanding, marketing decisions and creative work together.",
+          "labels": [
+            "Brand DNA",
+            "Intelligence",
+            "Campaigns",
+            "Performance"
+          ],
+          "titles": [
+            "Start with your business, not a blank prompt.",
+            "Discover what deserves your attention.",
+            "Turn a direction into work you can review.",
+            "Make learning part of the next move."
+          ],
+          "descs": [
+            "Define your identity, audience, offers and voice to give future marketing work a consistent foundation.",
+            "Explore relevant market and channel signals from authorized sources, with context for your next decision.",
+            "Shape a proposed plan, prepare brand-aware assets and review them before supported publication.",
+            "Use available performance insights and reviewed context to inform what you try next."
+          ]
+        },
+        "fonts": {
+          "h2": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+          "body": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+          "h2Loaded": true,
+          "uiLoaded": true
+        },
+        "geom": {
+          "innerW": 696.34375,
+          "headW": 696.34375,
+          "h2Size": "36px",
+          "h2Weight": "600",
+          "h2LH": "38.16px",
+          "h2LS": "-1.62px",
+          "h2Color": "rgb(34, 33, 32)",
+          "h2Span": "rgb(85, 80, 76)",
+          "kickerSize": "13px",
+          "kickerWeight": "600",
+          "kickerMB": "18px",
+          "introW": 530,
+          "introSize": "17px",
+          "introLH": "27.2px",
+          "introMT": "22px",
+          "secPT": "100px",
+          "secPB": "100px",
+          "secPL": "35.84px",
+          "showW": 696.34375,
+          "showMT": "106px",
+          "shellPad": "9px",
+          "shellRadius": "28px",
+          "shellBorder": "rgb(196, 185, 175)",
+          "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+          "blankRatio": 1.6,
+          "blankRadius": "19px",
+          "blankBg": "rgb(253, 251, 248)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "anchorW": 110,
+          "anchorRight": 30,
+          "anchorBottomVsShell": 0,
+          "imgW": 157.046875,
+          "imgTopVsAnchor": -24.53,
+          "anchorState": "static"
+        },
+        "blankCount": "1/1",
+        "extraInteractive": 0,
+        "tabs": {
+          "hidden": true,
+          "display": "none",
+          "role": null,
+          "buttons": 4
+        },
+        "panels": {
+          "shown": 4,
+          "hiddenAttrs": 0,
+          "minH": "0px"
+        },
+        "order": {
+          "galleryTop": 2132,
+          "lensTop": 4228,
+          "docH": 5626
+        },
+        "h3s": [
+          "H3",
+          "H3",
+          "H3",
+          "H3"
+        ]
+      }
+    },
+    {
+      "label": "no overflow 1000",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "label": "inner max width 1000",
+      "pass": true,
+      "detail": 908.90625
+    },
+    {
+      "label": "heading max width 1000",
+      "pass": true,
+      "detail": 908.90625
+    },
+    {
+      "label": "desktop frame geometry 1000",
+      "pass": true,
+      "detail": {
+        "innerW": 908.90625,
+        "headW": 908.90625,
+        "h2Size": "41px",
+        "h2Weight": "600",
+        "h2LH": "43.46px",
+        "h2LS": "-1.845px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 530,
+        "introSize": "17px",
+        "introLH": "27.2px",
+        "introMT": "22px",
+        "secPT": "110px",
+        "secPB": "100px",
+        "secPL": "45.5619px",
+        "showW": 908.90625,
+        "showMT": "106px",
+        "shellPad": "9px",
+        "shellRadius": "28px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.6,
+        "blankRadius": "19px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 110,
+        "anchorRight": 30,
+        "anchorBottomVsShell": 0,
+        "imgW": 157.046875,
+        "imgTopVsAnchor": -24.53,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "desktop typography 1000",
+      "pass": true,
+      "detail": {
+        "innerW": 908.90625,
+        "headW": 908.90625,
+        "h2Size": "41px",
+        "h2Weight": "600",
+        "h2LH": "43.46px",
+        "h2LS": "-1.845px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 530,
+        "introSize": "17px",
+        "introLH": "27.2px",
+        "introMT": "22px",
+        "secPT": "110px",
+        "secPB": "100px",
+        "secPL": "45.5619px",
+        "showW": 908.90625,
+        "showMT": "106px",
+        "shellPad": "9px",
+        "shellRadius": "28px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.6,
+        "blankRadius": "19px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 110,
+        "anchorRight": 30,
+        "anchorBottomVsShell": 0,
+        "imgW": 157.046875,
+        "imgTopVsAnchor": -24.53,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "desktop intro max 530 1000",
+      "pass": true,
+      "detail": 530
+    },
+    {
+      "width": 1000,
+      "data": {
+        "width": 1000,
+        "overflow": 0,
+        "sibling": true,
+        "nextIsJourney": true,
+        "copy": {
+          "eyebrow": "A closer look",
+          "h2": "Your marketing, in focus.",
+          "intro": "One place to bring brand understanding, marketing decisions and creative work together.",
+          "labels": [
+            "Brand DNA",
+            "Intelligence",
+            "Campaigns",
+            "Performance"
+          ],
+          "titles": [
+            "Start with your business, not a blank prompt.",
+            "Discover what deserves your attention.",
+            "Turn a direction into work you can review.",
+            "Make learning part of the next move."
+          ],
+          "descs": [
+            "Define your identity, audience, offers and voice to give future marketing work a consistent foundation.",
+            "Explore relevant market and channel signals from authorized sources, with context for your next decision.",
+            "Shape a proposed plan, prepare brand-aware assets and review them before supported publication.",
+            "Use available performance insights and reviewed context to inform what you try next."
+          ]
+        },
+        "fonts": {
+          "h2": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+          "body": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+          "h2Loaded": true,
+          "uiLoaded": true
+        },
+        "geom": {
+          "innerW": 908.90625,
+          "headW": 908.90625,
+          "h2Size": "41px",
+          "h2Weight": "600",
+          "h2LH": "43.46px",
+          "h2LS": "-1.845px",
+          "h2Color": "rgb(34, 33, 32)",
+          "h2Span": "rgb(85, 80, 76)",
+          "kickerSize": "13px",
+          "kickerWeight": "600",
+          "kickerMB": "18px",
+          "introW": 530,
+          "introSize": "17px",
+          "introLH": "27.2px",
+          "introMT": "22px",
+          "secPT": "110px",
+          "secPB": "100px",
+          "secPL": "45.5619px",
+          "showW": 908.90625,
+          "showMT": "106px",
+          "shellPad": "9px",
+          "shellRadius": "28px",
+          "shellBorder": "rgb(196, 185, 175)",
+          "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+          "blankRatio": 1.6,
+          "blankRadius": "19px",
+          "blankBg": "rgb(253, 251, 248)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "anchorW": 110,
+          "anchorRight": 30,
+          "anchorBottomVsShell": 0,
+          "imgW": 157.046875,
+          "imgTopVsAnchor": -24.53,
+          "anchorState": "static"
+        },
+        "blankCount": "1/1",
+        "extraInteractive": 0,
+        "tabs": {
+          "hidden": true,
+          "display": "none",
+          "role": null,
+          "buttons": 4
+        },
+        "panels": {
+          "shown": 4,
+          "hiddenAttrs": 0,
+          "minH": "0px"
+        },
+        "order": {
+          "galleryTop": 2381,
+          "lensTop": 4304,
+          "docH": 5850
+        },
+        "h3s": [
+          "H3",
+          "H3",
+          "H3",
+          "H3"
+        ]
+      }
+    },
+    {
+      "label": "no overflow 1001",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "label": "inner max width 1001",
+      "pass": true,
+      "detail": 909.8125
+    },
+    {
+      "label": "heading max width 1001",
+      "pass": true,
+      "detail": 909.8125
+    },
+    {
+      "label": "desktop frame geometry 1001",
+      "pass": true,
+      "detail": {
+        "innerW": 909.8125,
+        "headW": 909.8125,
+        "h2Size": "41.041px",
+        "h2Weight": "600",
+        "h2LH": "43.5035px",
+        "h2LS": "-1.84685px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 530,
+        "introSize": "17px",
+        "introLH": "27.2px",
+        "introMT": "22px",
+        "secPT": "110.11px",
+        "secPB": "100.1px",
+        "secPL": "45.6038px",
+        "showW": 909.8125,
+        "showMT": "106px",
+        "shellPad": "9px",
+        "shellRadius": "28px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.6,
+        "blankRadius": "19px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 110,
+        "anchorRight": 30,
+        "anchorBottomVsShell": 0,
+        "imgW": 157.046875,
+        "imgTopVsAnchor": -24.53,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "desktop typography 1001",
+      "pass": true,
+      "detail": {
+        "innerW": 909.8125,
+        "headW": 909.8125,
+        "h2Size": "41.041px",
+        "h2Weight": "600",
+        "h2LH": "43.5035px",
+        "h2LS": "-1.84685px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 530,
+        "introSize": "17px",
+        "introLH": "27.2px",
+        "introMT": "22px",
+        "secPT": "110.11px",
+        "secPB": "100.1px",
+        "secPL": "45.6038px",
+        "showW": 909.8125,
+        "showMT": "106px",
+        "shellPad": "9px",
+        "shellRadius": "28px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.6,
+        "blankRadius": "19px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 110,
+        "anchorRight": 30,
+        "anchorBottomVsShell": 0,
+        "imgW": 157.046875,
+        "imgTopVsAnchor": -24.53,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "desktop intro max 530 1001",
+      "pass": true,
+      "detail": 530
+    },
+    {
+      "width": 1001,
+      "data": {
+        "width": 1001,
+        "overflow": 0,
+        "sibling": true,
+        "nextIsJourney": true,
+        "copy": {
+          "eyebrow": "A closer look",
+          "h2": "Your marketing, in focus.",
+          "intro": "One place to bring brand understanding, marketing decisions and creative work together.",
+          "labels": [
+            "Brand DNA",
+            "Intelligence",
+            "Campaigns",
+            "Performance"
+          ],
+          "titles": [
+            "Start with your business, not a blank prompt.",
+            "Discover what deserves your attention.",
+            "Turn a direction into work you can review.",
+            "Make learning part of the next move."
+          ],
+          "descs": [
+            "Define your identity, audience, offers and voice to give future marketing work a consistent foundation.",
+            "Explore relevant market and channel signals from authorized sources, with context for your next decision.",
+            "Shape a proposed plan, prepare brand-aware assets and review them before supported publication.",
+            "Use available performance insights and reviewed context to inform what you try next."
+          ]
+        },
+        "fonts": {
+          "h2": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+          "body": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+          "h2Loaded": true,
+          "uiLoaded": true
+        },
+        "geom": {
+          "innerW": 909.8125,
+          "headW": 909.8125,
+          "h2Size": "41.041px",
+          "h2Weight": "600",
+          "h2LH": "43.5035px",
+          "h2LS": "-1.84685px",
+          "h2Color": "rgb(34, 33, 32)",
+          "h2Span": "rgb(85, 80, 76)",
+          "kickerSize": "13px",
+          "kickerWeight": "600",
+          "kickerMB": "18px",
+          "introW": 530,
+          "introSize": "17px",
+          "introLH": "27.2px",
+          "introMT": "22px",
+          "secPT": "110.11px",
+          "secPB": "100.1px",
+          "secPL": "45.6038px",
+          "showW": 909.8125,
+          "showMT": "106px",
+          "shellPad": "9px",
+          "shellRadius": "28px",
+          "shellBorder": "rgb(196, 185, 175)",
+          "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+          "blankRatio": 1.6,
+          "blankRadius": "19px",
+          "blankBg": "rgb(253, 251, 248)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "anchorW": 110,
+          "anchorRight": 30,
+          "anchorBottomVsShell": 0,
+          "imgW": 157.046875,
+          "imgTopVsAnchor": -24.53,
+          "anchorState": "static"
+        },
+        "blankCount": "1/1",
+        "extraInteractive": 0,
+        "tabs": {
+          "hidden": true,
+          "display": "none",
+          "role": null,
+          "buttons": 4
+        },
+        "panels": {
+          "shown": 4,
+          "hiddenAttrs": 0,
+          "minH": "0px"
+        },
+        "order": {
+          "galleryTop": 2128,
+          "lensTop": 3972,
+          "docH": 5518
+        },
+        "h3s": [
+          "H3",
+          "H3",
+          "H3",
+          "H3"
+        ]
+      }
+    },
+    {
+      "label": "copy exact 1440",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "label": "sibling order 1440",
+      "pass": true
+    },
+    {
+      "label": "fonts loaded 1440",
+      "pass": true,
+      "detail": {
+        "h2": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+        "body": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "h2Loaded": true,
+        "uiLoaded": true
+      }
+    },
+    {
+      "label": "one blank frame 1440",
+      "pass": true,
+      "detail": "1/1"
+    },
+    {
+      "label": "no-JS selector hidden 1440",
+      "pass": true,
+      "detail": {
+        "hidden": true,
+        "display": "none",
+        "role": null,
+        "buttons": 4
+      }
+    },
+    {
+      "label": "all panels visible without JS 1440",
+      "pass": true,
+      "detail": {
+        "shown": 4,
+        "hiddenAttrs": 0,
+        "minH": "0px"
+      }
+    },
+    {
+      "label": "no overflow 1440",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "label": "inner max width 1440",
+      "pass": true,
+      "detail": 1080
+    },
+    {
+      "label": "heading max width 1440",
+      "pass": true,
+      "detail": 1000
+    },
+    {
+      "label": "desktop frame geometry 1440",
+      "pass": true,
+      "detail": {
+        "innerW": 1080,
+        "headW": 1000,
+        "h2Size": "59px",
+        "h2Weight": "600",
+        "h2LH": "62.54px",
+        "h2LS": "-2.655px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 530,
+        "introSize": "17px",
+        "introLH": "27.2px",
+        "introMT": "22px",
+        "secPT": "158.4px",
+        "secPB": "144px",
+        "secPL": "64px",
+        "showW": 1040,
+        "showMT": "129.6px",
+        "shellPad": "9px",
+        "shellRadius": "28px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.6,
+        "blankRadius": "19px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 110,
+        "anchorRight": 30,
+        "anchorBottomVsShell": 0,
+        "imgW": 157.046875,
+        "imgTopVsAnchor": -24.53,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "desktop typography 1440",
+      "pass": true,
+      "detail": {
+        "innerW": 1080,
+        "headW": 1000,
+        "h2Size": "59px",
+        "h2Weight": "600",
+        "h2LH": "62.54px",
+        "h2LS": "-2.655px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 530,
+        "introSize": "17px",
+        "introLH": "27.2px",
+        "introMT": "22px",
+        "secPT": "158.4px",
+        "secPB": "144px",
+        "secPL": "64px",
+        "showW": 1040,
+        "showMT": "129.6px",
+        "shellPad": "9px",
+        "shellRadius": "28px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.6,
+        "blankRadius": "19px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 110,
+        "anchorRight": 30,
+        "anchorBottomVsShell": 0,
+        "imgW": 157.046875,
+        "imgTopVsAnchor": -24.53,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "desktop intro max 530 1440",
+      "pass": true,
+      "detail": 530
+    },
+    {
+      "label": "dark theme values 1440",
+      "pass": true,
+      "detail": {
+        "shellBorder": "rgb(98, 86, 80)",
+        "shellBg": "linear-gradient(155deg, rgb(60, 51, 48), rgb(41, 38, 37))",
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "glow": "radial-gradient(at 78% 12%, rgba(230, 106, 54, 0.17), rgba(0, 0, 0, 0) 65%)",
+        "canvas": "rgb(29, 29, 30)"
+      }
+    },
+    {
+      "width": 1440,
+      "darkTheme": {
+        "shellBorder": "rgb(98, 86, 80)",
+        "shellBg": "linear-gradient(155deg, rgb(60, 51, 48), rgb(41, 38, 37))",
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "glow": "radial-gradient(at 78% 12%, rgba(230, 106, 54, 0.17), rgba(0, 0, 0, 0) 65%)",
+        "canvas": "rgb(29, 29, 30)"
+      }
+    },
+    {
+      "width": 1440,
+      "data": {
+        "width": 1440,
+        "overflow": 0,
+        "sibling": true,
+        "nextIsJourney": true,
+        "copy": {
+          "eyebrow": "A closer look",
+          "h2": "Your marketing, in focus.",
+          "intro": "One place to bring brand understanding, marketing decisions and creative work together.",
+          "labels": [
+            "Brand DNA",
+            "Intelligence",
+            "Campaigns",
+            "Performance"
+          ],
+          "titles": [
+            "Start with your business, not a blank prompt.",
+            "Discover what deserves your attention.",
+            "Turn a direction into work you can review.",
+            "Make learning part of the next move."
+          ],
+          "descs": [
+            "Define your identity, audience, offers and voice to give future marketing work a consistent foundation.",
+            "Explore relevant market and channel signals from authorized sources, with context for your next decision.",
+            "Shape a proposed plan, prepare brand-aware assets and review them before supported publication.",
+            "Use available performance insights and reviewed context to inform what you try next."
+          ]
+        },
+        "fonts": {
+          "h2": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+          "body": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+          "h2Loaded": true,
+          "uiLoaded": true
+        },
+        "geom": {
+          "innerW": 1080,
+          "headW": 1000,
+          "h2Size": "59px",
+          "h2Weight": "600",
+          "h2LH": "62.54px",
+          "h2LS": "-2.655px",
+          "h2Color": "rgb(34, 33, 32)",
+          "h2Span": "rgb(85, 80, 76)",
+          "kickerSize": "13px",
+          "kickerWeight": "600",
+          "kickerMB": "18px",
+          "introW": 530,
+          "introSize": "17px",
+          "introLH": "27.2px",
+          "introMT": "22px",
+          "secPT": "158.4px",
+          "secPB": "144px",
+          "secPL": "64px",
+          "showW": 1040,
+          "showMT": "129.6px",
+          "shellPad": "9px",
+          "shellRadius": "28px",
+          "shellBorder": "rgb(196, 185, 175)",
+          "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+          "blankRatio": 1.6,
+          "blankRadius": "19px",
+          "blankBg": "rgb(253, 251, 248)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "anchorW": 110,
+          "anchorRight": 30,
+          "anchorBottomVsShell": 0,
+          "imgW": 157.046875,
+          "imgTopVsAnchor": -24.53,
+          "anchorState": "static"
+        },
+        "blankCount": "1/1",
+        "extraInteractive": 0,
+        "tabs": {
+          "hidden": true,
+          "display": "none",
+          "role": null,
+          "buttons": 4
+        },
+        "panels": {
+          "shown": 4,
+          "hiddenAttrs": 0,
+          "minH": "0px"
+        },
+        "order": {
+          "galleryTop": 2718,
+          "lensTop": 4895,
+          "docH": 6658
+        },
+        "h3s": [
+          "H3",
+          "H3",
+          "H3",
+          "H3"
+        ]
+      }
+    },
+    {
+      "label": "no overflow 1920",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "label": "inner max width 1920",
+      "pass": true,
+      "detail": 1080
+    },
+    {
+      "label": "heading max width 1920",
+      "pass": true,
+      "detail": 1000
+    },
+    {
+      "label": "desktop frame geometry 1920",
+      "pass": true,
+      "detail": {
+        "innerW": 1080,
+        "headW": 1000,
+        "h2Size": "59px",
+        "h2Weight": "600",
+        "h2LH": "62.54px",
+        "h2LS": "-2.655px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 530,
+        "introSize": "17px",
+        "introLH": "27.2px",
+        "introMT": "22px",
+        "secPT": "160px",
+        "secPB": "144px",
+        "secPL": "64px",
+        "showW": 1040,
+        "showMT": "140px",
+        "shellPad": "9px",
+        "shellRadius": "28px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.6,
+        "blankRadius": "19px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 110,
+        "anchorRight": 30,
+        "anchorBottomVsShell": 0,
+        "imgW": 157.046875,
+        "imgTopVsAnchor": -24.53,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "desktop typography 1920",
+      "pass": true,
+      "detail": {
+        "innerW": 1080,
+        "headW": 1000,
+        "h2Size": "59px",
+        "h2Weight": "600",
+        "h2LH": "62.54px",
+        "h2LS": "-2.655px",
+        "h2Color": "rgb(34, 33, 32)",
+        "h2Span": "rgb(85, 80, 76)",
+        "kickerSize": "13px",
+        "kickerWeight": "600",
+        "kickerMB": "18px",
+        "introW": 530,
+        "introSize": "17px",
+        "introLH": "27.2px",
+        "introMT": "22px",
+        "secPT": "160px",
+        "secPB": "144px",
+        "secPL": "64px",
+        "showW": 1040,
+        "showMT": "140px",
+        "shellPad": "9px",
+        "shellRadius": "28px",
+        "shellBorder": "rgb(196, 185, 175)",
+        "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+        "blankRatio": 1.6,
+        "blankRadius": "19px",
+        "blankBg": "rgb(253, 251, 248)",
+        "blankBorder": "rgb(217, 210, 202)",
+        "anchorW": 110,
+        "anchorRight": 30,
+        "anchorBottomVsShell": 0,
+        "imgW": 157.046875,
+        "imgTopVsAnchor": -24.53,
+        "anchorState": "static"
+      }
+    },
+    {
+      "label": "desktop intro max 530 1920",
+      "pass": true,
+      "detail": 530
+    },
+    {
+      "width": 1920,
+      "data": {
+        "width": 1920,
+        "overflow": 0,
+        "sibling": true,
+        "nextIsJourney": true,
+        "copy": {
+          "eyebrow": "A closer look",
+          "h2": "Your marketing, in focus.",
+          "intro": "One place to bring brand understanding, marketing decisions and creative work together.",
+          "labels": [
+            "Brand DNA",
+            "Intelligence",
+            "Campaigns",
+            "Performance"
+          ],
+          "titles": [
+            "Start with your business, not a blank prompt.",
+            "Discover what deserves your attention.",
+            "Turn a direction into work you can review.",
+            "Make learning part of the next move."
+          ],
+          "descs": [
+            "Define your identity, audience, offers and voice to give future marketing work a consistent foundation.",
+            "Explore relevant market and channel signals from authorized sources, with context for your next decision.",
+            "Shape a proposed plan, prepare brand-aware assets and review them before supported publication.",
+            "Use available performance insights and reviewed context to inform what you try next."
+          ]
+        },
+        "fonts": {
+          "h2": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+          "body": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+          "h2Loaded": true,
+          "uiLoaded": true
+        },
+        "geom": {
+          "innerW": 1080,
+          "headW": 1000,
+          "h2Size": "59px",
+          "h2Weight": "600",
+          "h2LH": "62.54px",
+          "h2LS": "-2.655px",
+          "h2Color": "rgb(34, 33, 32)",
+          "h2Span": "rgb(85, 80, 76)",
+          "kickerSize": "13px",
+          "kickerWeight": "600",
+          "kickerMB": "18px",
+          "introW": 530,
+          "introSize": "17px",
+          "introLH": "27.2px",
+          "introMT": "22px",
+          "secPT": "160px",
+          "secPB": "144px",
+          "secPL": "64px",
+          "showW": 1040,
+          "showMT": "140px",
+          "shellPad": "9px",
+          "shellRadius": "28px",
+          "shellBorder": "rgb(196, 185, 175)",
+          "shellBg": "linear-gradient(155deg, rgb(253, 251, 248), rgb(232, 225, 218))",
+          "blankRatio": 1.6,
+          "blankRadius": "19px",
+          "blankBg": "rgb(253, 251, 248)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "anchorW": 110,
+          "anchorRight": 30,
+          "anchorBottomVsShell": 0,
+          "imgW": 157.046875,
+          "imgTopVsAnchor": -24.53,
+          "anchorState": "static"
+        },
+        "blankCount": "1/1",
+        "extraInteractive": 0,
+        "tabs": {
+          "hidden": true,
+          "display": "none",
+          "role": null,
+          "buttons": 4
+        },
+        "panels": {
+          "shown": 4,
+          "hiddenAttrs": 0,
+          "minH": "0px"
+        },
+        "order": {
+          "galleryTop": 2722,
+          "lensTop": 4938,
+          "docH": 6713
+        },
+        "h3s": [
+          "H3",
+          "H3",
+          "H3",
+          "H3"
+        ]
+      }
+    },
+    {
+      "label": "script-disabled no-JS readable",
+      "pass": true,
+      "detail": 4
+    }
+  ],
+  "failures": []
+}

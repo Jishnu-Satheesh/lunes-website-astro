@@ -1,0 +1,77 @@
+desktop geo {"vh":900,"max":5596,"depStart":4227.078125,"depEnd":4479.078125,"revealStart":4603.46875,"revealSpan":324,"revealEnd":4927.46875,"frameTop":5449.46875,"anchor":{"l":1100,"t":5341.875,"r":1210,"b":5449.46875,"w":110,"h":107.59375,"vl":1100,"vt":5341.875,"vb":5449.46875,"vr":1210}}
+PASS desktop: live journey with one runtime/canvas and single asset set 
+PASS desktop: initial hero static hidden while live 
+PASS desktop: initial phase hero at anchor 
+PASS desktop: initial asset requests exactly one runtime/GLB/rig/clips 
+PASS desktop: departure 0.06 keeps scroll, anchors to actual occupied card top edge, clips at card top 
+PASS desktop: departure 0.16 keeps scroll, anchors to actual occupied card top edge, clips at card top 
+PASS desktop: departure 0.23 keeps scroll, anchors to actual occupied card top edge, clips at card top 
+PASS desktop: departure 0.45 keeps scroll, anchors to actual occupied card top edge, clips at card top 
+PASS desktop: departure 0.72 keeps scroll, anchors to actual occupied card top edge, clips at card top 
+PASS desktop: departure 0.995 keeps scroll, anchors to actual occupied card top edge, clips at card top 
+PASS desktop: departure starts from occupied card center (mobile 12px offset) 
+PASS desktop: departure runs mobile/desktop vertical framing 
+PASS desktop: departure lift anticipation lowers stage then conceal raises clipBottom monotonically 
+PASS desktop: departure end geometrically conceals character behind card top edge 
+PASS desktop: hidden passage is offscreen, invisible, suspended, zero loops, frozen frames 
+PASS desktop: reveal 0.22 rises from frame-top plane with aligned anchor and phase expression 
+PASS desktop: reveal 0.5 rises from frame-top plane with aligned anchor and phase expression 
+PASS desktop: reveal 0.8 rises from frame-top plane with aligned anchor and phase expression 
+PASS desktop: lens frame stays stationary through reveal 
+PASS desktop: full reveal aligns ground anchor bottom to frame top edge 
+PASS desktop: lens arrival starts exactly one authored A05_HOP_780 hop with peek attention 
+PASS desktop: lens arrival settles once, requests one blink, returns to neutral idle 
+PASS desktop: runtime events form single hopstart→takeoff→apex→landing→settled for A05_HOP_780 
+PASS desktop: authored marker timings 110/345/580/780ms 
+PASS desktop: lent arrival never loops 
+PASS desktop: reverse reveal descends from frame top and re-arms below .82 hysteresis 
+PASS desktop: reverse departure returns to actual occupied gallery card and real top edge 
+PASS desktop: exiting lens returns to gallery card without replaying arrival or hopping 
+PASS desktop: genuine passage re-arms and replays one arrival cycle 
+PASS desktop: restored load resolves immediately at full reveal without replay 
+PASS desktop: restored load emits no hop markers 
+PASS desktop: restored page load requests one runtime/GLB/rig/clips set 
+PASS desktop: direct load into full reveal resolves immediately without arrival replay 
+PASS desktop: single runtime, GLB, rig and clips asset requested overall 
+PASS desktop: no duplicate visible character across all samples 
+PASS desktop: no horizontal overflow in any sample 
+PASS desktop: no runtime/console exceptions 
+mobile geo {"vh":844,"max":4727,"depStart":3853.6418750000003,"depEnd":4089.9618750000004,"revealStart":4148.374375,"revealSpan":303.84,"revealEnd":4452.2143750000005,"frameTop":4941.734375,"anchor":{"l":278,"t":4863.484375,"r":358,"b":4941.734375,"w":80,"h":78.25,"vl":278,"vt":4863.484375,"vb":4941.734375,"vr":358}}
+PASS mobile: live journey with one runtime/canvas and single asset set 
+PASS mobile: initial hero static hidden while live 
+PASS mobile: initial phase hero at anchor 
+PASS mobile: initial asset requests exactly one runtime/GLB/rig/clips 
+PASS mobile: departure 0.06 keeps scroll, anchors to actual occupied card top edge, clips at card top 
+PASS mobile: departure 0.16 keeps scroll, anchors to actual occupied card top edge, clips at card top 
+PASS mobile: departure 0.23 keeps scroll, anchors to actual occupied card top edge, clips at card top 
+PASS mobile: departure 0.45 keeps scroll, anchors to actual occupied card top edge, clips at card top 
+PASS mobile: departure 0.72 keeps scroll, anchors to actual occupied card top edge, clips at card top 
+PASS mobile: departure 0.995 keeps scroll, anchors to actual occupied card top edge, clips at card top 
+PASS mobile: departure starts from occupied card center (mobile 12px offset) 
+PASS mobile: departure runs mobile/desktop vertical framing 
+PASS mobile: departure lift anticipation lowers stage then conceal raises clipBottom monotonically 
+PASS mobile: departure end geometrically conceals character behind card top edge 
+PASS mobile: hidden passage is offscreen, invisible, suspended, zero loops, frozen frames 
+PASS mobile: reveal 0.22 rises from frame-top plane with aligned anchor and phase expression 
+PASS mobile: reveal 0.5 rises from frame-top plane with aligned anchor and phase expression 
+PASS mobile: reveal 0.8 rises from frame-top plane with aligned anchor and phase expression 
+PASS mobile: lens frame stays stationary through reveal 
+PASS mobile: full reveal aligns ground anchor bottom to frame top edge 
+PASS mobile: lens arrival starts exactly one authored A05_HOP_780 hop with peek attention 
+PASS mobile: lens arrival settles once, requests one blink, returns to neutral idle 
+PASS mobile: runtime events form single hopstart→takeoff→apex→landing→settled for A05_HOP_780 
+PASS mobile: authored marker timings 110/345/580/780ms 
+PASS mobile: lent arrival never loops 
+PASS mobile: reverse reveal descends from frame top and re-arms below .82 hysteresis 
+PASS mobile: reverse departure returns to actual occupied gallery card and real top edge 
+PASS mobile: exiting lens returns to gallery card without replaying arrival or hopping 
+PASS mobile: genuine passage re-arms and replays one arrival cycle 
+PASS mobile: restored load resolves immediately at full reveal without replay 
+PASS mobile: restored load emits no hop markers 
+PASS mobile: restored page load requests one runtime/GLB/rig/clips set 
+PASS mobile: direct load into full reveal resolves immediately without arrival replay 
+PASS mobile: single runtime, GLB, rig and clips asset requested overall 
+PASS mobile: no duplicate visible character across all samples 
+PASS mobile: no horizontal overflow in any sample 
+PASS mobile: no runtime/console exceptions 
+SUMMARY {"pass":74,"fail":0,"total":74}

@@ -1,0 +1,501 @@
+[
+  {
+    "label": "direct focus navigation exits Hero",
+    "pass": true,
+    "detail": [
+      4842,
+      "lens-reveal",
+      "live",
+      "0",
+      "0",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "skip to airborne arrival",
+    "pass": true,
+    "detail": [
+      4940,
+      "lens-arrival",
+      "live",
+      "1",
+      "0",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "reverse midflight clears arc",
+    "pass": true,
+    "detail": [
+      4749,
+      "lens-reveal",
+      "live",
+      "1",
+      "0",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "rapid reversals discard stale markers",
+    "pass": true,
+    "detail": [
+      0,
+      "hero",
+      "live",
+      "4",
+      "0",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "resize while clipped",
+    "pass": true,
+    "detail": [
+      4782,
+      "lens-reveal",
+      "live",
+      "4",
+      "0",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "DPR2 resize, theme and pause airborne",
+    "pass": true,
+    "detail": [
+      4941,
+      "lens-arrival",
+      "live",
+      "5",
+      "0",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "resume settles only once",
+    "pass": true,
+    "detail": [
+      4941,
+      "lens-idle",
+      "live",
+      "5",
+      "1",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "threshold oscillation above .82",
+    "pass": true,
+    "detail": [
+      4934,
+      "lens-idle",
+      "live",
+      "5",
+      "1",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "42 rapid selections, no forced scroll",
+    "pass": true,
+    "detail": [
+      4934,
+      "lens-idle",
+      "live",
+      "5",
+      "1",
+      "idle",
+      "1"
+    ]
+  },
+  {
+    "label": "hidden document suspension",
+    "pass": true,
+    "detail": [
+      4934,
+      "lens-idle",
+      "live",
+      "5",
+      "1",
+      "idle",
+      "0"
+    ]
+  },
+  {
+    "label": "visibility restores without stale reaction",
+    "pass": true,
+    "detail": [
+      4934,
+      "lens-idle",
+      "live",
+      "5",
+      "1",
+      "idle",
+      "0"
+    ]
+  },
+  {
+    "label": "lost context during arrival",
+    "pass": true,
+    "detail": [
+      4960,
+      "lens-idle",
+      "runtime-fallback",
+      "6",
+      "1",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "context restore consumes epoch",
+    "pass": true,
+    "detail": [
+      4960,
+      "lens-idle",
+      "live",
+      "6",
+      "1",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "selected across resize 1001",
+    "pass": true,
+    "detail": [
+      3946,
+      "lens-arrival",
+      "live",
+      "7",
+      "1",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "selected across resize 1000",
+    "pass": true,
+    "detail": [
+      4277,
+      "lens-arrival",
+      "live",
+      "8",
+      "1",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "selected across resize 641",
+    "pass": true,
+    "detail": [
+      4232,
+      "lens-arrival",
+      "live",
+      "8",
+      "1",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "selected across resize 640",
+    "pass": true,
+    "detail": [
+      4584,
+      "lens-arrival",
+      "live",
+      "9",
+      "1",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "selected across resize 390",
+    "pass": true,
+    "detail": [
+      4452,
+      "lens-arrival",
+      "live",
+      "10",
+      "1",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "selected across resize 1440",
+    "pass": true,
+    "detail": [
+      4960,
+      "lens-arrival",
+      "live",
+      "11",
+      "1",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "offscreen footer stops frames",
+    "pass": true,
+    "detail": [
+      5596,
+      "lens-arrival",
+      "live",
+      "11",
+      "1",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "reduced during arrival",
+    "pass": true,
+    "detail": [
+      3935,
+      "hero",
+      "static",
+      "0",
+      "0",
+      "idle",
+      "2"
+    ]
+  },
+  {
+    "label": "off during arrival",
+    "pass": true,
+    "detail": [
+      3935,
+      "hero",
+      "static",
+      "0",
+      "0",
+      "idle",
+      "3"
+    ]
+  },
+  {
+    "label": "dispose mid-reaction",
+    "pass": true,
+    "detail": [
+      4944,
+      "hero",
+      "static",
+      "0",
+      "0",
+      "idle",
+      "0"
+    ]
+  },
+  {
+    "label": "idempotent remount binds both controllers",
+    "pass": true,
+    "detail": [
+      4944,
+      "lens-idle",
+      "live",
+      "0",
+      "0",
+      "idle",
+      "2"
+    ]
+  },
+  {
+    "label": "overlap 768 +12",
+    "pass": true,
+    "detail": [
+      3782,
+      "lens-hidden",
+      "live",
+      "1",
+      "0",
+      "idle",
+      "2"
+    ]
+  },
+  {
+    "label": "overlap 768 +65",
+    "pass": true,
+    "detail": [
+      3835,
+      "lens-reveal",
+      "live",
+      "1",
+      "0",
+      "idle",
+      "2"
+    ]
+  },
+  {
+    "label": "overlap 768 +12",
+    "pass": true,
+    "detail": [
+      3782,
+      "lens-hidden",
+      "live",
+      "1",
+      "0",
+      "idle",
+      "2"
+    ]
+  },
+  {
+    "label": "overlap 1920 +12",
+    "pass": true,
+    "detail": [
+      4432,
+      "lens-hidden",
+      "live",
+      "1",
+      "0",
+      "idle",
+      "2"
+    ]
+  },
+  {
+    "label": "overlap 1920 +65",
+    "pass": true,
+    "detail": [
+      4485,
+      "lens-reveal",
+      "live",
+      "1",
+      "0",
+      "idle",
+      "2"
+    ]
+  },
+  {
+    "label": "overlap 1920 +12",
+    "pass": true,
+    "detail": [
+      4432,
+      "lens-hidden",
+      "live",
+      "1",
+      "0",
+      "idle",
+      "2"
+    ]
+  },
+  {
+    "label": "pause stale GLB generation ignored",
+    "pass": true,
+    "detail": [
+      4944,
+      "hero",
+      "static",
+      "0",
+      "0",
+      "idle",
+      "1"
+    ]
+  },
+  {
+    "label": "pause fresh generation",
+    "pass": true,
+    "detail": [
+      4944,
+      "lens-idle",
+      "live",
+      "0",
+      "0",
+      "active",
+      "3"
+    ]
+  },
+  {
+    "label": "off stale GLB generation ignored",
+    "pass": true,
+    "detail": [
+      3935,
+      "hero",
+      "static",
+      "0",
+      "0",
+      "idle",
+      "1"
+    ]
+  },
+  {
+    "label": "off fresh generation",
+    "pass": true,
+    "detail": [
+      4944,
+      "lens-idle",
+      "live",
+      "0",
+      "0",
+      "active",
+      "3"
+    ]
+  },
+  {
+    "label": "blocked *runtime.*.js",
+    "pass": true,
+    "detail": [
+      4927,
+      "hero",
+      "fallback",
+      "0",
+      "0",
+      "idle",
+      "2"
+    ]
+  },
+  {
+    "label": "blocked *.glb",
+    "pass": true,
+    "detail": [
+      4927,
+      "hero",
+      "fallback",
+      "0",
+      "0",
+      "idle",
+      "2"
+    ]
+  },
+  {
+    "label": "blocked *lunes-rig*.json",
+    "pass": true,
+    "detail": [
+      4927,
+      "hero",
+      "fallback",
+      "0",
+      "0",
+      "idle",
+      "2"
+    ]
+  },
+  {
+    "label": "blocked *lunes-clips*.json",
+    "pass": true,
+    "detail": [
+      4927,
+      "hero",
+      "fallback",
+      "0",
+      "0",
+      "idle",
+      "2"
+    ]
+  },
+  {
+    "label": "no uncaught exceptions",
+    "pass": true,
+    "detail": []
+  }
+]

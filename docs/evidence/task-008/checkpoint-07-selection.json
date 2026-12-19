@@ -1,0 +1,736 @@
+{
+  "results": [
+    {
+      "label": "enhanced class applied and selector visible",
+      "pass": true,
+      "detail": {
+        "enhanced": true,
+        "tabDisplay": "grid"
+      }
+    },
+    {
+      "label": "labelled tablist role + accessible name",
+      "pass": true,
+      "detail": {
+        "role": "tablist",
+        "label": "Explore Lunes capabilities"
+      }
+    },
+    {
+      "label": "native buttons with type=button",
+      "pass": true,
+      "detail": {
+        "native": true,
+        "labels": [
+          "Brand DNA",
+          "Intelligence",
+          "Campaigns",
+          "Performance"
+        ]
+      }
+    },
+    {
+      "label": "unique IDs across document",
+      "pass": true,
+      "detail": {
+        "tabIds": [
+          "product-tabs-tab-0",
+          "product-tabs-tab-1",
+          "product-tabs-tab-2",
+          "product-tabs-tab-3"
+        ],
+        "panelIds": [
+          "product-tabs-panel-0",
+          "product-tabs-panel-1",
+          "product-tabs-panel-2",
+          "product-tabs-panel-3"
+        ]
+      }
+    },
+    {
+      "label": "tabs have role=tab and aria-controls panel IDs",
+      "pass": true,
+      "detail": {
+        "controls": [
+          "product-tabs-panel-0",
+          "product-tabs-panel-1",
+          "product-tabs-panel-2",
+          "product-tabs-panel-3"
+        ],
+        "panels": [
+          "product-tabs-panel-0",
+          "product-tabs-panel-1",
+          "product-tabs-panel-2",
+          "product-tabs-panel-3"
+        ]
+      }
+    },
+    {
+      "label": "panels are labelled tabpanels",
+      "pass": true,
+      "detail": {
+        "roles": [
+          "tabpanel",
+          "tabpanel",
+          "tabpanel",
+          "tabpanel"
+        ],
+        "labelledby": [
+          "product-tabs-tab-0",
+          "product-tabs-tab-1",
+          "product-tabs-tab-2",
+          "product-tabs-tab-3"
+        ]
+      }
+    },
+    {
+      "label": "initial selection is tab 0",
+      "pass": true,
+      "detail": [
+        0
+      ]
+    },
+    {
+      "label": "roving tabindex",
+      "pass": true,
+      "detail": [
+        0,
+        -1,
+        -1,
+        -1
+      ]
+    },
+    {
+      "label": "inactive panels hidden, active visible",
+      "pass": true,
+      "detail": {
+        "visiblePanels": [
+          0
+        ],
+        "hiddenPanels": [
+          false,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "label": "panel headings/descriptions in initial HTML",
+      "pass": true,
+      "detail": [
+        "Start with your business, not a blank prompt.",
+        "Discover what deserves your attention.",
+        "Turn a direction into work you can review.",
+        "Make learning part of the next move."
+      ]
+    },
+    {
+      "label": "decorative pill/frame excluded from a11y tree",
+      "pass": true,
+      "detail": {
+        "pill": "true",
+        "showcase": "true"
+      }
+    },
+    {
+      "label": "caption height reserved 110px desktop",
+      "pass": true,
+      "detail": "110px"
+    },
+    {
+      "label": "shared UI font and transitions",
+      "pass": true,
+      "detail": {
+        "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+        "tabTransition": "color 0.22s"
+      }
+    },
+    {
+      "label": "pill 420ms cubic-bezier for width/height/transform",
+      "pass": true,
+      "detail": "transform 0.42s cubic-bezier(0.2, 0.8, 0.2, 1), width 0.42s cubic-bezier(0.2, 0.8, 0.2, 1), height 0.42s cubic-bezier(0.2, 0.8, 0.2, 1)"
+    },
+    {
+      "label": "pill inline geometry present, transition restored",
+      "pass": true,
+      "detail": {
+        "width": "115.781px",
+        "height": "44px",
+        "transform": "translate(5px, 5px)",
+        "transition": ""
+      }
+    },
+    {
+      "label": "initial motion state attributes",
+      "pass": true,
+      "detail": {
+        "mode": "expressive",
+        "paused": "false",
+        "docVisible": "true"
+      }
+    },
+    {
+      "label": "initial pill aligned to tab 0",
+      "pass": true,
+      "detail": {
+        "dx": 0,
+        "dy": 0,
+        "dw": 0,
+        "dh": 0,
+        "pill": [
+          476.3125,
+          469.875,
+          115.78125,
+          44
+        ],
+        "tab": [
+          476.3125,
+          469.875,
+          115.78125,
+          44
+        ]
+      }
+    },
+    {
+      "label": "no idle animations in Product Lens",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "label": "click selects tab 2 and focuses it",
+      "pass": true,
+      "detail": {
+        "selected": [
+          "false",
+          "false",
+          "true",
+          "false"
+        ],
+        "focus": true,
+        "visible": [
+          2
+        ]
+      }
+    },
+    {
+      "label": "pill animates (mid-flight, not yet at target)",
+      "pass": true,
+      "detail": {
+        "left": 514.78466796875,
+        "width": 115.953125,
+        "between": true,
+        "notAtStart": true,
+        "notAtTarget": true
+      }
+    },
+    {
+      "label": "caption animates 340ms with approved easing/keyframes",
+      "pass": true,
+      "detail": {
+        "anims": 1,
+        "duration": 340,
+        "easing": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "frames": [
+          {
+            "opacity": "0",
+            "transform": "translateY(5px)"
+          },
+          {
+            "opacity": "1",
+            "transform": "translateY(0px)"
+          }
+        ]
+      }
+    },
+    {
+      "label": "caption container reserved height stable",
+      "pass": true,
+      "detail": 110
+    },
+    {
+      "label": "pill settles aligned to tab 2",
+      "pass": true,
+      "detail": {
+        "dx": 0,
+        "dy": 0,
+        "dw": 0,
+        "dh": 0,
+        "captionAnims": 0,
+        "opacity": "1",
+        "transform": "none",
+        "sectionH": 110
+      }
+    },
+    {
+      "label": "caption animation finished and visible",
+      "pass": true,
+      "detail": {
+        "dx": 0,
+        "dy": 0,
+        "dw": 0,
+        "dh": 0,
+        "captionAnims": 0,
+        "opacity": "1",
+        "transform": "none",
+        "sectionH": 110
+      }
+    },
+    {
+      "label": "reserved caption height holds at 110px",
+      "pass": true,
+      "detail": 110
+    },
+    {
+      "label": "latest selection wins (tab 1 selected, only panel 1 visible)",
+      "pass": true,
+      "detail": {
+        "selected": [
+          "false",
+          "true",
+          "false",
+          "false"
+        ],
+        "hidden": [
+          true,
+          false,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "label": "stale caption animations cancelled; only new caption animates",
+      "pass": true,
+      "detail": [
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "pill retargets from current presentation (not jump to target)",
+      "pass": true,
+      "detail": {
+        "pillLeft": 668.9137573242188,
+        "mid1": 806.3836669921875,
+        "target": 595.09375
+      }
+    },
+    {
+      "label": "retarget starts from prior mid-flight position, not previous target",
+      "pass": true,
+      "detail": {
+        "pillLeft": 668.9137573242188,
+        "mid1": 806.3836669921875
+      }
+    },
+    {
+      "label": "retarget settles on latest selection with no stale animations",
+      "pass": true,
+      "detail": {
+        "dx": 0,
+        "dy": 0,
+        "dw": 0,
+        "caps": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "label": "re-clicking selected tab is a no-op",
+      "pass": true,
+      "detail": {
+        "selected": [
+          "false",
+          "true",
+          "false",
+          "false"
+        ],
+        "anims": 0
+      }
+    },
+    {
+      "label": "keyboard arrows/home/end auto-activate and retain focus",
+      "pass": true,
+      "detail": [
+        [
+          "ArrowRight",
+          {
+            "selected": 1,
+            "focus": 1,
+            "tabindex": [
+              -1,
+              0,
+              -1,
+              -1
+            ],
+            "visible": 1
+          }
+        ],
+        [
+          "End",
+          {
+            "selected": 3,
+            "focus": 3,
+            "tabindex": [
+              -1,
+              -1,
+              -1,
+              0
+            ],
+            "visible": 3
+          }
+        ],
+        [
+          "ArrowRight-wrap",
+          {
+            "selected": 0,
+            "focus": 0,
+            "tabindex": [
+              0,
+              -1,
+              -1,
+              -1
+            ],
+            "visible": 0
+          }
+        ],
+        [
+          "ArrowLeft-wrap",
+          {
+            "selected": 3,
+            "focus": 3,
+            "tabindex": [
+              -1,
+              -1,
+              -1,
+              0
+            ],
+            "visible": 3
+          }
+        ],
+        [
+          "Home",
+          {
+            "selected": 0,
+            "focus": 0,
+            "tabindex": [
+              0,
+              -1,
+              -1,
+              -1
+            ],
+            "visible": 0
+          }
+        ]
+      ]
+    },
+    {
+      "label": "ArrowDown does not change selection on single-row desktop",
+      "pass": true,
+      "detail": {
+        "selected": 0,
+        "focus": 0,
+        "tabindex": [
+          0,
+          -1,
+          -1,
+          -1
+        ],
+        "visible": 0
+      }
+    },
+    {
+      "label": "ArrowUp does not change selection on single-row desktop",
+      "pass": true,
+      "detail": {
+        "selected": 0,
+        "focus": 0,
+        "tabindex": [
+          0,
+          -1,
+          -1,
+          -1
+        ],
+        "visible": 0
+      }
+    },
+    {
+      "label": "ordinary Tab exits the tablist (no focus trap)",
+      "pass": true,
+      "detail": {
+        "focusIsTab": false,
+        "focusId": "product-tabs-panel-0",
+        "focusPanel": true
+      }
+    },
+    {
+      "label": "pausing mid-transition snaps pill/caption immediately",
+      "pass": true,
+      "detail": {
+        "pausedAttr": "true",
+        "secPaused": "true",
+        "mode": "expressive",
+        "selected": 2,
+        "dx": 0,
+        "dw": 0,
+        "capAnims": 0
+      }
+    },
+    {
+      "label": "paused: tabs remain usable, selection immediate",
+      "pass": true,
+      "detail": {
+        "selected": 3,
+        "visible": 3,
+        "dx": 0,
+        "dw": 0,
+        "capAnims": 0,
+        "focus": true
+      }
+    },
+    {
+      "label": "resuming restores unpaused state",
+      "pass": true,
+      "detail": {
+        "paused": "false",
+        "htmlPaused": null
+      }
+    },
+    {
+      "label": "resume re-enables animated pill",
+      "pass": true,
+      "detail": {
+        "pillLeft": 669.6397094726562,
+        "t0": 476.3125,
+        "notAtTarget": true,
+        "selected": 0
+      }
+    },
+    {
+      "label": "reduced motion: immediate pill/caption, tabs usable",
+      "pass": true,
+      "detail": {
+        "reducedState": {
+          "mode": "reduced",
+          "pillTransition": "none"
+        },
+        "reducedSnap": {
+          "selected": 2,
+          "dx": 0,
+          "dw": 0,
+          "capAnims": 0,
+          "paused": "false"
+        }
+      }
+    },
+    {
+      "label": "motion off: immediate pill/caption, tabs usable",
+      "pass": true,
+      "detail": {
+        "offState": {
+          "mode": "off",
+          "pillTransition": "none"
+        },
+        "offSnap": {
+          "selected": 3,
+          "dx": 0,
+          "dw": 0,
+          "capAnims": 0
+        }
+      }
+    },
+    {
+      "label": "quiet mode keeps tabs usable/restrained",
+      "pass": true,
+      "detail": {
+        "quietState": "quiet",
+        "quietSnap": {
+          "selected": 1,
+          "caps": 1
+        }
+      }
+    },
+    {
+      "label": "resize realigns pill instantly",
+      "pass": true,
+      "detail": {
+        "sel": 1,
+        "dx": 0,
+        "dy": 0,
+        "dw": 0,
+        "overflow": 0
+      }
+    },
+    {
+      "label": "mobile 2x2 two-row selector layout",
+      "pass": true,
+      "detail": {
+        "cols": 2,
+        "rows": 2,
+        "radius": "24px"
+      }
+    },
+    {
+      "label": "mobile labels not truncated and 140px reservation",
+      "pass": true,
+      "detail": {
+        "cols": 2,
+        "rows": 2,
+        "widths": [
+          167.5,
+          167.5,
+          167.5,
+          167.5
+        ],
+        "labelOverflow": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "minHeight": "140px",
+        "dx": 0,
+        "dw": 0,
+        "tabsFont": "13px",
+        "radius": "24px"
+      }
+    },
+    {
+      "label": "mobile initial pill aligns to tab 0",
+      "pass": true,
+      "detail": {
+        "dx": 0,
+        "dw": 0
+      }
+    },
+    {
+      "label": "mobile Up/Down navigate tabs with focus",
+      "pass": true,
+      "detail": {
+        "downMob": {
+          "selected": 1,
+          "focus": 1
+        },
+        "upMob": {
+          "selected": 0,
+          "focus": 0
+        }
+      }
+    },
+    {
+      "label": "mobile End selects last tab with focus",
+      "pass": true,
+      "detail": {
+        "selected": 3,
+        "focus": 3
+      }
+    },
+    {
+      "label": "mobile tab 0 pill aligns and panel visible",
+      "pass": true,
+      "detail": {
+        "dx": 0,
+        "dy": 0,
+        "dw": 0,
+        "dh": 0,
+        "selected": "true",
+        "captionH": 76.78125,
+        "containerH": 140,
+        "visible": true
+      }
+    },
+    {
+      "label": "mobile tab 1 pill aligns and panel visible",
+      "pass": true,
+      "detail": {
+        "dx": 0,
+        "dy": 0,
+        "dw": 0,
+        "dh": 0,
+        "selected": "true",
+        "captionH": 99.171875,
+        "containerH": 140,
+        "visible": true
+      }
+    },
+    {
+      "label": "mobile tab 2 pill aligns and panel visible",
+      "pass": true,
+      "detail": {
+        "dx": 0,
+        "dy": 0,
+        "dw": 0,
+        "dh": 0,
+        "selected": "true",
+        "captionH": 76.78125,
+        "containerH": 140,
+        "visible": true
+      }
+    },
+    {
+      "label": "mobile tab 3 pill aligns and panel visible",
+      "pass": true,
+      "detail": {
+        "dx": 0,
+        "dy": 0,
+        "dw": 0,
+        "dh": 0,
+        "selected": "true",
+        "captionH": 76.78125,
+        "containerH": 140,
+        "visible": true
+      }
+    },
+    {
+      "label": "mobile longest caption fits 140px reservation",
+      "pass": true,
+      "detail": {
+        "minH": "140px",
+        "heights": [
+          0,
+          0,
+          0,
+          76.78125
+        ],
+        "containerH": 140
+      }
+    },
+    {
+      "label": "mobile only selected panel visible",
+      "pass": true,
+      "detail": [
+        "3"
+      ]
+    },
+    {
+      "label": "no-JS: selector hidden, all 4 panels readable, no tab semantics",
+      "pass": true,
+      "detail": {
+        "listDisplay": "none",
+        "listRole": null,
+        "panelVisible": 4,
+        "panelHiddenAttrs": 0,
+        "panelRole": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "minH": "0px",
+        "texts": [
+          "Brand DNAStart with your business, not a blank prompt.Define your identity, audience, offers and voice to give future marketing work a consistent foundation.",
+          "IntelligenceDiscover what deserves your attention.Explore relevant market and channel signals from authorized sources, with context for your next decision.",
+          "CampaignsTurn a direction into work you can review.Shape a proposed plan, prepare brand-aware assets and review them before supported publication.",
+          "PerformanceMake learning part of the next move.Use available performance insights and reviewed context to inform what you try next."
+        ]
+      }
+    }
+  ],
+  "fails": []
+}

@@ -136,6 +136,8 @@ const cards = [
   @use '../../styles/abstracts' as a;
 
   .gallery {
+    // Preserve the restored scroll offset while the rail acquires its track height.
+    overflow-anchor: none;
     --gallery-card: clamp(285px, 25vw, 365px);
     --gallery-gap: 18px;
     --gallery-inset: max(var(--gutter), calc((100vw - 1240px) / 2));

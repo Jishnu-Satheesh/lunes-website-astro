@@ -24,6 +24,7 @@ import type { MotionCoordinator } from '../motion/motion-coordinator';
 import type { MotionSnapshot } from '../motion/types';
 import type { ExpressionName, MascotEvent, MascotRuntime } from './runtime/index';
 import { getGalleryAdapter } from './gallery-adapter';
+import { getProductTabsAdapter, type ProductTabsAdapter, type ProductTabsGeometry } from './product-tabs-adapter';
 
 /** Approved framing: neutral silhouette width / orthographic view width. */
 const NEUTRAL_VISIBLE_FRACTION = 1.99612 / 2.85;
@@ -43,6 +44,25 @@ const ARRIVAL_SPAN_FACTOR = 0.36;
 const ARRIVAL_TRIGGER_Q = 0.995;
 const ARRIVAL_RESET_Q = 0.88;
 const ARRIVAL_HOP_PHASE_MS = 900;
+const LENS_DEPARTURE_VIEWPORT_FRACTION = 0.62;
+const LENS_DEPARTURE_WINDOW_FACTOR = 0.28;
+const LENS_DEPARTURE_WINDOW_MIN = 150;
+const LENS_REVEAL_VIEWPORT_FRACTION = 0.94;
+const LENS_REVEAL_SPAN_FACTOR = 0.36;
+const LENS_REVEAL_RESET_Q = 0.82;
+const LENS_REVEAL_TRIGGER_Q = 0.995;
+const LENS_HOP_PHASE_MS = 780;
+const LENS_TAB_REACTION_MS = 700;
+const LENS_DEPARTURE_EPSILON = 0.0001;
+const LENS_DEPARTURE_CONCEAL_START = 0.22;
+const LENS_DEPARTURE_LIFT_END = 0.24;
+const LENS_DEPARTURE_LIFT_RATIO = 0.09;
+const LENS_DEPARTURE_LEAN_DEG = 3;
+const LENS_ARRIVAL_LEAN_DEG = 3;
+const LENS_ARRIVAL_WOBBLE_START = 580;
+const LENS_ARRIVAL_WOBBLE_END = 780;
+const LENS_REACTION_LEAN_DEG = 3;
+const LENS_IDLE_POINTER_MS = 1800;
 const OFFSCREEN_STAGE_X = -10000;
 
 const DEPARTURE_EPSILON = 0.002;
@@ -52,11 +72,17 @@ const DEPARTURE_LEFT_RAW = 0.72;
 
 type AnchorState = 'static' | 'loading' | 'live' | 'fallback' | 'runtime-fallback';
 type StartPhase = 'idle' | 'importing' | 'mounting' | 'blocked';
-type HopKind = 'hero' | 'arrival' | 'gallery' | 'card';
+type HopKind = 'hero' | 'arrival' | 'gallery' | 'card' | 'lens-arrival';
 type JourneyPhase = 'hero' | 'departure' | 'hidden' | 'arrival' | 'arrival-hop' | 'learn'
-  | 'learn-departure' | 'gallery-hidden' | 'gallery-reveal' | 'gallery-arrival' | 'gallery' | 'card-hop';
-type JourneyZone = 'hero' | 'passage' | 'learn' | 'gallery';
+  | 'learn-departure' | 'gallery-hidden' | 'gallery-reveal' | 'gallery-arrival' | 'gallery' | 'card-hop'
+  | 'lens-departure' | 'lens-hidden' | 'lens-reveal' | 'lens-arrival' | 'lens-idle';
+type JourneyZone = 'hero' | 'passage' | 'learn' | 'gallery' | 'lens';
 type ClipSide = '' | 'top' | 'bottom' | 'none';
+
+function isLensPhase(phase: JourneyPhase | string | null): boolean {
+  return phase === 'lens-departure' || phase === 'lens-hidden' || phase === 'lens-reveal'
+    || phase === 'lens-arrival' || phase === 'lens-idle';
+}
 
 interface MascotGeometry {
   centerX: number;
@@ -89,6 +115,8 @@ interface JourneyLayout {
   departureStart: number;
   arrivalEdgeDoc: number;
   arrivalSpan: number;
+  maxScroll: number;
+  lens: ProductTabsGeometry | null;
 }
 
 interface JourneyState {
@@ -104,6 +132,8 @@ interface JourneyState {
   stageDocTop: number;
   side: number;
   visible: boolean;
+  lensQ: number;
+  lensDeparture: number;
 }
 
 export interface MascotJourneyController {
@@ -151,6 +181,9 @@ export function createMascotJourneyController(
   const learnAnchor = document.querySelector<HTMLElement>('[data-shift-mascot]');
   const galleryHost = document.querySelector<HTMLElement>('[data-feature-carousel]');
   const galleryAnchor = document.querySelector<HTMLElement>('[data-gallery-anchor]');
+  const lensSection = document.querySelector<HTMLElement>('[data-product-tabs]');
+  const lensShowcase = document.querySelector<HTMLElement>('[data-lens-showcase]');
+  const lensAnchor = document.querySelector<HTMLElement>('[data-lens-anchor]');
   const journeyLayer = document.querySelector<HTMLElement>('[data-mascot-journey]');
   const journeyStage =
     journeyLayer?.querySelector<HTMLElement>('[data-mascot-journey-stage]') ?? null;
@@ -209,6 +242,7 @@ export function createMascotJourneyController(
   let lastSnapshotMode = '';
 
   let journeyRaf = 0;
+  let updatingJourney = false;
   let journeyState: JourneyState | null = null;
   let learnPointer: { x: number; y: number } | null = null;
   let lastExpressionApplied: ExpressionName = 'neutral';
@@ -246,6 +280,100 @@ export function createMascotJourneyController(
     window.clearTimeout(galleryTimer);
     galleryTimer = 0;
     idleGlance = false;
+  };
+
+  // Product Lens / Curious Inspector state (one live journey; no second runtime).
+  let currentAnchorState: AnchorState = 'static';
+  let lensArmed = true;
+  let lensEpoch: number | null = null;
+  let lensArrivalPending = false;
+  let lensArrivalStarted = false;
+  let lensArrivalSettled = false;
+  let lensArrivalSuppressed = false;
+  let lensArrivalHops = 0;
+  let lensArrivalSettles = 0;
+  let lensArrivalBlinks = 0;
+  let lensArrivalBlinkRequested = false;
+  let lensTabReaction: {
+    start: number;
+    until: number;
+    sequence: number;
+    ax: number;
+    ay: number;
+  } | null = null;
+  let lensLastSelectionSequence = -1;
+  let lensPointer: { x: number; y: number; t: number } | null = null;
+  let lensOwnsPrev = false;
+  let lensReactionTimer = 0;
+  let lensPointerTimer = 0;
+  let lensArrivalTimer = 0;
+
+  // Host motion clock freezes for pause / hidden document so transient lens motion resumes cleanly.
+  let motionClockFrozenAt: number | null = null;
+  let motionClockPausedTotal = 0;
+  const freezeMotionClockNow = (
+    snapshot: Readonly<MotionSnapshot>,
+    suspended = false,
+  ): void => {
+    const now = performance.now();
+    const freeze =
+      snapshot.paused || !snapshot.documentVisible || document.hidden || suspended;
+    if (freeze && motionClockFrozenAt === null) {
+      motionClockFrozenAt = now;
+    } else if (!freeze && motionClockFrozenAt !== null) {
+      motionClockPausedTotal += now - motionClockFrozenAt;
+      motionClockFrozenAt = null;
+    }
+  };
+  const motionNow = (rawNow: number): number =>
+    (motionClockFrozenAt !== null ? motionClockFrozenAt : rawNow) - motionClockPausedTotal;
+
+  const setLensHopData = (state: string): void => {
+    setData(journeyLayer, 'mascotJourneyLensHop', state);
+  };
+  const syncLensCounts = (): void => {
+    setData(journeyLayer, 'mascotJourneyLensHops', String(lensArrivalHops));
+    setData(journeyLayer, 'mascotJourneyLensSettles', String(lensArrivalSettles));
+    setData(journeyLayer, 'mascotJourneyLensBlinks', String(lensArrivalBlinks));
+  };
+  const clearLensReaction = (): void => {
+    if (lensReactionTimer) {
+      window.clearTimeout(lensReactionTimer);
+      lensReactionTimer = 0;
+    }
+    if (!lensTabReaction) return;
+    lensTabReaction = null;
+    setData(journeyLayer, 'mascotJourneyLensReaction', 'idle');
+    setData(journeyLayer, 'mascotJourneyLensReactionSeq', '0');
+  };
+  const resetLensArrivalCycle = (arm: boolean): void => {
+    if (lensArrivalTimer) {
+      window.clearTimeout(lensArrivalTimer);
+      lensArrivalTimer = 0;
+    }
+    lensArmed = arm;
+    lensEpoch = null;
+    lensArrivalPending = false;
+    lensArrivalStarted = false;
+    lensArrivalSettled = false;
+    lensArrivalSuppressed = false;
+    lensArrivalBlinkRequested = false;
+    setLensHopData('idle');
+  };
+  const resetLensTransient = (): void => {
+    lensTabReaction = null;
+    lensPointer = null;
+    if (lensReactionTimer) {
+      window.clearTimeout(lensReactionTimer);
+      lensReactionTimer = 0;
+    }
+    if (lensPointerTimer) {
+      window.clearTimeout(lensPointerTimer);
+      lensPointerTimer = 0;
+    }
+    setData(journeyLayer, 'mascotJourneyLensReaction', 'idle');
+    setData(journeyLayer, 'mascotJourneyLensReactionSeq', '0');
+    setData(journeyLayer, 'mascotJourneyLensPointer', 'neutral');
   };
 
   let layoutObserver: ResizeObserver | null = null;
@@ -326,8 +454,16 @@ export function createMascotJourneyController(
   };
 
   const setAnchorState = (state: AnchorState, reason?: string): void => {
+    currentAnchorState = state;
     if (galleryAnchor) setData(galleryAnchor, 'galleryMascotState', state);
-    if (state !== 'live') getGalleryAdapter()?.setJourneyState(null, false);
+    const lens = getProductTabsAdapter();
+    if (lens) {
+      lens.setMascotState(state);
+      if (state !== 'live') lens.setJourneyState(null, false);
+    } else if (lensAnchor) {
+      setData(lensAnchor, 'lensMascotState', state);
+    }
+    if (galleryAnchor && state !== 'live') getGalleryAdapter()?.setJourneyState(null, false);
     if (heroAnchor.dataset.heroMascotState !== state) {
       heroAnchor.dataset.heroMascotState = state;
     }
@@ -376,8 +512,12 @@ export function createMascotJourneyController(
     if (!snapshot.documentVisible || document.hidden) return false;
     if (!(snapshot.heroSize.width > 0 && snapshot.heroSize.height > 0)) return false;
     const gallery = getGalleryAdapter();
+    const lens = getProductTabsAdapter();
     return (snapshot.heroVisible && inViewport(hero)) || inViewport(learnCard) ||
-      inViewport(learnAnchor) || (!!gallery && inViewport(gallery.stage));
+      inViewport(learnAnchor) || (!!gallery && inViewport(gallery.stage)) ||
+      (!!lens && (inViewport(lens.section) || inViewport(lens.frame))) ||
+      (!!lensShowcase && inViewport(lensShowcase)) ||
+      (!!lensSection && inViewport(lensSection));
   };
 
   const canActivateRuntime = (
@@ -465,6 +605,7 @@ export function createMascotJourneyController(
       48,
       Math.min(vh * ARRIVAL_SPAN_FACTOR, reachableArrival),
     );
+    const lens = getProductTabsAdapter()?.getGeometry() ?? null;
 
     geometry = {
       centerX: stageDocLeft + side / 2 - heroDocLeft,
@@ -498,6 +639,8 @@ export function createMascotJourneyController(
       departureStart,
       arrivalEdgeDoc,
       arrivalSpan,
+      maxScroll,
+      lens,
     };
 
     if (runtime && Math.abs(visibleWidth - lastRuntimeVisibleWidth) > 0.5) {
@@ -545,6 +688,12 @@ export function createMascotJourneyController(
     arrivalSettles = 0;
     arrivalBlinks = 0;
     arrivalHopState = 'idle';
+    lensArrivalHops = 0;
+    lensArrivalSettles = 0;
+    lensArrivalBlinks = 0;
+    lensOwnsPrev = false;
+    resetLensArrivalCycle(true);
+    resetLensTransient();
     journeyState = null;
     lastExpressionApplied = 'neutral';
     resetAttentionTracking();
@@ -569,6 +718,14 @@ export function createMascotJourneyController(
     setData(journeyLayer, 'mascotJourneyArrivalHops', '0');
     setData(journeyLayer, 'mascotJourneyArrivalSettles', '0');
     setData(journeyLayer, 'mascotJourneyArrivalBlinks', '0');
+    setData(journeyLayer, 'mascotJourneyLensDeparture', '0.0000');
+    setData(journeyLayer, 'mascotJourneyLensQ', '0.0000');
+    setData(journeyLayer, 'mascotJourneyLensHop', 'idle');
+    setData(journeyLayer, 'mascotJourneyLensHops', '0');
+    setData(journeyLayer, 'mascotJourneyLensSettles', '0');
+    setData(journeyLayer, 'mascotJourneyLensBlinks', '0');
+    setData(journeyLayer, 'mascotJourneyLensReaction', 'idle');
+    setData(journeyLayer, 'mascotJourneyLensReactionSeq', '0');
     setData(journeyLayer, 'mascotJourneyClip', '');
     setData(journeyLayer, 'mascotJourneyExpression', 'neutral');
     setData(journeyLayer, 'mascotJourneyAttention', 'neutral');
@@ -746,6 +903,47 @@ export function createMascotJourneyController(
     } else if (state.phase === 'arrival-hop') {
       expression = 'curious';
       attentionX = null;
+    } else if (state.phase === 'lens-departure') {
+      expression = 'focused';
+      attentionX = state.lensDeparture < LENS_DEPARTURE_CONCEAL_START ? 0.45 : 0;
+      attentionY = state.lensDeparture < LENS_DEPARTURE_CONCEAL_START ? -1 : -0.35;
+    } else if (state.phase === 'lens-reveal') {
+      expression = state.lensQ < 0.42 ? 'discovery' : 'curious';
+      attentionX = 0;
+      attentionY = state.lensQ < 0.42 ? 1 : 0.25;
+    } else if (state.phase === 'lens-arrival') {
+      const clock = motionNow(performance.now());
+      const lt = lensEpoch === null ? 0 : clock - lensEpoch;
+      expression = 'curious';
+      attentionX = 0;
+      attentionY = lt < 345 ? 1 : -1;
+    } else if (state.phase === 'lens-idle') {
+      const clock = motionNow(performance.now());
+      if (lensTabReaction && clock < lensTabReaction.until) {
+        expression = 'curious';
+        attentionX = lensTabReaction.ax;
+        attentionY = lensTabReaction.ay;
+      } else if (lensPointer && clock - lensPointer.t < LENS_IDLE_POINTER_MS) {
+        expression = 'curious';
+        const centerX = state.stageDocLeft + state.side / 2 - window.scrollX;
+        const centerY = state.stageDocTop + state.side / 2 - window.scrollY;
+        const radius = Math.max(
+          1,
+          (state.side * NEUTRAL_VISIBLE_FRACTION) / 2,
+        );
+        attentionX = clamp(
+          (lensPointer.x - centerX) / radius,
+          -ATTENTION_LIMIT,
+          ATTENTION_LIMIT,
+        );
+        attentionY = clamp(
+          -(lensPointer.y - centerY) / radius,
+          -ATTENTION_LIMIT,
+          ATTENTION_LIMIT,
+        );
+      } else {
+        expression = 'neutral';
+      }
     } else {
       expression = 'neutral';
     }
@@ -793,12 +991,20 @@ export function createMascotJourneyController(
     }
   };
 
-  const requestHop = (instance: MascotRuntime, kind: HopKind, duration = 780): boolean => {
+  const requestHop = (
+    instance: MascotRuntime,
+    kind: HopKind,
+    duration = 780,
+    followGaze = false,
+  ): boolean => {
     const previousRequest = requestedHopKind;
     requestedHopKind = kind;
     let ok = false;
     try {
-      ok = instance.hop({ playbackRate: 780 / duration, followGaze: kind === 'card' });
+      ok = instance.hop({
+        playbackRate: 780 / duration,
+        followGaze: followGaze || kind === 'card',
+      });
     } catch {
       ok = false;
     }
@@ -813,7 +1019,52 @@ export function createMascotJourneyController(
         setArrivalHopState('hopstart');
       }
     }
+    if (kind === 'lens-arrival') {
+      lensArrivalHops += 1;
+      syncLensCounts();
+      setLensHopData('hopstart');
+    }
     return ok;
+  };
+
+  const maybeRequestLensBlink = (instance: MascotRuntime): void => {
+    if (
+      lensArrivalBlinkRequested ||
+      !lensArrivalStarted ||
+      !lensArrivalSettled ||
+      lensArrivalSuppressed
+    ) {
+      return;
+    }
+    if (
+      disposed ||
+      runtime !== instance ||
+      !liveReady ||
+      instance.getMode() !== 'live' ||
+      !instance.isReady() ||
+      instance.getStats().suspended
+    ) {
+      return;
+    }
+    const snapshot = coordinator.getSnapshot();
+    if (
+      snapshot.paused ||
+      instance.isPaused() ||
+      !snapshot.documentVisible ||
+      document.hidden ||
+      snapshot.motionMode !== 'expressive'
+    ) {
+      return;
+    }
+    lensArrivalBlinkRequested = true;
+    try {
+      instance.requestBlink('both');
+    } catch {
+      lensArrivalBlinkRequested = false;
+      return;
+    }
+    lensArrivalBlinks += 1;
+    syncLensCounts();
   };
 
   const maybeRequestArrivalBlink = (instance: MascotRuntime): void => {
@@ -893,7 +1144,7 @@ export function createMascotJourneyController(
     }
   };
 
-  const updateJourney = (now: number, forceRefresh = false): void => {
+  const updateJourneyInner = (now: number, forceRefresh = false): void => {
     if (disposed) return;
     if (forceRefresh) geometryDirty = true;
     if (geometryDirty || !journeyLayout || !geometry) refreshLayout();
@@ -925,6 +1176,48 @@ export function createMascotJourneyController(
     const g = gallery?.getGeometry();
     const departure = clamp((layout.vh * .42 - edgeViewport) / Math.max(180, layout.vh * .32), 0, 1);
     const onward = gallery && g && raw >= 1 && departure > DEPARTURE_EPSILON;
+    const lensAdapter = getProductTabsAdapter();
+    const lensGeom = layout.lens;
+    const galleryStageTop = g && gallery ? gallery.getStageDocTop(scrollY) : 0;
+    const galleryStageBottom = g && gallery
+      ? gallery.getStageDocTop(layout.maxScroll) + g.stageHeight
+      : 0;
+    const departureStart = galleryStageBottom - layout.vh * LENS_DEPARTURE_VIEWPORT_FRACTION;
+    const departureSpan = Math.max(
+      LENS_DEPARTURE_WINDOW_MIN,
+      layout.vh * LENS_DEPARTURE_WINDOW_FACTOR,
+    );
+    const lensDeparture =
+      g && gallery
+        ? clamp((scrollY - departureStart) / departureSpan, 0, 1)
+        : 0;
+    // Tall viewports can expose the frame before the card has concealed the
+    // mascot. Keep a hidden interval on both passes and fit the remaining rise.
+    const revealStart = Math.max(
+      (lensGeom?.frameDocTop ?? 0) - layout.vh * LENS_REVEAL_VIEWPORT_FRACTION,
+      departureStart + departureSpan + 24,
+    );
+    const revealSpan = Math.max(1, Math.min(
+      layout.vh * LENS_REVEAL_SPAN_FACTOR,
+      layout.maxScroll - revealStart,
+    ));
+    const lensQ = lensGeom
+      ? smoothstepValue((scrollY - revealStart) / revealSpan)
+      : 0;
+    const lensOwns = !!(
+      onward &&
+      lensGeom &&
+      lensAdapter &&
+      gallery &&
+      g &&
+      lensDeparture > LENS_DEPARTURE_EPSILON
+    );
+    if (lensOwns && !lensOwnsPrev && gallery) {
+      // Cancel any in-flight/requested card hop and bump its generation before
+      // the departure reads the occupied card, so no stale card hop can resume.
+      gallery.invalidateHops();
+    }
+    const lensInitial = lensOwns && journeyState === null && lensQ >= LENS_REVEAL_TRIGGER_Q;
 
     const side = layout.side;
     const heroAnchorLeft = layout.heroAnchorDocLeft;
@@ -966,7 +1259,11 @@ export function createMascotJourneyController(
         if (layout.small) clipTop = clamp(layout.arrivalEdgeDoc - stageTop, 0, side);
         else clipBottom = clamp(stageTop + side - layout.arrivalEdgeDoc, 0, side);
         q = 1 - conceal;
-      } else if (q > 0 && edge - scrollY > g.headerHeight) {
+      } else if (q > 0 && (lensGeom || edge - scrollY > g.headerHeight)) {
+        // The card can pass under the header before its bottom reaches the
+        // Lens departure threshold. Keep the occupied anchor and consumed
+        // entrance through that gap, including on a slow reverse pass.
+        if (edge - scrollY <= g.headerHeight) galleryArrived = true;
         phaseNow = 'gallery-reveal';
         const visual = gallery.getHopVisual(now);
         stageLeft = gallery.getCardAnchorDocLeft(visual.position, heroWidth) - (side - heroWidth) / 2;
@@ -1044,21 +1341,114 @@ export function createMascotJourneyController(
       clipSide = 'none';
     }
 
+    // Product Lens / Curious Inspector ownership (Concept 01). Once the
+    // gallery stage bottom passes ~62% of the viewport, the single mascot
+    // leaves the actually occupied card, conceals behind its real top edge,
+    // moves offscreen only while hidden, and reveals at the Lens showcase
+    // anchor (neutral ground contact aligned to the frame top edge).
+    if (lensOwns && lensGeom && gallery && g) {
+      clipTop = 0;
+      clipBottom = 0;
+      visible = true;
+      if (lensDeparture < 1) {
+        phaseNow = 'lens-departure';
+        const occupied = gallery.getOccupiedCard(now, scrollY, heroWidth);
+        const visual = gallery.getHopVisual(now);
+        const anchorLeft =
+          occupied?.anchorDocLeft ??
+          gallery.getCardAnchorDocLeft(visual.position, heroWidth);
+        const cardTop =
+          occupied?.cardDocTop ?? galleryStageTop + (g.cardTopOffset ?? 0);
+        const conceal = smoothstepValue(
+          (lensDeparture - LENS_DEPARTURE_CONCEAL_START) /
+            (1 - LENS_DEPARTURE_CONCEAL_START),
+        );
+        stageLeft = anchorLeft - (side - heroWidth) / 2;
+        stageTop =
+          cardTop - heroHeight + layout.stageTopOffset + heroHeight * conceal;
+        if (lastSnapshotMode === 'expressive') {
+          tilt = LENS_DEPARTURE_LEAN_DEG * Math.sin(Math.PI * lensDeparture);
+          if (lensDeparture < LENS_DEPARTURE_LIFT_END) {
+            stageTop -=
+              heroHeight *
+              LENS_DEPARTURE_LIFT_RATIO *
+              Math.sin(
+                Math.PI *
+                  clamp(lensDeparture / LENS_DEPARTURE_LIFT_END, 0, 1),
+              );
+          }
+        }
+        plane = cardTop;
+        clipSide = 'bottom';
+        clipBottom = clamp(stageTop + side - plane, 0, side);
+        if (clipBottom >= side - 0.1) visible = false;
+      } else if (lensQ > 0) {
+        phaseNow = 'lens-reveal';
+        stageLeft = lensGeom.anchorDocLeft - (side - lensGeom.anchorWidth) / 2;
+        stageTop =
+          lensGeom.anchorDocTop +
+          layout.stageTopOffset +
+          lensGeom.anchorHeight * (1 - lensQ);
+        plane = lensGeom.frameDocTop;
+        clipSide = 'bottom';
+        clipBottom = clamp(
+          stageTop + side - lensGeom.frameDocTop,
+          0,
+          side,
+        );
+        if (clipBottom >= side - 0.1) visible = false;
+      } else {
+        phaseNow = 'lens-hidden';
+        visible = false;
+        stageLeft = OFFSCREEN_STAGE_X - side;
+        stageTop = 0;
+        clipTop = side;
+        clipBottom = 0;
+        clipSide = 'none';
+      }
+    }
+
     // Move/place the stage before any runtime reset or arrival hop trigger so
     // offscreen passage placement and Learn relocation are already coherent.
-    if (!onward) applyStagePlacement(stageLeft, stageTop, side);
+    if (!onward || lensOwns) applyStagePlacement(stageLeft, stageTop, side);
 
     const snapshot = coordinator.getSnapshot();
     const runtimeLiveNow =
       liveReady &&
       instance.getMode() === 'live' &&
       instance.isReady();
+    const runtimeSuspendedNow = instance.getStats().suspended;
     const prevPhase = journeyState?.phase ?? null;
+    freezeMotionClockNow(snapshot, runtimeSuspendedNow);
+    const clockNow = motionNow(now);
     let resetRuntimeNow = false;
+
+    if (lensOwns && !lensOwnsPrev) {
+      resetLensTransient();
+      resetLensArrivalCycle(true);
+    } else if (!lensOwns && lensOwnsPrev) {
+      if (
+        activeHopKind === 'lens-arrival' ||
+        (lensArrivalStarted && !lensArrivalSettled)
+      ) {
+        resetRuntimeNow = true;
+      }
+      resetLensArrivalCycle(true);
+      resetLensTransient();
+      lensLastSelectionSequence = lensAdapter?.getSelection().sequence ?? -1;
+    }
+    lensOwnsPrev = lensOwns;
 
     const expressive = runtimeLiveNow && snapshot.motionMode === 'expressive';
     const playing = expressive && !snapshot.paused && snapshot.documentVisible;
-    if (phaseNow !== 'gallery-reveal' || q < ARRIVAL_RESET_Q) {
+    if (lensOwns) {
+      // The lens owns the stage now; keep the gallery's consumed entrance
+      // state so reversing returns to the occupied card without replaying it.
+      clearGallerySettle();
+      galleryArrived = true;
+      cardInFlight = false;
+      if (activeHopKind === 'gallery' || activeHopKind === 'card') resetRuntimeNow = true;
+    } else if (phaseNow !== 'gallery-reveal' || q < ARRIVAL_RESET_Q) {
       clearGallerySettle();
       galleryArrived = false;
       if (activeHopKind === 'gallery' || activeHopKind === 'card') resetRuntimeNow = true;
@@ -1164,6 +1554,185 @@ export function createMascotJourneyController(
       phaseNow = 'hidden';
     }
 
+    if (lensOwns) {
+      const flushRuntimeReset = (): void => {
+        if (!resetRuntimeNow) return;
+        resetRuntimeNow = false;
+        if (runtime === instance && instance.getMode() === 'live') {
+          resetLiveRuntimeState(instance);
+        }
+      };
+      flushRuntimeReset();
+      if (phaseNow === 'lens-departure' || phaseNow === 'lens-hidden') {
+        if (
+          !lensArmed ||
+          lensEpoch !== null ||
+          lensArrivalStarted ||
+          lensArrivalPending
+        ) {
+          if (lensArrivalStarted && !lensArrivalSettled) resetRuntimeNow = true;
+          resetLensArrivalCycle(true);
+        }
+        if (phaseNow === 'lens-hidden') clearLensReaction();
+      } else if (phaseNow === 'lens-reveal') {
+        if (lensQ < LENS_REVEAL_RESET_Q) {
+          // .82 hysteresis: only a genuine passage below the reset threshold
+          // re-arms the one-shot arrival and discards any stale epoch.
+          if (
+            !lensArmed ||
+            lensEpoch !== null ||
+            lensArrivalStarted ||
+            lensArrivalPending
+          ) {
+            if (lensArrivalStarted && !lensArrivalSettled) resetRuntimeNow = true;
+            resetLensArrivalCycle(true);
+            clearLensReaction();
+          }
+        }
+        flushRuntimeReset();
+        if (lensQ >= LENS_REVEAL_TRIGGER_Q) {
+          if (lensInitial && lensArmed) {
+            // Direct/restored load resolves immediately without replay.
+            lensArmed = false;
+            lensEpoch = clockNow - LENS_HOP_PHASE_MS;
+            lensArrivalPending = false;
+            lensArrivalStarted = true;
+            lensArrivalSettled = true;
+            lensArrivalSuppressed = true;
+            setLensHopData('suppressed');
+          } else if (lensArmed) {
+            if (
+              !snapshot.paused &&
+              snapshot.documentVisible &&
+              !document.hidden &&
+              snapshot.motionMode === 'quiet'
+            ) {
+              lensArmed = false;
+              lensEpoch = clockNow;
+              lensArrivalPending = false;
+              lensArrivalStarted = true;
+              lensArrivalSettled = true;
+              lensArrivalSuppressed = true;
+              setLensHopData('suppressed');
+            } else if (playing && runtimeLiveNow && !instance.getStats().suspended) {
+              const started = requestHop(instance, 'lens-arrival');
+              lensArmed = false;
+              lensEpoch = clockNow;
+              lensArrivalPending = !started;
+              lensArrivalStarted = started;
+              lensArrivalSettled = false;
+              lensArrivalSuppressed = false;
+              if (started) {
+                if (lensArrivalTimer) window.clearTimeout(lensArrivalTimer);
+                lensArrivalTimer = window.setTimeout(() => {
+                  lensArrivalTimer = 0;
+                  if (!disposed) scheduleJourney();
+                }, LENS_HOP_PHASE_MS + 160);
+              }
+            }
+          } else if (
+            lensArrivalPending &&
+            playing &&
+            runtimeLiveNow &&
+            !instance.getStats().suspended
+          ) {
+            if (requestHop(instance, 'lens-arrival')) {
+              lensArrivalPending = false;
+              lensArrivalStarted = true;
+              lensEpoch = clockNow;
+              lensArrivalSettled = false;
+              lensArrivalSuppressed = false;
+              if (lensArrivalTimer) window.clearTimeout(lensArrivalTimer);
+              lensArrivalTimer = window.setTimeout(() => {
+                lensArrivalTimer = 0;
+                if (!disposed) scheduleJourney();
+              }, LENS_HOP_PHASE_MS + 160);
+            }
+          }
+          if (
+            lensArrivalStarted &&
+            !lensArrivalSettled &&
+            lensEpoch !== null &&
+            clockNow - lensEpoch >= LENS_HOP_PHASE_MS + 80
+          ) {
+            lensArrivalSettled = true;
+            lensArrivalSettles += 1;
+            syncLensCounts();
+            setLensHopData('settled');
+            maybeRequestLensBlink(instance);
+          }
+          phaseNow =
+            lensArrivalStarted &&
+            !lensArrivalSettled &&
+            lensEpoch !== null &&
+            clockNow - lensEpoch < LENS_HOP_PHASE_MS + 80
+              ? 'lens-arrival'
+              : 'lens-idle';
+        } else {
+          phaseNow = 'lens-reveal';
+        }
+      }
+      if (
+        phaseNow === 'lens-arrival' &&
+        lensEpoch !== null &&
+        lensArrivalStarted &&
+        !lensArrivalSettled &&
+        playing &&
+        runtimeLiveNow &&
+        !runtimeSuspendedNow &&
+        snapshot.documentVisible &&
+        !document.hidden
+      ) {
+        // Drive the peek/look-around switch and post-landing wobble across the
+        // 780ms arrival window only; settle ends the schedule.
+        scheduleJourney();
+      }
+      if (lensTabReaction) {
+        if (clockNow >= lensTabReaction.until) {
+          clearLensReaction();
+        } else {
+          if (
+            !snapshot.paused &&
+            !runtimeSuspendedNow &&
+            !lensReactionTimer
+          ) {
+            lensReactionTimer = window.setTimeout(() => {
+              lensReactionTimer = 0;
+              if (!disposed) scheduleJourney();
+            }, Math.max(20, lensTabReaction.until - clockNow + 30));
+          }
+          // Animate the restrained lean and gaze toward the selected button
+          // only for the short reaction window; scheduling stops at `until`.
+          if (
+            playing &&
+            runtimeLiveNow &&
+            !runtimeSuspendedNow &&
+            snapshot.documentVisible &&
+            !document.hidden
+          ) {
+            scheduleJourney();
+          }
+        }
+      }
+      if (lensPointer) {
+        const pointerAge = clockNow - lensPointer.t;
+        if (pointerAge >= LENS_IDLE_POINTER_MS) {
+          lensPointer = null;
+          setData(journeyLayer, 'mascotJourneyLensPointer', 'neutral');
+          scheduleJourney();
+        } else if (
+          !snapshot.paused &&
+          !runtimeSuspendedNow &&
+          !lensPointerTimer
+        ) {
+          lensPointerTimer = window.setTimeout(() => {
+            lensPointerTimer = 0;
+            if (!disposed) scheduleJourney();
+          }, Math.max(20, LENS_IDLE_POINTER_MS - pointerAge + 30));
+        }
+      }
+    }
+
     if (resetRuntimeNow) {
       resetRuntimeNow = false;
       if (runtime === instance && instance.getMode() === 'live') {
@@ -1188,6 +1757,25 @@ export function createMascotJourneyController(
         resetLiveRuntimeState(instance);
     }
     if (onward) applyStagePlacement(stageLeft, stageTop, side);
+    if (lensOwns) {
+      if (lensTabReaction) {
+        const remaining = clamp(
+          (lensTabReaction.until - clockNow) / LENS_TAB_REACTION_MS,
+          0,
+          1,
+        );
+        tilt = -LENS_REACTION_LEAN_DEG * Math.sin(Math.PI * remaining);
+      } else if (phaseNow === 'lens-arrival' && lensEpoch !== null) {
+        const lt = clockNow - lensEpoch;
+        if (lt >= LENS_ARRIVAL_WOBBLE_START && lt < LENS_ARRIVAL_WOBBLE_END) {
+          const v =
+            (lt - LENS_ARRIVAL_WOBBLE_START) /
+            (LENS_ARRIVAL_WOBBLE_END - LENS_ARRIVAL_WOBBLE_START);
+          tilt =
+            LENS_ARRIVAL_LEAN_DEG * Math.sin(v * Math.PI * 3) * (1 - v);
+        }
+      }
+    }
     if (phaseNow !== 'gallery' || !playing) {
       clearGalleryTimer();
       galleryPointer = null;
@@ -1202,26 +1790,33 @@ export function createMascotJourneyController(
     runtimeMount.style.transformOrigin = `50% ${GROUND_FRACTION_FROM_TOP * 100}%`;
     runtimeMount.style.transform = tilt ? `rotate(${roundPx(tilt)}deg)` : '';
     gallery?.setJourneyState(phaseNow, runtimeLiveNow);
+    lensAdapter?.setJourneyState(phaseNow, runtimeLiveNow);
     // Keep the stage geometrically clipped to the occluding edge and hidden
     // during the offscreen suspended passage.
-    const showStage = visible && phaseNow !== 'hidden';
+    const showStage = visible && phaseNow !== 'hidden' && phaseNow !== 'lens-hidden';
     journeyStage.style.clipPath = `inset(${roundPx(clipTop)}px 0px ${roundPx(clipBottom)}px 0px)`;
     journeyStage.style.visibility = showStage ? 'visible' : 'hidden';
 
-    const zone: JourneyZone =
-      phaseNow === 'hero' || phaseNow === 'departure'
+    const lensPhase = isLensPhase(phaseNow);
+    const zone: JourneyZone = lensPhase
+      ? 'lens'
+      : phaseNow === 'hero' || phaseNow === 'departure'
         ? 'hero'
         : phaseNow === 'hidden' || phaseNow === 'gallery-hidden'
           ? 'passage'
           : onward && phaseNow !== 'learn-departure' ? 'gallery' : 'learn';
     const reveal =
-      phaseNow === 'hidden'
+      phaseNow === 'hidden' || phaseNow === 'lens-hidden'
         ? 0
-        : raw < 1
-          ? plane === null
-            ? 1
-            : 1 - clamp(clipBottom / side, 0, 1)
-          : q;
+        : lensPhase
+          ? phaseNow === 'lens-departure'
+            ? lensDeparture
+            : lensQ
+          : raw < 1
+            ? plane === null
+              ? 1
+              : 1 - clamp(clipBottom / side, 0, 1)
+            : q;
 
     setData(journeyLayer, 'mascotJourneyPhase', phaseNow);
     setData(journeyLayer, 'mascotJourneyZone', zone);
@@ -1234,8 +1829,14 @@ export function createMascotJourneyController(
       String(roundPx(clipBottom)),
     );
     setData(journeyLayer, 'mascotJourneyClipSide', clipSide || 'none');
+    setData(
+      journeyLayer,
+      'mascotJourneyLensDeparture',
+      lensDeparture.toFixed(4),
+    );
+    setData(journeyLayer, 'mascotJourneyLensQ', lensQ.toFixed(4));
 
-    journeyState = {
+    const nextState: JourneyState = {
       phase: phaseNow,
       zone,
       raw,
@@ -1248,11 +1849,24 @@ export function createMascotJourneyController(
       stageDocTop: roundPx(stageTop),
       side,
       visible: showStage,
+      lensQ,
+      lensDeparture,
     };
+    journeyState = nextState;
 
     syncButton(snapshot);
     if (runtimeLiveNow) {
-      syncJourneyPose(instance, snapshot, journeyState);
+      syncJourneyPose(instance, snapshot, nextState);
+    }
+  };
+
+  const updateJourney = (now: number, forceRefresh = false): void => {
+    if (disposed || updatingJourney) return;
+    updatingJourney = true;
+    try {
+      updateJourneyInner(now, forceRefresh);
+    } finally {
+      updatingJourney = false;
     }
   };
 
@@ -1358,6 +1972,21 @@ export function createMascotJourneyController(
       arrivalStart = performance.now() - ARRIVAL_HOP_PHASE_MS;
       setArrivalHopState('suppressed');
     }
+    const lensConsumed =
+      lensEpoch !== null ||
+      lensArrivalStarted ||
+      lensArrivalPending ||
+      lensArrivalSuppressed;
+    resetLensArrivalCycle(!lensConsumed);
+    resetLensTransient();
+    if (lensConsumed) {
+      lensArmed = false;
+      lensEpoch = performance.now() - LENS_HOP_PHASE_MS;
+      lensArrivalStarted = true;
+      lensArrivalSettled = true;
+      lensArrivalSuppressed = true;
+      setLensHopData('suppressed');
+    }
     resetAttentionTracking();
     lastExpressionApplied = 'neutral';
     setData(journeyLayer, 'mascotJourneyExpression', 'neutral');
@@ -1424,6 +2053,7 @@ export function createMascotJourneyController(
         break;
       }
       case 'resumed': {
+        freezeMotionClockNow(coordinator.getSnapshot(), false);
         if (instance.getMode() === 'live' && instance.isReady()) {
           runtimeReady = true;
           const snapshot = coordinator.getSnapshot();
@@ -1440,6 +2070,7 @@ export function createMascotJourneyController(
         break;
       }
       case 'suspended':
+        freezeMotionClockNow(coordinator.getSnapshot(), true);
         break;
       case 'contextlost':
         enterContextFallback(instance, eventGeneration);
@@ -1468,18 +2099,22 @@ export function createMascotJourneyController(
           activeHopKind = requestedHopKind;
         }
         if (activeHopKind === 'arrival') setArrivalHopState('hopstart');
+        if (activeHopKind === 'lens-arrival') setLensHopData('hopstart');
         break;
       }
       case 'takeoff': {
         if (activeHopKind === 'arrival') setArrivalHopState('takeoff');
+        if (activeHopKind === 'lens-arrival') setLensHopData('takeoff');
         break;
       }
       case 'apex': {
         if (activeHopKind === 'arrival') setArrivalHopState('apex');
+        if (activeHopKind === 'lens-arrival') setLensHopData('apex');
         break;
       }
       case 'landing': {
         if (activeHopKind === 'arrival') setArrivalHopState('landing');
+        if (activeHopKind === 'lens-arrival') setLensHopData('landing');
         handleLanding(instance, eventGeneration);
         break;
       }
@@ -1491,6 +2126,16 @@ export function createMascotJourneyController(
           syncArrivalCounts();
           setArrivalHopState('settled');
           maybeRequestArrivalBlink(instance);
+          scheduleJourney();
+        } else if (kind === 'lens-arrival') {
+          lensArrivalPending = false;
+          if (!lensArrivalSettled) {
+            lensArrivalSettled = true;
+            lensArrivalSettles += 1;
+            syncLensCounts();
+            setLensHopData('settled');
+            maybeRequestLensBlink(instance);
+          }
           scheduleJourney();
         } else if (kind === 'gallery' || kind === 'card') {
           instance.requestBlink('both');
@@ -1573,6 +2218,13 @@ export function createMascotJourneyController(
         arrivalSettles = 0;
         arrivalBlinks = 0;
         syncArrivalCounts();
+        lensArrivalHops = 0;
+        lensArrivalSettles = 0;
+        lensArrivalBlinks = 0;
+        lensOwnsPrev = false;
+        resetLensArrivalCycle(true);
+        resetLensTransient();
+        syncLensCounts();
         setData(journeyLayer, 'mascotJourneyClip', '');
         setData(journeyLayer, 'mascotJourneyExpression', 'neutral');
         setData(journeyLayer, 'mascotJourneyAttention', 'neutral');
@@ -1650,6 +2302,10 @@ export function createMascotJourneyController(
 
   const handleSnapshot = (snapshot: Readonly<MotionSnapshot>): void => {
     if (disposed) return;
+    freezeMotionClockNow(
+      snapshot,
+      !!runtime && liveReady && runtime.getStats().suspended,
+    );
     const dpr = window.devicePixelRatio || 1;
     if (dpr !== lastDevicePixelRatio) {
       lastDevicePixelRatio = dpr;
@@ -1727,12 +2383,15 @@ export function createMascotJourneyController(
         }
         if (snapshot.motionMode === 'expressive' && !snapshot.paused) {
           maybeRequestArrivalBlink(runtime);
+          maybeRequestLensBlink(runtime);
         }
         if (
           pausedChanged ||
           modeChanged ||
           geometryDirty ||
-          arrivalPending
+          arrivalPending ||
+          lensArrivalPending ||
+          lensTabReaction
         ) {
           scheduleJourney();
         }
@@ -1789,6 +2448,86 @@ export function createMascotJourneyController(
   };
 
   const pointerEvents = ['pointermove', 'pointerleave', 'pointercancel', 'pointerdown'] as const;
+  const onLensPointer = (event: PointerEvent): void => {
+    if (disposed || !lensSection) return;
+    if (event.type === 'pointermove' && event.pointerType !== 'touch') {
+      lensPointer = {
+        x: event.clientX,
+        y: event.clientY,
+        t: motionNow(performance.now()),
+      };
+      if (lensPointerTimer) window.clearTimeout(lensPointerTimer);
+      lensPointerTimer = window.setTimeout(() => {
+        lensPointerTimer = 0;
+        if (!disposed) scheduleJourney();
+      }, LENS_IDLE_POINTER_MS + 40);
+      setData(journeyLayer, 'mascotJourneyLensPointer', 'tracking');
+      if (journeyState?.phase === 'lens-idle') scheduleJourney();
+    } else {
+      lensPointer = null;
+      setData(journeyLayer, 'mascotJourneyLensPointer', 'neutral');
+      if (journeyState?.phase === 'lens-idle') scheduleJourney();
+    }
+  };
+
+  const onLensSelection = (adapter: ProductTabsAdapter): void => {
+    if (disposed || !liveReady) return;
+    // Even an immediate selection while paused supersedes the previous gaze.
+    clearLensReaction();
+    const snapshot = coordinator.getSnapshot();
+    if (
+      !isLiveMotionMode(snapshot) ||
+      snapshot.paused ||
+      !snapshot.documentVisible ||
+      document.hidden ||
+      !runtime ||
+      runtime.getStats().suspended
+    ) {
+      return;
+    }
+    const state = journeyState;
+    if (!state || state.phase !== 'lens-idle' || !state.visible) return;
+    const selection = adapter.getSelection();
+    if (selection.sequence === lensLastSelectionSequence) return;
+    const tabRect = adapter.getSelectedTabRect();
+    if (!tabRect) return;
+    const centerX = state.stageDocLeft + state.side / 2 - window.scrollX;
+    const centerY = state.stageDocTop + state.side / 2 - window.scrollY;
+    const radius = Math.max(1, (state.side * NEUTRAL_VISIBLE_FRACTION) / 2);
+    const dx = tabRect.left + tabRect.width / 2 - centerX;
+    // Rig coordinates: +Y is up in the runtime's attention frame.
+    const dy = -(tabRect.top + tabRect.height / 2 - centerY);
+    const ax = clamp(dx / radius, -ATTENTION_LIMIT, ATTENTION_LIMIT);
+    const ay = clamp(dy / radius, -ATTENTION_LIMIT, ATTENTION_LIMIT);
+    const clock = motionNow(performance.now());
+    lensLastSelectionSequence = selection.sequence;
+    lensPointer = null;
+    if (lensPointerTimer) {
+      window.clearTimeout(lensPointerTimer);
+      lensPointerTimer = 0;
+    }
+    setData(journeyLayer, 'mascotJourneyLensPointer', 'neutral');
+    lensTabReaction = {
+      start: clock,
+      until: clock + LENS_TAB_REACTION_MS,
+      sequence: selection.sequence,
+      ax,
+      ay,
+    };
+    setData(journeyLayer, 'mascotJourneyLensReaction', 'active');
+    setData(
+      journeyLayer,
+      'mascotJourneyLensReactionSeq',
+      String(selection.sequence),
+    );
+    if (lensReactionTimer) window.clearTimeout(lensReactionTimer);
+    lensReactionTimer = window.setTimeout(() => {
+      lensReactionTimer = 0;
+      if (!disposed) scheduleJourney();
+    }, LENS_TAB_REACTION_MS + 40);
+    scheduleJourney();
+  };
+
   const onGalleryPointer = (event: PointerEvent): void => {
     if (journeyState?.phase !== 'gallery') return;
     clearGalleryTimer();
@@ -1808,8 +2547,33 @@ export function createMascotJourneyController(
   };
   bindGallery();
   window.addEventListener('lunes:gallery-ready', bindGallery);
+  let unsubscribeProductTabs: (() => void) | undefined;
+  let boundProductTabs: ProductTabsAdapter | null = null;
+  const bindProductTabs = (): void => {
+    const adapter = getProductTabsAdapter();
+    if (!adapter || adapter === boundProductTabs) return;
+    unsubscribeProductTabs?.();
+    boundProductTabs = adapter;
+    lensLastSelectionSequence = adapter.getSelection().sequence;
+    adapter.setMascotState(currentAnchorState);
+    if (journeyState) adapter.setJourneyState(journeyState.phase, liveReady);
+    unsubscribeProductTabs = adapter.subscribe((event) => {
+      if (disposed) return;
+      if (event.type === 'selection') {
+        onLensSelection(adapter);
+      } else if (event.type === 'geometry') {
+        geometryDirty = true;
+        scheduleJourney();
+      }
+    });
+    geometryDirty = true;
+    scheduleJourney();
+  };
+  bindProductTabs();
+  window.addEventListener('lunes:product-tabs-ready', bindProductTabs);
   for (const type of pointerEvents) galleryHost?.addEventListener(type, onGalleryPointer, { passive: true });
   for (const type of pointerEvents) shift.addEventListener(type, onShiftPointer, { passive: true });
+  for (const type of pointerEvents) lensSection?.addEventListener(type, onLensPointer, { passive: true });
   button.addEventListener('click', onHopClick);
   window.addEventListener('resize', onWindowResize, { passive: true });
   window.addEventListener('scroll', onWindowScroll, { passive: true });
@@ -1850,9 +2614,24 @@ export function createMascotJourneyController(
       if (disposed) return;
       disposed = true;
       unsubscribeGallery?.();
+      unsubscribeProductTabs?.();
       window.removeEventListener('lunes:gallery-ready', bindGallery);
+      window.removeEventListener('lunes:product-tabs-ready', bindProductTabs);
+      if (lensReactionTimer) {
+        window.clearTimeout(lensReactionTimer);
+        lensReactionTimer = 0;
+      }
+      if (lensPointerTimer) {
+        window.clearTimeout(lensPointerTimer);
+        lensPointerTimer = 0;
+      }
+      if (lensArrivalTimer) {
+        window.clearTimeout(lensArrivalTimer);
+        lensArrivalTimer = 0;
+      }
       for (const type of pointerEvents) galleryHost?.removeEventListener(type, onGalleryPointer);
       for (const type of pointerEvents) shift.removeEventListener(type, onShiftPointer);
+      for (const type of pointerEvents) lensSection?.removeEventListener(type, onLensPointer);
       button.removeEventListener('click', onHopClick);
       window.removeEventListener('resize', onWindowResize);
       window.removeEventListener('scroll', onWindowScroll);

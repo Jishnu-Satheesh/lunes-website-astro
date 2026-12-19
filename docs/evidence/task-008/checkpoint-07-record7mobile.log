@@ -1,0 +1,15 @@
+mobile 154 {
+  layoutShiftSum: 0.00010185711572153504,
+  strengths: [],
+  hops: '1',
+  settles: '1',
+  blinks: '1',
+  phase: 'gallery',
+  canvasCount: 1,
+  assets: [
+    [ 'http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js', 168452 ],
+    [ 'http://127.0.0.1:4173/mascot/lunes-rig-v1.json', 2360 ],
+    [ 'http://127.0.0.1:4173/mascot/lunes-clips-v1.json', 99778 ],
+    [ 'http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb', 1344020 ]
+  ]
+} []

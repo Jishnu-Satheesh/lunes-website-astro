@@ -1,0 +1,1274 @@
+{
+  "report": {
+    "layoutShiftSum": 0.030099497552565586,
+    "strengths": [],
+    "hops": "1",
+    "settles": "1",
+    "blinks": "1",
+    "phase": "gallery",
+    "canvasCount": 1,
+    "assets": [
+      [
+        "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+        168452
+      ],
+      [
+        "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+        2360
+      ],
+      [
+        "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+        99778
+      ],
+      [
+        "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+        1344020
+      ]
+    ]
+  },
+  "errors": [],
+  "frames": [
+    {
+      "ms": 0,
+      "y": 4083,
+      "selected": "0",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 127,
+      "y": 4083,
+      "selected": "0",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 303,
+      "y": 4083,
+      "selected": "0",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 434,
+      "y": 4083,
+      "selected": "0",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 569,
+      "y": 4114,
+      "selected": "0",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 698,
+      "y": 4148,
+      "selected": "0",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 841,
+      "y": 4183,
+      "selected": "0",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 985,
+      "y": 4221,
+      "selected": "0",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 1237,
+      "y": 4282,
+      "selected": "0",
+      "phase": "lens-departure",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 1465,
+      "y": 4342,
+      "selected": "0",
+      "phase": "lens-departure",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 1688,
+      "y": 4398,
+      "selected": "0",
+      "phase": "lens-departure",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 1818,
+      "y": 4437,
+      "selected": "0",
+      "phase": "lens-departure",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 1941,
+      "y": 4467,
+      "selected": "0",
+      "phase": "lens-departure",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 2069,
+      "y": 4502,
+      "selected": "0",
+      "phase": "lens-hidden",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 2197,
+      "y": 4536,
+      "selected": "0",
+      "phase": "lens-hidden",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 2332,
+      "y": 4571,
+      "selected": "0",
+      "phase": "lens-hidden",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 2452,
+      "y": 4601,
+      "selected": "0",
+      "phase": "lens-hidden",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 2584,
+      "y": 4636,
+      "selected": "0",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 2703,
+      "y": 4666,
+      "selected": "0",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 2832,
+      "y": 4700,
+      "selected": "0",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 2965,
+      "y": 4735,
+      "selected": "0",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 3084,
+      "y": 4765,
+      "selected": "0",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 3217,
+      "y": 4800,
+      "selected": "0",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 3347,
+      "y": 4834,
+      "selected": "0",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 3482,
+      "y": 4869,
+      "selected": "0",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 3619,
+      "y": 4903,
+      "selected": "0",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 3736,
+      "y": 4934,
+      "selected": "0",
+      "phase": "lens-arrival",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 3863,
+      "y": 4963,
+      "selected": "0",
+      "phase": "lens-arrival",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 3984,
+      "y": 4963,
+      "selected": "0",
+      "phase": "lens-arrival",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 4097,
+      "y": 4963,
+      "selected": "0",
+      "phase": "lens-arrival",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 4201,
+      "y": 4963,
+      "selected": "0",
+      "phase": "lens-arrival",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 4319,
+      "y": 4963,
+      "selected": "0",
+      "phase": "lens-arrival",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 4434,
+      "y": 4963,
+      "selected": "0",
+      "phase": "lens-arrival",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 4547,
+      "y": 4963,
+      "selected": "0",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 4662,
+      "y": 4963,
+      "selected": "0",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 4847,
+      "y": 4963,
+      "selected": "0",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 4984,
+      "y": 4963,
+      "selected": "0",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 5095,
+      "y": 4963,
+      "selected": "0",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 5223,
+      "y": 4963,
+      "selected": "0",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 5349,
+      "y": 4963,
+      "selected": "0",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 5489,
+      "y": 4963,
+      "selected": "1",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 5618,
+      "y": 4963,
+      "selected": "1",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 5748,
+      "y": 4963,
+      "selected": "1",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 5864,
+      "y": 4963,
+      "selected": "1",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 5981,
+      "y": 4963,
+      "selected": "1",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 6098,
+      "y": 4963,
+      "selected": "1",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 6218,
+      "y": 4963,
+      "selected": "1",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 6395,
+      "y": 4963,
+      "selected": "1",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 6532,
+      "y": 4963,
+      "selected": "2",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 6659,
+      "y": 4963,
+      "selected": "2",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 6798,
+      "y": 4963,
+      "selected": "2",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 6931,
+      "y": 4963,
+      "selected": "2",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 7063,
+      "y": 4963,
+      "selected": "2",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 7184,
+      "y": 4963,
+      "selected": "2",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 7308,
+      "y": 4963,
+      "selected": "2",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 7480,
+      "y": 4963,
+      "selected": "2",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 7617,
+      "y": 4963,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 7724,
+      "y": 4963,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 7850,
+      "y": 4963,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 7957,
+      "y": 4963,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 8128,
+      "y": 4963,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 8244,
+      "y": 4963,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 8358,
+      "y": 4963,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 8470,
+      "y": 4963,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 8595,
+      "y": 5028,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 8711,
+      "y": 5095,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 8820,
+      "y": 5152,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 8937,
+      "y": 5220,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 9059,
+      "y": 5296,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 9168,
+      "y": 5354,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 9286,
+      "y": 5421,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 9396,
+      "y": 5488,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 9495,
+      "y": 5546,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 9596,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 9675,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 9743,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 9810,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 9876,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 9941,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 10029,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 10094,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 10160,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 10281,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 10416,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 10599,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 10714,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 10776,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 10843,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 10909,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 10976,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 11044,
+      "y": 5596,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 11134,
+      "y": 5571,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 11217,
+      "y": 5543,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 11315,
+      "y": 5509,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 11399,
+      "y": 5481,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 11483,
+      "y": 5453,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 11569,
+      "y": 5425,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 11652,
+      "y": 5397,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 11733,
+      "y": 5369,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 11817,
+      "y": 5341,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 11918,
+      "y": 5307,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 12005,
+      "y": 5279,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 12118,
+      "y": 5240,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 12202,
+      "y": 5212,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 12283,
+      "y": 5184,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 12382,
+      "y": 5151,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 12465,
+      "y": 5123,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 12558,
+      "y": 5089,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 12686,
+      "y": 5050,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 12798,
+      "y": 5010,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 12906,
+      "y": 4977,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 13024,
+      "y": 4938,
+      "selected": "3",
+      "phase": "lens-idle",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 13139,
+      "y": 4898,
+      "selected": "3",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 13266,
+      "y": 4854,
+      "selected": "3",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 13376,
+      "y": 4814,
+      "selected": "3",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 13492,
+      "y": 4775,
+      "selected": "3",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 13601,
+      "y": 4742,
+      "selected": "3",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 13716,
+      "y": 4702,
+      "selected": "3",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 13829,
+      "y": 4663,
+      "selected": "3",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 13954,
+      "y": 4624,
+      "selected": "3",
+      "phase": "lens-reveal",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 14078,
+      "y": 4579,
+      "selected": "3",
+      "phase": "lens-hidden",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 14208,
+      "y": 4534,
+      "selected": "3",
+      "phase": "lens-hidden",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 14334,
+      "y": 4495,
+      "selected": "3",
+      "phase": "lens-hidden",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 14483,
+      "y": 4445,
+      "selected": "3",
+      "phase": "lens-departure",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 14613,
+      "y": 4400,
+      "selected": "3",
+      "phase": "lens-departure",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 14737,
+      "y": 4361,
+      "selected": "3",
+      "phase": "lens-departure",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 14899,
+      "y": 4310,
+      "selected": "3",
+      "phase": "lens-departure",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 15064,
+      "y": 4248,
+      "selected": "3",
+      "phase": "lens-departure",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 15185,
+      "y": 4209,
+      "selected": "3",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 15295,
+      "y": 4170,
+      "selected": "3",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 15414,
+      "y": 4131,
+      "selected": "3",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 15541,
+      "y": 4092,
+      "selected": "3",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 15731,
+      "y": 4083,
+      "selected": "3",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 15865,
+      "y": 4083,
+      "selected": "3",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 15985,
+      "y": 4083,
+      "selected": "3",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 16102,
+      "y": 4083,
+      "selected": "3",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 16250,
+      "y": 4083,
+      "selected": "3",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    },
+    {
+      "ms": 16361,
+      "y": 4083,
+      "selected": "3",
+      "phase": "gallery",
+      "hop": "idle",
+      "card": "6",
+      "x": 1010
+    }
+  ]
+}

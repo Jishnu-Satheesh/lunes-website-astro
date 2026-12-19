@@ -1,0 +1,446 @@
+---
+const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
+const mascotFallback256 = `${mascotBase}/lunes-fallback-256.png`;
+const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
+
+const tabs = [
+  {
+    label: 'Brand DNA',
+    title: 'Start with your business, not a blank prompt.',
+    description:
+      'Define your identity, audience, offers and voice to give future marketing work a consistent foundation.',
+  },
+  {
+    label: 'Intelligence',
+    title: 'Discover what deserves your attention.',
+    description:
+      'Explore relevant market and channel signals from authorized sources, with context for your next decision.',
+  },
+  {
+    label: 'Campaigns',
+    title: 'Turn a direction into work you can review.',
+    description:
+      'Shape a proposed plan, prepare brand-aware assets and review them before supported publication.',
+  },
+  {
+    label: 'Performance',
+    title: 'Make learning part of the next move.',
+    description:
+      'Use available performance insights and reviewed context to inform what you try next.',
+  },
+] as const;
+---
+<section
+  class="product-lens"
+  id="product-tabs"
+  data-product-tabs
+  aria-labelledby="lens-heading"
+>
+  <div class="lens-inner">
+    <header class="lens-head">
+      <p class="lens-kicker">A closer look</p>
+      <h2 id="lens-heading">Your marketing, <span>in focus.</span></h2>
+      <p class="lens-intro">
+        One place to bring brand understanding, marketing decisions and creative work together.
+      </p>
+    </header>
+
+    <div class="lens-tabs" data-lens-tabs aria-label="Explore Lunes capabilities" hidden>
+      <span class="lens-pill" data-lens-pill aria-hidden="true"></span>
+      {tabs.map((tab, index) => (
+        <button
+          class="lens-tab"
+          type="button"
+          id={`product-tabs-tab-${index}`}
+          data-lens-tab
+          data-index={index}
+        >
+          {tab.label}
+        </button>
+      ))}
+    </div>
+
+    <div class="lens-showcase" data-lens-showcase aria-hidden="true">
+      <div class="lens-mascot" data-lens-anchor data-lens-mascot-state="static" aria-hidden="true">
+        <img
+          class="lens-mascot-static"
+          data-lens-mascot-static
+          src={mascotFallback512}
+          srcset={`${mascotFallback256} 256w, ${mascotFallback512} 512w`}
+          sizes="(max-width: 640px) 115px, 158px"
+          width="512"
+          height="512"
+          alt=""
+          decoding="async"
+          draggable="false"
+        />
+      </div>
+      <!-- Reusable product surface boundary: decorative blank until authentic UI is available. -->
+      <div class="lens-shell" data-lens-shell aria-hidden="true">
+        <div class="lens-blank" data-lens-surface></div>
+      </div>
+    </div>
+
+    <div class="lens-panels" data-lens-panels>
+      {tabs.map((tab, index) => (
+        <article
+          class="lens-panel"
+          id={`product-tabs-panel-${index}`}
+          data-lens-panel
+          data-index={index}
+        >
+          <div class="lens-caption">
+            <span class="lens-category">{tab.label}</span>
+            <h3>{tab.title}</h3>
+            <p>{tab.description}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style lang="scss">
+  @use '../../styles/abstracts' as a;
+
+  .product-lens {
+    // This section moves as the preceding gallery pins during initialization.
+    overflow-anchor: none;
+    --lens-accent: #E66A36;
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+    padding: clamp(100px, 11vw, 160px) var(--gutter) clamp(100px, 10vw, 144px);
+    background: var(--canvas);
+    scroll-margin-top: 95px;
+  }
+
+  .lens-inner {
+    max-width: 1080px;
+    margin-inline: auto;
+  }
+
+  .lens-head {
+    max-width: 1000px;
+    margin-inline: auto;
+    text-align: center;
+  }
+
+  .lens-kicker {
+    margin: 0 0 18px;
+    color: var(--muted);
+    font-family: var(--ui);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+
+  .lens-head h2 {
+    margin: 0;
+    color: var(--ink);
+    font-family: var(--display);
+    font-size: clamp(36px, 4.1vw, 59px);
+    font-weight: 600;
+    line-height: 1.06;
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+
+  .lens-head h2 span {
+    color: var(--muted);
+  }
+
+  .lens-intro {
+    max-width: 530px;
+    margin: 22px auto 0;
+    color: var(--muted);
+    font-family: var(--ui);
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  .lens-tabs {
+    display: none;
+    border: 1px solid #D9D2CA;
+    background: #E8E1DA;
+  }
+
+  .lens-enhanced .lens-tabs:not([hidden]) {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 3px;
+    width: max-content;
+    max-width: 100%;
+    margin: 34px auto 0;
+    padding: 5px;
+    border-radius: 999px;
+  }
+
+  .lens-tab {
+    position: relative;
+    z-index: 1;
+    min-height: 44px;
+    padding: 11px 22px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    font-family: var(--ui);
+    font-size: 14px;
+    font-weight: 550;
+    line-height: 1.5;
+    white-space: nowrap;
+    cursor: pointer;
+    touch-action: manipulation;
+    transition: color 220ms;
+  }
+
+  .lens-tab[aria-selected='true'] {
+    color: var(--ink);
+  }
+
+  .lens-pill {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 999px;
+    background: #FDFBF8;
+    box-shadow: 0 2px 7px #33251b12, inset 0 0 0 1px #fff8;
+    pointer-events: none;
+    transition:
+      transform 420ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      width 420ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      height 420ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  :global(html[data-theme='dark']) .lens-tabs {
+    border-color: #514944;
+    background: #292625;
+  }
+
+  :global(html[data-theme='dark']) .lens-pill {
+    background: #47342C;
+    box-shadow: inset 0 0 0 1px #F7B78F35, 0 2px 7px #0003;
+  }
+
+  .lens-showcase {
+    position: relative;
+    isolation: isolate;
+    max-width: 1040px;
+    margin: clamp(106px, 9vw, 140px) auto 0;
+  }
+
+  .lens-showcase::before {
+    content: '';
+    position: absolute;
+    inset: -28px -22px;
+    z-index: -1;
+    border-radius: 48px;
+    background: radial-gradient(ellipse at 78% 12%, #F7B78F55, transparent 62%);
+    filter: blur(22px);
+    opacity: 0.8;
+    pointer-events: none;
+  }
+
+  :global(html[data-theme='dark']) .lens-showcase::before {
+    background: radial-gradient(ellipse at 78% 12%, #E66A362b, transparent 65%);
+  }
+
+  .lens-shell {
+    position: relative;
+    overflow: hidden;
+    padding: 9px;
+    border: 1px solid #C4B9AF;
+    border-radius: 28px;
+    background: linear-gradient(155deg, #FDFBF8, #E8E1DA);
+    box-shadow: 0 22px 54px #37281c12;
+  }
+
+  .lens-blank {
+    aspect-ratio: 16 / 10;
+    border: 1px solid #D9D2CA;
+    border-radius: 19px;
+    background: #FDFBF8;
+  }
+
+  :global(html[data-theme='dark']) .lens-shell {
+    border-color: #625650;
+    background: linear-gradient(155deg, #3C3330, #292625);
+    box-shadow: 0 22px 54px #0003;
+  }
+
+  :global(html[data-theme='dark']) .lens-blank {
+    border-color: #514944;
+    background: #242322;
+  }
+
+  .lens-mascot {
+    --lens-mascot-width: 110px;
+    position: absolute;
+    top: calc(-1 * var(--lens-mascot-width) * 0.9782126885656006);
+    right: 30px;
+    z-index: 2;
+    width: var(--lens-mascot-width);
+    height: calc(var(--lens-mascot-width) * 0.9782126885656006);
+    pointer-events: none;
+  }
+
+  .lens-mascot-static {
+    position: absolute;
+    top: calc(var(--lens-mascot-width) * -0.2230890427429213);
+    left: 50%;
+    display: block;
+    width: calc(var(--lens-mascot-width) * 1.4277698735546962);
+    height: calc(var(--lens-mascot-width) * 1.4277698735546962);
+    transform: translateX(-50%);
+    object-fit: contain;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
+  }
+
+  .lens-mascot[data-lens-mascot-state='live'] .lens-mascot-static,
+  .lens-mascot[data-lens-mascot-state='runtime-fallback'] .lens-mascot-static {
+    display: none;
+  }
+
+  .lens-panels {
+    display: grid;
+    gap: 18px;
+    max-width: 640px;
+    margin: 26px auto 0;
+    text-align: center;
+  }
+
+  .lens-caption h3 {
+    margin: 0 0 8px;
+    color: var(--ink);
+    font-family: var(--ui);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: -0.015em;
+  }
+
+  .lens-caption p {
+    margin: 0;
+    color: var(--muted);
+    font-family: var(--ui);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .lens-enhanced .lens-category {
+    display: none;
+  }
+
+  .lens-enhanced .lens-panels {
+    min-height: 110px;
+  }
+
+  .lens-panel[hidden] {
+    display: none !important;
+  }
+
+  .lens-panel:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 6px;
+    border-radius: 8px;
+  }
+
+  .lens-showcase,
+  .lens-tabs {
+    scroll-margin-top: 110px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .lens-pill,
+    .lens-tab {
+      transition: none !important;
+    }
+  }
+
+  :global(html[data-motion='off']) .lens-pill,
+  :global(html[data-motion='off']) .lens-tab,
+  :global(html[data-motion='reduced']) .lens-pill,
+  :global(html[data-motion='reduced']) .lens-tab,
+  :global(html[data-motion-paused='true']) .lens-pill,
+  :global(html[data-motion-paused='true']) .lens-tab {
+    transition: none !important;
+  }
+
+  @media (max-width: a.$mobile) {
+    .product-lens {
+      padding: 76px 20px 88px;
+    }
+
+    .lens-head h2 {
+      font-size: clamp(36px, 9vw, 46px);
+    }
+
+    .lens-intro {
+      font-size: 15px;
+    }
+
+    .lens-enhanced .lens-tabs:not([hidden]) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      width: 100%;
+      max-width: 400px;
+      margin-top: 26px;
+      border-radius: 24px;
+    }
+
+    .lens-tab {
+      padding: 10px 8px;
+      font-size: 13px;
+    }
+
+    .lens-showcase {
+      margin-top: 100px;
+    }
+
+    .lens-showcase::before {
+      inset: -12px -5px;
+      filter: blur(13px);
+    }
+
+    .lens-shell {
+      padding: 6px;
+      border-radius: 20px;
+    }
+
+    .lens-blank {
+      aspect-ratio: 4 / 3;
+      border-radius: 13px;
+    }
+
+    .lens-mascot {
+      --lens-mascot-width: 80px;
+      right: 12px;
+    }
+
+    .lens-enhanced .lens-panels {
+      min-height: 140px;
+    }
+
+    .lens-caption h3 {
+      font-size: 16px;
+    }
+
+    .lens-caption p {
+      font-size: 14px;
+    }
+  }
+</style>
+
+<script>
+  import { initProductTabs } from '../../lib/motion/product-tabs';
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => initProductTabs(), { once: true });
+  } else {
+    initProductTabs();
+  }
+</script>

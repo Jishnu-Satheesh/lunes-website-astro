@@ -28,6 +28,12 @@
     z-index: 5;
     width: 100%;
     height: 0;
+    /* Clip horizontal overflow only: offscreen passage travels (negative or
+       transient right-side placement while the gallery rail catches up) must
+       never extend the document's scrollable width, while vertical overflow
+       stays visible across the full page. */
+    overflow-x: clip;
+    overflow-y: visible;
     pointer-events: none;
   }
 

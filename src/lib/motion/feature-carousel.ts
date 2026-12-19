@@ -19,6 +19,7 @@ import {
   type GalleryCardHopState,
   type GalleryCardHopVisual,
   type GalleryGeometry,
+  type GalleryOccupiedCard,
 } from '../mascot/gallery-adapter';
 
 type GalleryMode = 'expressive' | 'quiet' | 'off' | 'reduced';
@@ -140,6 +141,7 @@ export function initFeatureCarousel(): FeatureCarouselController {
   let postHopUntil = 0;
   let journeyPhase: string | null = null;
   let journeyLive = false;
+  let hopEpoch = 0;
 
   const subscribers = new Set<() => void>();
 
@@ -203,6 +205,64 @@ export function initFeatureCarousel(): FeatureCarouselController {
     hopperRequestedIndex = nearest;
     cardHop = null;
     postHopUntil = 0;
+    hopEpoch += 1;
+  };
+
+  const getOccupiedCard = (
+    now: number,
+    scrollY: number,
+    visibleWidth: number,
+  ): GalleryOccupiedCard | null => {
+    const geom = butterflow?.getGeometry();
+    if (!geom) return null;
+    const railState = butterflow?.getRailState();
+    const railVisual = railState?.railVisual ?? 0;
+    const visual = getHopVisual(now);
+    const maxIndex = Math.max(0, cards.length - 1);
+    const railPosition =
+      geom.railMax > 1
+        ? clamp01(railVisual / geom.railMax) * maxIndex
+        : 0;
+    // The occupied card must be the card actually in front of the rail. After
+    // a large scroll jump the hopper target can update before the rail has
+    // sprung there, which would otherwise anchor to a card still thousands of
+    // pixels offscreen. Keep the hopper visual only while it is coherent with
+    // the rail's real position; otherwise follow the rail.
+    let position = Math.min(maxIndex, Math.max(0, visual.position));
+    if (Math.abs(position - railPosition) > 1.25) {
+      position = Math.min(maxIndex, Math.max(0, railPosition));
+    }
+    const cardDocLeft =
+      geom.card0DocLeftBase - railVisual + position * geom.cardStep;
+    const anchorDocLeft =
+      butterflow?.getCardAnchorDocLeft(position, visibleWidth) ?? cardDocLeft;
+    const cardDocTop =
+      (butterflow?.getStageDocTop(scrollY) ?? 0) + geom.cardTopOffset;
+    return {
+      position,
+      index: Math.min(maxIndex, Math.max(0, Math.round(position))),
+      anchorDocLeft,
+      cardDocTop,
+      cardDocBottom: cardDocTop + geom.cardHeight,
+      cardDocLeft,
+      cardDocRight: cardDocLeft + geom.cardWidth,
+      cardWidth: geom.cardWidth,
+      cardHeight: geom.cardHeight,
+      hopping: visual.active,
+    };
+  };
+
+  const invalidateHops = (): void => {
+    if (disposed) return;
+    const occupied = getOccupiedCard(performance.now(), window.scrollY || 0, butterflow?.getGeometry()?.mascotWidth ?? 0);
+    hopEpoch += 1;
+    const nextIndex = occupied?.index ?? hopCardIndex;
+    hopCardIndex = nextIndex;
+    hopperRequestedIndex = nextIndex;
+    cardHop = null;
+    postHopUntil = 0;
+    syncGalleryData();
+    notifySubscribers();
   };
 
   const prepareStep = (now: number, requestedIndex: number): void => {
@@ -270,6 +330,7 @@ export function initFeatureCarousel(): FeatureCarouselController {
       cardHop ? `${cardHop.from + 1}>${cardHop.to + 1}` : 'idle',
     );
     setData(gallery, 'galleryHopping', cardHop ? 'true' : 'false');
+    setData(gallery, 'galleryHopEpoch', String(hopEpoch));
   };
 
   const notifySubscribers = (): void => {
@@ -319,6 +380,10 @@ export function initFeatureCarousel(): FeatureCarouselController {
     getCardAnchorDocLeft(index: number, visibleWidth: number): number {
       return butterflow?.getCardAnchorDocLeft(index, visibleWidth) ?? 0;
     },
+    getOccupiedCard(now: number, scrollY: number, visibleWidth: number): GalleryOccupiedCard | null {
+      return getOccupiedCard(now, scrollY, visibleWidth);
+    },
+    invalidateHops,
     getStageDocTop(scrollY: number): number {
       return butterflow?.getStageDocTop(scrollY) ?? 0;
     },
@@ -326,7 +391,14 @@ export function initFeatureCarousel(): FeatureCarouselController {
       if (journeyPhase === phase && journeyLive === live) return;
       journeyPhase = phase;
       journeyLive = live;
-      if (!isHopperPhaseEligible() && cardHop) resetHops(hopperRequestedIndex);
+      if (!isHopperPhaseEligible() && cardHop) {
+        const occupied = getOccupiedCard(
+          performance.now(),
+          window.scrollY || 0,
+          butterflow?.getGeometry()?.mascotWidth ?? 0,
+        );
+        resetHops(occupied?.index ?? hopperRequestedIndex);
+      }
       setData(gallery, 'galleryJourneyPhase', phase ?? 'none');
       setData(gallery, 'galleryJourneyLive', String(live));
       syncGalleryData();
@@ -388,16 +460,15 @@ export function initFeatureCarousel(): FeatureCarouselController {
   const onMotionReady = (event: Event): void => {
     const detail = (event as CustomEvent<{ coordinator?: MotionCoordinator }>).detail;
     const coordinator = detail?.coordinator;
-    if (!coordinator) return;
-    window.removeEventListener('lunes:motion-ready', onMotionReady);
+    if (!coordinator || coordinator === coordinatorRef) return;
     bindCoordinator(coordinator);
   };
 
+  window.addEventListener('lunes:motion-ready', onMotionReady);
   const heroMotion = getHeroMotion();
   if (heroMotion) {
     bindCoordinator(heroMotion.coordinator);
   } else {
-    window.addEventListener('lunes:motion-ready', onMotionReady);
     mutationObserver = new MutationObserver(() => updateFallbackState());
     mutationObserver.observe(document.documentElement, {
       attributes: true,

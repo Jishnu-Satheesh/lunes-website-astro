@@ -1,0 +1,31 @@
+PASS default light, one footer switch 
+PASS header threshold 31 
+PASS header threshold 32 
+PASS header threshold 17 
+PASS header threshold 16 
+PASS persisted dark 
+PASS 319x740 light 
+PASS 319x740 dark 
+PASS 390x844 light 
+PASS 390x844 dark 
+PASS 640x900 light 
+PASS 640x900 dark 
+PASS 768x1024 light 
+PASS 768x1024 dark 
+PASS 1000x900 light 
+PASS 1000x900 dark 
+PASS 1001x900 light 
+PASS 1001x900 dark 
+PASS 1440x900 light 
+PASS 1440x900 dark 
+PASS 1920x1200 light 
+PASS 1920x1200 dark 
+PASS 1440x600 light 
+PASS 1440x600 dark 
+PASS 844x390 light 
+PASS 844x390 dark 
+PASS reduced 1440 
+PASS no JS 1440 
+PASS reduced 390 
+PASS no JS 390 
+PASS no exceptions 

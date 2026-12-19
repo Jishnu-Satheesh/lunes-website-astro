@@ -1,0 +1,2643 @@
+{
+  "summary": {
+    "pass": 83,
+    "fail": 0,
+    "total": 83
+  },
+  "checks": [
+    {
+      "label": "desktop: deliberate Hero hop emits one 0.35 mascot landing pulse for comparison",
+      "pass": true,
+      "detail": [
+        {
+          "x": 1255,
+          "y": 741.2616183223823,
+          "strength": 0.35,
+          "source": "mascot",
+          "wall": 4264.699999988079
+        }
+      ]
+    },
+    {
+      "label": "desktop: arrival does not trigger before full reveal (lq≈0.985)",
+      "pass": true,
+      "detail": {
+        "phase": "lens-reveal",
+        "lq": 0.985,
+        "hops": 0,
+        "hop": "idle",
+        "events": [
+          "expressionchange"
+        ]
+      }
+    },
+    {
+      "label": "desktop: full reveal triggers one arrival cycle and settles once with one blink",
+      "pass": true,
+      "detail": {
+        "lq": 1,
+        "phase": "lens-idle",
+        "hop": "settled",
+        "hops": 1,
+        "settles": 1,
+        "blinks": 1,
+        "expr": "neutral",
+        "att": "neutral"
+      }
+    },
+    {
+      "label": "desktop: single authored marker sequence for A05_HOP_780",
+      "pass": true,
+      "detail": {
+        "seq": "hopstart,takeoff,apex,landing,settled",
+        "marks": [
+          {
+            "type": "hopstart",
+            "timeMs": 2450
+          },
+          {
+            "type": "takeoff",
+            "timeMs": 2566.7
+          },
+          {
+            "type": "apex",
+            "timeMs": 2800
+          },
+          {
+            "type": "landing",
+            "timeMs": 3033.3
+          },
+          {
+            "type": "settled",
+            "timeMs": 3233.3
+          }
+        ]
+      }
+    },
+    {
+      "label": "desktop: authored arrival marker timings 110/345/580/780ms",
+      "pass": true,
+      "detail": {
+        "takeoff": 116.7,
+        "apex": 350,
+        "landing": 583.3,
+        "settled": 783.3
+      }
+    },
+    {
+      "label": "desktop: anchor framing matches approved right/width and ground contact at frame top",
+      "pass": true,
+      "detail": {
+        "anchorW": 110,
+        "rightGap": 30,
+        "anchorBottom": 5449.46875,
+        "frameTop": 5449.46875,
+        "side": 157.046875,
+        "ratio": 1.4276988636363637,
+        "stageCenter": 1155.00048828125,
+        "anchorCenter": 1155,
+        "stageT": 5317.34423828125,
+        "expTop": 5317.1484375,
+        "clipBottom": 24.923,
+        "offsetY": 24.7265625
+      }
+    },
+    {
+      "label": "desktop: OSC anchor reserves space and live square is 1.99612/2.85 framing",
+      "pass": true,
+      "detail": {
+        "anchorT": 5341.875,
+        "stageT": 5317.34423828125,
+        "stageB": 5474.39111328125,
+        "side": 157.046875
+      }
+    },
+    {
+      "label": "desktop: authored hop lifts root with peek then look-around attention and curious expression",
+      "pass": true,
+      "detail": {
+        "rootMax": 0.2999,
+        "rootEnd": 0,
+        "peekRows": 21,
+        "afterApexRows": 26
+      }
+    },
+    {
+      "label": "desktop: eye movement leads the body (look peaks before root apex)",
+      "pass": true,
+      "detail": {
+        "maxLook": 0.6131,
+        "timeMaxLook": 32.6,
+        "rootMax": 0.2999,
+        "timeMaxRoot": 364.9
+      }
+    },
+    {
+      "label": "desktop: gentle landing wobble oscillates both signs within ±3.5° and returns to zero",
+      "pass": true,
+      "detail": {
+        "rotMax": 2.415,
+        "rotMin": -1.443,
+        "wobbleRows": 12,
+        "finalRot": 0
+      }
+    },
+    {
+      "label": "desktop: blink is requested after settle only (no blink while airborne)",
+      "pass": true,
+      "detail": {
+        "blinkInArrivalMax": 0,
+        "blinkAfterIdleMax": 2,
+        "firstIdleAt": 815
+      }
+    },
+    {
+      "label": "desktop: lens landing never pulses Hero and never moves/travels the stage horizontally",
+      "pass": true,
+      "detail": {
+        "pulses": [],
+        "stageStatic": true,
+        "sx": [
+          1076.48,
+          1076.48
+        ],
+        "sy": [
+          390.34,
+          390.34
+        ]
+      }
+    },
+    {
+      "label": "desktop: tabs are visible and hit-testable beside settled mascot for pointer change",
+      "pass": true,
+      "detail": [
+        {
+          "vt": 342.875,
+          "vb": 386.875,
+          "vl": 476.3125,
+          "vr": 592.09375
+        },
+        {
+          "vt": 342.875,
+          "vb": 386.875,
+          "vl": 595.09375,
+          "vr": 713.515625
+        },
+        {
+          "vt": 342.875,
+          "vb": 386.875,
+          "vl": 716.515625,
+          "vr": 833.421875
+        },
+        {
+          "vt": 342.875,
+          "vb": 386.875,
+          "vl": 836.421875,
+          "vr": 963.6875
+        }
+      ]
+    },
+    {
+      "label": "desktop: clicking a tab selects it, moves focus/aria/hidden panels correctly",
+      "pass": true,
+      "detail": {
+        "sel": "2",
+        "attrs": [
+          {
+            "sel": "false",
+            "tabIndex": -1,
+            "role": "tab",
+            "controls": "product-tabs-panel-0"
+          },
+          {
+            "sel": "false",
+            "tabIndex": -1,
+            "role": "tab",
+            "controls": "product-tabs-panel-1"
+          },
+          {
+            "sel": "true",
+            "tabIndex": 0,
+            "role": "tab",
+            "controls": "product-tabs-panel-2"
+          },
+          {
+            "sel": "false",
+            "tabIndex": -1,
+            "role": "tab",
+            "controls": "product-tabs-panel-3"
+          }
+        ],
+        "panels": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "active": "product-tabs-tab-2"
+      }
+    },
+    {
+      "label": "desktop: tab reaction starts curious, looks toward the selected tab in rig-up coordinates, and lasts ~700ms",
+      "pass": true,
+      "detail": {
+        "want": "scripted:-1.600,1.600",
+        "detail": {
+          "dx": -380.03173828125,
+          "dy": 103.99267578125,
+          "radius": 54.99726458333333
+        },
+        "att": "scripted:-1.600,1.600",
+        "activeFirst": 0.2,
+        "lastActive": 687.4,
+        "reactEnd": 704.4,
+        "traceLen": 65
+      }
+    },
+    {
+      "label": "desktop: reaction produces a restrained lean peaking near -3° with no hop or horizontal travel",
+      "pass": true,
+      "detail": {
+        "leanMin": -2.998,
+        "leanMidMax": -2.653,
+        "rootMax": 0,
+        "hopEvents": 0,
+        "rotEnd": 0
+      }
+    },
+    {
+      "label": "desktop: reaction returns to neutral idle with zero lean",
+      "pass": true,
+      "detail": {
+        "react": "idle",
+        "rseq": 0,
+        "expr": "neutral",
+        "att": "neutral",
+        "rot": 0,
+        "hops": 1
+      }
+    },
+    {
+      "label": "desktop: latest selection replaces the active reaction target/sequence",
+      "pass": true,
+      "detail": {
+        "l1": {
+          "react": "active",
+          "seq": 2,
+          "att": "scripted:-1.600,1.600",
+          "want": "scripted:-1.600,1.600",
+          "sel": "0"
+        },
+        "l2": {
+          "react": "active",
+          "seq": 3,
+          "att": "scripted:-1.600,1.600",
+          "want": "scripted:-1.600,1.600",
+          "sel": "3"
+        }
+      }
+    },
+    {
+      "label": "desktop: replacing extends reaction past first 700ms window and ends after latest window",
+      "pass": true,
+      "detail": {
+        "times": {
+          "t1": 166,
+          "t2": 192,
+          "t3": 800,
+          "t4": 1100
+        },
+        "l3": {
+          "react": "active",
+          "seq": 3,
+          "rot": -1.221
+        },
+        "l4": {
+          "react": "idle",
+          "seq": 0,
+          "expr": "neutral",
+          "rot": 0
+        }
+      }
+    },
+    {
+      "label": "desktop: leaving full reveal below .82 re-arms and cancels settled state",
+      "pass": true,
+      "detail": {
+        "phase": "lens-reveal",
+        "lq": 0.5763,
+        "hops": 1
+      }
+    },
+    {
+      "label": "desktop: second full reveal starts one new arrival hop",
+      "pass": true,
+      "detail": {
+        "phase": "lens-arrival",
+        "hops": 2,
+        "hop": "takeoff"
+      }
+    },
+    {
+      "label": "desktop: tab clicked during arrival still selects but never starts a reaction over the hop",
+      "pass": true,
+      "detail": {
+        "sel": "1",
+        "react": "idle",
+        "phase": "lens-arrival",
+        "att": "scripted:0.000,-1.000",
+        "hops": 2
+      }
+    },
+    {
+      "label": "desktop: arrival completes without delayed reaction or duplicate cycle",
+      "pass": true,
+      "detail": {
+        "phase": "lens-idle",
+        "hops": 2,
+        "settles": 2,
+        "blinks": 2,
+        "react": "idle",
+        "expr": "neutral",
+        "m2": "hopstart,takeoff,apex,landing,settled",
+        "pulses": 0
+      }
+    },
+    {
+      "label": "desktop: reaction works normally after arrival priority window",
+      "pass": true,
+      "detail": {
+        "react": "active",
+        "seq": 5,
+        "sel": "2",
+        "expr": "curious"
+      }
+    },
+    {
+      "label": "desktop: tab click while reveal is in progress selects without a reaction",
+      "pass": true,
+      "detail": {
+        "phase": "lens-reveal",
+        "sel": "0",
+        "react": "idle",
+        "hops": 2,
+        "expr": "curious"
+      }
+    },
+    {
+      "label": "desktop: quiet mode propagates to Product Tabs adapter while live",
+      "pass": true,
+      "detail": {
+        "lensMode": "quiet",
+        "runtime": 1
+      }
+    },
+    {
+      "label": "desktop: quiet mode suppresses the unsolicited arrival hop",
+      "pass": true,
+      "detail": {
+        "phase": "lens-idle",
+        "hop": "suppressed",
+        "hops": 2,
+        "settles": 2,
+        "blinks": 2,
+        "events": 0
+      }
+    },
+    {
+      "label": "desktop: tabs stay usable in quiet with solicited reaction and no hop",
+      "pass": true,
+      "detail": {
+        "click": {
+          "sel": "1",
+          "react": "active",
+          "hops": 2,
+          "expr": "curious"
+        },
+        "after": {
+          "react": "idle",
+          "hops": 2
+        }
+      }
+    },
+    {
+      "label": "desktop: hero Pause/Resume control pauses the single runtime and freezes frames",
+      "pass": true,
+      "detail": {
+        "paused": true,
+        "loops": 0,
+        "frames": [
+          718,
+          718
+        ],
+        "attr": "true",
+        "pressed": "true"
+      }
+    },
+    {
+      "label": "desktop: paused tabs remain usable and immediate, with no reaction/hop and frozen mascot frames",
+      "pass": true,
+      "detail": {
+        "sel": "3",
+        "react": "idle",
+        "hops": 2,
+        "frames": [
+          718,
+          718
+        ],
+        "paused": true
+      }
+    },
+    {
+      "label": "desktop: arrival hop does not start while paused",
+      "pass": true,
+      "detail": {
+        "phase": "lens-idle",
+        "hop": "idle",
+        "hops": 2,
+        "events": [],
+        "paused": true
+      }
+    },
+    {
+      "label": "desktop: resume plays the waiting arrival once, retains no paused reaction, and restores live flags",
+      "pass": true,
+      "detail": {
+        "paused": false,
+        "attr": "",
+        "press": "false",
+        "phase": "lens-idle",
+        "hops": 3,
+        "settles": 3,
+        "blinks": 3,
+        "react": "idle",
+        "m3": "hopstart,takeoff,apex,landing,settled",
+        "pulses": 0
+      }
+    },
+    {
+      "label": "desktop: off mode removes the live runtime and shows the static anchor mascot at matching square framing",
+      "pass": true,
+      "detail": {
+        "runtime": 0,
+        "staticDisp": "block",
+        "state": "static",
+        "staticRect": {
+          "l": 1076.4765625,
+          "t": 4307.59375,
+          "r": 1233.5234375,
+          "b": 4464.640625,
+          "w": 157.046875,
+          "h": 157.046875,
+          "vl": 1076.4765625,
+          "vt": 389.59375,
+          "vr": 1233.5234375,
+          "vb": 546.640625
+        },
+        "anchor": {
+          "l": 1100,
+          "t": 4332.125,
+          "r": 1210,
+          "b": 4439.71875,
+          "w": 110,
+          "h": 107.59375,
+          "vl": 1100,
+          "vt": 414.125,
+          "vr": 1210,
+          "vb": 521.71875
+        },
+        "frameTop": 4439.71875,
+        "expSide": 157.05468609101658,
+        "mode": "off"
+      }
+    },
+    {
+      "label": "desktop: off-mode tabs select immediately without transitions or live asset fetches",
+      "pass": true,
+      "detail": {
+        "sel": "1",
+        "before": "3",
+        "reqBeforeOff": 14,
+        "reqAfterOff": 14,
+        "trans": {
+          "pill": "0s",
+          "tab": "0s",
+          "anim": 0
+        },
+        "scrollY": [
+          3832,
+          3832
+        ]
+      }
+    },
+    {
+      "label": "desktop: reduced-motion load never fetches runtime/GLB/rig/clips and shows static lens anchor",
+      "pass": true,
+      "detail": {
+        "assets": [],
+        "runtime": 0,
+        "staticDisp": "block",
+        "state": "static",
+        "w": 157.046875,
+        "mode": "reduced"
+      }
+    },
+    {
+      "label": "desktop: reduced-motion tabs switch immediately with no runtime or new live requests",
+      "pass": true,
+      "detail": {
+        "sel": "2",
+        "before": "0",
+        "trans": {
+          "pill": "0s",
+          "tab": "0s"
+        },
+        "runtime": 0
+      }
+    },
+    {
+      "label": "desktop: no runtime/console exceptions or horizontal overflow",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "label": "mobile: deliberate Hero hop emits one 0.35 mascot landing pulse for comparison",
+      "pass": true,
+      "detail": [
+        {
+          "x": 317.984375,
+          "y": 522.3048740733873,
+          "strength": 0.35,
+          "source": "mascot",
+          "wall": 3583.0999999940395
+        }
+      ]
+    },
+    {
+      "label": "mobile: arrival does not trigger before full reveal (lq≈0.985)",
+      "pass": true,
+      "detail": {
+        "phase": "lens-reveal",
+        "lq": 0.9847,
+        "hops": 0,
+        "hop": "idle",
+        "events": [
+          "expressionchange"
+        ]
+      }
+    },
+    {
+      "label": "mobile: full reveal triggers one arrival cycle and settles once with one blink",
+      "pass": true,
+      "detail": {
+        "lq": 1,
+        "phase": "lens-idle",
+        "hop": "settled",
+        "hops": 1,
+        "settles": 1,
+        "blinks": 1,
+        "expr": "neutral",
+        "att": "neutral"
+      }
+    },
+    {
+      "label": "mobile: single authored marker sequence for A05_HOP_780",
+      "pass": true,
+      "detail": {
+        "seq": "hopstart,takeoff,apex,landing,settled",
+        "marks": [
+          {
+            "type": "hopstart",
+            "timeMs": 2416.6
+          },
+          {
+            "type": "takeoff",
+            "timeMs": 2533.3
+          },
+          {
+            "type": "apex",
+            "timeMs": 2766.6
+          },
+          {
+            "type": "landing",
+            "timeMs": 3000
+          },
+          {
+            "type": "settled",
+            "timeMs": 3199.9
+          }
+        ]
+      }
+    },
+    {
+      "label": "mobile: authored arrival marker timings 110/345/580/780ms",
+      "pass": true,
+      "detail": {
+        "takeoff": 116.7,
+        "apex": 350,
+        "landing": 583.4,
+        "settled": 783.3
+      }
+    },
+    {
+      "label": "mobile: anchor framing matches approved right/width and ground contact at frame top",
+      "pass": true,
+      "detail": {
+        "anchorW": 80,
+        "rightGap": 12,
+        "anchorBottom": 4941.734375,
+        "frameTop": 4941.734375,
+        "side": 114.21875,
+        "ratio": 1.427734375,
+        "stageCenter": 318.0003662109375,
+        "anchorCenter": 318,
+        "stageT": 4845.64111328125,
+        "expTop": 4845.5,
+        "clipBottom": 18.125,
+        "offsetY": 17.984375
+      }
+    },
+    {
+      "label": "mobile: OSC anchor reserves space and live square is 1.99612/2.85 framing",
+      "pass": true,
+      "detail": {
+        "anchorT": 4863.484375,
+        "stageT": 4845.64111328125,
+        "stageB": 4959.85986328125,
+        "side": 114.21875
+      }
+    },
+    {
+      "label": "mobile: authored hop lifts root with peek then look-around attention and curious expression",
+      "pass": true,
+      "detail": {
+        "rootMax": 0.2999,
+        "rootEnd": 0,
+        "peekRows": 21,
+        "afterApexRows": 26
+      }
+    },
+    {
+      "label": "mobile: eye movement leads the body (look peaks before root apex)",
+      "pass": true,
+      "detail": {
+        "maxLook": 0.6131,
+        "timeMaxLook": 31.4,
+        "rootMax": 0.2999,
+        "timeMaxRoot": 365.8
+      }
+    },
+    {
+      "label": "mobile: gentle landing wobble oscillates both signs within ±3.5° and returns to zero",
+      "pass": true,
+      "detail": {
+        "rotMax": 2.432,
+        "rotMin": -1.448,
+        "wobbleRows": 12,
+        "finalRot": 0
+      }
+    },
+    {
+      "label": "mobile: blink is requested after settle only (no blink while airborne)",
+      "pass": true,
+      "detail": {
+        "blinkInArrivalMax": 0,
+        "blinkAfterIdleMax": 2,
+        "firstIdleAt": 815.7
+      }
+    },
+    {
+      "label": "mobile: lens landing never pulses Hero and never moves/travels the stage horizontally",
+      "pass": true,
+      "detail": {
+        "pulses": [],
+        "stageStatic": true,
+        "sx": [
+          260.89,
+          260.89
+        ],
+        "sy": [
+          393.64,
+          393.64
+        ]
+      }
+    },
+    {
+      "label": "mobile: tabs are visible and hit-testable beside settled mascot for pointer change",
+      "pass": true,
+      "detail": [
+        {
+          "vt": 292.734375,
+          "vb": 336.734375,
+          "vl": 26,
+          "vr": 193.5
+        },
+        {
+          "vt": 292.734375,
+          "vb": 336.734375,
+          "vl": 196.5,
+          "vr": 364
+        },
+        {
+          "vt": 339.734375,
+          "vb": 383.734375,
+          "vl": 26,
+          "vr": 193.5
+        },
+        {
+          "vt": 339.734375,
+          "vb": 383.734375,
+          "vl": 196.5,
+          "vr": 364
+        }
+      ]
+    },
+    {
+      "label": "mobile: clicking a tab selects it, moves focus/aria/hidden panels correctly",
+      "pass": true,
+      "detail": {
+        "sel": "2",
+        "attrs": [
+          {
+            "sel": "false",
+            "tabIndex": -1,
+            "role": "tab",
+            "controls": "product-tabs-panel-0"
+          },
+          {
+            "sel": "false",
+            "tabIndex": -1,
+            "role": "tab",
+            "controls": "product-tabs-panel-1"
+          },
+          {
+            "sel": "true",
+            "tabIndex": 0,
+            "role": "tab",
+            "controls": "product-tabs-panel-2"
+          },
+          {
+            "sel": "false",
+            "tabIndex": -1,
+            "role": "tab",
+            "controls": "product-tabs-panel-3"
+          }
+        ],
+        "panels": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "active": "product-tabs-tab-2"
+      }
+    },
+    {
+      "label": "mobile: tab reaction starts curious, looks toward the selected tab in rig-up coordinates, and lasts ~700ms",
+      "pass": true,
+      "detail": {
+        "want": "scripted:-1.600,1.600",
+        "detail": {
+          "dx": -208.2503662109375,
+          "dy": 89.01611328125,
+          "radius": 39.99900548245614
+        },
+        "att": "scripted:-1.600,1.600",
+        "activeFirst": 0.1,
+        "lastActive": 691.5,
+        "reactEnd": 707.3,
+        "traceLen": 62
+      }
+    },
+    {
+      "label": "mobile: reaction produces a restrained lean peaking near -3° with no hop or horizontal travel",
+      "pass": true,
+      "detail": {
+        "leanMin": -2.998,
+        "leanMidMax": -2.653,
+        "rootMax": 0,
+        "hopEvents": 0,
+        "rotEnd": 0
+      }
+    },
+    {
+      "label": "mobile: reaction returns to neutral idle with zero lean",
+      "pass": true,
+      "detail": {
+        "react": "idle",
+        "rseq": 0,
+        "expr": "neutral",
+        "att": "neutral",
+        "rot": 0,
+        "hops": 1
+      }
+    },
+    {
+      "label": "mobile: latest selection replaces the active reaction target/sequence",
+      "pass": true,
+      "detail": {
+        "l1": {
+          "react": "active",
+          "seq": 2,
+          "att": "scripted:-1.600,1.600",
+          "want": "scripted:-1.600,1.600",
+          "sel": "0"
+        },
+        "l2": {
+          "react": "active",
+          "seq": 3,
+          "att": "scripted:-0.944,1.600",
+          "want": "scripted:-0.944,1.600",
+          "sel": "3"
+        }
+      }
+    },
+    {
+      "label": "mobile: replacing extends reaction past first 700ms window and ends after latest window",
+      "pass": true,
+      "detail": {
+        "times": {
+          "t1": 165,
+          "t2": 237,
+          "t3": 800,
+          "t4": 1100
+        },
+        "l3": {
+          "react": "active",
+          "seq": 3,
+          "rot": -1.775
+        },
+        "l4": {
+          "react": "idle",
+          "seq": 0,
+          "expr": "neutral",
+          "rot": 0
+        }
+      }
+    },
+    {
+      "label": "mobile: leaving full reveal below .82 re-arms and cancels settled state",
+      "pass": true,
+      "detail": {
+        "phase": "lens-reveal",
+        "lq": 0.5724,
+        "hops": 1
+      }
+    },
+    {
+      "label": "mobile: second full reveal starts one new arrival hop",
+      "pass": true,
+      "detail": {
+        "phase": "lens-arrival",
+        "hops": 2,
+        "hop": "takeoff"
+      }
+    },
+    {
+      "label": "mobile: tab clicked during arrival still selects but never starts a reaction over the hop",
+      "pass": true,
+      "detail": {
+        "sel": "1",
+        "react": "idle",
+        "phase": "lens-arrival",
+        "att": "scripted:0.000,-1.000",
+        "hops": 2
+      }
+    },
+    {
+      "label": "mobile: arrival completes without delayed reaction or duplicate cycle",
+      "pass": true,
+      "detail": {
+        "phase": "lens-idle",
+        "hops": 2,
+        "settles": 2,
+        "blinks": 2,
+        "react": "idle",
+        "expr": "neutral",
+        "m2": "hopstart,takeoff,apex,landing,settled",
+        "pulses": 0
+      }
+    },
+    {
+      "label": "mobile: reaction works normally after arrival priority window",
+      "pass": true,
+      "detail": {
+        "react": "active",
+        "seq": 5,
+        "sel": "2",
+        "expr": "curious"
+      }
+    },
+    {
+      "label": "mobile: tab click while reveal is in progress selects without a reaction",
+      "pass": true,
+      "detail": {
+        "phase": "lens-reveal",
+        "sel": "0",
+        "react": "idle",
+        "hops": 2,
+        "expr": "curious"
+      }
+    },
+    {
+      "label": "mobile: quiet mode propagates to Product Tabs adapter while live",
+      "pass": true,
+      "detail": {
+        "lensMode": "quiet",
+        "runtime": 1
+      }
+    },
+    {
+      "label": "mobile: quiet mode suppresses the unsolicited arrival hop",
+      "pass": true,
+      "detail": {
+        "phase": "lens-idle",
+        "hop": "suppressed",
+        "hops": 2,
+        "settles": 2,
+        "blinks": 2,
+        "events": 0
+      }
+    },
+    {
+      "label": "mobile: tabs stay usable in quiet with solicited reaction and no hop",
+      "pass": true,
+      "detail": {
+        "click": {
+          "sel": "1",
+          "react": "active",
+          "hops": 2,
+          "expr": "curious"
+        },
+        "after": {
+          "react": "idle",
+          "hops": 2
+        }
+      }
+    },
+    {
+      "label": "mobile: hero Pause/Resume control pauses the single runtime and freezes frames",
+      "pass": true,
+      "detail": {
+        "paused": true,
+        "loops": 0,
+        "frames": [
+          772,
+          772
+        ],
+        "attr": "true",
+        "pressed": "true"
+      }
+    },
+    {
+      "label": "mobile: paused tabs remain usable and immediate, with no reaction/hop and frozen mascot frames",
+      "pass": true,
+      "detail": {
+        "sel": "3",
+        "react": "idle",
+        "hops": 2,
+        "frames": [
+          772,
+          772
+        ],
+        "paused": true
+      }
+    },
+    {
+      "label": "mobile: arrival hop does not start while paused",
+      "pass": true,
+      "detail": {
+        "phase": "lens-idle",
+        "hop": "idle",
+        "hops": 2,
+        "events": [],
+        "paused": true
+      }
+    },
+    {
+      "label": "mobile: resume plays the waiting arrival once, retains no paused reaction, and restores live flags",
+      "pass": true,
+      "detail": {
+        "paused": false,
+        "attr": "",
+        "press": "false",
+        "phase": "lens-idle",
+        "hops": 3,
+        "settles": 3,
+        "blinks": 3,
+        "react": "idle",
+        "m3": "hopstart,takeoff,apex,landing,settled",
+        "pulses": 0
+      }
+    },
+    {
+      "label": "mobile: off mode removes the live runtime and shows the static anchor mascot at matching square framing",
+      "pass": true,
+      "detail": {
+        "runtime": 0,
+        "staticDisp": "block",
+        "state": "static",
+        "staticRect": {
+          "l": 260.890625,
+          "t": 3263.640625,
+          "r": 375.109375,
+          "b": 3377.859375,
+          "w": 114.21875,
+          "h": 114.21875,
+          "vl": 260.890625,
+          "vt": 118.640625,
+          "vr": 375.109375,
+          "vb": 232.859375
+        },
+        "anchor": {
+          "l": 278,
+          "t": 3281.484375,
+          "r": 358,
+          "b": 3359.734375,
+          "w": 80,
+          "h": 78.25,
+          "vl": 278,
+          "vt": 136.484375,
+          "vr": 358,
+          "vb": 214.734375
+        },
+        "frameTop": 3359.734375,
+        "expSide": 114.2215898843757,
+        "mode": "off"
+      }
+    },
+    {
+      "label": "mobile: off-mode tabs select immediately without transitions or live asset fetches",
+      "pass": true,
+      "detail": {
+        "sel": "1",
+        "before": "3",
+        "reqBeforeOff": 14,
+        "reqAfterOff": 14,
+        "trans": {
+          "pill": "0s",
+          "tab": "0s",
+          "anim": 0
+        },
+        "scrollY": [
+          2763,
+          2763
+        ]
+      }
+    },
+    {
+      "label": "mobile: reduced-motion load never fetches runtime/GLB/rig/clips and shows static lens anchor",
+      "pass": true,
+      "detail": {
+        "assets": [],
+        "runtime": 0,
+        "staticDisp": "block",
+        "state": "static",
+        "w": 114.21875,
+        "mode": "reduced"
+      }
+    },
+    {
+      "label": "mobile: reduced-motion tabs switch immediately with no runtime or new live requests",
+      "pass": true,
+      "detail": {
+        "sel": "2",
+        "before": "0",
+        "trans": {
+          "pill": "0s",
+          "tab": "0s"
+        },
+        "runtime": 0
+      }
+    },
+    {
+      "label": "mobile: no runtime/console exceptions or horizontal overflow",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "label": "matrix 1440x900: anchor right/width breakpoint and live square framing",
+      "pass": true,
+      "detail": {
+        "anchorW": 110,
+        "rightGap": 30,
+        "anchorBottom": 5449.47,
+        "frameTop": 5449.47,
+        "side": 157.05,
+        "ratio": 1.4277,
+        "stageT": 5317.34,
+        "expTop": 5317.15,
+        "clipPlane": 5449.47,
+        "staticDisp": "none",
+        "runtime": 1,
+        "mode": "quiet",
+        "docW": 1440,
+        "vw": 1440
+      }
+    },
+    {
+      "label": "matrix 1001x900: anchor right/width breakpoint and live square framing",
+      "pass": true,
+      "detail": {
+        "anchorW": 110,
+        "rightGap": 30,
+        "anchorBottom": 4435.23,
+        "frameTop": 4435.23,
+        "side": 157.05,
+        "ratio": 1.4277,
+        "stageT": 4303.11,
+        "expTop": 4302.91,
+        "clipPlane": 4435.23,
+        "staticDisp": "none",
+        "runtime": 1,
+        "mode": "quiet",
+        "docW": 1001,
+        "vw": 1001
+      }
+    },
+    {
+      "label": "matrix 1000x900: anchor right/width breakpoint and live square framing",
+      "pass": true,
+      "detail": {
+        "anchorW": 110,
+        "rightGap": 30,
+        "anchorBottom": 4767,
+        "frameTop": 4767,
+        "side": 157.05,
+        "ratio": 1.4277,
+        "stageT": 4634.88,
+        "expTop": 4634.68,
+        "clipPlane": 4767,
+        "staticDisp": "none",
+        "runtime": 1,
+        "mode": "quiet",
+        "docW": 1000,
+        "vw": 1000
+      }
+    },
+    {
+      "label": "matrix 768x1024: anchor right/width breakpoint and live square framing",
+      "pass": true,
+      "detail": {
+        "anchorW": 110,
+        "rightGap": 30,
+        "anchorBottom": 4675.84,
+        "frameTop": 4675.84,
+        "side": 157.05,
+        "ratio": 1.4277,
+        "stageT": 4543.72,
+        "expTop": 4543.52,
+        "clipPlane": 4675.84,
+        "staticDisp": "none",
+        "runtime": 1,
+        "mode": "quiet",
+        "docW": 768,
+        "vw": 768
+      }
+    },
+    {
+      "label": "matrix 641x900: anchor right/width breakpoint and live square framing",
+      "pass": true,
+      "detail": {
+        "anchorW": 110,
+        "rightGap": 30,
+        "anchorBottom": 4721.55,
+        "frameTop": 4721.55,
+        "side": 157.05,
+        "ratio": 1.4277,
+        "stageT": 4589.42,
+        "expTop": 4589.23,
+        "clipPlane": 4721.55,
+        "staticDisp": "none",
+        "runtime": 1,
+        "mode": "quiet",
+        "docW": 641,
+        "vw": 641
+      }
+    },
+    {
+      "label": "matrix 640x900: anchor right/width breakpoint and live square framing",
+      "pass": true,
+      "detail": {
+        "anchorW": 80,
+        "rightGap": 12,
+        "anchorBottom": 5073.25,
+        "frameTop": 5073.25,
+        "side": 114.22,
+        "ratio": 1.4277,
+        "stageT": 4977.16,
+        "expTop": 4977.02,
+        "clipPlane": 5073.25,
+        "staticDisp": "none",
+        "runtime": 1,
+        "mode": "quiet",
+        "docW": 640,
+        "vw": 640
+      }
+    },
+    {
+      "label": "matrix 390x844: anchor right/width breakpoint and live square framing",
+      "pass": true,
+      "detail": {
+        "anchorW": 80,
+        "rightGap": 12,
+        "anchorBottom": 4941.73,
+        "frameTop": 4941.73,
+        "side": 114.22,
+        "ratio": 1.4277,
+        "stageT": 4845.64,
+        "expTop": 4845.5,
+        "clipPlane": 4941.73,
+        "staticDisp": "none",
+        "runtime": 1,
+        "mode": "quiet",
+        "docW": 390,
+        "vw": 390
+      }
+    },
+    {
+      "label": "matrix 319x740: anchor right/width breakpoint and live square framing",
+      "pass": true,
+      "detail": {
+        "anchorW": 80,
+        "rightGap": 12,
+        "anchorBottom": 4870.58,
+        "frameTop": 4870.58,
+        "side": 114.22,
+        "ratio": 1.4277,
+        "stageT": 4774.48,
+        "expTop": 4774.34,
+        "clipPlane": 4870.58,
+        "staticDisp": "none",
+        "runtime": 1,
+        "mode": "quiet",
+        "docW": 319,
+        "vw": 319
+      }
+    },
+    {
+      "label": "matrix: anchor sizing checks raise no exceptions",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "results": [
+    {
+      "tag": "desktop",
+      "geo": {
+        "vh": 900,
+        "max": 5596,
+        "frame": {
+          "l": 200,
+          "t": 5449.46875,
+          "r": 1240,
+          "b": 6106.96875,
+          "w": 1040,
+          "h": 657.5,
+          "vl": 200,
+          "vt": 5449.46875,
+          "vr": 1240,
+          "vb": 6106.96875
+        },
+        "anchor": {
+          "l": 1100,
+          "t": 5341.875,
+          "r": 1210,
+          "b": 5449.46875,
+          "w": 110,
+          "h": 107.59375,
+          "vl": 1100,
+          "vt": 5341.875,
+          "vr": 1210,
+          "vb": 5449.46875
+        },
+        "depStart": 4227.078125,
+        "depSpan": 252.00000000000003,
+        "depEnd": 4479.078125,
+        "revealSpan": 324,
+        "revealStart": 4603.46875,
+        "revealEnd": 4927.46875
+      },
+      "checks": [
+        {
+          "label": "desktop: deliberate Hero hop emits one 0.35 mascot landing pulse for comparison",
+          "pass": true,
+          "detail": [
+            {
+              "x": 1255,
+              "y": 741.2616183223823,
+              "strength": 0.35,
+              "source": "mascot",
+              "wall": 4264.699999988079
+            }
+          ]
+        },
+        {
+          "label": "desktop: arrival does not trigger before full reveal (lq≈0.985)",
+          "pass": true,
+          "detail": {
+            "phase": "lens-reveal",
+            "lq": 0.985,
+            "hops": 0,
+            "hop": "idle",
+            "events": [
+              "expressionchange"
+            ]
+          }
+        },
+        {
+          "label": "desktop: full reveal triggers one arrival cycle and settles once with one blink",
+          "pass": true,
+          "detail": {
+            "lq": 1,
+            "phase": "lens-idle",
+            "hop": "settled",
+            "hops": 1,
+            "settles": 1,
+            "blinks": 1,
+            "expr": "neutral",
+            "att": "neutral"
+          }
+        },
+        {
+          "label": "desktop: single authored marker sequence for A05_HOP_780",
+          "pass": true,
+          "detail": {
+            "seq": "hopstart,takeoff,apex,landing,settled",
+            "marks": [
+              {
+                "type": "hopstart",
+                "timeMs": 2450
+              },
+              {
+                "type": "takeoff",
+                "timeMs": 2566.7
+              },
+              {
+                "type": "apex",
+                "timeMs": 2800
+              },
+              {
+                "type": "landing",
+                "timeMs": 3033.3
+              },
+              {
+                "type": "settled",
+                "timeMs": 3233.3
+              }
+            ]
+          }
+        },
+        {
+          "label": "desktop: authored arrival marker timings 110/345/580/780ms",
+          "pass": true,
+          "detail": {
+            "takeoff": 116.7,
+            "apex": 350,
+            "landing": 583.3,
+            "settled": 783.3
+          }
+        },
+        {
+          "label": "desktop: anchor framing matches approved right/width and ground contact at frame top",
+          "pass": true,
+          "detail": {
+            "anchorW": 110,
+            "rightGap": 30,
+            "anchorBottom": 5449.46875,
+            "frameTop": 5449.46875,
+            "side": 157.046875,
+            "ratio": 1.4276988636363637,
+            "stageCenter": 1155.00048828125,
+            "anchorCenter": 1155,
+            "stageT": 5317.34423828125,
+            "expTop": 5317.1484375,
+            "clipBottom": 24.923,
+            "offsetY": 24.7265625
+          }
+        },
+        {
+          "label": "desktop: OSC anchor reserves space and live square is 1.99612/2.85 framing",
+          "pass": true,
+          "detail": {
+            "anchorT": 5341.875,
+            "stageT": 5317.34423828125,
+            "stageB": 5474.39111328125,
+            "side": 157.046875
+          }
+        },
+        {
+          "label": "desktop: authored hop lifts root with peek then look-around attention and curious expression",
+          "pass": true,
+          "detail": {
+            "rootMax": 0.2999,
+            "rootEnd": 0,
+            "peekRows": 21,
+            "afterApexRows": 26
+          }
+        },
+        {
+          "label": "desktop: eye movement leads the body (look peaks before root apex)",
+          "pass": true,
+          "detail": {
+            "maxLook": 0.6131,
+            "timeMaxLook": 32.6,
+            "rootMax": 0.2999,
+            "timeMaxRoot": 364.9
+          }
+        },
+        {
+          "label": "desktop: gentle landing wobble oscillates both signs within ±3.5° and returns to zero",
+          "pass": true,
+          "detail": {
+            "rotMax": 2.415,
+            "rotMin": -1.443,
+            "wobbleRows": 12,
+            "finalRot": 0
+          }
+        },
+        {
+          "label": "desktop: blink is requested after settle only (no blink while airborne)",
+          "pass": true,
+          "detail": {
+            "blinkInArrivalMax": 0,
+            "blinkAfterIdleMax": 2,
+            "firstIdleAt": 815
+          }
+        },
+        {
+          "label": "desktop: lens landing never pulses Hero and never moves/travels the stage horizontally",
+          "pass": true,
+          "detail": {
+            "pulses": [],
+            "stageStatic": true,
+            "sx": [
+              1076.48,
+              1076.48
+            ],
+            "sy": [
+              390.34,
+              390.34
+            ]
+          }
+        },
+        {
+          "label": "desktop: tabs are visible and hit-testable beside settled mascot for pointer change",
+          "pass": true,
+          "detail": [
+            {
+              "vt": 342.875,
+              "vb": 386.875,
+              "vl": 476.3125,
+              "vr": 592.09375
+            },
+            {
+              "vt": 342.875,
+              "vb": 386.875,
+              "vl": 595.09375,
+              "vr": 713.515625
+            },
+            {
+              "vt": 342.875,
+              "vb": 386.875,
+              "vl": 716.515625,
+              "vr": 833.421875
+            },
+            {
+              "vt": 342.875,
+              "vb": 386.875,
+              "vl": 836.421875,
+              "vr": 963.6875
+            }
+          ]
+        },
+        {
+          "label": "desktop: clicking a tab selects it, moves focus/aria/hidden panels correctly",
+          "pass": true,
+          "detail": {
+            "sel": "2",
+            "attrs": [
+              {
+                "sel": "false",
+                "tabIndex": -1,
+                "role": "tab",
+                "controls": "product-tabs-panel-0"
+              },
+              {
+                "sel": "false",
+                "tabIndex": -1,
+                "role": "tab",
+                "controls": "product-tabs-panel-1"
+              },
+              {
+                "sel": "true",
+                "tabIndex": 0,
+                "role": "tab",
+                "controls": "product-tabs-panel-2"
+              },
+              {
+                "sel": "false",
+                "tabIndex": -1,
+                "role": "tab",
+                "controls": "product-tabs-panel-3"
+              }
+            ],
+            "panels": [
+              true,
+              true,
+              false,
+              true
+            ],
+            "active": "product-tabs-tab-2"
+          }
+        },
+        {
+          "label": "desktop: tab reaction starts curious, looks toward the selected tab in rig-up coordinates, and lasts ~700ms",
+          "pass": true,
+          "detail": {
+            "want": "scripted:-1.600,1.600",
+            "detail": {
+              "dx": -380.03173828125,
+              "dy": 103.99267578125,
+              "radius": 54.99726458333333
+            },
+            "att": "scripted:-1.600,1.600",
+            "activeFirst": 0.2,
+            "lastActive": 687.4,
+            "reactEnd": 704.4,
+            "traceLen": 65
+          }
+        },
+        {
+          "label": "desktop: reaction produces a restrained lean peaking near -3° with no hop or horizontal travel",
+          "pass": true,
+          "detail": {
+            "leanMin": -2.998,
+            "leanMidMax": -2.653,
+            "rootMax": 0,
+            "hopEvents": 0,
+            "rotEnd": 0
+          }
+        },
+        {
+          "label": "desktop: reaction returns to neutral idle with zero lean",
+          "pass": true,
+          "detail": {
+            "react": "idle",
+            "rseq": 0,
+            "expr": "neutral",
+            "att": "neutral",
+            "rot": 0,
+            "hops": 1
+          }
+        },
+        {
+          "label": "desktop: latest selection replaces the active reaction target/sequence",
+          "pass": true,
+          "detail": {
+            "l1": {
+              "react": "active",
+              "seq": 2,
+              "att": "scripted:-1.600,1.600",
+              "want": "scripted:-1.600,1.600",
+              "sel": "0"
+            },
+            "l2": {
+              "react": "active",
+              "seq": 3,
+              "att": "scripted:-1.600,1.600",
+              "want": "scripted:-1.600,1.600",
+              "sel": "3"
+            }
+          }
+        },
+        {
+          "label": "desktop: replacing extends reaction past first 700ms window and ends after latest window",
+          "pass": true,
+          "detail": {
+            "times": {
+              "t1": 166,
+              "t2": 192,
+              "t3": 800,
+              "t4": 1100
+            },
+            "l3": {
+              "react": "active",
+              "seq": 3,
+              "rot": -1.221
+            },
+            "l4": {
+              "react": "idle",
+              "seq": 0,
+              "expr": "neutral",
+              "rot": 0
+            }
+          }
+        },
+        {
+          "label": "desktop: leaving full reveal below .82 re-arms and cancels settled state",
+          "pass": true,
+          "detail": {
+            "phase": "lens-reveal",
+            "lq": 0.5763,
+            "hops": 1
+          }
+        },
+        {
+          "label": "desktop: second full reveal starts one new arrival hop",
+          "pass": true,
+          "detail": {
+            "phase": "lens-arrival",
+            "hops": 2,
+            "hop": "takeoff"
+          }
+        },
+        {
+          "label": "desktop: tab clicked during arrival still selects but never starts a reaction over the hop",
+          "pass": true,
+          "detail": {
+            "sel": "1",
+            "react": "idle",
+            "phase": "lens-arrival",
+            "att": "scripted:0.000,-1.000",
+            "hops": 2
+          }
+        },
+        {
+          "label": "desktop: arrival completes without delayed reaction or duplicate cycle",
+          "pass": true,
+          "detail": {
+            "phase": "lens-idle",
+            "hops": 2,
+            "settles": 2,
+            "blinks": 2,
+            "react": "idle",
+            "expr": "neutral",
+            "m2": "hopstart,takeoff,apex,landing,settled",
+            "pulses": 0
+          }
+        },
+        {
+          "label": "desktop: reaction works normally after arrival priority window",
+          "pass": true,
+          "detail": {
+            "react": "active",
+            "seq": 5,
+            "sel": "2",
+            "expr": "curious"
+          }
+        },
+        {
+          "label": "desktop: tab click while reveal is in progress selects without a reaction",
+          "pass": true,
+          "detail": {
+            "phase": "lens-reveal",
+            "sel": "0",
+            "react": "idle",
+            "hops": 2,
+            "expr": "curious"
+          }
+        },
+        {
+          "label": "desktop: quiet mode propagates to Product Tabs adapter while live",
+          "pass": true,
+          "detail": {
+            "lensMode": "quiet",
+            "runtime": 1
+          }
+        },
+        {
+          "label": "desktop: quiet mode suppresses the unsolicited arrival hop",
+          "pass": true,
+          "detail": {
+            "phase": "lens-idle",
+            "hop": "suppressed",
+            "hops": 2,
+            "settles": 2,
+            "blinks": 2,
+            "events": 0
+          }
+        },
+        {
+          "label": "desktop: tabs stay usable in quiet with solicited reaction and no hop",
+          "pass": true,
+          "detail": {
+            "click": {
+              "sel": "1",
+              "react": "active",
+              "hops": 2,
+              "expr": "curious"
+            },
+            "after": {
+              "react": "idle",
+              "hops": 2
+            }
+          }
+        },
+        {
+          "label": "desktop: hero Pause/Resume control pauses the single runtime and freezes frames",
+          "pass": true,
+          "detail": {
+            "paused": true,
+            "loops": 0,
+            "frames": [
+              718,
+              718
+            ],
+            "attr": "true",
+            "pressed": "true"
+          }
+        },
+        {
+          "label": "desktop: paused tabs remain usable and immediate, with no reaction/hop and frozen mascot frames",
+          "pass": true,
+          "detail": {
+            "sel": "3",
+            "react": "idle",
+            "hops": 2,
+            "frames": [
+              718,
+              718
+            ],
+            "paused": true
+          }
+        },
+        {
+          "label": "desktop: arrival hop does not start while paused",
+          "pass": true,
+          "detail": {
+            "phase": "lens-idle",
+            "hop": "idle",
+            "hops": 2,
+            "events": [],
+            "paused": true
+          }
+        },
+        {
+          "label": "desktop: resume plays the waiting arrival once, retains no paused reaction, and restores live flags",
+          "pass": true,
+          "detail": {
+            "paused": false,
+            "attr": "",
+            "press": "false",
+            "phase": "lens-idle",
+            "hops": 3,
+            "settles": 3,
+            "blinks": 3,
+            "react": "idle",
+            "m3": "hopstart,takeoff,apex,landing,settled",
+            "pulses": 0
+          }
+        },
+        {
+          "label": "desktop: off mode removes the live runtime and shows the static anchor mascot at matching square framing",
+          "pass": true,
+          "detail": {
+            "runtime": 0,
+            "staticDisp": "block",
+            "state": "static",
+            "staticRect": {
+              "l": 1076.4765625,
+              "t": 4307.59375,
+              "r": 1233.5234375,
+              "b": 4464.640625,
+              "w": 157.046875,
+              "h": 157.046875,
+              "vl": 1076.4765625,
+              "vt": 389.59375,
+              "vr": 1233.5234375,
+              "vb": 546.640625
+            },
+            "anchor": {
+              "l": 1100,
+              "t": 4332.125,
+              "r": 1210,
+              "b": 4439.71875,
+              "w": 110,
+              "h": 107.59375,
+              "vl": 1100,
+              "vt": 414.125,
+              "vr": 1210,
+              "vb": 521.71875
+            },
+            "frameTop": 4439.71875,
+            "expSide": 157.05468609101658,
+            "mode": "off"
+          }
+        },
+        {
+          "label": "desktop: off-mode tabs select immediately without transitions or live asset fetches",
+          "pass": true,
+          "detail": {
+            "sel": "1",
+            "before": "3",
+            "reqBeforeOff": 14,
+            "reqAfterOff": 14,
+            "trans": {
+              "pill": "0s",
+              "tab": "0s",
+              "anim": 0
+            },
+            "scrollY": [
+              3832,
+              3832
+            ]
+          }
+        },
+        {
+          "label": "desktop: reduced-motion load never fetches runtime/GLB/rig/clips and shows static lens anchor",
+          "pass": true,
+          "detail": {
+            "assets": [],
+            "runtime": 0,
+            "staticDisp": "block",
+            "state": "static",
+            "w": 157.046875,
+            "mode": "reduced"
+          }
+        },
+        {
+          "label": "desktop: reduced-motion tabs switch immediately with no runtime or new live requests",
+          "pass": true,
+          "detail": {
+            "sel": "2",
+            "before": "0",
+            "trans": {
+              "pill": "0s",
+              "tab": "0s"
+            },
+            "runtime": 0
+          }
+        },
+        {
+          "label": "desktop: no runtime/console exceptions or horizontal overflow",
+          "pass": true,
+          "detail": []
+        }
+      ],
+      "traceSummary": {},
+      "errors": []
+    },
+    {
+      "tag": "mobile",
+      "geo": {
+        "vh": 844,
+        "max": 4727,
+        "frame": {
+          "l": 20,
+          "t": 4941.734375,
+          "r": 370,
+          "b": 5207.734375,
+          "w": 350,
+          "h": 266,
+          "vl": 20,
+          "vt": 4941.734375,
+          "vr": 370,
+          "vb": 5207.734375
+        },
+        "anchor": {
+          "l": 278,
+          "t": 4863.484375,
+          "r": 358,
+          "b": 4941.734375,
+          "w": 80,
+          "h": 78.25,
+          "vl": 278,
+          "vt": 4863.484375,
+          "vr": 358,
+          "vb": 4941.734375
+        },
+        "depStart": 3853.6418750000003,
+        "depSpan": 236.32000000000002,
+        "depEnd": 4089.9618750000004,
+        "revealSpan": 303.84,
+        "revealStart": 4148.374375,
+        "revealEnd": 4452.2143750000005
+      },
+      "checks": [
+        {
+          "label": "mobile: deliberate Hero hop emits one 0.35 mascot landing pulse for comparison",
+          "pass": true,
+          "detail": [
+            {
+              "x": 317.984375,
+              "y": 522.3048740733873,
+              "strength": 0.35,
+              "source": "mascot",
+              "wall": 3583.0999999940395
+            }
+          ]
+        },
+        {
+          "label": "mobile: arrival does not trigger before full reveal (lq≈0.985)",
+          "pass": true,
+          "detail": {
+            "phase": "lens-reveal",
+            "lq": 0.9847,
+            "hops": 0,
+            "hop": "idle",
+            "events": [
+              "expressionchange"
+            ]
+          }
+        },
+        {
+          "label": "mobile: full reveal triggers one arrival cycle and settles once with one blink",
+          "pass": true,
+          "detail": {
+            "lq": 1,
+            "phase": "lens-idle",
+            "hop": "settled",
+            "hops": 1,
+            "settles": 1,
+            "blinks": 1,
+            "expr": "neutral",
+            "att": "neutral"
+          }
+        },
+        {
+          "label": "mobile: single authored marker sequence for A05_HOP_780",
+          "pass": true,
+          "detail": {
+            "seq": "hopstart,takeoff,apex,landing,settled",
+            "marks": [
+              {
+                "type": "hopstart",
+                "timeMs": 2416.6
+              },
+              {
+                "type": "takeoff",
+                "timeMs": 2533.3
+              },
+              {
+                "type": "apex",
+                "timeMs": 2766.6
+              },
+              {
+                "type": "landing",
+                "timeMs": 3000
+              },
+              {
+                "type": "settled",
+                "timeMs": 3199.9
+              }
+            ]
+          }
+        },
+        {
+          "label": "mobile: authored arrival marker timings 110/345/580/780ms",
+          "pass": true,
+          "detail": {
+            "takeoff": 116.7,
+            "apex": 350,
+            "landing": 583.4,
+            "settled": 783.3
+          }
+        },
+        {
+          "label": "mobile: anchor framing matches approved right/width and ground contact at frame top",
+          "pass": true,
+          "detail": {
+            "anchorW": 80,
+            "rightGap": 12,
+            "anchorBottom": 4941.734375,
+            "frameTop": 4941.734375,
+            "side": 114.21875,
+            "ratio": 1.427734375,
+            "stageCenter": 318.0003662109375,
+            "anchorCenter": 318,
+            "stageT": 4845.64111328125,
+            "expTop": 4845.5,
+            "clipBottom": 18.125,
+            "offsetY": 17.984375
+          }
+        },
+        {
+          "label": "mobile: OSC anchor reserves space and live square is 1.99612/2.85 framing",
+          "pass": true,
+          "detail": {
+            "anchorT": 4863.484375,
+            "stageT": 4845.64111328125,
+            "stageB": 4959.85986328125,
+            "side": 114.21875
+          }
+        },
+        {
+          "label": "mobile: authored hop lifts root with peek then look-around attention and curious expression",
+          "pass": true,
+          "detail": {
+            "rootMax": 0.2999,
+            "rootEnd": 0,
+            "peekRows": 21,
+            "afterApexRows": 26
+          }
+        },
+        {
+          "label": "mobile: eye movement leads the body (look peaks before root apex)",
+          "pass": true,
+          "detail": {
+            "maxLook": 0.6131,
+            "timeMaxLook": 31.4,
+            "rootMax": 0.2999,
+            "timeMaxRoot": 365.8
+          }
+        },
+        {
+          "label": "mobile: gentle landing wobble oscillates both signs within ±3.5° and returns to zero",
+          "pass": true,
+          "detail": {
+            "rotMax": 2.432,
+            "rotMin": -1.448,
+            "wobbleRows": 12,
+            "finalRot": 0
+          }
+        },
+        {
+          "label": "mobile: blink is requested after settle only (no blink while airborne)",
+          "pass": true,
+          "detail": {
+            "blinkInArrivalMax": 0,
+            "blinkAfterIdleMax": 2,
+            "firstIdleAt": 815.7
+          }
+        },
+        {
+          "label": "mobile: lens landing never pulses Hero and never moves/travels the stage horizontally",
+          "pass": true,
+          "detail": {
+            "pulses": [],
+            "stageStatic": true,
+            "sx": [
+              260.89,
+              260.89
+            ],
+            "sy": [
+              393.64,
+              393.64
+            ]
+          }
+        },
+        {
+          "label": "mobile: tabs are visible and hit-testable beside settled mascot for pointer change",
+          "pass": true,
+          "detail": [
+            {
+              "vt": 292.734375,
+              "vb": 336.734375,
+              "vl": 26,
+              "vr": 193.5
+            },
+            {
+              "vt": 292.734375,
+              "vb": 336.734375,
+              "vl": 196.5,
+              "vr": 364
+            },
+            {
+              "vt": 339.734375,
+              "vb": 383.734375,
+              "vl": 26,
+              "vr": 193.5
+            },
+            {
+              "vt": 339.734375,
+              "vb": 383.734375,
+              "vl": 196.5,
+              "vr": 364
+            }
+          ]
+        },
+        {
+          "label": "mobile: clicking a tab selects it, moves focus/aria/hidden panels correctly",
+          "pass": true,
+          "detail": {
+            "sel": "2",
+            "attrs": [
+              {
+                "sel": "false",
+                "tabIndex": -1,
+                "role": "tab",
+                "controls": "product-tabs-panel-0"
+              },
+              {
+                "sel": "false",
+                "tabIndex": -1,
+                "role": "tab",
+                "controls": "product-tabs-panel-1"
+              },
+              {
+                "sel": "true",
+                "tabIndex": 0,
+                "role": "tab",
+                "controls": "product-tabs-panel-2"
+              },
+              {
+                "sel": "false",
+                "tabIndex": -1,
+                "role": "tab",
+                "controls": "product-tabs-panel-3"
+              }
+            ],
+            "panels": [
+              true,
+              true,
+              false,
+              true
+            ],
+            "active": "product-tabs-tab-2"
+          }
+        },
+        {
+          "label": "mobile: tab reaction starts curious, looks toward the selected tab in rig-up coordinates, and lasts ~700ms",
+          "pass": true,
+          "detail": {
+            "want": "scripted:-1.600,1.600",
+            "detail": {
+              "dx": -208.2503662109375,
+              "dy": 89.01611328125,
+              "radius": 39.99900548245614
+            },
+            "att": "scripted:-1.600,1.600",
+            "activeFirst": 0.1,
+            "lastActive": 691.5,
+            "reactEnd": 707.3,
+            "traceLen": 62
+          }
+        },
+        {
+          "label": "mobile: reaction produces a restrained lean peaking near -3° with no hop or horizontal travel",
+          "pass": true,
+          "detail": {
+            "leanMin": -2.998,
+            "leanMidMax": -2.653,
+            "rootMax": 0,
+            "hopEvents": 0,
+            "rotEnd": 0
+          }
+        },
+        {
+          "label": "mobile: reaction returns to neutral idle with zero lean",
+          "pass": true,
+          "detail": {
+            "react": "idle",
+            "rseq": 0,
+            "expr": "neutral",
+            "att": "neutral",
+            "rot": 0,
+            "hops": 1
+          }
+        },
+        {
+          "label": "mobile: latest selection replaces the active reaction target/sequence",
+          "pass": true,
+          "detail": {
+            "l1": {
+              "react": "active",
+              "seq": 2,
+              "att": "scripted:-1.600,1.600",
+              "want": "scripted:-1.600,1.600",
+              "sel": "0"
+            },
+            "l2": {
+              "react": "active",
+              "seq": 3,
+              "att": "scripted:-0.944,1.600",
+              "want": "scripted:-0.944,1.600",
+              "sel": "3"
+            }
+          }
+        },
+        {
+          "label": "mobile: replacing extends reaction past first 700ms window and ends after latest window",
+          "pass": true,
+          "detail": {
+            "times": {
+              "t1": 165,
+              "t2": 237,
+              "t3": 800,
+              "t4": 1100
+            },
+            "l3": {
+              "react": "active",
+              "seq": 3,
+              "rot": -1.775
+            },
+            "l4": {
+              "react": "idle",
+              "seq": 0,
+              "expr": "neutral",
+              "rot": 0
+            }
+          }
+        },
+        {
+          "label": "mobile: leaving full reveal below .82 re-arms and cancels settled state",
+          "pass": true,
+          "detail": {
+            "phase": "lens-reveal",
+            "lq": 0.5724,
+            "hops": 1
+          }
+        },
+        {
+          "label": "mobile: second full reveal starts one new arrival hop",
+          "pass": true,
+          "detail": {
+            "phase": "lens-arrival",
+            "hops": 2,
+            "hop": "takeoff"
+          }
+        },
+        {
+          "label": "mobile: tab clicked during arrival still selects but never starts a reaction over the hop",
+          "pass": true,
+          "detail": {
+            "sel": "1",
+            "react": "idle",
+            "phase": "lens-arrival",
+            "att": "scripted:0.000,-1.000",
+            "hops": 2
+          }
+        },
+        {
+          "label": "mobile: arrival completes without delayed reaction or duplicate cycle",
+          "pass": true,
+          "detail": {
+            "phase": "lens-idle",
+            "hops": 2,
+            "settles": 2,
+            "blinks": 2,
+            "react": "idle",
+            "expr": "neutral",
+            "m2": "hopstart,takeoff,apex,landing,settled",
+            "pulses": 0
+          }
+        },
+        {
+          "label": "mobile: reaction works normally after arrival priority window",
+          "pass": true,
+          "detail": {
+            "react": "active",
+            "seq": 5,
+            "sel": "2",
+            "expr": "curious"
+          }
+        },
+        {
+          "label": "mobile: tab click while reveal is in progress selects without a reaction",
+          "pass": true,
+          "detail": {
+            "phase": "lens-reveal",
+            "sel": "0",
+            "react": "idle",
+            "hops": 2,
+            "expr": "curious"
+          }
+        },
+        {
+          "label": "mobile: quiet mode propagates to Product Tabs adapter while live",
+          "pass": true,
+          "detail": {
+            "lensMode": "quiet",
+            "runtime": 1
+          }
+        },
+        {
+          "label": "mobile: quiet mode suppresses the unsolicited arrival hop",
+          "pass": true,
+          "detail": {
+            "phase": "lens-idle",
+            "hop": "suppressed",
+            "hops": 2,
+            "settles": 2,
+            "blinks": 2,
+            "events": 0
+          }
+        },
+        {
+          "label": "mobile: tabs stay usable in quiet with solicited reaction and no hop",
+          "pass": true,
+          "detail": {
+            "click": {
+              "sel": "1",
+              "react": "active",
+              "hops": 2,
+              "expr": "curious"
+            },
+            "after": {
+              "react": "idle",
+              "hops": 2
+            }
+          }
+        },
+        {
+          "label": "mobile: hero Pause/Resume control pauses the single runtime and freezes frames",
+          "pass": true,
+          "detail": {
+            "paused": true,
+            "loops": 0,
+            "frames": [
+              772,
+              772
+            ],
+            "attr": "true",
+            "pressed": "true"
+          }
+        },
+        {
+          "label": "mobile: paused tabs remain usable and immediate, with no reaction/hop and frozen mascot frames",
+          "pass": true,
+          "detail": {
+            "sel": "3",
+            "react": "idle",
+            "hops": 2,
+            "frames": [
+              772,
+              772
+            ],
+            "paused": true
+          }
+        },
+        {
+          "label": "mobile: arrival hop does not start while paused",
+          "pass": true,
+          "detail": {
+            "phase": "lens-idle",
+            "hop": "idle",
+            "hops": 2,
+            "events": [],
+            "paused": true
+          }
+        },
+        {
+          "label": "mobile: resume plays the waiting arrival once, retains no paused reaction, and restores live flags",
+          "pass": true,
+          "detail": {
+            "paused": false,
+            "attr": "",
+            "press": "false",
+            "phase": "lens-idle",
+            "hops": 3,
+            "settles": 3,
+            "blinks": 3,
+            "react": "idle",
+            "m3": "hopstart,takeoff,apex,landing,settled",
+            "pulses": 0
+          }
+        },
+        {
+          "label": "mobile: off mode removes the live runtime and shows the static anchor mascot at matching square framing",
+          "pass": true,
+          "detail": {
+            "runtime": 0,
+            "staticDisp": "block",
+            "state": "static",
+            "staticRect": {
+              "l": 260.890625,
+              "t": 3263.640625,
+              "r": 375.109375,
+              "b": 3377.859375,
+              "w": 114.21875,
+              "h": 114.21875,
+              "vl": 260.890625,
+              "vt": 118.640625,
+              "vr": 375.109375,
+              "vb": 232.859375
+            },
+            "anchor": {
+              "l": 278,
+              "t": 3281.484375,
+              "r": 358,
+              "b": 3359.734375,
+              "w": 80,
+              "h": 78.25,
+              "vl": 278,
+              "vt": 136.484375,
+              "vr": 358,
+              "vb": 214.734375
+            },
+            "frameTop": 3359.734375,
+            "expSide": 114.2215898843757,
+            "mode": "off"
+          }
+        },
+        {
+          "label": "mobile: off-mode tabs select immediately without transitions or live asset fetches",
+          "pass": true,
+          "detail": {
+            "sel": "1",
+            "before": "3",
+            "reqBeforeOff": 14,
+            "reqAfterOff": 14,
+            "trans": {
+              "pill": "0s",
+              "tab": "0s",
+              "anim": 0
+            },
+            "scrollY": [
+              2763,
+              2763
+            ]
+          }
+        },
+        {
+          "label": "mobile: reduced-motion load never fetches runtime/GLB/rig/clips and shows static lens anchor",
+          "pass": true,
+          "detail": {
+            "assets": [],
+            "runtime": 0,
+            "staticDisp": "block",
+            "state": "static",
+            "w": 114.21875,
+            "mode": "reduced"
+          }
+        },
+        {
+          "label": "mobile: reduced-motion tabs switch immediately with no runtime or new live requests",
+          "pass": true,
+          "detail": {
+            "sel": "2",
+            "before": "0",
+            "trans": {
+              "pill": "0s",
+              "tab": "0s"
+            },
+            "runtime": 0
+          }
+        },
+        {
+          "label": "mobile: no runtime/console exceptions or horizontal overflow",
+          "pass": true,
+          "detail": []
+        }
+      ],
+      "traceSummary": {},
+      "errors": []
+    },
+    {
+      "checks": [
+        {
+          "label": "matrix 1440x900: anchor right/width breakpoint and live square framing",
+          "pass": true,
+          "detail": {
+            "anchorW": 110,
+            "rightGap": 30,
+            "anchorBottom": 5449.47,
+            "frameTop": 5449.47,
+            "side": 157.05,
+            "ratio": 1.4277,
+            "stageT": 5317.34,
+            "expTop": 5317.15,
+            "clipPlane": 5449.47,
+            "staticDisp": "none",
+            "runtime": 1,
+            "mode": "quiet",
+            "docW": 1440,
+            "vw": 1440
+          }
+        },
+        {
+          "label": "matrix 1001x900: anchor right/width breakpoint and live square framing",
+          "pass": true,
+          "detail": {
+            "anchorW": 110,
+            "rightGap": 30,
+            "anchorBottom": 4435.23,
+            "frameTop": 4435.23,
+            "side": 157.05,
+            "ratio": 1.4277,
+            "stageT": 4303.11,
+            "expTop": 4302.91,
+            "clipPlane": 4435.23,
+            "staticDisp": "none",
+            "runtime": 1,
+            "mode": "quiet",
+            "docW": 1001,
+            "vw": 1001
+          }
+        },
+        {
+          "label": "matrix 1000x900: anchor right/width breakpoint and live square framing",
+          "pass": true,
+          "detail": {
+            "anchorW": 110,
+            "rightGap": 30,
+            "anchorBottom": 4767,
+            "frameTop": 4767,
+            "side": 157.05,
+            "ratio": 1.4277,
+            "stageT": 4634.88,
+            "expTop": 4634.68,
+            "clipPlane": 4767,
+            "staticDisp": "none",
+            "runtime": 1,
+            "mode": "quiet",
+            "docW": 1000,
+            "vw": 1000
+          }
+        },
+        {
+          "label": "matrix 768x1024: anchor right/width breakpoint and live square framing",
+          "pass": true,
+          "detail": {
+            "anchorW": 110,
+            "rightGap": 30,
+            "anchorBottom": 4675.84,
+            "frameTop": 4675.84,
+            "side": 157.05,
+            "ratio": 1.4277,
+            "stageT": 4543.72,
+            "expTop": 4543.52,
+            "clipPlane": 4675.84,
+            "staticDisp": "none",
+            "runtime": 1,
+            "mode": "quiet",
+            "docW": 768,
+            "vw": 768
+          }
+        },
+        {
+          "label": "matrix 641x900: anchor right/width breakpoint and live square framing",
+          "pass": true,
+          "detail": {
+            "anchorW": 110,
+            "rightGap": 30,
+            "anchorBottom": 4721.55,
+            "frameTop": 4721.55,
+            "side": 157.05,
+            "ratio": 1.4277,
+            "stageT": 4589.42,
+            "expTop": 4589.23,
+            "clipPlane": 4721.55,
+            "staticDisp": "none",
+            "runtime": 1,
+            "mode": "quiet",
+            "docW": 641,
+            "vw": 641
+          }
+        },
+        {
+          "label": "matrix 640x900: anchor right/width breakpoint and live square framing",
+          "pass": true,
+          "detail": {
+            "anchorW": 80,
+            "rightGap": 12,
+            "anchorBottom": 5073.25,
+            "frameTop": 5073.25,
+            "side": 114.22,
+            "ratio": 1.4277,
+            "stageT": 4977.16,
+            "expTop": 4977.02,
+            "clipPlane": 5073.25,
+            "staticDisp": "none",
+            "runtime": 1,
+            "mode": "quiet",
+            "docW": 640,
+            "vw": 640
+          }
+        },
+        {
+          "label": "matrix 390x844: anchor right/width breakpoint and live square framing",
+          "pass": true,
+          "detail": {
+            "anchorW": 80,
+            "rightGap": 12,
+            "anchorBottom": 4941.73,
+            "frameTop": 4941.73,
+            "side": 114.22,
+            "ratio": 1.4277,
+            "stageT": 4845.64,
+            "expTop": 4845.5,
+            "clipPlane": 4941.73,
+            "staticDisp": "none",
+            "runtime": 1,
+            "mode": "quiet",
+            "docW": 390,
+            "vw": 390
+          }
+        },
+        {
+          "label": "matrix 319x740: anchor right/width breakpoint and live square framing",
+          "pass": true,
+          "detail": {
+            "anchorW": 80,
+            "rightGap": 12,
+            "anchorBottom": 4870.58,
+            "frameTop": 4870.58,
+            "side": 114.22,
+            "ratio": 1.4277,
+            "stageT": 4774.48,
+            "expTop": 4774.34,
+            "clipPlane": 4870.58,
+            "staticDisp": "none",
+            "runtime": 1,
+            "mode": "quiet",
+            "docW": 319,
+            "vw": 319
+          }
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

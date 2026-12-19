@@ -38,6 +38,8 @@ export interface GalleryGeometry {
   mascotWidth: number;
   mascotHeight: number;
   gap: number;
+  /** Measured offset from the live gallery stage top to the real card top edge. */
+  cardTopOffset: number;
 }
 
 export interface GalleryCardHopVisual {
@@ -57,6 +59,23 @@ export interface GalleryCardHopState {
   duration: number;
 }
 
+export interface GalleryOccupiedCard {
+  /** Continuous occupied position along the rail (honours an active card hop). */
+  position: number;
+  /** Nearest discrete occupied card index. */
+  index: number;
+  /** Document-space left of a visible-width anchor box over the occupied card. */
+  anchorDocLeft: number;
+  /** Real measured document-space top edge of the occupied card. */
+  cardDocTop: number;
+  cardDocBottom: number;
+  cardDocLeft: number;
+  cardDocRight: number;
+  cardWidth: number;
+  cardHeight: number;
+  hopping: boolean;
+}
+
 export interface GalleryAdapter {
   readonly stage: HTMLElement;
   readonly hop: Readonly<GalleryCardHopState> | null;
@@ -64,6 +83,10 @@ export interface GalleryAdapter {
   getHopVisual(now: number): GalleryCardHopVisual;
   /** Document-space left of the mascot-width anchor box for a card position. */
   getCardAnchorDocLeft(index: number, visibleWidth: number): number;
+  /** Current occupied card geometry (real card top edge + anchor box). */
+  getOccupiedCard(now: number, scrollY: number, visibleWidth: number): GalleryOccupiedCard | null;
+  /** Cancel an in-flight card hop and invalidate its generation before handoff. */
+  invalidateHops(): void;
   /** Current sticky/static document-space top of the gallery stage. */
   getStageDocTop(scrollY: number): number;
   /** Journey reports its current phase and whether the single runtime is live. */

@@ -1,0 +1,86 @@
+desktop geo {"max":5596,"revealStart":4603.46875,"revealSpan":324,"revealEnd":4927.46875,"frameTop":5449.46875,"anchor":{"l":1100,"t":5341.875,"r":1210,"b":5449.46875,"w":110,"h":107.59375,"vl":1100,"vt":5341.875,"vr":1210,"vb":5449.46875}}
+PASS desktop: deliberate Hero hop emits one 0.35 mascot landing pulse for comparison 
+PASS desktop: arrival does not trigger before full reveal (lq≈0.985) 
+PASS desktop: full reveal triggers one arrival cycle and settles once with one blink 
+PASS desktop: single authored marker sequence for A05_HOP_780 
+PASS desktop: authored arrival marker timings 110/345/580/780ms 
+PASS desktop: anchor framing matches approved right/width and ground contact at frame top 
+PASS desktop: OSC anchor reserves space and live square is 1.99612/2.85 framing 
+PASS desktop: authored hop lifts root with peek then look-around attention and curious expression 
+PASS desktop: eye movement leads the body (look peaks before root apex) 
+PASS desktop: gentle landing wobble oscillates both signs within ±3.5° and returns to zero 
+PASS desktop: blink is requested after settle only (no blink while airborne) 
+PASS desktop: lens landing never pulses Hero and never moves/travels the stage horizontally 
+PASS desktop: tabs are visible and hit-testable beside settled mascot for pointer change 
+PASS desktop: clicking a tab selects it, moves focus/aria/hidden panels correctly 
+PASS desktop: tab reaction starts curious, looks toward the selected tab in rig-up coordinates, and lasts ~700ms 
+PASS desktop: reaction produces a restrained lean peaking near -3° with no hop or horizontal travel 
+PASS desktop: reaction returns to neutral idle with zero lean 
+PASS desktop: latest selection replaces the active reaction target/sequence 
+PASS desktop: replacing extends reaction past first 700ms window and ends after latest window 
+PASS desktop: leaving full reveal below .82 re-arms and cancels settled state 
+PASS desktop: second full reveal starts one new arrival hop 
+PASS desktop: tab clicked during arrival still selects but never starts a reaction over the hop 
+PASS desktop: arrival completes without delayed reaction or duplicate cycle 
+PASS desktop: reaction works normally after arrival priority window 
+PASS desktop: tab click while reveal is in progress selects without a reaction 
+PASS desktop: quiet mode propagates to Product Tabs adapter while live 
+PASS desktop: quiet mode suppresses the unsolicited arrival hop 
+PASS desktop: tabs stay usable in quiet with solicited reaction and no hop 
+PASS desktop: hero Pause/Resume control pauses the single runtime and freezes frames 
+PASS desktop: paused tabs remain usable and immediate, with no reaction/hop and frozen mascot frames 
+PASS desktop: arrival hop does not start while paused 
+PASS desktop: resume plays the waiting arrival once, retains no paused reaction, and restores live flags 
+PASS desktop: off mode removes the live runtime and shows the static anchor mascot at matching square framing 
+PASS desktop: off-mode tabs select immediately without transitions or live asset fetches 
+PASS desktop: reduced-motion load never fetches runtime/GLB/rig/clips and shows static lens anchor 
+PASS desktop: reduced-motion tabs switch immediately with no runtime or new live requests 
+PASS desktop: no runtime/console exceptions or horizontal overflow 
+mobile geo {"max":4727,"revealStart":4148.374375,"revealSpan":303.84,"revealEnd":4452.2143750000005,"frameTop":4941.734375,"anchor":{"l":278,"t":4863.484375,"r":358,"b":4941.734375,"w":80,"h":78.25,"vl":278,"vt":4863.484375,"vr":358,"vb":4941.734375}}
+PASS mobile: deliberate Hero hop emits one 0.35 mascot landing pulse for comparison 
+PASS mobile: arrival does not trigger before full reveal (lq≈0.985) 
+PASS mobile: full reveal triggers one arrival cycle and settles once with one blink 
+PASS mobile: single authored marker sequence for A05_HOP_780 
+PASS mobile: authored arrival marker timings 110/345/580/780ms 
+PASS mobile: anchor framing matches approved right/width and ground contact at frame top 
+PASS mobile: OSC anchor reserves space and live square is 1.99612/2.85 framing 
+PASS mobile: authored hop lifts root with peek then look-around attention and curious expression 
+PASS mobile: eye movement leads the body (look peaks before root apex) 
+PASS mobile: gentle landing wobble oscillates both signs within ±3.5° and returns to zero 
+PASS mobile: blink is requested after settle only (no blink while airborne) 
+PASS mobile: lens landing never pulses Hero and never moves/travels the stage horizontally 
+PASS mobile: tabs are visible and hit-testable beside settled mascot for pointer change 
+PASS mobile: clicking a tab selects it, moves focus/aria/hidden panels correctly 
+PASS mobile: tab reaction starts curious, looks toward the selected tab in rig-up coordinates, and lasts ~700ms 
+PASS mobile: reaction produces a restrained lean peaking near -3° with no hop or horizontal travel 
+PASS mobile: reaction returns to neutral idle with zero lean 
+PASS mobile: latest selection replaces the active reaction target/sequence 
+PASS mobile: replacing extends reaction past first 700ms window and ends after latest window 
+PASS mobile: leaving full reveal below .82 re-arms and cancels settled state 
+PASS mobile: second full reveal starts one new arrival hop 
+PASS mobile: tab clicked during arrival still selects but never starts a reaction over the hop 
+PASS mobile: arrival completes without delayed reaction or duplicate cycle 
+PASS mobile: reaction works normally after arrival priority window 
+PASS mobile: tab click while reveal is in progress selects without a reaction 
+PASS mobile: quiet mode propagates to Product Tabs adapter while live 
+PASS mobile: quiet mode suppresses the unsolicited arrival hop 
+PASS mobile: tabs stay usable in quiet with solicited reaction and no hop 
+PASS mobile: hero Pause/Resume control pauses the single runtime and freezes frames 
+PASS mobile: paused tabs remain usable and immediate, with no reaction/hop and frozen mascot frames 
+PASS mobile: arrival hop does not start while paused 
+PASS mobile: resume plays the waiting arrival once, retains no paused reaction, and restores live flags 
+PASS mobile: off mode removes the live runtime and shows the static anchor mascot at matching square framing 
+PASS mobile: off-mode tabs select immediately without transitions or live asset fetches 
+PASS mobile: reduced-motion load never fetches runtime/GLB/rig/clips and shows static lens anchor 
+PASS mobile: reduced-motion tabs switch immediately with no runtime or new live requests 
+PASS mobile: no runtime/console exceptions or horizontal overflow 
+PASS matrix 1440x900: anchor right/width breakpoint and live square framing 
+PASS matrix 1001x900: anchor right/width breakpoint and live square framing 
+PASS matrix 1000x900: anchor right/width breakpoint and live square framing 
+PASS matrix 768x1024: anchor right/width breakpoint and live square framing 
+PASS matrix 641x900: anchor right/width breakpoint and live square framing 
+PASS matrix 640x900: anchor right/width breakpoint and live square framing 
+PASS matrix 390x844: anchor right/width breakpoint and live square framing 
+PASS matrix 319x740: anchor right/width breakpoint and live square framing 
+PASS matrix: anchor sizing checks raise no exceptions 
+SUMMARY {"pass":83,"fail":0,"total":83}

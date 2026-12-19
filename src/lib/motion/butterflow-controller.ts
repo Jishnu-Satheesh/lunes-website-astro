@@ -358,6 +358,7 @@ export function createButterflowController(
         : cardWidth + gap;
     const card0DocLeftBase =
       (card0Rect?.left ?? stageDocLeft) + scrollX + rail.scrollLeft;
+    const cardTopOffset = card0Rect ? card0Rect.top - stageRect.top : 0;
 
     const newStartY = newPinned
       ? trackDocTop - top
@@ -398,6 +399,7 @@ export function createButterflowController(
       cardStep,
       cardWidth,
       cardHeight,
+      cardTopOffset,
       mascotWidth,
       mascotHeight,
       gap,
