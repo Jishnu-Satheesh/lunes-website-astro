@@ -1,0 +1,484 @@
+{
+  "generatedAt": "2026-12-20T10:27:41.477Z",
+  "checks": {
+    "recording_captured_and_encoded": {
+      "pass": true,
+      "detail": {
+        "recording": {
+          "frames": 816,
+          "wallMs": 17222,
+          "bytes": 160205,
+          "file": "task-009a-how-it-works.mp4"
+        },
+        "milestones": [
+          {
+            "label": "typography_paused",
+            "state": "paused",
+            "scenario": 0,
+            "step": 0,
+            "progress": 0.01617,
+            "completed": "false",
+            "proud": "idle",
+            "reaction": "idle",
+            "expression": "curious"
+          },
+          {
+            "label": "playing_early",
+            "state": "playing",
+            "scenario": 0,
+            "step": 0,
+            "progress": 0.14021,
+            "completed": "false",
+            "proud": "idle",
+            "reaction": "idle",
+            "expression": "curious"
+          },
+          {
+            "label": "paused_mid",
+            "state": "paused",
+            "scenario": 0,
+            "step": 0,
+            "progress": 0.14248,
+            "completed": "false",
+            "proud": "idle",
+            "reaction": "idle",
+            "expression": "curious"
+          },
+          {
+            "label": "paused_hold",
+            "state": "paused",
+            "scenario": 0,
+            "step": 0,
+            "progress": 0.14248,
+            "completed": "false",
+            "proud": "idle",
+            "reaction": "idle",
+            "expression": "curious"
+          },
+          {
+            "label": "resumed",
+            "state": "playing",
+            "scenario": 0,
+            "step": 0,
+            "progress": 0.21503,
+            "completed": "false",
+            "proud": "idle",
+            "reaction": "idle",
+            "expression": "curious"
+          },
+          {
+            "label": "step_02",
+            "state": "playing",
+            "scenario": 0,
+            "step": 1,
+            "progress": 0.35841,
+            "completed": "false",
+            "proud": "idle",
+            "reaction": "idle",
+            "expression": "focused"
+          },
+          {
+            "label": "step_03",
+            "state": "playing",
+            "scenario": 0,
+            "step": 2,
+            "progress": 0.69259,
+            "completed": "false",
+            "proud": "idle",
+            "reaction": "idle",
+            "expression": "curious"
+          },
+          {
+            "label": "complete_proud",
+            "state": "complete",
+            "scenario": 0,
+            "step": 2,
+            "progress": 1,
+            "completed": "true",
+            "proud": "active",
+            "reaction": "idle",
+            "expression": "proud"
+          },
+          {
+            "label": "complete_relaxed",
+            "state": "complete",
+            "scenario": 0,
+            "step": 2,
+            "progress": 1,
+            "completed": "true",
+            "proud": "idle",
+            "reaction": "idle",
+            "expression": "curious"
+          }
+        ],
+        "errors": []
+      }
+    }
+  },
+  "milestones": [
+    {
+      "label": "typography_paused",
+      "t": 7900,
+      "wall": 1797762470106,
+      "y": 6438,
+      "phase": "guide-idle",
+      "hop": "settled",
+      "scenario": 0,
+      "step": 0,
+      "state": "paused",
+      "playing": "false",
+      "completed": "false",
+      "progress": 0.01617,
+      "proud": "idle",
+      "expression": "curious",
+      "reaction": "idle",
+      "tilt": "rotate(-1.4deg)",
+      "typography": {
+        "strong": {
+          "text": "Establish your brand",
+          "fontSize": "17px",
+          "fontWeight": "650",
+          "lineHeight": "22.1px",
+          "display": "block"
+        },
+        "small": {
+          "text": "Give Lunes the context it needs.",
+          "fontSize": "13px",
+          "lineHeight": "18.85px",
+          "display": "block",
+          "marginTop": "5px"
+        }
+      },
+      "canvases": 1,
+      "scrollWidth": 1440
+    },
+    {
+      "label": "playing_early",
+      "t": 9487,
+      "wall": 1797762471693,
+      "y": 6438,
+      "phase": "guide-idle",
+      "hop": "settled",
+      "scenario": 0,
+      "step": 0,
+      "state": "playing",
+      "playing": "true",
+      "completed": "false",
+      "progress": 0.14021,
+      "proud": "idle",
+      "expression": "curious",
+      "reaction": "idle",
+      "tilt": "rotate(-1.4deg)",
+      "typography": {
+        "strong": {
+          "text": "Establish your brand",
+          "fontSize": "17px",
+          "fontWeight": "650",
+          "lineHeight": "22.1px",
+          "display": "block"
+        },
+        "small": {
+          "text": "Give Lunes the context it needs.",
+          "fontSize": "13px",
+          "lineHeight": "18.85px",
+          "display": "block",
+          "marginTop": "5px"
+        }
+      },
+      "canvases": 1,
+      "scrollWidth": 1440
+    },
+    {
+      "label": "paused_mid",
+      "t": 10226,
+      "wall": 1797762472433,
+      "y": 6438,
+      "phase": "guide-idle",
+      "hop": "settled",
+      "scenario": 0,
+      "step": 0,
+      "state": "paused",
+      "playing": "false",
+      "completed": "false",
+      "progress": 0.14248,
+      "proud": "idle",
+      "expression": "curious",
+      "reaction": "idle",
+      "tilt": "rotate(-1.4deg)",
+      "typography": {
+        "strong": {
+          "text": "Establish your brand",
+          "fontSize": "17px",
+          "fontWeight": "650",
+          "lineHeight": "22.1px",
+          "display": "block"
+        },
+        "small": {
+          "text": "Give Lunes the context it needs.",
+          "fontSize": "13px",
+          "lineHeight": "18.85px",
+          "display": "block",
+          "marginTop": "5px"
+        }
+      },
+      "canvases": 1,
+      "scrollWidth": 1440
+    },
+    {
+      "label": "paused_hold",
+      "t": 11237,
+      "wall": 1797762473443,
+      "y": 6438,
+      "phase": "guide-idle",
+      "hop": "settled",
+      "scenario": 0,
+      "step": 0,
+      "state": "paused",
+      "playing": "false",
+      "completed": "false",
+      "progress": 0.14248,
+      "proud": "idle",
+      "expression": "curious",
+      "reaction": "idle",
+      "tilt": "rotate(-1.4deg)",
+      "typography": {
+        "strong": {
+          "text": "Establish your brand",
+          "fontSize": "17px",
+          "fontWeight": "650",
+          "lineHeight": "22.1px",
+          "display": "block"
+        },
+        "small": {
+          "text": "Give Lunes the context it needs.",
+          "fontSize": "13px",
+          "lineHeight": "18.85px",
+          "display": "block",
+          "marginTop": "5px"
+        }
+      },
+      "canvases": 1,
+      "scrollWidth": 1440
+    },
+    {
+      "label": "resumed",
+      "t": 12164,
+      "wall": 1797762474370,
+      "y": 6438,
+      "phase": "guide-idle",
+      "hop": "settled",
+      "scenario": 0,
+      "step": 0,
+      "state": "playing",
+      "playing": "true",
+      "completed": "false",
+      "progress": 0.21503,
+      "proud": "idle",
+      "expression": "curious",
+      "reaction": "idle",
+      "tilt": "rotate(-1.4deg)",
+      "typography": {
+        "strong": {
+          "text": "Establish your brand",
+          "fontSize": "17px",
+          "fontWeight": "650",
+          "lineHeight": "22.1px",
+          "display": "block"
+        },
+        "small": {
+          "text": "Give Lunes the context it needs.",
+          "fontSize": "13px",
+          "lineHeight": "18.85px",
+          "display": "block",
+          "marginTop": "5px"
+        }
+      },
+      "canvases": 1,
+      "scrollWidth": 1440
+    },
+    {
+      "label": "step_02",
+      "t": 13969,
+      "wall": 1797762476176,
+      "y": 6438,
+      "phase": "guide-idle",
+      "hop": "settled",
+      "scenario": 0,
+      "step": 1,
+      "state": "playing",
+      "playing": "true",
+      "completed": "false",
+      "progress": 0.35841,
+      "proud": "idle",
+      "expression": "focused",
+      "reaction": "idle",
+      "tilt": "",
+      "typography": {
+        "strong": {
+          "text": "Establish your brand",
+          "fontSize": "17px",
+          "fontWeight": "650",
+          "lineHeight": "22.1px",
+          "display": "block"
+        },
+        "small": {
+          "text": "Give Lunes the context it needs.",
+          "fontSize": "13px",
+          "lineHeight": "18.85px",
+          "display": "block",
+          "marginTop": "5px"
+        }
+      },
+      "canvases": 1,
+      "scrollWidth": 1440
+    },
+    {
+      "label": "step_03",
+      "t": 18177,
+      "wall": 1797762480384,
+      "y": 6438,
+      "phase": "guide-idle",
+      "hop": "settled",
+      "scenario": 0,
+      "step": 2,
+      "state": "playing",
+      "playing": "true",
+      "completed": "false",
+      "progress": 0.69259,
+      "proud": "idle",
+      "expression": "curious",
+      "reaction": "idle",
+      "tilt": "rotate(1.4deg)",
+      "typography": {
+        "strong": {
+          "text": "Establish your brand",
+          "fontSize": "17px",
+          "fontWeight": "650",
+          "lineHeight": "22.1px",
+          "display": "block"
+        },
+        "small": {
+          "text": "Give Lunes the context it needs.",
+          "fontSize": "13px",
+          "lineHeight": "18.85px",
+          "display": "block",
+          "marginTop": "5px"
+        }
+      },
+      "canvases": 1,
+      "scrollWidth": 1440
+    },
+    {
+      "label": "complete_proud",
+      "t": 22388,
+      "wall": 1797762484595,
+      "y": 6438,
+      "phase": "guide-idle",
+      "hop": "settled",
+      "scenario": 0,
+      "step": 2,
+      "state": "complete",
+      "playing": "false",
+      "completed": "true",
+      "progress": 1,
+      "proud": "active",
+      "expression": "proud",
+      "reaction": "idle",
+      "tilt": "rotate(1.4deg)",
+      "typography": {
+        "strong": {
+          "text": "Establish your brand",
+          "fontSize": "17px",
+          "fontWeight": "650",
+          "lineHeight": "22.1px",
+          "display": "block"
+        },
+        "small": {
+          "text": "Give Lunes the context it needs.",
+          "fontSize": "13px",
+          "lineHeight": "18.85px",
+          "display": "block",
+          "marginTop": "5px"
+        }
+      },
+      "canvases": 1,
+      "scrollWidth": 1440
+    },
+    {
+      "label": "complete_relaxed",
+      "t": 23797,
+      "wall": 1797762486003,
+      "y": 6438,
+      "phase": "guide-idle",
+      "hop": "settled",
+      "scenario": 0,
+      "step": 2,
+      "state": "complete",
+      "playing": "false",
+      "completed": "true",
+      "progress": 1,
+      "proud": "idle",
+      "expression": "curious",
+      "reaction": "idle",
+      "tilt": "rotate(1.4deg)",
+      "typography": {
+        "strong": {
+          "text": "Establish your brand",
+          "fontSize": "17px",
+          "fontWeight": "650",
+          "lineHeight": "22.1px",
+          "display": "block"
+        },
+        "small": {
+          "text": "Give Lunes the context it needs.",
+          "fontSize": "13px",
+          "lineHeight": "18.85px",
+          "display": "block",
+          "marginTop": "5px"
+        }
+      },
+      "canvases": 1,
+      "scrollWidth": 1440
+    }
+  ],
+  "recording": {
+    "frames": 816,
+    "wallMs": 17222,
+    "bytes": 160205,
+    "file": "task-009a-how-it-works.mp4"
+  },
+  "environment": {
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "webgl2": true,
+    "gpuVendor": "Google Inc. (Intel)",
+    "gpuRenderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+    "viewport": [
+      1440,
+      900
+    ],
+    "devicePixelRatio": 1
+  },
+  "errors": [],
+  "geom": {
+    "guideY": 6438,
+    "selectorTop": 6921,
+    "vh": 900,
+    "maxScroll": 6704
+  },
+  "probe": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1440,
+        "height": 900,
+        "r_frame_rate": "30/1",
+        "nb_frames": "544"
+      }
+    ],
+    "format": {
+      "duration": "18.133333",
+      "size": "160205"
+    }
+  }
+}

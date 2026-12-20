@@ -1,0 +1,27 @@
+{
+  "args": [
+    "--ignore-gpu-blocklist",
+    "--use-gl=angle",
+    "--use-angle=gl",
+    "--enable-gpu"
+  ],
+  "headless": true,
+  "info": {
+    "webgl2": true,
+    "webgl1": true,
+    "vendor": "Google Inc. (Intel)",
+    "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "glsl": "WebGL GLSL ES 3.00 (OpenGL ES GLSL ES 3.0 Chromium)",
+    "maxTex": 16384,
+    "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "hc": 4
+  }
+}
+sysinfo error TypeError: Failed to parse URL from http://127.0.0.1:undefined/json/version
+chromeGpu {
+  "features": [],
+  "headings": [],
+  "graphics": [],
+  "bodySample": ""
+}

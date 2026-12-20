@@ -1,0 +1,26 @@
+Generated: 2026-12-20T10:29:09.281Z
+HEAD: 80fa1ab87bab2e52b1ae4534b7ff67007444c7c9
+git status:
+   M src/lib/motion/how-it-works.ts
+  ?? docs/evidence/task-009a/
+  ?? docs/task-009a/
+  ?? src/lib/motion/how-it-works-clock.ts
+
+Checks:
+PASS head_matches_approved_baseline
+PASS git_scope_only_expected_paths
+PASS protected_baseline_only_expected_change
+PASS baseline_source_dependencies_and_section_unchanged
+PASS public_assets_unchanged
+PASS approved_reference_unchanged
+PASS no_reference_leak_in_public_or_dist
+PASS ember_trace_absent_in_implementation
+PASS no_production_diagnostic_controls
+PASS dist_contains_only_production_outputs
+
+Protected baseline files: 703; changed expected: src/lib/motion/how-it-works.ts
+Public assets checked: 14; reference SHA-256: 3d9f11de5c3267e77371dc9d2aae0f0809e39a8f8ee27a67bced108bb933ad8b
+Reference leak scan: 18 shipped text files, 0 leaks
+Dist files: 22
+Diff stat: src/lib/motion/how-it-works.ts | 268 +++++++++++++++++++++++++----------------
+ 1 file changed, 163 insertions(+), 105 deletions(-)

@@ -1,0 +1,11 @@
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Model name:                              Intel(R) Core(TM) i3-7020U CPU @ 2.30GHz
+Thread(s) per core:                      2
+Core(s) per socket:                      2
+CPU(s) scaling MHz:                      74%
+NUMA node0 CPU(s):                       0-3
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       3.5Gi       552Mi       256Mi       4.2Gi       4.2Gi
+Swap:          4.0Gi       558Mi       3.5Gi
+Google Chrome 159.0.8154.107

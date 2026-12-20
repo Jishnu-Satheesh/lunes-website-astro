@@ -1,0 +1,306 @@
+{
+  "generatedAt": "2026-12-20T10:29:09.281Z",
+  "checks": {
+    "head_matches_approved_baseline": {
+      "pass": true,
+      "detail": {
+        "head": "80fa1ab87bab2e52b1ae4534b7ff67007444c7c9",
+        "expectedHead": "80fa1ab87bab2e52b1ae4534b7ff67007444c7c9"
+      }
+    },
+    "git_scope_only_expected_paths": {
+      "pass": true,
+      "detail": {
+        "status": [
+          " M src/lib/motion/how-it-works.ts",
+          "?? docs/evidence/task-009a/",
+          "?? docs/task-009a/",
+          "?? src/lib/motion/how-it-works-clock.ts"
+        ],
+        "unexpectedStatus": []
+      }
+    },
+    "protected_baseline_only_expected_change": {
+      "pass": true,
+      "detail": {
+        "total": 703,
+        "changedPaths": [
+          "src/lib/motion/how-it-works.ts"
+        ],
+        "unexpectedChanged": [],
+        "missing": []
+      }
+    },
+    "baseline_source_dependencies_and_section_unchanged": {
+      "pass": true,
+      "detail": {
+        "sourceResults": {
+          "package.json": {
+            "expected": "7235d27c580e56aec7d849c2a9b7998805ea813d8b52733b59e04bfd95b223b5",
+            "actual": "7235d27c580e56aec7d849c2a9b7998805ea813d8b52733b59e04bfd95b223b5",
+            "match": true
+          },
+          "pnpm-lock.yaml": {
+            "expected": "d82a79b34132f92f249fc8b760e4b37e318e50a87089413e4c146ef78bc13ce2",
+            "actual": "d82a79b34132f92f249fc8b760e4b37e318e50a87089413e4c146ef78bc13ce2",
+            "match": true
+          },
+          "src/components/sections/HowItWorks.astro": {
+            "expected": "98363eaf11ec04d6142341ad240c4c933b57f68acbed66b9dbd52bbb45935466",
+            "actual": "98363eaf11ec04d6142341ad240c4c933b57f68acbed66b9dbd52bbb45935466",
+            "match": true
+          },
+          "src/lib/motion/how-it-works.ts": {
+            "expected": "e519acf11b0b5bfd524dd2205602ace48c38884af78dcc95483a272729c14a30",
+            "actual": "f0aabb966da9b1b0abeb45e70f5145e19bb1458512fb2081b8b22d84a4c26c0e",
+            "match": false
+          },
+          "src/lib/mascot/how-it-works-adapter.ts": {
+            "expected": "ab237a40c9810bd7f54b9cfb72d615f29cbc5e10eab35d493af100ef388b0ba4",
+            "actual": "ab237a40c9810bd7f54b9cfb72d615f29cbc5e10eab35d493af100ef388b0ba4",
+            "match": true
+          },
+          "src/lib/mascot/mascot-journey-controller.ts": {
+            "expected": "df7a77a45fcb22fd2bd7772466e811a989b53cc846c5ccde1ff2bc97f0a77675",
+            "actual": "df7a77a45fcb22fd2bd7772466e811a989b53cc846c5ccde1ff2bc97f0a77675",
+            "match": true
+          },
+          "src/pages/index.astro": {
+            "expected": "0b72240134d986ea9146cba41ffc92a018cbc1f94afdb004ae3eb160db6b133f",
+            "actual": "0b72240134d986ea9146cba41ffc92a018cbc1f94afdb004ae3eb160db6b133f",
+            "match": true
+          }
+        },
+        "unexpectedSourceChanged": []
+      }
+    },
+    "public_assets_unchanged": {
+      "pass": true,
+      "detail": {
+        "count": 14,
+        "changed": []
+      }
+    },
+    "approved_reference_unchanged": {
+      "pass": true,
+      "detail": {
+        "path": "references/lunes-how-it-works-concept-03.html",
+        "expected": "3d9f11de5c3267e77371dc9d2aae0f0809e39a8f8ee27a67bced108bb933ad8b",
+        "actual": "3d9f11de5c3267e77371dc9d2aae0f0809e39a8f8ee27a67bced108bb933ad8b",
+        "match": true
+      }
+    },
+    "no_reference_leak_in_public_or_dist": {
+      "pass": true,
+      "detail": {
+        "scannedFiles": 18,
+        "markersChecked": [
+          "lunes-how-it-works-concept-03",
+          "Lunes — How It Works Concept 03",
+          "Private creative study · blank product surfaces",
+          "Previous section · Product Lens context",
+          "Your marketing, in focus."
+        ],
+        "leaks": []
+      }
+    },
+    "ember_trace_absent_in_implementation": {
+      "pass": true,
+      "detail": {
+        "src/components/sections/HowItWorks.astro": {
+          "hits": {},
+          "progressVarCount": 1,
+          "svgElementCount": 0
+        },
+        "src/lib/motion/how-it-works.ts": {
+          "hits": {},
+          "progressVarCount": 2,
+          "svgElementCount": 0
+        },
+        "src/lib/motion/how-it-works-clock.ts": {
+          "hits": {},
+          "progressVarCount": 0,
+          "svgElementCount": 0
+        }
+      }
+    },
+    "no_production_diagnostic_controls": {
+      "pass": true,
+      "detail": {
+        "src/lib/motion/how-it-works.ts": [],
+        "src/lib/motion/how-it-works-clock.ts": []
+      }
+    },
+    "dist_contains_only_production_outputs": {
+      "pass": true,
+      "detail": {
+        "count": 22,
+        "unexpectedDist": []
+      }
+    }
+  },
+  "details": {
+    "head": "80fa1ab87bab2e52b1ae4534b7ff67007444c7c9",
+    "gitStatus": [
+      " M src/lib/motion/how-it-works.ts",
+      "?? docs/evidence/task-009a/",
+      "?? docs/task-009a/",
+      "?? src/lib/motion/how-it-works-clock.ts"
+    ],
+    "protectedBaseline": {
+      "total": 703,
+      "changed": [
+        {
+          "path": "src/lib/motion/how-it-works.ts",
+          "expected": "e519acf11b0b5bfd524dd2205602ace48c38884af78dcc95483a272729c14a30",
+          "actual": "f0aabb966da9b1b0abeb45e70f5145e19bb1458512fb2081b8b22d84a4c26c0e"
+        }
+      ],
+      "missing": []
+    },
+    "reference": {
+      "path": "references/lunes-how-it-works-concept-03.html",
+      "expected": "3d9f11de5c3267e77371dc9d2aae0f0809e39a8f8ee27a67bced108bb933ad8b",
+      "actual": "3d9f11de5c3267e77371dc9d2aae0f0809e39a8f8ee27a67bced108bb933ad8b",
+      "match": true
+    },
+    "referenceLeakScan": {
+      "scannedFiles": 18,
+      "markersChecked": [
+        "lunes-how-it-works-concept-03",
+        "Lunes — How It Works Concept 03",
+        "Private creative study · blank product surfaces",
+        "Previous section · Product Lens context",
+        "Your marketing, in focus."
+      ],
+      "leaks": []
+    },
+    "emberScan": {
+      "src/components/sections/HowItWorks.astro": {
+        "hits": {},
+        "progressVarCount": 1,
+        "svgElementCount": 0
+      },
+      "src/lib/motion/how-it-works.ts": {
+        "hits": {},
+        "progressVarCount": 2,
+        "svgElementCount": 0
+      },
+      "src/lib/motion/how-it-works-clock.ts": {
+        "hits": {},
+        "progressVarCount": 0,
+        "svgElementCount": 0
+      }
+    },
+    "diagnosticsScan": {
+      "src/lib/motion/how-it-works.ts": [],
+      "src/lib/motion/how-it-works-clock.ts": []
+    },
+    "dist": {
+      "count": 22,
+      "files": [
+        {
+          "path": "_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.Chvhk-g4.js",
+          "bytes": 13395
+        },
+        {
+          "path": "_astro/Hero.astro_astro_type_script_index_0_lang.DX-GPyqb.js",
+          "bytes": 146
+        },
+        {
+          "path": "_astro/HowItWorks.astro_astro_type_script_index_0_lang.D2ZnGNJq.js",
+          "bytes": 21788
+        },
+        {
+          "path": "_astro/ProductTabs.astro_astro_type_script_index_0_lang.DTvTObSt.js",
+          "bytes": 8628
+        },
+        {
+          "path": "_astro/hero-motion.DAzxlxnF.js",
+          "bytes": 74988
+        },
+        {
+          "path": "_astro/index.C3VTteaH.css",
+          "bytes": 56177
+        },
+        {
+          "path": "_astro/runtime.DsngYzVk.js",
+          "bytes": 668735
+        },
+        {
+          "path": "favicon.ico",
+          "bytes": 655
+        },
+        {
+          "path": "favicon.svg",
+          "bytes": 749
+        },
+        {
+          "path": "fonts/museomoderno-OFL.txt",
+          "bytes": 4398
+        },
+        {
+          "path": "fonts/museomoderno-latin-ext.woff2",
+          "bytes": 24120
+        },
+        {
+          "path": "fonts/museomoderno-latin.woff2",
+          "bytes": 30700
+        },
+        {
+          "path": "fonts/museomoderno-vietnamese.woff2",
+          "bytes": 7816
+        },
+        {
+          "path": "fonts/tasaorbiter-OFL.txt",
+          "bytes": 4424
+        },
+        {
+          "path": "fonts/tasaorbiter-latin-ext.woff2",
+          "bytes": 14912
+        },
+        {
+          "path": "fonts/tasaorbiter-latin.woff2",
+          "bytes": 31324
+        },
+        {
+          "path": "index.html",
+          "bytes": 41400
+        },
+        {
+          "path": "mascot/lunes-clips-v1.json",
+          "bytes": 629759
+        },
+        {
+          "path": "mascot/lunes-fallback-256.png",
+          "bytes": 34771
+        },
+        {
+          "path": "mascot/lunes-fallback-512.png",
+          "bytes": 124141
+        },
+        {
+          "path": "mascot/lunes-mascot-v1.glb",
+          "bytes": 1343720
+        },
+        {
+          "path": "mascot/lunes-rig-v1.json",
+          "bytes": 5838
+        }
+      ],
+      "unexpectedDist": []
+    },
+    "diffStat": "src/lib/motion/how-it-works.ts | 268 +++++++++++++++++++++++++----------------\n 1 file changed, 163 insertions(+), 105 deletions(-)",
+    "newClockModule": {
+      "path": "src/lib/motion/how-it-works-clock.ts",
+      "bytes": 7497,
+      "sha256": "26c19686f457512ca9d06f35b095b8c8d2b0443814f5417559caee8f3a640c0f"
+    },
+    "changedHowItWorks": {
+      "path": "src/lib/motion/how-it-works.ts",
+      "bytes": 50561,
+      "sha256": "f0aabb966da9b1b0abeb45e70f5145e19bb1458512fb2081b8b22d84a4c26c0e",
+      "baselineSha256": "e519acf11b0b5bfd524dd2205602ace48c38884af78dcc95483a272729c14a30"
+    }
+  }
+}

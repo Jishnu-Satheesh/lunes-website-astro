@@ -22,9 +22,14 @@ import {
   type HowItWorksMascotState,
   type HowItWorksStateSnapshot,
 } from '../mascot/how-it-works-adapter';
+import {
+  EligiblePlaybackClock,
+  getPlaybackPosition,
+  getStepStartMs,
+  resolvePlaybackAdvance,
+  type PlaybackPosition,
+} from './how-it-works-clock';
 
-const STEP_DURATION_MS = 4200;
-const MAX_FRAME_DELTA_MS = 70;
 const TABLIST_LABEL = 'Marketing journeys';
 const FINE_POINTER_QUERY = '(hover: hover) and (pointer: fine)';
 const MOBILE_QUERY = '(max-width: 640px)';
@@ -52,10 +57,6 @@ function setAttributeIfChanged(
   value: string,
 ): void {
   if (element.getAttribute(name) !== value) element.setAttribute(name, value);
-}
-
-function clamp01(value: number): number {
-  return Math.min(1, Math.max(0, value));
 }
 
 function mirrorScopedAttributes(source: HTMLElement, target: HTMLElement): void {
@@ -162,7 +163,7 @@ export function initHowItWorks(): HowItWorksController {
   let pausedByUser = false;
   let sequence = 0;
   let rafId = 0;
-  let lastFrameTs = 0;
+  const playbackClock = new EligiblePlaybackClock();
 
   let modeState: ModeState = readFallbackState();
   let coordinatorRef: MotionCoordinator | null = null;
@@ -216,8 +217,16 @@ export function initHowItWorks(): HowItWorksController {
   const isManualMode = (): boolean =>
     modeState.mode === 'reduced' || modeState.mode === 'off';
 
+  function syncPlaybackFromClock(): PlaybackPosition {
+    const position = playbackClock.position();
+    step = position.step;
+    elapsed = position.elapsed;
+    completed = position.completed;
+    return position;
+  }
+
   const computeProgress = (): number =>
-    clamp01((step + elapsed / STEP_DURATION_MS) / 3);
+    getPlaybackPosition(playbackClock.totalElapsed).progress;
 
   const notify = (event: HowItWorksAdapterEvent): void => {
     if (disposed) return;
@@ -282,8 +291,10 @@ export function initHowItWorks(): HowItWorksController {
     tab.dataset.howScenario = String(i);
     const strong = document.createElement('strong');
     strong.textContent = journeyNames[i];
+    mirrorScopedAttributes(section, strong);
     const small = document.createElement('small');
     small.textContent = journeySupports[i];
+    mirrorScopedAttributes(section, small);
     tab.append(strong, document.createTextNode(' '), small);
 
     const action = document.createElement('span');
@@ -421,9 +432,9 @@ export function initHowItWorks(): HowItWorksController {
 
   // --- Geometry cache and adapter -------------------------------------------
 
-  function computeGeometry(): HowItWorksGeometry | null {
+  function computeGeometry(stepOverride: number = step): HowItWorksGeometry | null {
     if (disposed) return null;
-    if (geometryCache) return geometryCache;
+    if (stepOverride === step && geometryCache) return geometryCache;
     const scrollX = window.scrollX || 0;
     const scrollY = window.scrollY || 0;
     const vw = window.innerWidth || document.documentElement.clientWidth || 0;
@@ -445,8 +456,8 @@ export function initHowItWorks(): HowItWorksController {
       const rect = headerElement.getBoundingClientRect();
       if (rect.height > 0) headerClearance = Math.max(0, rect.bottom);
     }
-    const activeStep = stepEls[scenario]?.[step] ?? null;
-    const activeDemo = demoEls[scenario]?.[step] ?? null;
+    const activeStep = stepEls[scenario]?.[stepOverride] ?? null;
+    const activeDemo = demoEls[scenario]?.[stepOverride] ?? null;
     const selectedTab = tabs[scenario] ?? null;
     const stepRect = activeStep?.getBoundingClientRect();
     const demoRect = activeDemo?.getBoundingClientRect();
@@ -489,7 +500,7 @@ export function initHowItWorks(): HowItWorksController {
       selectedScenarioWidth: tabRect ? tabRect.width : 0,
       selectedScenarioHeight: tabRect ? tabRect.height : 0,
     };
-    geometryCache = geometry;
+    if (stepOverride === step) geometryCache = geometry;
     return geometry;
   }
 
@@ -497,8 +508,8 @@ export function initHowItWorks(): HowItWorksController {
     geometryCache = null;
   };
 
-  function isActiveStepVisible(): boolean {
-    const geometry = computeGeometry();
+  function isStepVisible(stepIndex: number): boolean {
+    const geometry = computeGeometry(stepIndex);
     if (!geometry || geometry.activeStepHeight <= 0) return false;
     const scrollY = window.scrollY || window.pageYOffset || 0;
     const top = geometry.activeStepDocTop - scrollY;
@@ -507,6 +518,10 @@ export function initHowItWorks(): HowItWorksController {
       bottom > geometry.headerClearance + 12 &&
       top < geometry.vh - 36
     );
+  }
+
+  function isActiveStepVisible(): boolean {
+    return isStepVisible(step);
   }
 
   function getActiveStepRectFromCache(): DOMRect | null {
@@ -679,8 +694,77 @@ export function initHowItWorks(): HowItWorksController {
     status!.textContent = text;
   }
 
-  function updateStateSnapshot(options: { announce?: boolean; geometryChanged?: boolean } = {}): boolean {
+  interface PlaybackClockChange {
+    stepChanged: boolean;
+    completedNow: boolean;
+    heldAtBoundary: boolean;
+    totalChanged: boolean;
+  }
+
+  /**
+   * Commit any pending eligible interval up to `now` using the authoritative
+   * logical clock, resolving crossed step boundaries against current geometry.
+   * DOM sync happens here; state snapshot/datasets/events/announcements are
+   * applied once by updateStateSnapshot afterwards.
+   */
+  function reconcilePlaybackClock(now: number): PlaybackClockChange {
+    const change: PlaybackClockChange = {
+      stepChanged: false,
+      completedNow: false,
+      heldAtBoundary: false,
+      totalChanged: false,
+    };
+    if (!playbackClock.isRunning) return change;
+    const beforeTotal = playbackClock.totalElapsed;
+    const candidateTotal = playbackClock.peek(now);
+    const resolution = resolvePlaybackAdvance(
+      beforeTotal,
+      candidateTotal,
+      isStepVisible,
+    );
+
+    if (resolution.heldAtBoundary) {
+      playbackClock.hold(resolution.totalElapsed);
+      syncPlaybackFromClock();
+      change.heldAtBoundary = true;
+      change.stepChanged = resolution.stepChanged;
+      change.totalChanged = playbackClock.totalElapsed !== beforeTotal;
+      if (resolution.stepChanged) {
+        invalidateGeometry();
+        syncSelectionDom();
+      }
+      return change;
+    }
+
+    if (resolution.completedNow) {
+      playbackClock.finish();
+      syncPlaybackFromClock();
+      intent = false;
+      pausedByUser = false;
+      change.completedNow = true;
+      change.stepChanged = resolution.stepChanged;
+      change.totalChanged = playbackClock.totalElapsed !== beforeTotal;
+      if (resolution.stepChanged) invalidateGeometry();
+      syncSelectionDom();
+      return change;
+    }
+
+    playbackClock.advance(now, resolution.totalElapsed);
+    syncPlaybackFromClock();
+    change.stepChanged = resolution.stepChanged;
+    change.totalChanged = playbackClock.totalElapsed !== beforeTotal;
+    if (resolution.stepChanged) {
+      invalidateGeometry();
+      syncSelectionDom();
+    }
+    return change;
+  }
+
+  function updateStateSnapshot(
+    options: { announce?: boolean; geometryChanged?: boolean; now?: number } = {},
+  ): boolean {
     if (disposed) return false;
+    const now = options.now ?? performance.now();
     const previous = {
       scenario: stateSnapshot.scenario,
       step: stateSnapshot.step,
@@ -694,6 +778,7 @@ export function initHowItWorks(): HowItWorksController {
       userPaused: stateSnapshot.userPaused,
       progress: stateSnapshot.progress,
     };
+    const clockChange = reconcilePlaybackClock(now);
     const activeStepVisible = isActiveStepVisible();
     const manual = isManualMode();
     const documentOk = modeState.documentVisible && !document.hidden;
@@ -702,7 +787,10 @@ export function initHowItWorks(): HowItWorksController {
     const playing = intent && eligible && !manual;
     const suspended = intent && !playing && !manual;
     const userPaused = !intent && pausedByUser && !completed && !manual;
-    const progress = computeProgress();
+    if (playing) playbackClock.open(now);
+    else playbackClock.close(now);
+    const position = syncPlaybackFromClock();
+    const progress = position.progress;
 
     stateSnapshot.scenario = scenario;
     stateSnapshot.step = step;
@@ -718,6 +806,9 @@ export function initHowItWorks(): HowItWorksController {
     stateSnapshot.activeStepVisible = activeStepVisible;
     stateSnapshot.sequence = sequence;
 
+    if (clockChange.totalChanged || clockChange.stepChanged || clockChange.completedNow) {
+      syncProgressVisual();
+    }
     updateDatasets();
     syncActionDescriptions();
     const meaningfulChange =
@@ -731,6 +822,12 @@ export function initHowItWorks(): HowItWorksController {
       previous.suspended !== suspended ||
       previous.userPaused !== userPaused;
     if (options.announce || meaningfulChange) announceCurrentState();
+
+    if (clockChange.completedNow) {
+      notifyGuideEvent('complete', 'playback');
+    } else if (clockChange.stepChanged) {
+      notifyGuideEvent('step', 'playback');
+    }
 
     if (playing) scheduleLoop();
     else stopLoop();
@@ -791,93 +888,56 @@ export function initHowItWorks(): HowItWorksController {
       cancelAnimationFrame(rafId);
       rafId = 0;
     }
-    lastFrameTs = 0;
+    playbackClock.close(performance.now());
+    syncPlaybackFromClock();
   }
 
   function scheduleLoop(): void {
     if (disposed || rafId) return;
-    if (!shouldAdvanceNow()) {
-      lastFrameTs = 0;
-      return;
-    }
-    lastFrameTs = 0;
+    if (!shouldAdvanceNow()) return;
+    playbackClock.open(performance.now());
     rafId = requestAnimationFrame(frame);
   }
 
-  function frame(now: number): void {
+  function frame(_rafTimestamp: number): void {
     rafId = 0;
     if (disposed) return;
+    const now = performance.now();
     if (!shouldAdvanceNow()) {
-      lastFrameTs = 0;
-      updateStateSnapshot();
+      updateStateSnapshot({ now });
       return;
     }
-    const delta = lastFrameTs
-      ? Math.min(MAX_FRAME_DELTA_MS, Math.max(0, now - lastFrameTs))
-      : 0;
-    lastFrameTs = now;
-
-    let completedNow = false;
-    if (delta > 0) {
-      let nextElapsed = elapsed + delta;
-      let stepChanged = false;
-
-      if (step < 2 && nextElapsed >= STEP_DURATION_MS) {
-        // Preserve the small remainder across the boundary so progress never
-        // steps backwards or stalls at a third.
-        const carry = nextElapsed - STEP_DURATION_MS;
-        step += 1;
-        elapsed = Math.min(carry, STEP_DURATION_MS - 0.001);
-        stepChanged = true;
-        invalidateGeometry();
-        syncSelectionDom();
-        stateSnapshot.elapsed = elapsed;
-        stateSnapshot.step = step;
-        stateSnapshot.progress = computeProgress();
-        stateSnapshot.playing = true;
-        updateDatasets();
-        notifyGuideEvent('step', 'playback');
-        announceCurrentState();
-      } else if (step === 2 && nextElapsed >= STEP_DURATION_MS) {
-        elapsed = STEP_DURATION_MS;
-        completed = true;
-        intent = false;
-        pausedByUser = false;
-        completedNow = true;
-        syncSelectionDom();
-        stateSnapshot.elapsed = elapsed;
-        stateSnapshot.step = step;
-        stateSnapshot.completed = true;
-        stateSnapshot.intent = false;
-        stateSnapshot.playing = false;
-        stateSnapshot.suspended = false;
-        stateSnapshot.userPaused = false;
-        stateSnapshot.progress = 1;
-        updateDatasets();
-        notifyGuideEvent('complete', 'playback');
-        announceCurrentState();
-      } else {
-        elapsed = nextElapsed;
-      }
-
-      if (!completedNow) {
-        stateSnapshot.elapsed = elapsed;
-        stateSnapshot.step = step;
-        stateSnapshot.progress = computeProgress();
-        syncProgressVisual();
-      }
-      if (stepChanged) {
-        // Progress write above already reflects the new third's start; make
-        // sure all inactive tabs stay at 0 and the selected one matches.
-        syncProgressVisual();
-      }
+    if (!playbackClock.isRunning) {
+      playbackClock.open(now);
+      rafId = requestAnimationFrame(frame);
+      return;
     }
-
-    if (!completedNow && shouldAdvanceNow()) {
+    const candidateTotal = playbackClock.peek(now);
+    const resolution = resolvePlaybackAdvance(
+      playbackClock.totalElapsed,
+      candidateTotal,
+      isStepVisible,
+    );
+    if (
+      resolution.heldAtBoundary ||
+      resolution.completedNow ||
+      resolution.stepChanged
+    ) {
+      // Resolve boundary/completion transitions through the single snapshot
+      // path so DOM, accessibility status, events and scheduling update once.
+      updateStateSnapshot({ now });
+      return;
+    }
+    playbackClock.advance(now, resolution.totalElapsed);
+    syncPlaybackFromClock();
+    stateSnapshot.elapsed = elapsed;
+    stateSnapshot.step = step;
+    stateSnapshot.progress = resolution.position.progress;
+    syncProgressVisual();
+    if (shouldAdvanceNow()) {
       rafId = requestAnimationFrame(frame);
     } else {
-      lastFrameTs = 0;
-      updateStateSnapshot();
+      updateStateSnapshot({ now });
     }
   }
 
@@ -893,18 +953,17 @@ export function initHowItWorks(): HowItWorksController {
     if (index === scenario) {
       if (manual) return;
       if (intent) {
-        // Explicit user pause retains elapsed position.
+        // Explicit user pause retains elapsed position; updateStateSnapshot
+        // commits the eligible interval up to this pause boundary and closes it.
         intent = false;
         pausedByUser = true;
-        stopLoop();
         updateStateSnapshot({ announce: true });
         return;
       }
       if (completed) {
         // Replay resets to step 01 and zero fill.
-        completed = false;
-        step = 0;
-        elapsed = 0;
+        playbackClock.setTotal(0);
+        syncPlaybackFromClock();
         pausedByUser = false;
         intent = true;
         invalidateGeometry();
@@ -925,9 +984,8 @@ export function initHowItWorks(): HowItWorksController {
     }
 
     scenario = index;
-    step = 0;
-    elapsed = 0;
-    completed = false;
+    playbackClock.setTotal(0);
+    syncPlaybackFromClock();
     pausedByUser = false;
     intent = !manual;
     invalidateGeometry();
@@ -946,9 +1004,8 @@ export function initHowItWorks(): HowItWorksController {
     const manual = isManualMode();
     const previousStep = step;
     const wasCompleted = completed;
-    step = index;
-    elapsed = 0;
-    completed = false;
+    playbackClock.setTotal(getStepStartMs(index));
+    syncPlaybackFromClock();
     pausedByUser = false;
     intent = !manual;
     invalidateGeometry();
@@ -1112,25 +1169,26 @@ export function initHowItWorks(): HowItWorksController {
     const visibilityChanged = next.documentVisible !== modeState.documentVisible;
     if (!modeChanged && !pausedChanged && !visibilityChanged) return;
     const wasManual = isManualMode();
+    const staticStep = step;
     modeState = next;
     const nowManual = isManualMode();
     if (nowManual) {
       // Reduced/off: manual selection only, immediate static selection/fill.
+      // Preserve the active step but reset local progress/elapsed to its start.
       intent = false;
       pausedByUser = false;
-      elapsed = 0;
-      completed = false;
-      stopLoop();
+      playbackClock.setTotal(getStepStartMs(staticStep));
+      syncPlaybackFromClock();
       syncSelectionDom();
     } else if (wasManual && !nowManual) {
       // Never auto-resume after leaving reduced/off.
       intent = false;
       pausedByUser = false;
-      elapsed = 0;
+      playbackClock.setTotal(getStepStartMs(staticStep));
+      syncPlaybackFromClock();
       syncSelectionDom();
     }
     updateStateSnapshot();
-    if (pausedChanged || visibilityChanged) stopLoop();
     if (shouldAdvanceNow()) scheduleLoop();
     if (autoplayPending) evaluateAutoplay();
   }

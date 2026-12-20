@@ -1,0 +1,8 @@
+$ pnpm check
+$ astro check
+13:26:47 [types] Generated 167ms
+13:26:48 [check] Getting diagnostics for Astro files in /home/matrix/Documents/lunes-website...
+Result (61 files):
+- 0 errors
+- 0 warnings
+- 0 hints

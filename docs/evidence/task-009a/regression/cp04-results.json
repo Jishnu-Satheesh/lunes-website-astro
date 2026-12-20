@@ -1,0 +1,2814 @@
+{
+  "aristart": {
+    "ready": "true",
+    "enhanced": true,
+    "tablist": {
+      "role": "tablist",
+      "label": "Marketing journeys",
+      "desc": "how-journey-help",
+      "orientation": "vertical",
+      "hidden": false
+    },
+    "tabs": [
+      {
+        "role": "tab",
+        "name": "Establish your brand Give Lunes the context it needs.",
+        "selected": "true",
+        "tabIndex": 0,
+        "controls": "how-scenario-panel-0",
+        "describedby": "how-scenario-action-0",
+        "w": 283.203125,
+        "h": 92,
+        "radius": "18px"
+      },
+      {
+        "role": "tab",
+        "name": "Run a campaign Take an opportunity into action.",
+        "selected": "false",
+        "tabIndex": -1,
+        "controls": "how-scenario-panel-1",
+        "describedby": "how-scenario-action-1",
+        "w": 283.203125,
+        "h": 92,
+        "radius": "18px"
+      },
+      {
+        "role": "tab",
+        "name": "Learn and improve Make the next decision better informed.",
+        "selected": "false",
+        "tabIndex": -1,
+        "controls": "how-scenario-panel-2",
+        "describedby": "how-scenario-action-2",
+        "w": 283.203125,
+        "h": 92,
+        "radius": "18px"
+      }
+    ],
+    "panels": [
+      {
+        "id": "how-scenario-panel-0",
+        "role": "tabpanel",
+        "labelledby": "how-scenario-tab-0",
+        "hidden": false
+      },
+      {
+        "id": "how-scenario-panel-1",
+        "role": "tabpanel",
+        "labelledby": "how-scenario-tab-1",
+        "hidden": true
+      },
+      {
+        "id": "how-scenario-panel-2",
+        "role": "tabpanel",
+        "labelledby": "how-scenario-tab-2",
+        "hidden": true
+      }
+    ],
+    "captions": [
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "ariaCurrent": "step",
+        "label": "01 Share your business context.",
+        "desc": "how-step-copy-0-0",
+        "h": 44
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "ariaCurrent": null,
+        "label": "02 Review your Brand DNA.",
+        "desc": "how-step-copy-0-1",
+        "h": 44
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "ariaCurrent": null,
+        "label": "03 Approve your foundation.",
+        "desc": "how-step-copy-0-2",
+        "h": 44
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "ariaCurrent": null,
+        "label": "01 Find a direction.",
+        "desc": "how-step-copy-1-0",
+        "h": 0
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "ariaCurrent": null,
+        "label": "02 Plan and create.",
+        "desc": "how-step-copy-1-1",
+        "h": 0
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "ariaCurrent": null,
+        "label": "03 Review and approve.",
+        "desc": "how-step-copy-1-2",
+        "h": 0
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "ariaCurrent": null,
+        "label": "01 Observe performance.",
+        "desc": "how-step-copy-2-0",
+        "h": 0
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "ariaCurrent": null,
+        "label": "02 Understand what happened.",
+        "desc": "how-step-copy-2-1",
+        "h": 0
+      },
+      {
+        "tag": "BUTTON",
+        "type": "button",
+        "ariaCurrent": null,
+        "label": "03 Shape the next move.",
+        "desc": "how-step-copy-2-2",
+        "h": 0
+      }
+    ],
+    "activeStep": [
+      "true",
+      "false",
+      "false",
+      "false",
+      "false",
+      "false",
+      "false",
+      "false",
+      "false"
+    ],
+    "help": {
+      "hidden": false,
+      "text": "Select a journey to start its walkthrough. Select the current journey again to pause, resume or replay. Select a step caption to begin from that step. Motion preferences take precedence.",
+      "id": "how-journey-help"
+    },
+    "actions": 3,
+    "statusRole": "status",
+    "statusLive": "polite"
+  },
+  "autoplay": {
+    "scenario": 0,
+    "step": 0,
+    "state": "playing",
+    "playing": true,
+    "suspended": false,
+    "intent": true,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "played",
+    "mode": "expressive",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 0,
+    "progress": [
+      0.02795,
+      0,
+      0
+    ],
+    "selectedTab": 0,
+    "roving": [
+      0,
+      -1,
+      -1
+    ],
+    "panelHidden": [
+      false,
+      true,
+      true
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "Playing Establish your brand. Step 01, Share your business context.",
+    "actions": [
+      "Playing. Activate to pause.",
+      "Select this journey from step 01.",
+      "Select this journey from step 01."
+    ],
+    "scrollY": 6704,
+    "vw": 1440,
+    "vh": 900
+  },
+  "pause": {
+    "paused1": {
+      "scenario": 0,
+      "step": 0,
+      "state": "paused",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": true,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.02869,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Paused Establish your brand. Step 01, Share your business context.",
+      "actions": [
+        "Paused. Activate to resume.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "paused2": {
+      "scenario": 0,
+      "step": 0,
+      "state": "paused",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": true,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.02869,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Paused Establish your brand. Step 01, Share your business context.",
+      "actions": [
+        "Paused. Activate to resume.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "drift": 0
+  },
+  "resume": {
+    "resumed1": {
+      "scenario": 0,
+      "step": 0,
+      "state": "playing",
+      "playing": true,
+      "suspended": false,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.04094,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Playing Establish your brand. Step 01, Share your business context.",
+      "actions": [
+        "Playing. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "resumed2": {
+      "scenario": 0,
+      "step": 0,
+      "state": "playing",
+      "playing": true,
+      "suspended": false,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.08467,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Playing Establish your brand. Step 01, Share your business context.",
+      "actions": [
+        "Playing. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "advance": 0.04373
+  },
+  "switchScenario": {
+    "scenario": 2,
+    "step": 0,
+    "state": "playing",
+    "playing": true,
+    "suspended": false,
+    "intent": true,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "played",
+    "mode": "expressive",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 1,
+    "progress": [
+      0,
+      0,
+      0.01108
+    ],
+    "selectedTab": 2,
+    "roving": [
+      -1,
+      -1,
+      0
+    ],
+    "panelHidden": [
+      true,
+      true,
+      false
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "Playing Learn and improve. Step 01, Observe performance.",
+    "actions": [
+      "Select this journey from step 01.",
+      "Select this journey from step 01.",
+      "Playing. Activate to pause."
+    ],
+    "scrollY": 6704,
+    "vw": 1440,
+    "vh": 900
+  },
+  "switchScenarioAfter": {
+    "scenario": 2,
+    "step": 0,
+    "state": "playing",
+    "playing": true,
+    "suspended": false,
+    "intent": true,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "played",
+    "mode": "expressive",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 1,
+    "progress": [
+      0,
+      0,
+      0.03615
+    ],
+    "selectedTab": 2,
+    "roving": [
+      -1,
+      -1,
+      0
+    ],
+    "panelHidden": [
+      true,
+      true,
+      false
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "Playing Learn and improve. Step 01, Observe performance.",
+    "actions": [
+      "Select this journey from step 01.",
+      "Select this journey from step 01.",
+      "Playing. Activate to pause."
+    ],
+    "scrollY": 6704,
+    "vw": 1440,
+    "vh": 900
+  },
+  "caption2": {
+    "scenario": 2,
+    "step": 1,
+    "state": "playing",
+    "playing": true,
+    "suspended": false,
+    "intent": true,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "played",
+    "mode": "expressive",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 2,
+    "progress": [
+      0,
+      0,
+      0.3424
+    ],
+    "selectedTab": 2,
+    "roving": [
+      -1,
+      -1,
+      0
+    ],
+    "panelHidden": [
+      true,
+      true,
+      false
+    ],
+    "activeStep": 1,
+    "currentCaption": [
+      null,
+      "step",
+      null
+    ],
+    "status": "Playing Learn and improve. Step 02, Understand what happened.",
+    "actions": [
+      "Select this journey from step 01.",
+      "Select this journey from step 01.",
+      "Playing. Activate to pause."
+    ],
+    "scrollY": 6704,
+    "vw": 1440,
+    "vh": 900
+  },
+  "thirdStep": {
+    "start": {
+      "scenario": 2,
+      "step": 2,
+      "state": "playing",
+      "playing": true,
+      "suspended": false,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 3,
+      "progress": [
+        0,
+        0,
+        0.67802
+      ],
+      "selectedTab": 2,
+      "roving": [
+        -1,
+        -1,
+        0
+      ],
+      "panelHidden": [
+        true,
+        true,
+        false
+      ],
+      "activeStep": 2,
+      "currentCaption": [
+        null,
+        null,
+        "step"
+      ],
+      "status": "Playing Learn and improve. Step 03, Shape the next move.",
+      "actions": [
+        "Select this journey from step 01.",
+        "Select this journey from step 01.",
+        "Playing. Activate to pause."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "done": {
+      "scenario": 2,
+      "step": 2,
+      "state": "complete",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": false,
+      "completed": true,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 4,
+      "progress": [
+        0,
+        0,
+        1
+      ],
+      "selectedTab": 2,
+      "roving": [
+        -1,
+        -1,
+        0
+      ],
+      "panelHidden": [
+        true,
+        true,
+        false
+      ],
+      "activeStep": 2,
+      "currentCaption": [
+        null,
+        null,
+        "step"
+      ],
+      "status": "Learn and improve complete. Step 03, Shape the next move. Select the journey to replay from step 01.",
+      "actions": [
+        "Select this journey from step 01.",
+        "Select this journey from step 01.",
+        "Complete. Activate to replay from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    }
+  },
+  "hold": {
+    "scenario": 2,
+    "step": 2,
+    "state": "complete",
+    "playing": false,
+    "suspended": false,
+    "intent": false,
+    "userPaused": false,
+    "completed": true,
+    "activeVisible": true,
+    "autoplay": "played",
+    "mode": "expressive",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 4,
+    "progress": [
+      0,
+      0,
+      1
+    ],
+    "selectedTab": 2,
+    "roving": [
+      -1,
+      -1,
+      0
+    ],
+    "panelHidden": [
+      true,
+      true,
+      false
+    ],
+    "activeStep": 2,
+    "currentCaption": [
+      null,
+      null,
+      "step"
+    ],
+    "status": "Learn and improve complete. Step 03, Shape the next move. Select the journey to replay from step 01.",
+    "actions": [
+      "Select this journey from step 01.",
+      "Select this journey from step 01.",
+      "Complete. Activate to replay from step 01."
+    ],
+    "scrollY": 6704,
+    "vw": 1440,
+    "vh": 900
+  },
+  "replay": {
+    "scenario": 2,
+    "step": 0,
+    "state": "playing",
+    "playing": true,
+    "suspended": false,
+    "intent": true,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "played",
+    "mode": "expressive",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 5,
+    "progress": [
+      0,
+      0,
+      0.01305
+    ],
+    "selectedTab": 2,
+    "roving": [
+      -1,
+      -1,
+      0
+    ],
+    "panelHidden": [
+      true,
+      true,
+      false
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "Playing Learn and improve. Step 01, Observe performance.",
+    "actions": [
+      "Select this journey from step 01.",
+      "Select this journey from step 01.",
+      "Playing. Activate to pause."
+    ],
+    "scrollY": 6704,
+    "vw": 1440,
+    "vh": 900
+  },
+  "spacePause": {
+    "scenario": 2,
+    "step": 0,
+    "state": "paused",
+    "playing": false,
+    "suspended": false,
+    "intent": false,
+    "userPaused": true,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "played",
+    "mode": "expressive",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 5,
+    "progress": [
+      0,
+      0,
+      0.01719
+    ],
+    "selectedTab": 2,
+    "roving": [
+      -1,
+      -1,
+      0
+    ],
+    "panelHidden": [
+      true,
+      true,
+      false
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "Paused Learn and improve. Step 01, Observe performance.",
+    "actions": [
+      "Select this journey from step 01.",
+      "Select this journey from step 01.",
+      "Paused. Activate to resume."
+    ],
+    "scrollY": 6704,
+    "vw": 1440,
+    "vh": 900
+  },
+  "enterResume": {
+    "scenario": 2,
+    "step": 0,
+    "state": "playing",
+    "playing": true,
+    "suspended": false,
+    "intent": true,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "played",
+    "mode": "expressive",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 5,
+    "progress": [
+      0,
+      0,
+      0.02959
+    ],
+    "selectedTab": 2,
+    "roving": [
+      -1,
+      -1,
+      0
+    ],
+    "panelHidden": [
+      true,
+      true,
+      false
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "Playing Learn and improve. Step 01, Observe performance.",
+    "actions": [
+      "Select this journey from step 01.",
+      "Select this journey from step 01.",
+      "Playing. Activate to pause."
+    ],
+    "scrollY": 6704,
+    "vw": 1440,
+    "vh": 900
+  },
+  "arrowDown": {
+    "scenario": 0,
+    "selected": [
+      "true",
+      "false",
+      "false"
+    ],
+    "activeElement": 0,
+    "tabIndex": [
+      0,
+      -1,
+      -1
+    ],
+    "playing": "true"
+  },
+  "home": {
+    "scenario": 0,
+    "activeElement": 0
+  },
+  "errsA": [],
+  "logsA": [],
+  "offscreen": {
+    "offBefore": {
+      "scenario": 0,
+      "step": 0,
+      "state": "playing",
+      "playing": true,
+      "suspended": false,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.05836,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Playing Establish your brand. Step 01, Share your business context.",
+      "actions": [
+        "Playing. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "offAway1": {
+      "scenario": 0,
+      "step": 0,
+      "state": "suspended",
+      "playing": false,
+      "suspended": true,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": false,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.05992,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Establish your brand selected. Playback is waiting for step 01 to come into view.",
+      "actions": [
+        "Playback waiting. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 0,
+      "vw": 1440,
+      "vh": 900
+    },
+    "offAway2": {
+      "scenario": 0,
+      "step": 0,
+      "state": "suspended",
+      "playing": false,
+      "suspended": true,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": false,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.05992,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Establish your brand selected. Playback is waiting for step 01 to come into view.",
+      "actions": [
+        "Playback waiting. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 0,
+      "vw": 1440,
+      "vh": 900
+    },
+    "offBack": {
+      "scenario": 0,
+      "step": 0,
+      "state": "playing",
+      "playing": true,
+      "suspended": false,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.10783,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Playing Establish your brand. Step 01, Share your business context.",
+      "actions": [
+        "Playing. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "awayDrift": 0,
+    "backAdvance": 0.04791,
+    "scrollYAtTop": 0
+  },
+  "reentry": {
+    "pausedStep3": {
+      "scenario": 0,
+      "step": 2,
+      "state": "paused",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": true,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 1,
+      "progress": [
+        0.67663,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 2,
+      "currentCaption": [
+        null,
+        null,
+        "step"
+      ],
+      "status": "Paused Establish your brand. Step 03, Approve your foundation.",
+      "actions": [
+        "Paused. Activate to resume.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "completed": {
+      "scenario": 0,
+      "step": 2,
+      "state": "complete",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": false,
+      "completed": true,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 2,
+      "progress": [
+        1,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 2,
+      "currentCaption": [
+        null,
+        null,
+        "step"
+      ],
+      "status": "Establish your brand complete. Step 03, Approve your foundation. Select the journey to replay from step 01.",
+      "actions": [
+        "Complete. Activate to replay from step 01.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "afterReentry": {
+      "scenario": 0,
+      "step": 2,
+      "state": "complete",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": false,
+      "completed": true,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 2,
+      "progress": [
+        1,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 2,
+      "currentCaption": [
+        null,
+        null,
+        "step"
+      ],
+      "status": "Establish your brand complete. Step 03, Approve your foundation. Select the journey to replay from step 01.",
+      "actions": [
+        "Complete. Activate to replay from step 01.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    }
+  },
+  "errsB": [],
+  "logsB": [],
+  "hidden": {
+    "hidBefore": {
+      "scenario": 0,
+      "step": 0,
+      "state": "playing",
+      "playing": true,
+      "suspended": false,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.0361,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Playing Establish your brand. Step 01, Share your business context.",
+      "actions": [
+        "Playing. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "hid1": {
+      "scenario": 0,
+      "step": 0,
+      "state": "suspended",
+      "playing": false,
+      "suspended": true,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": false,
+      "sequence": 0,
+      "progress": [
+        0.03787,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Establish your brand selected. Playback is waiting for the page to become visible.",
+      "actions": [
+        "Playback waiting. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "hid2": {
+      "scenario": 0,
+      "step": 0,
+      "state": "suspended",
+      "playing": false,
+      "suspended": true,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": false,
+      "sequence": 0,
+      "progress": [
+        0.03787,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Establish your brand selected. Playback is waiting for the page to become visible.",
+      "actions": [
+        "Playback waiting. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "hidBack": {
+      "scenario": 0,
+      "step": 0,
+      "state": "playing",
+      "playing": true,
+      "suspended": false,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.06559,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Playing Establish your brand. Step 01, Share your business context.",
+      "actions": [
+        "Playing. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "hiddenDrift": 0,
+    "resumeAdvance": 0.02772
+  },
+  "errsC": [],
+  "logsC": [],
+  "sharedPause": {
+    "sharedBefore": {
+      "scenario": 0,
+      "step": 0,
+      "state": "playing",
+      "playing": true,
+      "suspended": false,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.02949,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Playing Establish your brand. Step 01, Share your business context.",
+      "actions": [
+        "Playing. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "toggleExists": {
+      "hidden": false,
+      "text": "Pause motion",
+      "pressed": "false"
+    },
+    "sharedPaused1": {
+      "scenario": 0,
+      "step": 0,
+      "state": "suspended",
+      "playing": false,
+      "suspended": true,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": true,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.03129,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Establish your brand selected. Playback is waiting for motion to resume.",
+      "actions": [
+        "Playback waiting. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "rootPaused": "true",
+    "sharedPaused2": {
+      "scenario": 0,
+      "step": 0,
+      "state": "suspended",
+      "playing": false,
+      "suspended": true,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": true,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.03129,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Establish your brand selected. Playback is waiting for motion to resume.",
+      "actions": [
+        "Playback waiting. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "sharedSelect": {
+      "scenario": 1,
+      "step": 0,
+      "state": "suspended",
+      "playing": false,
+      "suspended": true,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": true,
+      "docVisible": true,
+      "sequence": 1,
+      "progress": [
+        0,
+        0,
+        0
+      ],
+      "selectedTab": 1,
+      "roving": [
+        -1,
+        0,
+        -1
+      ],
+      "panelHidden": [
+        true,
+        false,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Run a campaign selected. Playback is waiting for motion to resume.",
+      "actions": [
+        "Select this journey from step 01.",
+        "Playback waiting. Activate to pause.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "sharedResumed": {
+      "scenario": 1,
+      "step": 0,
+      "state": "playing",
+      "playing": true,
+      "suspended": false,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "played",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 1,
+      "progress": [
+        0,
+        0.02797,
+        0
+      ],
+      "selectedTab": 1,
+      "roving": [
+        -1,
+        0,
+        -1
+      ],
+      "panelHidden": [
+        true,
+        false,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Playing Run a campaign. Step 01, Find a direction.",
+      "actions": [
+        "Select this journey from step 01.",
+        "Playing. Activate to pause.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6704,
+      "vw": 1440,
+      "vh": 900
+    },
+    "drift": 0
+  },
+  "errsD": [],
+  "logsD": [],
+  "quietIdle": {
+    "scenario": 0,
+    "step": 0,
+    "state": "ready",
+    "playing": false,
+    "suspended": false,
+    "intent": false,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "skipped",
+    "mode": "quiet",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 0,
+    "progress": [
+      0,
+      0,
+      0
+    ],
+    "selectedTab": 0,
+    "roving": [
+      0,
+      -1,
+      -1
+    ],
+    "panelHidden": [
+      false,
+      true,
+      true
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "Establish your brand selected. Step 01, Share your business context.",
+    "actions": [
+      "Ready. Activate to play.",
+      "Select this journey from step 01.",
+      "Select this journey from step 01."
+    ],
+    "scrollY": 6704,
+    "vw": 1440,
+    "vh": 900
+  },
+  "quietStarted": {
+    "scenario": 0,
+    "step": 0,
+    "state": "playing",
+    "playing": true,
+    "suspended": false,
+    "intent": true,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "skipped",
+    "mode": "quiet",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 0,
+    "progress": [
+      0.03996,
+      0,
+      0
+    ],
+    "selectedTab": 0,
+    "roving": [
+      0,
+      -1,
+      -1
+    ],
+    "panelHidden": [
+      false,
+      true,
+      true
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "Playing Establish your brand. Step 01, Share your business context.",
+    "actions": [
+      "Playing. Activate to pause.",
+      "Select this journey from step 01.",
+      "Select this journey from step 01."
+    ],
+    "scrollY": 6704,
+    "vw": 1440,
+    "vh": 900
+  },
+  "off": {
+    "idle": {
+      "scenario": 0,
+      "step": 0,
+      "state": "static",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "skipped",
+      "mode": "off",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Motion static. Establish your brand, step 01, Share your business context. Select a journey or step to review.",
+      "actions": [
+        "Motion static. This journey is selected.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 5694,
+      "vw": 1440,
+      "vh": 900
+    },
+    "clicked": {
+      "scenario": 0,
+      "step": 0,
+      "state": "static",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "skipped",
+      "mode": "off",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Motion static. Establish your brand, step 01, Share your business context. Select a journey or step to review.",
+      "actions": [
+        "Motion static. This journey is selected.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 5694,
+      "vw": 1440,
+      "vh": 900
+    },
+    "step": {
+      "scenario": 0,
+      "step": 1,
+      "state": "static",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "skipped",
+      "mode": "off",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 1,
+      "progress": [
+        0.33333,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 1,
+      "currentCaption": [
+        null,
+        "step",
+        null
+      ],
+      "status": "Motion static. Establish your brand, step 02, Review your Brand DNA. Select a journey or step to review.",
+      "actions": [
+        "Motion static. This journey is selected.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 5694,
+      "vw": 1440,
+      "vh": 900
+    },
+    "stepLater": {
+      "scenario": 0,
+      "step": 1,
+      "state": "static",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "skipped",
+      "mode": "off",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 1,
+      "progress": [
+        0.33333,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 1,
+      "currentCaption": [
+        null,
+        "step",
+        null
+      ],
+      "status": "Motion static. Establish your brand, step 02, Review your Brand DNA. Select a journey or step to review.",
+      "actions": [
+        "Motion static. This journey is selected.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 5694,
+      "vw": 1440,
+      "vh": 900
+    },
+    "transitions": {
+      "scenario": "0s",
+      "demo": "0s"
+    }
+  },
+  "reducedIdle": {
+    "scenario": 0,
+    "step": 0,
+    "state": "static",
+    "playing": false,
+    "suspended": false,
+    "intent": false,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "skipped",
+    "mode": "reduced",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 0,
+    "progress": [
+      0,
+      0,
+      0
+    ],
+    "selectedTab": 0,
+    "roving": [
+      0,
+      -1,
+      -1
+    ],
+    "panelHidden": [
+      false,
+      true,
+      true
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "",
+    "actions": [
+      "Motion static. This journey is selected.",
+      "Select this journey from step 01.",
+      "Select this journey from step 01."
+    ],
+    "scrollY": 5694,
+    "vw": 1440,
+    "vh": 900
+  },
+  "reducedSelect": {
+    "scenario": 1,
+    "step": 0,
+    "state": "static",
+    "playing": false,
+    "suspended": false,
+    "intent": false,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "skipped",
+    "mode": "reduced",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 1,
+    "progress": [
+      0,
+      0,
+      0
+    ],
+    "selectedTab": 1,
+    "roving": [
+      -1,
+      0,
+      -1
+    ],
+    "panelHidden": [
+      true,
+      false,
+      true
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "Motion static. Run a campaign, step 01, Find a direction. Select a journey or step to review.",
+    "actions": [
+      "Select this journey from step 01.",
+      "Motion static. This journey is selected.",
+      "Select this journey from step 01."
+    ],
+    "scrollY": 5694,
+    "vw": 1440,
+    "vh": 900
+  },
+  "reduced": {
+    "idle": {
+      "scenario": 0,
+      "step": 0,
+      "state": "static",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "skipped",
+      "mode": "reduced",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "",
+      "actions": [
+        "Motion static. This journey is selected.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 5694,
+      "vw": 1440,
+      "vh": 900
+    },
+    "select": {
+      "scenario": 1,
+      "step": 0,
+      "state": "static",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "skipped",
+      "mode": "reduced",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 1,
+      "progress": [
+        0,
+        0,
+        0
+      ],
+      "selectedTab": 1,
+      "roving": [
+        -1,
+        0,
+        -1
+      ],
+      "panelHidden": [
+        true,
+        false,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Motion static. Run a campaign, step 01, Find a direction. Select a journey or step to review.",
+      "actions": [
+        "Select this journey from step 01.",
+        "Motion static. This journey is selected.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 5694,
+      "vw": 1440,
+      "vh": 900
+    },
+    "step": {
+      "scenario": 1,
+      "step": 2,
+      "state": "static",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "skipped",
+      "mode": "reduced",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 2,
+      "progress": [
+        0,
+        0.66667,
+        0
+      ],
+      "selectedTab": 1,
+      "roving": [
+        -1,
+        0,
+        -1
+      ],
+      "panelHidden": [
+        true,
+        false,
+        true
+      ],
+      "activeStep": 2,
+      "currentCaption": [
+        null,
+        null,
+        "step"
+      ],
+      "status": "Motion static. Run a campaign, step 03, Review and approve. Select a journey or step to review.",
+      "actions": [
+        "Select this journey from step 01.",
+        "Motion static. This journey is selected.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 5694,
+      "vw": 1440,
+      "vh": 900
+    },
+    "stepLater": {
+      "scenario": 1,
+      "step": 2,
+      "state": "static",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "skipped",
+      "mode": "reduced",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 2,
+      "progress": [
+        0,
+        0.66667,
+        0
+      ],
+      "selectedTab": 1,
+      "roving": [
+        -1,
+        0,
+        -1
+      ],
+      "panelHidden": [
+        true,
+        false,
+        true
+      ],
+      "activeStep": 2,
+      "currentCaption": [
+        null,
+        null,
+        "step"
+      ],
+      "status": "Motion static. Run a campaign, step 03, Review and approve. Select a journey or step to review.",
+      "actions": [
+        "Select this journey from step 01.",
+        "Motion static. This journey is selected.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 5694,
+      "vw": 1440,
+      "vh": 900
+    },
+    "afterReducedOff": {
+      "scenario": 1,
+      "step": 2,
+      "state": "ready",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": false,
+      "autoplay": "skipped",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 2,
+      "progress": [
+        0,
+        0.66667,
+        0
+      ],
+      "selectedTab": 1,
+      "roving": [
+        -1,
+        0,
+        -1
+      ],
+      "panelHidden": [
+        true,
+        false,
+        true
+      ],
+      "activeStep": 2,
+      "currentCaption": [
+        null,
+        null,
+        "step"
+      ],
+      "status": "Run a campaign selected. Step 03, Review and approve.",
+      "actions": [
+        "Select this journey from step 01.",
+        "Ready. Activate to play.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 5694,
+      "vw": 1440,
+      "vh": 900
+    },
+    "clickAfter": {
+      "scenario": 1,
+      "step": 2,
+      "state": "playing",
+      "playing": true,
+      "suspended": false,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "skipped",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 2,
+      "progress": [
+        0,
+        0.68476,
+        0
+      ],
+      "selectedTab": 1,
+      "roving": [
+        -1,
+        0,
+        -1
+      ],
+      "panelHidden": [
+        true,
+        false,
+        true
+      ],
+      "activeStep": 2,
+      "currentCaption": [
+        null,
+        null,
+        "step"
+      ],
+      "status": "Playing Run a campaign. Step 03, Review and approve.",
+      "actions": [
+        "Select this journey from step 01.",
+        "Playing. Activate to pause.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 6619,
+      "vw": 1440,
+      "vh": 900
+    },
+    "transitions": {
+      "scenario": "0.38s, 0.38s",
+      "demo": "0.45s, 0.45s, 0.45s"
+    }
+  },
+  "mobileMedia": {
+    "hover": false,
+    "fine": false,
+    "coarse": true
+  },
+  "mobileIdle": {
+    "scenario": 0,
+    "step": 0,
+    "state": "ready",
+    "playing": false,
+    "suspended": false,
+    "intent": false,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "skipped",
+    "mode": "expressive",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 0,
+    "progress": [
+      0,
+      0,
+      0
+    ],
+    "selectedTab": 0,
+    "roving": [
+      0,
+      -1,
+      -1
+    ],
+    "panelHidden": [
+      false,
+      true,
+      true
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "",
+    "actions": [
+      "Ready. Activate to play.",
+      "Select this journey from step 01.",
+      "Select this journey from step 01."
+    ],
+    "scrollY": 5543,
+    "vw": 390,
+    "vh": 844
+  },
+  "mobile": {
+    "media": {
+      "hover": false,
+      "fine": false,
+      "coarse": true
+    },
+    "idle": {
+      "scenario": 0,
+      "step": 0,
+      "state": "ready",
+      "playing": false,
+      "suspended": false,
+      "intent": false,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "skipped",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "",
+      "actions": [
+        "Ready. Activate to play.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 5543,
+      "vw": 390,
+      "vh": 844
+    },
+    "play": {
+      "scenario": 0,
+      "step": 0,
+      "state": "playing",
+      "playing": true,
+      "suspended": false,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "skipped",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.02007,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Playing Establish your brand. Step 01, Share your business context.",
+      "actions": [
+        "Playing. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 5543,
+      "vw": 390,
+      "vh": 844
+    },
+    "pos": {
+      "need": 5252.53125,
+      "top": 5842.859375,
+      "newY": 5253,
+      "wfTop": 589.859375,
+      "stepTop": 833.53125,
+      "stepBottom": 1182.71875
+    },
+    "below": {
+      "scenario": 0,
+      "step": 0,
+      "state": "suspended",
+      "playing": false,
+      "suspended": true,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": false,
+      "autoplay": "skipped",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.02127,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Establish your brand selected. Playback is waiting for step 01 to come into view.",
+      "actions": [
+        "Playback waiting. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 5253,
+      "vw": 390,
+      "vh": 844
+    },
+    "belowLater": {
+      "scenario": 0,
+      "step": 0,
+      "state": "suspended",
+      "playing": false,
+      "suspended": true,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": false,
+      "autoplay": "skipped",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.02127,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Establish your brand selected. Playback is waiting for step 01 to come into view.",
+      "actions": [
+        "Playback waiting. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 5253,
+      "vw": 390,
+      "vh": 844
+    },
+    "scrollBeforeWait": 5253,
+    "backY": 5787,
+    "resumed": {
+      "scenario": 0,
+      "step": 0,
+      "state": "playing",
+      "playing": true,
+      "suspended": false,
+      "intent": true,
+      "userPaused": false,
+      "completed": false,
+      "activeVisible": true,
+      "autoplay": "skipped",
+      "mode": "expressive",
+      "sharedPaused": false,
+      "docVisible": true,
+      "sequence": 0,
+      "progress": [
+        0.05967,
+        0,
+        0
+      ],
+      "selectedTab": 0,
+      "roving": [
+        0,
+        -1,
+        -1
+      ],
+      "panelHidden": [
+        false,
+        true,
+        true
+      ],
+      "activeStep": 0,
+      "currentCaption": [
+        "step",
+        null,
+        null
+      ],
+      "status": "Playing Establish your brand. Step 01, Share your business context.",
+      "actions": [
+        "Playing. Activate to pause.",
+        "Select this journey from step 01.",
+        "Select this journey from step 01."
+      ],
+      "scrollY": 5787,
+      "vw": 390,
+      "vh": 844
+    },
+    "driftBelow": 0,
+    "noAutoScroll": true
+  },
+  "mobileArrow": {
+    "scenario": 1,
+    "orientation": "vertical",
+    "activeElement": 1,
+    "playing": "true",
+    "activeVisible": "true"
+  },
+  "errsF": [],
+  "logsF": [],
+  "coarseIdle": {
+    "scenario": 0,
+    "step": 0,
+    "state": "ready",
+    "playing": false,
+    "suspended": false,
+    "intent": false,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "skipped",
+    "mode": "expressive",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 0,
+    "progress": [
+      0,
+      0,
+      0
+    ],
+    "selectedTab": 0,
+    "roving": [
+      0,
+      -1,
+      -1
+    ],
+    "panelHidden": [
+      false,
+      true,
+      true
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "",
+    "actions": [
+      "Ready. Activate to play.",
+      "Select this journey from step 01.",
+      "Select this journey from step 01."
+    ],
+    "scrollY": 5967,
+    "vw": 1200,
+    "vh": 800
+  },
+  "coarsePlay": {
+    "scenario": 1,
+    "step": 0,
+    "state": "playing",
+    "playing": true,
+    "suspended": false,
+    "intent": true,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "skipped",
+    "mode": "expressive",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 1,
+    "progress": [
+      0,
+      0.03236,
+      0
+    ],
+    "selectedTab": 1,
+    "roving": [
+      -1,
+      0,
+      -1
+    ],
+    "panelHidden": [
+      true,
+      false,
+      true
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "Playing Run a campaign. Step 01, Find a direction.",
+    "actions": [
+      "Select this journey from step 01.",
+      "Playing. Activate to pause.",
+      "Select this journey from step 01."
+    ],
+    "scrollY": 5967,
+    "vw": 1200,
+    "vh": 800
+  },
+  "resizeMobile": {
+    "scenario": 0,
+    "step": 0,
+    "state": "suspended",
+    "playing": false,
+    "suspended": true,
+    "intent": true,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": false,
+    "autoplay": "played",
+    "mode": "expressive",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 0,
+    "progress": [
+      0.03285,
+      0,
+      0
+    ],
+    "selectedTab": 0,
+    "roving": [
+      0,
+      -1,
+      -1
+    ],
+    "panelHidden": [
+      false,
+      true,
+      true
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "Establish your brand selected. Playback is waiting for step 01 to come into view.",
+    "actions": [
+      "Playback waiting. Activate to pause.",
+      "Select this journey from step 01.",
+      "Select this journey from step 01."
+    ],
+    "scrollY": 6606,
+    "vw": 390,
+    "vh": 844
+  },
+  "resizeDesktop": {
+    "scenario": 0,
+    "step": 0,
+    "state": "playing",
+    "playing": true,
+    "suspended": false,
+    "intent": true,
+    "userPaused": false,
+    "completed": false,
+    "activeVisible": true,
+    "autoplay": "played",
+    "mode": "expressive",
+    "sharedPaused": false,
+    "docVisible": true,
+    "sequence": 0,
+    "progress": [
+      0.06771,
+      0,
+      0
+    ],
+    "selectedTab": 0,
+    "roving": [
+      0,
+      -1,
+      -1
+    ],
+    "panelHidden": [
+      false,
+      true,
+      true
+    ],
+    "activeStep": 0,
+    "currentCaption": [
+      "step",
+      null,
+      null
+    ],
+    "status": "Playing Establish your brand. Step 01, Share your business context.",
+    "actions": [
+      "Playing. Activate to pause.",
+      "Select this journey from step 01.",
+      "Select this journey from step 01."
+    ],
+    "scrollY": 6606,
+    "vw": 1440,
+    "vh": 900
+  },
+  "resizeArrows": {
+    "docW": 1440,
+    "vw": 1440,
+    "stageMin": "430px",
+    "panelHeights": [
+      421.9375,
+      0,
+      0
+    ]
+  },
+  "statusMutations": {
+    "muts": 2,
+    "status": "Playing Establish your brand. Step 02, Review your Brand DNA.",
+    "step": "1"
+  }
+}

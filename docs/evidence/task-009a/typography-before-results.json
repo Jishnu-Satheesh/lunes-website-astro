@@ -1,0 +1,1140 @@
+{
+  "tag": "before",
+  "generatedAt": "2026-12-20T07:58:22.446Z",
+  "shots": [
+    "typography-before-desktop-light.png",
+    "typography-before-desktop-dark.png",
+    "typography-before-mobile-light.png",
+    "typography-before-mobile-dark.png",
+    "typography-before-319-light.png"
+  ],
+  "captures": {
+    "desktop-light": {
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "scrollWidth": 1440,
+      "sectionRect": {
+        "top": -317.03,
+        "height": 1107.69
+      },
+      "tabs": [
+        {
+          "selected": "true",
+          "rect": {
+            "width": 283.2,
+            "height": 92,
+            "top": 216.66
+          },
+          "padding": "19px 18px",
+          "minHeight": "92px",
+          "borderRadius": "18px",
+          "background": "rgb(237, 228, 219)",
+          "tabScope": [
+            "data-astro-cid-wkshis2o"
+          ],
+          "strong": {
+            "text": "Establish your brand",
+            "tag": "STRONG",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "15px",
+            "fontWeight": "700",
+            "lineHeight": "23.25px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 241.41,
+              "bottom": 259.41,
+              "left": 119,
+              "right": 260.23,
+              "width": 141.23,
+              "height": 18
+            }
+          },
+          "small": {
+            "text": "Give Lunes the context it needs.",
+            "tag": "SMALL",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "12.5px",
+            "fontWeight": "400",
+            "lineHeight": "19.375px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 243.41,
+              "bottom": 281.66,
+              "left": 119,
+              "right": 349.39,
+              "width": 230.39,
+              "height": 38.25
+            }
+          },
+          "separateLines": false,
+          "verticalGap": -16,
+          "smallMarginTop": "0px"
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 283.2,
+            "height": 92,
+            "top": 318.66
+          },
+          "padding": "19px 18px",
+          "minHeight": "92px",
+          "borderRadius": "18px",
+          "background": "rgba(0, 0, 0, 0)",
+          "tabScope": [
+            "data-astro-cid-wkshis2o"
+          ],
+          "strong": {
+            "text": "Run a campaign",
+            "tag": "STRONG",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "15px",
+            "fontWeight": "700",
+            "lineHeight": "23.25px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 343.41,
+              "bottom": 361.41,
+              "left": 119,
+              "right": 229.28,
+              "width": 110.28,
+              "height": 18
+            }
+          },
+          "small": {
+            "text": "Take an opportunity into action.",
+            "tag": "SMALL",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "12.5px",
+            "fontWeight": "400",
+            "lineHeight": "19.375px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 345.41,
+              "bottom": 383.66,
+              "left": 119,
+              "right": 347.44,
+              "width": 228.44,
+              "height": 38.25
+            }
+          },
+          "separateLines": false,
+          "verticalGap": -16,
+          "smallMarginTop": "0px"
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 283.2,
+            "height": 92,
+            "top": 420.66
+          },
+          "padding": "19px 18px",
+          "minHeight": "92px",
+          "borderRadius": "18px",
+          "background": "rgba(0, 0, 0, 0)",
+          "tabScope": [
+            "data-astro-cid-wkshis2o"
+          ],
+          "strong": {
+            "text": "Learn and improve",
+            "tag": "STRONG",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "15px",
+            "fontWeight": "700",
+            "lineHeight": "23.25px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 445.41,
+              "bottom": 463.41,
+              "left": 119,
+              "right": 246.73,
+              "width": 127.73,
+              "height": 18
+            }
+          },
+          "small": {
+            "text": "Make the next decision better informed.",
+            "tag": "SMALL",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "12.5px",
+            "fontWeight": "400",
+            "lineHeight": "19.375px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 447.41,
+              "bottom": 485.66,
+              "left": 119,
+              "right": 332.56,
+              "width": 213.56,
+              "height": 38.25
+            }
+          },
+          "separateLines": false,
+          "verticalGap": -16,
+          "smallMarginTop": "0px"
+        }
+      ],
+      "activeStepTitles": [
+        "01Share your business context.",
+        "02Review your Brand DNA.",
+        "03Approve your foundation."
+      ],
+      "stepDescriptions": [
+        "Describe your identity, audience, offers and voice.",
+        "Refine the proposed brand foundation until it reflects your business.",
+        "Confirm Brand DNA before operational marketing work begins."
+      ],
+      "scenarioTexts": [
+        "Establish your brand Give Lunes the context it needs.",
+        "Run a campaign Take an opportunity into action.",
+        "Learn and improve Make the next decision better informed."
+      ],
+      "theme": "light"
+    },
+    "desktop-dark": {
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dpr": 1
+      },
+      "scrollWidth": 1440,
+      "sectionRect": {
+        "top": -317.03,
+        "height": 1107.69
+      },
+      "tabs": [
+        {
+          "selected": "true",
+          "rect": {
+            "width": 283.2,
+            "height": 92,
+            "top": 216.66
+          },
+          "padding": "19px 18px",
+          "minHeight": "92px",
+          "borderRadius": "18px",
+          "background": "rgb(91, 79, 72)",
+          "tabScope": [
+            "data-astro-cid-wkshis2o"
+          ],
+          "strong": {
+            "text": "Establish your brand",
+            "tag": "STRONG",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "15px",
+            "fontWeight": "700",
+            "lineHeight": "23.25px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 241.41,
+              "bottom": 259.41,
+              "left": 119,
+              "right": 260.23,
+              "width": 141.23,
+              "height": 18
+            }
+          },
+          "small": {
+            "text": "Give Lunes the context it needs.",
+            "tag": "SMALL",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "12.5px",
+            "fontWeight": "400",
+            "lineHeight": "19.375px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 243.41,
+              "bottom": 281.66,
+              "left": 119,
+              "right": 349.39,
+              "width": 230.39,
+              "height": 38.25
+            }
+          },
+          "separateLines": false,
+          "verticalGap": -16,
+          "smallMarginTop": "0px"
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 283.2,
+            "height": 92,
+            "top": 318.66
+          },
+          "padding": "19px 18px",
+          "minHeight": "92px",
+          "borderRadius": "18px",
+          "background": "rgba(0, 0, 0, 0)",
+          "tabScope": [
+            "data-astro-cid-wkshis2o"
+          ],
+          "strong": {
+            "text": "Run a campaign",
+            "tag": "STRONG",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "15px",
+            "fontWeight": "700",
+            "lineHeight": "23.25px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 343.41,
+              "bottom": 361.41,
+              "left": 119,
+              "right": 229.28,
+              "width": 110.28,
+              "height": 18
+            }
+          },
+          "small": {
+            "text": "Take an opportunity into action.",
+            "tag": "SMALL",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "12.5px",
+            "fontWeight": "400",
+            "lineHeight": "19.375px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 345.41,
+              "bottom": 383.66,
+              "left": 119,
+              "right": 347.44,
+              "width": 228.44,
+              "height": 38.25
+            }
+          },
+          "separateLines": false,
+          "verticalGap": -16,
+          "smallMarginTop": "0px"
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 283.2,
+            "height": 92,
+            "top": 420.66
+          },
+          "padding": "19px 18px",
+          "minHeight": "92px",
+          "borderRadius": "18px",
+          "background": "rgba(0, 0, 0, 0)",
+          "tabScope": [
+            "data-astro-cid-wkshis2o"
+          ],
+          "strong": {
+            "text": "Learn and improve",
+            "tag": "STRONG",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "15px",
+            "fontWeight": "700",
+            "lineHeight": "23.25px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 445.41,
+              "bottom": 463.41,
+              "left": 119,
+              "right": 246.73,
+              "width": 127.73,
+              "height": 18
+            }
+          },
+          "small": {
+            "text": "Make the next decision better informed.",
+            "tag": "SMALL",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "12.5px",
+            "fontWeight": "400",
+            "lineHeight": "19.375px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 447.41,
+              "bottom": 485.66,
+              "left": 119,
+              "right": 332.56,
+              "width": 213.56,
+              "height": 38.25
+            }
+          },
+          "separateLines": false,
+          "verticalGap": -16,
+          "smallMarginTop": "0px"
+        }
+      ],
+      "activeStepTitles": [
+        "01Share your business context.",
+        "02Review your Brand DNA.",
+        "03Approve your foundation."
+      ],
+      "stepDescriptions": [
+        "Describe your identity, audience, offers and voice.",
+        "Refine the proposed brand foundation until it reflects your business.",
+        "Confirm Brand DNA before operational marketing work begins."
+      ],
+      "scenarioTexts": [
+        "Establish your brand Give Lunes the context it needs.",
+        "Run a campaign Take an opportunity into action.",
+        "Learn and improve Make the next decision better informed."
+      ],
+      "theme": "dark"
+    },
+    "desktop-errors": [],
+    "mobile-light": {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "scrollWidth": 390,
+      "sectionRect": {
+        "top": -231.27,
+        "height": 1884.75
+      },
+      "tabs": [
+        {
+          "selected": "true",
+          "rect": {
+            "width": 350,
+            "height": 72.5,
+            "top": 149.86
+          },
+          "padding": "12px 14px",
+          "minHeight": "64px",
+          "borderRadius": "18px",
+          "background": "rgb(237, 228, 219)",
+          "tabScope": [
+            "data-astro-cid-wkshis2o"
+          ],
+          "strong": {
+            "text": "Establish your brand",
+            "tag": "STRONG",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "15px",
+            "fontWeight": "700",
+            "lineHeight": "23.25px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 164.86,
+              "bottom": 182.86,
+              "left": 35,
+              "right": 176.23,
+              "width": 141.23,
+              "height": 18
+            }
+          },
+          "small": {
+            "text": "Give Lunes the context it needs.",
+            "tag": "SMALL",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "12.5px",
+            "fontWeight": "400",
+            "lineHeight": "19.375px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 166.86,
+              "bottom": 205.11,
+              "left": 35,
+              "right": 323.55,
+              "width": 288.55,
+              "height": 38.25
+            }
+          },
+          "separateLines": false,
+          "verticalGap": -16,
+          "smallMarginTop": "0px"
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 350,
+            "height": 64,
+            "top": 228.36
+          },
+          "padding": "12px 14px",
+          "minHeight": "64px",
+          "borderRadius": "18px",
+          "background": "rgba(0, 0, 0, 0)",
+          "tabScope": [
+            "data-astro-cid-wkshis2o"
+          ],
+          "strong": {
+            "text": "Run a campaign",
+            "tag": "STRONG",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "15px",
+            "fontWeight": "700",
+            "lineHeight": "23.25px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 250.73,
+              "bottom": 268.73,
+              "left": 35,
+              "right": 145.28,
+              "width": 110.28,
+              "height": 18
+            }
+          },
+          "small": {
+            "text": "Take an opportunity into action.",
+            "tag": "SMALL",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "12.5px",
+            "fontWeight": "400",
+            "lineHeight": "19.375px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 252.73,
+              "bottom": 267.73,
+              "left": 149.19,
+              "right": 330.36,
+              "width": 181.17,
+              "height": 15
+            }
+          },
+          "separateLines": false,
+          "verticalGap": -16,
+          "smallMarginTop": "0px"
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 350,
+            "height": 72.5,
+            "top": 298.36
+          },
+          "padding": "12px 14px",
+          "minHeight": "64px",
+          "borderRadius": "18px",
+          "background": "rgba(0, 0, 0, 0)",
+          "tabScope": [
+            "data-astro-cid-wkshis2o"
+          ],
+          "strong": {
+            "text": "Learn and improve",
+            "tag": "STRONG",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "15px",
+            "fontWeight": "700",
+            "lineHeight": "23.25px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 313.36,
+              "bottom": 331.36,
+              "left": 35,
+              "right": 162.73,
+              "width": 127.73,
+              "height": 18
+            }
+          },
+          "small": {
+            "text": "Make the next decision better informed.",
+            "tag": "SMALL",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "12.5px",
+            "fontWeight": "400",
+            "lineHeight": "19.375px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 315.36,
+              "bottom": 353.61,
+              "left": 35,
+              "right": 338.84,
+              "width": 303.84,
+              "height": 38.25
+            }
+          },
+          "separateLines": false,
+          "verticalGap": -16,
+          "smallMarginTop": "0px"
+        }
+      ],
+      "activeStepTitles": [
+        "01Share your business context.",
+        "02Review your Brand DNA.",
+        "03Approve your foundation."
+      ],
+      "stepDescriptions": [
+        "Describe your identity, audience, offers and voice.",
+        "Refine the proposed brand foundation until it reflects your business.",
+        "Confirm Brand DNA before operational marketing work begins."
+      ],
+      "scenarioTexts": [
+        "Establish your brand Give Lunes the context it needs.",
+        "Run a campaign Take an opportunity into action.",
+        "Learn and improve Make the next decision better informed."
+      ],
+      "theme": "light"
+    },
+    "mobile-dark": {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "dpr": 1
+      },
+      "scrollWidth": 390,
+      "sectionRect": {
+        "top": -231.27,
+        "height": 1884.75
+      },
+      "tabs": [
+        {
+          "selected": "true",
+          "rect": {
+            "width": 350,
+            "height": 72.5,
+            "top": 149.86
+          },
+          "padding": "12px 14px",
+          "minHeight": "64px",
+          "borderRadius": "18px",
+          "background": "rgb(79, 67, 60)",
+          "tabScope": [
+            "data-astro-cid-wkshis2o"
+          ],
+          "strong": {
+            "text": "Establish your brand",
+            "tag": "STRONG",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "15px",
+            "fontWeight": "700",
+            "lineHeight": "23.25px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 164.86,
+              "bottom": 182.86,
+              "left": 35,
+              "right": 176.23,
+              "width": 141.23,
+              "height": 18
+            }
+          },
+          "small": {
+            "text": "Give Lunes the context it needs.",
+            "tag": "SMALL",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "12.5px",
+            "fontWeight": "400",
+            "lineHeight": "19.375px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 166.86,
+              "bottom": 205.11,
+              "left": 35,
+              "right": 323.55,
+              "width": 288.55,
+              "height": 38.25
+            }
+          },
+          "separateLines": false,
+          "verticalGap": -16,
+          "smallMarginTop": "0px"
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 350,
+            "height": 64,
+            "top": 228.36
+          },
+          "padding": "12px 14px",
+          "minHeight": "64px",
+          "borderRadius": "18px",
+          "background": "rgba(0, 0, 0, 0)",
+          "tabScope": [
+            "data-astro-cid-wkshis2o"
+          ],
+          "strong": {
+            "text": "Run a campaign",
+            "tag": "STRONG",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "15px",
+            "fontWeight": "700",
+            "lineHeight": "23.25px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 250.73,
+              "bottom": 268.73,
+              "left": 35,
+              "right": 145.28,
+              "width": 110.28,
+              "height": 18
+            }
+          },
+          "small": {
+            "text": "Take an opportunity into action.",
+            "tag": "SMALL",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "12.5px",
+            "fontWeight": "400",
+            "lineHeight": "19.375px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 252.73,
+              "bottom": 267.73,
+              "left": 149.19,
+              "right": 330.36,
+              "width": 181.17,
+              "height": 15
+            }
+          },
+          "separateLines": false,
+          "verticalGap": -16,
+          "smallMarginTop": "0px"
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 350,
+            "height": 72.5,
+            "top": 298.36
+          },
+          "padding": "12px 14px",
+          "minHeight": "64px",
+          "borderRadius": "18px",
+          "background": "rgba(0, 0, 0, 0)",
+          "tabScope": [
+            "data-astro-cid-wkshis2o"
+          ],
+          "strong": {
+            "text": "Learn and improve",
+            "tag": "STRONG",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "15px",
+            "fontWeight": "700",
+            "lineHeight": "23.25px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 313.36,
+              "bottom": 331.36,
+              "left": 35,
+              "right": 162.73,
+              "width": 127.73,
+              "height": 18
+            }
+          },
+          "small": {
+            "text": "Make the next decision better informed.",
+            "tag": "SMALL",
+            "scopeAttrs": [],
+            "display": "inline",
+            "position": "static",
+            "fontSize": "12.5px",
+            "fontWeight": "400",
+            "lineHeight": "19.375px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "zIndex": "auto",
+            "rect": {
+              "top": 315.36,
+              "bottom": 353.61,
+              "left": 35,
+              "right": 338.84,
+              "width": 303.84,
+              "height": 38.25
+            }
+          },
+          "separateLines": false,
+          "verticalGap": -16,
+          "smallMarginTop": "0px"
+        }
+      ],
+      "activeStepTitles": [
+        "01Share your business context.",
+        "02Review your Brand DNA.",
+        "03Approve your foundation."
+      ],
+      "stepDescriptions": [
+        "Describe your identity, audience, offers and voice.",
+        "Refine the proposed brand foundation until it reflects your business.",
+        "Confirm Brand DNA before operational marketing work begins."
+      ],
+      "scenarioTexts": [
+        "Establish your brand Give Lunes the context it needs.",
+        "Run a campaign Take an opportunity into action.",
+        "Learn and improve Make the next decision better informed."
+      ],
+      "theme": "dark"
+    },
+    "mobile-errors": []
+  },
+  "narrow319": {
+    "viewport": {
+      "width": 319,
+      "height": 844,
+      "dpr": 1
+    },
+    "scrollWidth": 319,
+    "sectionRect": {
+      "top": -334.67,
+      "height": 1827.13
+    },
+    "tabs": [
+      {
+        "selected": "true",
+        "rect": {
+          "width": 279,
+          "height": 72.5,
+          "top": 140.08
+        },
+        "padding": "12px 14px",
+        "minHeight": "64px",
+        "borderRadius": "18px",
+        "background": "rgb(237, 228, 219)",
+        "tabScope": [
+          "data-astro-cid-wkshis2o"
+        ],
+        "strong": {
+          "text": "Establish your brand",
+          "tag": "STRONG",
+          "scopeAttrs": [],
+          "display": "inline",
+          "position": "static",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "23.25px",
+          "color": "rgb(34, 33, 32)",
+          "marginTop": "0px",
+          "zIndex": "auto",
+          "rect": {
+            "top": 155.08,
+            "bottom": 173.08,
+            "left": 35,
+            "right": 176.23,
+            "width": 141.23,
+            "height": 18
+          }
+        },
+        "small": {
+          "text": "Give Lunes the context it needs.",
+          "tag": "SMALL",
+          "scopeAttrs": [],
+          "display": "inline",
+          "position": "static",
+          "fontSize": "12.5px",
+          "fontWeight": "400",
+          "lineHeight": "19.375px",
+          "color": "rgb(34, 33, 32)",
+          "marginTop": "0px",
+          "zIndex": "auto",
+          "rect": {
+            "top": 157.08,
+            "bottom": 195.33,
+            "left": 35,
+            "right": 265.39,
+            "width": 230.39,
+            "height": 38.25
+          }
+        },
+        "separateLines": false,
+        "verticalGap": -16,
+        "smallMarginTop": "0px"
+      },
+      {
+        "selected": "false",
+        "rect": {
+          "width": 279,
+          "height": 72.5,
+          "top": 218.58
+        },
+        "padding": "12px 14px",
+        "minHeight": "64px",
+        "borderRadius": "18px",
+        "background": "rgba(0, 0, 0, 0)",
+        "tabScope": [
+          "data-astro-cid-wkshis2o"
+        ],
+        "strong": {
+          "text": "Run a campaign",
+          "tag": "STRONG",
+          "scopeAttrs": [],
+          "display": "inline",
+          "position": "static",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "23.25px",
+          "color": "rgb(34, 33, 32)",
+          "marginTop": "0px",
+          "zIndex": "auto",
+          "rect": {
+            "top": 233.58,
+            "bottom": 251.58,
+            "left": 35,
+            "right": 145.28,
+            "width": 110.28,
+            "height": 18
+          }
+        },
+        "small": {
+          "text": "Take an opportunity into action.",
+          "tag": "SMALL",
+          "scopeAttrs": [],
+          "display": "inline",
+          "position": "static",
+          "fontSize": "12.5px",
+          "fontWeight": "400",
+          "lineHeight": "19.375px",
+          "color": "rgb(34, 33, 32)",
+          "marginTop": "0px",
+          "zIndex": "auto",
+          "rect": {
+            "top": 235.58,
+            "bottom": 273.83,
+            "left": 35,
+            "right": 263.44,
+            "width": 228.44,
+            "height": 38.25
+          }
+        },
+        "separateLines": false,
+        "verticalGap": -16,
+        "smallMarginTop": "0px"
+      },
+      {
+        "selected": "false",
+        "rect": {
+          "width": 279,
+          "height": 72.5,
+          "top": 297.08
+        },
+        "padding": "12px 14px",
+        "minHeight": "64px",
+        "borderRadius": "18px",
+        "background": "rgba(0, 0, 0, 0)",
+        "tabScope": [
+          "data-astro-cid-wkshis2o"
+        ],
+        "strong": {
+          "text": "Learn and improve",
+          "tag": "STRONG",
+          "scopeAttrs": [],
+          "display": "inline",
+          "position": "static",
+          "fontSize": "15px",
+          "fontWeight": "700",
+          "lineHeight": "23.25px",
+          "color": "rgb(34, 33, 32)",
+          "marginTop": "0px",
+          "zIndex": "auto",
+          "rect": {
+            "top": 312.08,
+            "bottom": 330.08,
+            "left": 35,
+            "right": 162.73,
+            "width": 127.73,
+            "height": 18
+          }
+        },
+        "small": {
+          "text": "Make the next decision better informed.",
+          "tag": "SMALL",
+          "scopeAttrs": [],
+          "display": "inline",
+          "position": "static",
+          "fontSize": "12.5px",
+          "fontWeight": "400",
+          "lineHeight": "19.375px",
+          "color": "rgb(34, 33, 32)",
+          "marginTop": "0px",
+          "zIndex": "auto",
+          "rect": {
+            "top": 314.08,
+            "bottom": 352.33,
+            "left": 35,
+            "right": 248.56,
+            "width": 213.56,
+            "height": 38.25
+          }
+        },
+        "separateLines": false,
+        "verticalGap": -16,
+        "smallMarginTop": "0px"
+      }
+    ],
+    "activeStepTitles": [
+      "01Share your business context.",
+      "02Review your Brand DNA.",
+      "03Approve your foundation."
+    ],
+    "stepDescriptions": [
+      "Describe your identity, audience, offers and voice.",
+      "Refine the proposed brand foundation until it reflects your business.",
+      "Confirm Brand DNA before operational marketing work begins."
+    ],
+    "scenarioTexts": [
+      "Establish your brand Give Lunes the context it needs.",
+      "Run a campaign Take an opportunity into action.",
+      "Learn and improve Make the next decision better informed."
+    ],
+    "theme": "light",
+    "overflow": {
+      "scrollWidth": 319,
+      "innerWidth": 319,
+      "bodyScrollWidth": 319,
+      "tabs": [
+        {
+          "w": 279,
+          "scrollW": 277,
+          "clientW": 277,
+          "strongW": 141.23,
+          "strongH": 18,
+          "smallW": 230.39,
+          "smallH": 38.25,
+          "text": "Establish your brand Give Lunes the context it needs."
+        },
+        {
+          "w": 279,
+          "scrollW": 277,
+          "clientW": 277,
+          "strongW": 110.28,
+          "strongH": 18,
+          "smallW": 228.44,
+          "smallH": 38.25,
+          "text": "Run a campaign Take an opportunity into action."
+        },
+        {
+          "w": 279,
+          "scrollW": 277,
+          "clientW": 277,
+          "strongW": 127.73,
+          "strongH": 18,
+          "smallW": 213.56,
+          "smallH": 38.25,
+          "text": "Learn and improve Make the next decision better informed."
+        }
+      ],
+      "lineBoxes": [
+        {
+          "text": "Establish your brand",
+          "rects": [
+            {
+              "top": 155.1,
+              "left": 35,
+              "right": 176.2,
+              "width": 141.2
+            }
+          ],
+          "lines": 1
+        },
+        {
+          "text": "Run a campaign",
+          "rects": [
+            {
+              "top": 233.6,
+              "left": 35,
+              "right": 145.3,
+              "width": 110.3
+            }
+          ],
+          "lines": 1
+        },
+        {
+          "text": "Learn and improve",
+          "rects": [
+            {
+              "top": 312.1,
+              "left": 35,
+              "right": 162.7,
+              "width": 127.7
+            }
+          ],
+          "lines": 1
+        }
+      ]
+    }
+  }
+}

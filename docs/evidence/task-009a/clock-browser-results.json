@@ -1,0 +1,958 @@
+{
+  "generatedAt": "2026-12-20T09:13:29.248Z",
+  "environment": {
+    "ua": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "platform": "Linux x86_64",
+    "hardwareConcurrency": 4,
+    "webgl2": true,
+    "vendor": "Google Inc. (Intel)",
+    "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+    "glVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "geometry": {
+      "frameTop": 5449.46875,
+      "selectorTop": 6920.65625,
+      "vh": 900,
+      "maxScroll": 6704,
+      "re": 6434.65625
+    }
+  },
+  "frameRates": [
+    {
+      "fps": 60,
+      "frameIntervalMs": 16.667,
+      "logicalEligibleMs": 12600,
+      "observedWallCompletionMs": 12605.7,
+      "observedWallWaitMs": 11840,
+      "presentationOverheadMs": 5.7,
+      "withinOneFrame": true,
+      "observedRafBatchRate": 60.2,
+      "step": 2,
+      "progress": 1,
+      "state": "complete",
+      "playing": "false",
+      "completed": "true",
+      "seq": 3,
+      "status": "Establish your brand complete. Step 03, Approve your foundation. Select the journey to replay from step 01.",
+      "proudSeq": 3,
+      "proudCompletionEventCount": 1,
+      "proudEntries": [
+        {
+          "t": 13593.3,
+          "seq": 3,
+          "proud": "active",
+          "expr": "curious"
+        }
+      ],
+      "events": [
+        {
+          "t": 987.7,
+          "playing": "true",
+          "completed": "false",
+          "step": 0,
+          "state": "playing",
+          "progress": 0,
+          "seq": 0
+        },
+        {
+          "t": 5196.9,
+          "playing": "true",
+          "completed": "false",
+          "step": 1,
+          "state": "playing",
+          "progress": 0.33375,
+          "seq": 1
+        },
+        {
+          "t": 9393.4,
+          "playing": "true",
+          "completed": "false",
+          "step": 2,
+          "state": "playing",
+          "progress": 0.6669,
+          "seq": 2
+        },
+        {
+          "t": 13593.4,
+          "playing": "false",
+          "completed": "true",
+          "step": 2,
+          "state": "complete",
+          "progress": 1,
+          "seq": 3
+        }
+      ]
+    },
+    {
+      "fps": 30,
+      "frameIntervalMs": 33.333,
+      "logicalEligibleMs": 12600,
+      "observedWallCompletionMs": 12604,
+      "observedWallWaitMs": 12602,
+      "presentationOverheadMs": 4,
+      "withinOneFrame": true,
+      "observedRafBatchRate": 30.1,
+      "step": 2,
+      "progress": 1,
+      "state": "complete",
+      "playing": "false",
+      "completed": "true",
+      "seq": 7,
+      "status": "Establish your brand complete. Step 03, Approve your foundation. Select the journey to replay from step 01.",
+      "proudSeq": 7,
+      "proudCompletionEventCount": 1,
+      "proudEntries": [
+        {
+          "t": 26791.8,
+          "seq": 7,
+          "proud": "active",
+          "expr": "curious"
+        }
+      ],
+      "events": [
+        {
+          "t": 14187.9,
+          "playing": "true",
+          "completed": "false",
+          "step": 0,
+          "state": "playing",
+          "progress": 0,
+          "seq": 4
+        },
+        {
+          "t": 18395.6,
+          "playing": "true",
+          "completed": "false",
+          "step": 1,
+          "state": "playing",
+          "progress": 0.33402,
+          "seq": 5
+        },
+        {
+          "t": 22611.1,
+          "playing": "true",
+          "completed": "false",
+          "step": 2,
+          "state": "playing",
+          "progress": 0.66863,
+          "seq": 6
+        },
+        {
+          "t": 26791.9,
+          "playing": "false",
+          "completed": "true",
+          "step": 2,
+          "state": "complete",
+          "progress": 1,
+          "seq": 7
+        }
+      ]
+    },
+    {
+      "fps": 15,
+      "frameIntervalMs": 66.667,
+      "logicalEligibleMs": 12600,
+      "observedWallCompletionMs": 12609.2,
+      "observedWallWaitMs": 12610,
+      "presentationOverheadMs": 9.2,
+      "withinOneFrame": true,
+      "observedRafBatchRate": 15.1,
+      "step": 2,
+      "progress": 1,
+      "state": "complete",
+      "playing": "false",
+      "completed": "true",
+      "seq": 11,
+      "status": "Establish your brand complete. Step 03, Approve your foundation. Select the journey to replay from step 01.",
+      "proudSeq": 11,
+      "proudCompletionEventCount": 1,
+      "proudEntries": [
+        {
+          "t": 39958.5,
+          "seq": 11,
+          "proud": "active",
+          "expr": "curious"
+        }
+      ],
+      "events": [
+        {
+          "t": 27349.4,
+          "playing": "true",
+          "completed": "false",
+          "step": 0,
+          "state": "playing",
+          "progress": 0,
+          "seq": 8
+        },
+        {
+          "t": 31560.6,
+          "playing": "true",
+          "completed": "false",
+          "step": 1,
+          "state": "playing",
+          "progress": 0.33431,
+          "seq": 9
+        },
+        {
+          "t": 35758.3,
+          "playing": "true",
+          "completed": "false",
+          "step": 2,
+          "state": "playing",
+          "progress": 0.66757,
+          "seq": 10
+        },
+        {
+          "t": 39958.6,
+          "playing": "false",
+          "completed": "true",
+          "step": 2,
+          "state": "complete",
+          "progress": 1,
+          "seq": 11
+        }
+      ]
+    },
+    {
+      "fps": 10,
+      "frameIntervalMs": 100,
+      "logicalEligibleMs": 12600,
+      "observedWallCompletionMs": 12640.8,
+      "observedWallWaitMs": 12665,
+      "presentationOverheadMs": 40.8,
+      "withinOneFrame": true,
+      "observedRafBatchRate": 10.1,
+      "step": 2,
+      "progress": 1,
+      "state": "complete",
+      "playing": "false",
+      "completed": "true",
+      "seq": 15,
+      "status": "Establish your brand complete. Step 03, Approve your foundation. Select the journey to replay from step 01.",
+      "proudSeq": 15,
+      "proudCompletionEventCount": 1,
+      "proudEntries": [
+        {
+          "t": 53158.4,
+          "seq": 15,
+          "proud": "active",
+          "expr": "curious"
+        }
+      ],
+      "events": [
+        {
+          "t": 40517.8,
+          "playing": "true",
+          "completed": "false",
+          "step": 0,
+          "state": "playing",
+          "progress": 0,
+          "seq": 12
+        },
+        {
+          "t": 44759.5,
+          "playing": "true",
+          "completed": "false",
+          "step": 1,
+          "state": "playing",
+          "progress": 0.33658,
+          "seq": 13
+        },
+        {
+          "t": 48957.2,
+          "playing": "true",
+          "completed": "false",
+          "step": 2,
+          "state": "playing",
+          "progress": 0.66984,
+          "seq": 14
+        },
+        {
+          "t": 53158.6,
+          "playing": "false",
+          "completed": "true",
+          "step": 2,
+          "state": "complete",
+          "progress": 1,
+          "seq": 15
+        }
+      ]
+    },
+    {
+      "fps": 5,
+      "frameIntervalMs": 200,
+      "logicalEligibleMs": 12600,
+      "observedWallCompletionMs": 12625.3,
+      "observedWallWaitMs": 12629,
+      "presentationOverheadMs": 25.3,
+      "withinOneFrame": true,
+      "observedRafBatchRate": 5.1,
+      "step": 2,
+      "progress": 1,
+      "state": "complete",
+      "playing": "false",
+      "completed": "true",
+      "seq": 19,
+      "status": "Establish your brand complete. Step 03, Approve your foundation. Select the journey to replay from step 01.",
+      "proudSeq": 19,
+      "proudCompletionEventCount": 1,
+      "proudEntries": [
+        {
+          "t": 66356,
+          "seq": 19,
+          "proud": "active",
+          "expr": "curious"
+        }
+      ],
+      "events": [
+        {
+          "t": 53730.9,
+          "playing": "true",
+          "completed": "false",
+          "step": 0,
+          "state": "playing",
+          "progress": 0,
+          "seq": 16
+        },
+        {
+          "t": 57959.8,
+          "playing": "true",
+          "completed": "false",
+          "step": 1,
+          "state": "playing",
+          "progress": 0.33556,
+          "seq": 17
+        },
+        {
+          "t": 62158.1,
+          "playing": "true",
+          "completed": "false",
+          "step": 2,
+          "state": "playing",
+          "progress": 0.66884,
+          "seq": 18
+        },
+        {
+          "t": 66356.2,
+          "playing": "false",
+          "completed": "true",
+          "step": 2,
+          "state": "complete",
+          "progress": 1,
+          "seq": 19
+        }
+      ]
+    },
+    {
+      "fps": 4,
+      "frameIntervalMs": 250,
+      "logicalEligibleMs": 12600,
+      "observedWallCompletionMs": 12800.3,
+      "observedWallWaitMs": 12833,
+      "presentationOverheadMs": 200.3,
+      "withinOneFrame": true,
+      "observedRafBatchRate": 4.1,
+      "step": 2,
+      "progress": 1,
+      "state": "complete",
+      "playing": "false",
+      "completed": "true",
+      "seq": 23,
+      "status": "Establish your brand complete. Step 03, Approve your foundation. Select the journey to replay from step 01.",
+      "proudSeq": 23,
+      "proudCompletionEventCount": 1,
+      "proudEntries": [
+        {
+          "t": 79709.1,
+          "seq": 23,
+          "proud": "active",
+          "expr": "curious"
+        }
+      ],
+      "events": [
+        {
+          "t": 66908.9,
+          "playing": "true",
+          "completed": "false",
+          "step": 0,
+          "state": "playing",
+          "progress": 0,
+          "seq": 20
+        },
+        {
+          "t": 71209.6,
+          "playing": "true",
+          "completed": "false",
+          "step": 1,
+          "state": "playing",
+          "progress": 0.34134,
+          "seq": 21
+        },
+        {
+          "t": 75459.9,
+          "playing": "true",
+          "completed": "false",
+          "step": 2,
+          "state": "playing",
+          "progress": 0.67862,
+          "seq": 22
+        },
+        {
+          "t": 79709.2,
+          "playing": "false",
+          "completed": "true",
+          "step": 2,
+          "state": "complete",
+          "progress": 1,
+          "seq": 23
+        }
+      ]
+    }
+  ],
+  "stall": {
+    "preStall": {
+      "t": 81351.6,
+      "step": 0,
+      "progress": 0.04581,
+      "seq": 24,
+      "reactSeq": 0
+    },
+    "postStall": {
+      "step": 2,
+      "state": "playing",
+      "progress": 0.8144,
+      "seq": 25,
+      "reactSeq": 0,
+      "react": "idle",
+      "expr": "curious",
+      "tilt": "rotate(1.4deg)",
+      "status": "Playing Establish your brand. Step 03, Approve your foundation.",
+      "statusMutations": 1,
+      "events": [
+        {
+          "t": 90377.7,
+          "playing": "true",
+          "completed": "false",
+          "step": 2,
+          "state": "playing",
+          "progress": 0.76416,
+          "seq": 25
+        }
+      ],
+      "reactions": []
+    },
+    "stallEnd": {
+      "completed": "true",
+      "progress": 1,
+      "step": 2,
+      "playing": "false",
+      "proudSeq": 26,
+      "proudEvents": [
+        {
+          "t": 80746.1,
+          "seq": 0,
+          "proud": "idle",
+          "expr": "proud",
+          "completed": "false",
+          "step": "0"
+        },
+        {
+          "t": 93374.4,
+          "seq": 26,
+          "proud": "active",
+          "expr": "curious",
+          "completed": "true",
+          "step": "2"
+        }
+      ]
+    },
+    "sinceSeqDelta": 1,
+    "stallStatusText": "Playing Establish your brand. Step 03, Approve your foundation.",
+    "stallCompletionProudEvents": [
+      26
+    ]
+  },
+  "checks": {
+    "browser_fps_60": {
+      "pass": true,
+      "detail": {
+        "fps": 60,
+        "frameIntervalMs": 16.667,
+        "logicalEligibleMs": 12600,
+        "observedWallCompletionMs": 12605.7,
+        "observedWallWaitMs": 11840,
+        "presentationOverheadMs": 5.7,
+        "withinOneFrame": true,
+        "observedRafBatchRate": 60.2,
+        "step": 2,
+        "progress": 1,
+        "state": "complete",
+        "playing": "false",
+        "completed": "true",
+        "seq": 3,
+        "status": "Establish your brand complete. Step 03, Approve your foundation. Select the journey to replay from step 01.",
+        "proudSeq": 3,
+        "proudCompletionEventCount": 1,
+        "proudEntries": [
+          {
+            "t": 13593.3,
+            "seq": 3,
+            "proud": "active",
+            "expr": "curious"
+          }
+        ],
+        "events": [
+          {
+            "t": 987.7,
+            "playing": "true",
+            "completed": "false",
+            "step": 0,
+            "state": "playing",
+            "progress": 0,
+            "seq": 0
+          },
+          {
+            "t": 5196.9,
+            "playing": "true",
+            "completed": "false",
+            "step": 1,
+            "state": "playing",
+            "progress": 0.33375,
+            "seq": 1
+          },
+          {
+            "t": 9393.4,
+            "playing": "true",
+            "completed": "false",
+            "step": 2,
+            "state": "playing",
+            "progress": 0.6669,
+            "seq": 2
+          },
+          {
+            "t": 13593.4,
+            "playing": "false",
+            "completed": "true",
+            "step": 2,
+            "state": "complete",
+            "progress": 1,
+            "seq": 3
+          }
+        ]
+      }
+    },
+    "browser_fps_30": {
+      "pass": true,
+      "detail": {
+        "fps": 30,
+        "frameIntervalMs": 33.333,
+        "logicalEligibleMs": 12600,
+        "observedWallCompletionMs": 12604,
+        "observedWallWaitMs": 12602,
+        "presentationOverheadMs": 4,
+        "withinOneFrame": true,
+        "observedRafBatchRate": 30.1,
+        "step": 2,
+        "progress": 1,
+        "state": "complete",
+        "playing": "false",
+        "completed": "true",
+        "seq": 7,
+        "status": "Establish your brand complete. Step 03, Approve your foundation. Select the journey to replay from step 01.",
+        "proudSeq": 7,
+        "proudCompletionEventCount": 1,
+        "proudEntries": [
+          {
+            "t": 26791.8,
+            "seq": 7,
+            "proud": "active",
+            "expr": "curious"
+          }
+        ],
+        "events": [
+          {
+            "t": 14187.9,
+            "playing": "true",
+            "completed": "false",
+            "step": 0,
+            "state": "playing",
+            "progress": 0,
+            "seq": 4
+          },
+          {
+            "t": 18395.6,
+            "playing": "true",
+            "completed": "false",
+            "step": 1,
+            "state": "playing",
+            "progress": 0.33402,
+            "seq": 5
+          },
+          {
+            "t": 22611.1,
+            "playing": "true",
+            "completed": "false",
+            "step": 2,
+            "state": "playing",
+            "progress": 0.66863,
+            "seq": 6
+          },
+          {
+            "t": 26791.9,
+            "playing": "false",
+            "completed": "true",
+            "step": 2,
+            "state": "complete",
+            "progress": 1,
+            "seq": 7
+          }
+        ]
+      }
+    },
+    "browser_fps_15": {
+      "pass": true,
+      "detail": {
+        "fps": 15,
+        "frameIntervalMs": 66.667,
+        "logicalEligibleMs": 12600,
+        "observedWallCompletionMs": 12609.2,
+        "observedWallWaitMs": 12610,
+        "presentationOverheadMs": 9.2,
+        "withinOneFrame": true,
+        "observedRafBatchRate": 15.1,
+        "step": 2,
+        "progress": 1,
+        "state": "complete",
+        "playing": "false",
+        "completed": "true",
+        "seq": 11,
+        "status": "Establish your brand complete. Step 03, Approve your foundation. Select the journey to replay from step 01.",
+        "proudSeq": 11,
+        "proudCompletionEventCount": 1,
+        "proudEntries": [
+          {
+            "t": 39958.5,
+            "seq": 11,
+            "proud": "active",
+            "expr": "curious"
+          }
+        ],
+        "events": [
+          {
+            "t": 27349.4,
+            "playing": "true",
+            "completed": "false",
+            "step": 0,
+            "state": "playing",
+            "progress": 0,
+            "seq": 8
+          },
+          {
+            "t": 31560.6,
+            "playing": "true",
+            "completed": "false",
+            "step": 1,
+            "state": "playing",
+            "progress": 0.33431,
+            "seq": 9
+          },
+          {
+            "t": 35758.3,
+            "playing": "true",
+            "completed": "false",
+            "step": 2,
+            "state": "playing",
+            "progress": 0.66757,
+            "seq": 10
+          },
+          {
+            "t": 39958.6,
+            "playing": "false",
+            "completed": "true",
+            "step": 2,
+            "state": "complete",
+            "progress": 1,
+            "seq": 11
+          }
+        ]
+      }
+    },
+    "browser_fps_10": {
+      "pass": true,
+      "detail": {
+        "fps": 10,
+        "frameIntervalMs": 100,
+        "logicalEligibleMs": 12600,
+        "observedWallCompletionMs": 12640.8,
+        "observedWallWaitMs": 12665,
+        "presentationOverheadMs": 40.8,
+        "withinOneFrame": true,
+        "observedRafBatchRate": 10.1,
+        "step": 2,
+        "progress": 1,
+        "state": "complete",
+        "playing": "false",
+        "completed": "true",
+        "seq": 15,
+        "status": "Establish your brand complete. Step 03, Approve your foundation. Select the journey to replay from step 01.",
+        "proudSeq": 15,
+        "proudCompletionEventCount": 1,
+        "proudEntries": [
+          {
+            "t": 53158.4,
+            "seq": 15,
+            "proud": "active",
+            "expr": "curious"
+          }
+        ],
+        "events": [
+          {
+            "t": 40517.8,
+            "playing": "true",
+            "completed": "false",
+            "step": 0,
+            "state": "playing",
+            "progress": 0,
+            "seq": 12
+          },
+          {
+            "t": 44759.5,
+            "playing": "true",
+            "completed": "false",
+            "step": 1,
+            "state": "playing",
+            "progress": 0.33658,
+            "seq": 13
+          },
+          {
+            "t": 48957.2,
+            "playing": "true",
+            "completed": "false",
+            "step": 2,
+            "state": "playing",
+            "progress": 0.66984,
+            "seq": 14
+          },
+          {
+            "t": 53158.6,
+            "playing": "false",
+            "completed": "true",
+            "step": 2,
+            "state": "complete",
+            "progress": 1,
+            "seq": 15
+          }
+        ]
+      }
+    },
+    "browser_fps_5": {
+      "pass": true,
+      "detail": {
+        "fps": 5,
+        "frameIntervalMs": 200,
+        "logicalEligibleMs": 12600,
+        "observedWallCompletionMs": 12625.3,
+        "observedWallWaitMs": 12629,
+        "presentationOverheadMs": 25.3,
+        "withinOneFrame": true,
+        "observedRafBatchRate": 5.1,
+        "step": 2,
+        "progress": 1,
+        "state": "complete",
+        "playing": "false",
+        "completed": "true",
+        "seq": 19,
+        "status": "Establish your brand complete. Step 03, Approve your foundation. Select the journey to replay from step 01.",
+        "proudSeq": 19,
+        "proudCompletionEventCount": 1,
+        "proudEntries": [
+          {
+            "t": 66356,
+            "seq": 19,
+            "proud": "active",
+            "expr": "curious"
+          }
+        ],
+        "events": [
+          {
+            "t": 53730.9,
+            "playing": "true",
+            "completed": "false",
+            "step": 0,
+            "state": "playing",
+            "progress": 0,
+            "seq": 16
+          },
+          {
+            "t": 57959.8,
+            "playing": "true",
+            "completed": "false",
+            "step": 1,
+            "state": "playing",
+            "progress": 0.33556,
+            "seq": 17
+          },
+          {
+            "t": 62158.1,
+            "playing": "true",
+            "completed": "false",
+            "step": 2,
+            "state": "playing",
+            "progress": 0.66884,
+            "seq": 18
+          },
+          {
+            "t": 66356.2,
+            "playing": "false",
+            "completed": "true",
+            "step": 2,
+            "state": "complete",
+            "progress": 1,
+            "seq": 19
+          }
+        ]
+      }
+    },
+    "browser_fps_4": {
+      "pass": true,
+      "detail": {
+        "fps": 4,
+        "frameIntervalMs": 250,
+        "logicalEligibleMs": 12600,
+        "observedWallCompletionMs": 12800.3,
+        "observedWallWaitMs": 12833,
+        "presentationOverheadMs": 200.3,
+        "withinOneFrame": true,
+        "observedRafBatchRate": 4.1,
+        "step": 2,
+        "progress": 1,
+        "state": "complete",
+        "playing": "false",
+        "completed": "true",
+        "seq": 23,
+        "status": "Establish your brand complete. Step 03, Approve your foundation. Select the journey to replay from step 01.",
+        "proudSeq": 23,
+        "proudCompletionEventCount": 1,
+        "proudEntries": [
+          {
+            "t": 79709.1,
+            "seq": 23,
+            "proud": "active",
+            "expr": "curious"
+          }
+        ],
+        "events": [
+          {
+            "t": 66908.9,
+            "playing": "true",
+            "completed": "false",
+            "step": 0,
+            "state": "playing",
+            "progress": 0,
+            "seq": 20
+          },
+          {
+            "t": 71209.6,
+            "playing": "true",
+            "completed": "false",
+            "step": 1,
+            "state": "playing",
+            "progress": 0.34134,
+            "seq": 21
+          },
+          {
+            "t": 75459.9,
+            "playing": "true",
+            "completed": "false",
+            "step": 2,
+            "state": "playing",
+            "progress": 0.67862,
+            "seq": 22
+          },
+          {
+            "t": 79709.2,
+            "playing": "false",
+            "completed": "true",
+            "step": 2,
+            "state": "complete",
+            "progress": 1,
+            "seq": 23
+          }
+        ]
+      }
+    },
+    "browser_long_stall_multiple_boundaries": {
+      "pass": true,
+      "detail": {
+        "preStall": {
+          "t": 81351.6,
+          "step": 0,
+          "progress": 0.04581,
+          "seq": 24,
+          "reactSeq": 0
+        },
+        "postStall": {
+          "step": 2,
+          "state": "playing",
+          "progress": 0.8144,
+          "seq": 25,
+          "reactSeq": 0,
+          "react": "idle",
+          "expr": "curious",
+          "tilt": "rotate(1.4deg)",
+          "status": "Playing Establish your brand. Step 03, Approve your foundation.",
+          "statusMutations": 1,
+          "events": [
+            {
+              "t": 90377.7,
+              "playing": "true",
+              "completed": "false",
+              "step": 2,
+              "state": "playing",
+              "progress": 0.76416,
+              "seq": 25
+            }
+          ],
+          "reactions": []
+        },
+        "stallEnd": {
+          "completed": "true",
+          "progress": 1,
+          "step": 2,
+          "playing": "false",
+          "proudSeq": 26,
+          "proudEvents": [
+            {
+              "t": 80746.1,
+              "seq": 0,
+              "proud": "idle",
+              "expr": "proud",
+              "completed": "false",
+              "step": "0"
+            },
+            {
+              "t": 93374.4,
+              "seq": 26,
+              "proud": "active",
+              "expr": "curious",
+              "completed": "true",
+              "step": "2"
+            }
+          ]
+        },
+        "sinceSeqDelta": 1,
+        "stallStatusText": "Playing Establish your brand. Step 03, Approve your foundation.",
+        "stallCompletionProudEvents": [
+          26
+        ]
+      }
+    },
+    "browser_clock_no_errors": {
+      "pass": true,
+      "detail": {
+        "errors": []
+      }
+    }
+  },
+  "errors": [],
+  "finalErrors": []
+}
