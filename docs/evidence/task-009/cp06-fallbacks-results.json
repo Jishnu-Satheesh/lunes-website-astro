@@ -1,0 +1,1297 @@
+{
+  "checks": {
+    "quiet_no_unsolicited_arrival_or_reactions": {
+      "pass": true,
+      "detail": {
+        "q0": {
+          "motion": "quiet",
+          "anchor": "live"
+        },
+        "q1": {
+          "hop": "suppressed",
+          "hops": 0,
+          "settles": 0,
+          "autoplay": "skipped",
+          "playing": "false",
+          "expr": "neutral",
+          "tilt": ""
+        },
+        "q2": {
+          "react": "idle",
+          "state": "playing",
+          "playing": "true"
+        },
+        "q3": {
+          "react": "idle",
+          "state": "playing",
+          "step": 1,
+          "expr": "neutral",
+          "tilt": ""
+        },
+        "q4": {
+          "pointer": "tracking",
+          "expr": "curious"
+        }
+      }
+    },
+    "quiet_explicit_play_and_pointer_attention": {
+      "pass": true,
+      "detail": {
+        "q2": {
+          "state": "playing",
+          "progress": 0.01111
+        },
+        "q3": {
+          "step": 1,
+          "hops": 0,
+          "proud": "idle",
+          "tilt": ""
+        },
+        "q4": {
+          "pointer": "tracking",
+          "expr": "curious"
+        },
+        "errs": [],
+        "reqs": [
+          "/_astro/runtime.DsngYzVk.js",
+          "/mascot/lunes-rig-v1.json",
+          "/mascot/lunes-clips-v1.json",
+          "/mascot/lunes-mascot-v1.glb"
+        ]
+      }
+    },
+    "off_static_no_live_runtime_or_assets": {
+      "pass": true,
+      "detail": {
+        "o0": {
+          "anchor": "static",
+          "canvases": 0,
+          "ready": "true",
+          "tabs": 3,
+          "listHidden": false,
+          "helpHidden": false
+        },
+        "o1": {
+          "scenario": 1,
+          "step": 0,
+          "state": "static"
+        },
+        "o2": {
+          "step": 2,
+          "state": "static",
+          "progress": 0.66667
+        },
+        "trans": {
+          "scenario": "0s",
+          "demo": "0s"
+        },
+        "errs": [],
+        "reqs": []
+      }
+    },
+    "reduced_static_no_live_runtime_or_assets": {
+      "pass": true,
+      "detail": {
+        "r0": {
+          "motion": "reduced",
+          "anchor": "static",
+          "canvases": 0,
+          "ready": "true",
+          "tabs": 3
+        },
+        "r1": {
+          "scenario": 2,
+          "state": "static"
+        },
+        "r2": {
+          "step": 1,
+          "state": "static",
+          "progress": 0.33333
+        },
+        "trans": {
+          "scenario": "0s",
+          "demo": "0s"
+        },
+        "errs": [],
+        "reqs": []
+      }
+    },
+    "no_js_static_content_readable_no_overflow": {
+      "pass": true,
+      "detail": {
+        "n0": {
+          "canvases": 0,
+          "tabs": 0,
+          "steps": 9,
+          "scrollW": 1440,
+          "listHidden": true,
+          "helpHidden": true,
+          "guide": "block"
+        },
+        "n1": {
+          "steps": 9,
+          "scrollW": 390,
+          "vw": 390,
+          "guide": "block"
+        },
+        "textLength": 1288
+      }
+    },
+    "webgl2_unavailable_static_fallback_walkthrough_works": {
+      "pass": true,
+      "detail": {
+        "w0": {
+          "anchor": "fallback",
+          "reason": "webgl2-unavailable",
+          "canvases": 0,
+          "tabs": 3
+        },
+        "w1": {
+          "scenario": 2,
+          "step": 0,
+          "state": "suspended"
+        },
+        "errs": [],
+        "reqs": [
+          "/_astro/runtime.DsngYzVk.js"
+        ]
+      }
+    },
+    "import_failure_static_fallback_walkthrough_works": {
+      "pass": true,
+      "detail": {
+        "i0": {
+          "anchor": "fallback",
+          "reason": "import-failed",
+          "canvases": 0,
+          "tabs": 3
+        },
+        "i1": {
+          "scenario": 1,
+          "step": 0,
+          "state": "suspended"
+        },
+        "errs": [],
+        "reqs": [
+          "/_astro/runtime.DsngYzVk.js"
+        ]
+      }
+    },
+    "asset_failure_static_fallback_walkthrough_works": {
+      "pass": true,
+      "detail": {
+        "a0": {
+          "anchor": "fallback",
+          "reason": "load-failed",
+          "canvases": 0,
+          "tabs": 3
+        },
+        "a1": {
+          "scenario": 2,
+          "step": 0,
+          "state": "suspended"
+        },
+        "errs": [],
+        "reqs": [
+          "/_astro/runtime.DsngYzVk.js",
+          "/mascot/lunes-rig-v1.json",
+          "/mascot/lunes-clips-v1.json",
+          "/mascot/lunes-mascot-v1.glb"
+        ]
+      }
+    },
+    "shared_pause_during_loading_no_live_assets": {
+      "pass": true,
+      "detail": {
+        "modUrl": "http://127.0.0.1:4173/_astro/hero-motion.DAzxlxnF.js",
+        "pausedInfo": {
+          "state": "loading",
+          "canvases": 0
+        },
+        "pausedLoading": {
+          "state": "static",
+          "canvases": 0,
+          "paused": "true",
+          "liveAssets": []
+        },
+        "afterContinue": {
+          "state": "static",
+          "canvases": 0,
+          "liveAssets": []
+        },
+        "resumedLoading": {
+          "state": "live",
+          "canvases": 1,
+          "liveAssets": [
+            "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+            "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+            "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb"
+          ]
+        },
+        "errs": [],
+        "reqs": [
+          "/_astro/runtime.DsngYzVk.js",
+          "/mascot/lunes-rig-v1.json",
+          "/mascot/lunes-clips-v1.json",
+          "/mascot/lunes-mascot-v1.glb"
+        ]
+      }
+    }
+  },
+  "errors": [],
+  "quiet": {
+    "q0": {
+      "y": 0,
+      "anchor": "live",
+      "phase": "hero",
+      "guideState": "live",
+      "guideStatic": "none",
+      "howReady": "true",
+      "howState": "ready",
+      "howScenario": 0,
+      "howStep": 0,
+      "howPlaying": "false",
+      "howIntent": "false",
+      "howSusp": "false",
+      "howMode": "quiet",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "progress": 0,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "idle",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "rtMode": "live",
+      "rtSusp": "false",
+      "rtPaused": "false",
+      "canvases": 1,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 7604,
+      "activeTop": 6920.66,
+      "activeBottom": 7342.59,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": false,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": false,
+      "actionCount": 3,
+      "theme": "light",
+      "motion": "quiet"
+    },
+    "q1": {
+      "y": 6438,
+      "anchor": "live",
+      "phase": "guide-idle",
+      "guideState": "live",
+      "guideStatic": "none",
+      "howReady": "true",
+      "howState": "ready",
+      "howScenario": 0,
+      "howStep": 0,
+      "howPlaying": "false",
+      "howIntent": "false",
+      "howSusp": "false",
+      "howMode": "quiet",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "autoplay": "skipped",
+      "progress": 0,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "suppressed",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "rtMode": "live",
+      "rtSusp": "false",
+      "rtPaused": "false",
+      "canvases": 1,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 7604,
+      "activeTop": 482.66,
+      "activeBottom": 904.59,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": false,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": false,
+      "actionCount": 3,
+      "theme": "light",
+      "motion": "quiet"
+    },
+    "q2": {
+      "y": 6438,
+      "anchor": "live",
+      "phase": "guide-idle",
+      "guideState": "live",
+      "guideStatic": "none",
+      "howReady": "true",
+      "howState": "playing",
+      "howScenario": 2,
+      "howStep": 0,
+      "howPlaying": "true",
+      "howIntent": "true",
+      "howSusp": "false",
+      "howMode": "quiet",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "autoplay": "skipped",
+      "progress": 0.01111,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "suppressed",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "rtMode": "live",
+      "rtSusp": "false",
+      "rtPaused": "false",
+      "canvases": 1,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 7604,
+      "activeTop": 482.66,
+      "activeBottom": 904.59,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": false,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": false,
+      "actionCount": 3,
+      "theme": "light",
+      "motion": "quiet"
+    },
+    "q3": {
+      "y": 6438,
+      "anchor": "live",
+      "phase": "guide-idle",
+      "guideState": "live",
+      "guideStatic": "none",
+      "howReady": "true",
+      "howState": "playing",
+      "howScenario": 2,
+      "howStep": 1,
+      "howPlaying": "true",
+      "howIntent": "true",
+      "howSusp": "false",
+      "howMode": "quiet",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "autoplay": "skipped",
+      "progress": 0.35,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "suppressed",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "rtMode": "live",
+      "rtSusp": "false",
+      "rtPaused": "false",
+      "canvases": 1,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 7604,
+      "activeTop": 482.66,
+      "activeBottom": 904.59,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": false,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": false,
+      "actionCount": 3,
+      "theme": "light",
+      "motion": "quiet"
+    },
+    "q4": {
+      "y": 6438,
+      "anchor": "live",
+      "phase": "guide-idle",
+      "guideState": "live",
+      "guideStatic": "none",
+      "howReady": "true",
+      "howState": "playing",
+      "howScenario": 2,
+      "howStep": 1,
+      "howPlaying": "true",
+      "howIntent": "true",
+      "howSusp": "false",
+      "howMode": "quiet",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "autoplay": "skipped",
+      "progress": 0.36111,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "suppressed",
+      "expr": "curious",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "tracking",
+      "rtMode": "live",
+      "rtSusp": "false",
+      "rtPaused": "false",
+      "canvases": 1,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 7604,
+      "activeTop": 482.66,
+      "activeBottom": 904.59,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": false,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": false,
+      "actionCount": 3,
+      "theme": "light",
+      "motion": "quiet"
+    },
+    "errs": [],
+    "reqs": [
+      "/_astro/runtime.DsngYzVk.js",
+      "/mascot/lunes-rig-v1.json",
+      "/mascot/lunes-clips-v1.json",
+      "/mascot/lunes-mascot-v1.glb"
+    ]
+  },
+  "off": {
+    "o0": {
+      "y": 0,
+      "anchor": "static",
+      "phase": "hero",
+      "guideState": "static",
+      "guideStatic": "block",
+      "howReady": "true",
+      "howState": "static",
+      "howScenario": 0,
+      "howStep": 0,
+      "howPlaying": "false",
+      "howIntent": "false",
+      "howSusp": "false",
+      "howMode": "off",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "progress": 0,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "idle",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "canvases": 0,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 6594,
+      "activeTop": 5910.91,
+      "activeBottom": 6332.84,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": false,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": true,
+      "actionCount": 3,
+      "theme": "light",
+      "motion": "off"
+    },
+    "o1": {
+      "y": 0,
+      "anchor": "static",
+      "phase": "hero",
+      "guideState": "static",
+      "guideStatic": "block",
+      "howReady": "true",
+      "howState": "static",
+      "howScenario": 1,
+      "howStep": 0,
+      "howPlaying": "false",
+      "howIntent": "false",
+      "howSusp": "false",
+      "howMode": "off",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "progress": 0,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "idle",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "canvases": 0,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 6594,
+      "activeTop": 5910.91,
+      "activeBottom": 6332.84,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": false,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": true,
+      "actionCount": 3,
+      "theme": "light",
+      "motion": "off"
+    },
+    "o2": {
+      "y": 0,
+      "anchor": "static",
+      "phase": "hero",
+      "guideState": "static",
+      "guideStatic": "block",
+      "howReady": "true",
+      "howState": "static",
+      "howScenario": 1,
+      "howStep": 2,
+      "howPlaying": "false",
+      "howIntent": "false",
+      "howSusp": "false",
+      "howMode": "off",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "progress": 0.66667,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "idle",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "canvases": 0,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 6594,
+      "activeTop": 5910.91,
+      "activeBottom": 6332.84,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": false,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": true,
+      "actionCount": 3,
+      "theme": "light",
+      "motion": "off"
+    },
+    "trans": {
+      "scenario": "0s",
+      "demo": "0s"
+    },
+    "errs": [],
+    "reqs": []
+  },
+  "reduced": {
+    "r0": {
+      "y": 0,
+      "anchor": "static",
+      "phase": "hero",
+      "guideState": "static",
+      "guideStatic": "block",
+      "howReady": "true",
+      "howState": "static",
+      "howScenario": 0,
+      "howStep": 0,
+      "howPlaying": "false",
+      "howIntent": "false",
+      "howSusp": "false",
+      "howMode": "reduced",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "progress": 0,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "idle",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "canvases": 0,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 6594,
+      "activeTop": 5910.91,
+      "activeBottom": 6332.84,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": false,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": true,
+      "actionCount": 3,
+      "theme": "light"
+    },
+    "r1": {
+      "y": 0,
+      "anchor": "static",
+      "phase": "hero",
+      "guideState": "static",
+      "guideStatic": "block",
+      "howReady": "true",
+      "howState": "static",
+      "howScenario": 2,
+      "howStep": 0,
+      "howPlaying": "false",
+      "howIntent": "false",
+      "howSusp": "false",
+      "howMode": "reduced",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "progress": 0,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "idle",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "canvases": 0,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 6594,
+      "activeTop": 5910.91,
+      "activeBottom": 6332.84,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": false,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": true,
+      "actionCount": 3,
+      "theme": "light"
+    },
+    "r2": {
+      "y": 0,
+      "anchor": "static",
+      "phase": "hero",
+      "guideState": "static",
+      "guideStatic": "block",
+      "howReady": "true",
+      "howState": "static",
+      "howScenario": 2,
+      "howStep": 1,
+      "howPlaying": "false",
+      "howIntent": "false",
+      "howSusp": "false",
+      "howMode": "reduced",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "progress": 0.33333,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "idle",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "canvases": 0,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 6594,
+      "activeTop": 5910.91,
+      "activeBottom": 6332.84,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": false,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": true,
+      "actionCount": 3,
+      "theme": "light"
+    },
+    "trans": {
+      "scenario": "0s",
+      "demo": "0s"
+    },
+    "errs": [],
+    "reqs": []
+  },
+  "nojs": {
+    "n0": {
+      "canvases": 0,
+      "tabs": 0,
+      "steps": 9,
+      "journeys": [
+        "Establish your brand",
+        "Run a campaign",
+        "Learn and improve"
+      ],
+      "text": "How it worksStart with your brand.Build on every move.From the first understanding of your business to the next marketing decision, see how the pieces work together.Select a journey to start its walkthrough. Select the current journey again to pause, resume or replay. Select a step caption to begin from that step. Motion preferences take precedence.Establish your brandGive Lunes the context it needs.01Share your business context.Describe your identity, audience, offers and voice.02Review your Brand DNA.Refine the proposed brand foundation until it reflects your business.03Approve your foundation.Confirm Brand DNA before operational marketing work begins.Run a campaignTake an opportunity into action.01Find a direction.Explore authorized signals and choose an opportunity to pursue.02Plan and create.Prepare a campaign proposal and brand-aware creative for review.03Review and approve.Approve supported publication and any spend separately before execution.Learn and improveMake the next decision better informed.01Observe performance.Review available performance signals from authorized channels.02Understand what happened.Consider the results, context and uncertainties before drawing conclusions.03Shape the next move.Use reviewed insights to guide the next marketing proposal.",
+      "scrollW": 1440,
+      "vw": 1440,
+      "guideStatic": "block",
+      "listHidden": true,
+      "helpHidden": true
+    },
+    "n1": {
+      "scrollW": 390,
+      "vw": 390,
+      "steps": 9,
+      "text": "How it worksStart with your brand.Build on every move.From the first understanding of your business to the next marketing decision, see how the pieces work together.Select a journey to start its walkthrough. Select the current journey again to pause, resume or replay. Select a step caption to begin from that step. Motion preferences take precedence.Establish your brandGive Lunes the context it needs.01Share your business context.Describe your identity, audience, offers and voice.02Review your Brand DNA.Refine the proposed brand foundation until it reflects your business.03Approve your foundation.Confirm Brand DNA before operational marketing work begins.Run a campaignTake an opportunity into action.01Find a direction.Explore authorized signals and choose an opportunity to pursue.02Plan and create.Prepare a campaign proposal and brand-aware creative for review.03Review and approve.Approve supported publication and any spend separately before execution.Learn and improveMake the next decision better informed.01Observe performance.Review available performance signals from authorized channels.02Understand what happened.Consider the results, context and uncertainties before drawing conclusions.03Shape the next move.Use reviewed insights to guide the next marketing proposal.",
+      "guideStatic": "block"
+    }
+  },
+  "webgl": {
+    "w0": {
+      "y": 0,
+      "anchor": "fallback",
+      "phase": "hero",
+      "reason": "webgl2-unavailable",
+      "guideState": "fallback",
+      "guideStatic": "block",
+      "howReady": "true",
+      "howState": "ready",
+      "howScenario": 0,
+      "howStep": 0,
+      "howPlaying": "false",
+      "howIntent": "false",
+      "howSusp": "false",
+      "howMode": "expressive",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "progress": 0,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "idle",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "canvases": 0,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 7604,
+      "activeTop": 6920.66,
+      "activeBottom": 7342.59,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": false,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": true,
+      "actionCount": 3,
+      "theme": "light"
+    },
+    "w1": {
+      "y": 0,
+      "anchor": "fallback",
+      "phase": "hero",
+      "reason": "webgl2-unavailable",
+      "guideState": "fallback",
+      "guideStatic": "block",
+      "howReady": "true",
+      "howState": "suspended",
+      "howScenario": 2,
+      "howStep": 0,
+      "howPlaying": "false",
+      "howIntent": "true",
+      "howSusp": "true",
+      "howMode": "expressive",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "progress": 0,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "idle",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "canvases": 0,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 7604,
+      "activeTop": 6920.66,
+      "activeBottom": 7342.59,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": false,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": true,
+      "actionCount": 3,
+      "theme": "light"
+    },
+    "errs": [],
+    "reqs": [
+      "/_astro/runtime.DsngYzVk.js"
+    ]
+  },
+  "importFail": {
+    "i0": {
+      "y": 0,
+      "anchor": "fallback",
+      "phase": "hero",
+      "reason": "import-failed",
+      "guideState": "fallback",
+      "guideStatic": "block",
+      "howReady": "true",
+      "howState": "ready",
+      "howScenario": 0,
+      "howStep": 0,
+      "howPlaying": "false",
+      "howIntent": "false",
+      "howSusp": "false",
+      "howMode": "expressive",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "progress": 0,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "idle",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "canvases": 0,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 7604,
+      "activeTop": 6920.66,
+      "activeBottom": 7342.59,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": false,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": true,
+      "actionCount": 3,
+      "theme": "light"
+    },
+    "i1": {
+      "y": 0,
+      "anchor": "fallback",
+      "phase": "hero",
+      "reason": "import-failed",
+      "guideState": "fallback",
+      "guideStatic": "block",
+      "howReady": "true",
+      "howState": "suspended",
+      "howScenario": 1,
+      "howStep": 0,
+      "howPlaying": "false",
+      "howIntent": "true",
+      "howSusp": "true",
+      "howMode": "expressive",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "progress": 0,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "idle",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "canvases": 0,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 7604,
+      "activeTop": 6920.66,
+      "activeBottom": 7342.59,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": false,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": true,
+      "actionCount": 3,
+      "theme": "light"
+    },
+    "errs": [],
+    "reqs": [
+      "/_astro/runtime.DsngYzVk.js"
+    ]
+  },
+  "assetFail": {
+    "a0": {
+      "y": 0,
+      "anchor": "fallback",
+      "phase": "hero",
+      "reason": "load-failed",
+      "guideState": "fallback",
+      "guideStatic": "block",
+      "howReady": "true",
+      "howState": "ready",
+      "howScenario": 0,
+      "howStep": 0,
+      "howPlaying": "false",
+      "howIntent": "false",
+      "howSusp": "false",
+      "howMode": "expressive",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "progress": 0,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "idle",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "canvases": 0,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 7604,
+      "activeTop": 6920.66,
+      "activeBottom": 7342.59,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": false,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": true,
+      "actionCount": 3,
+      "theme": "light"
+    },
+    "a1": {
+      "y": 0,
+      "anchor": "fallback",
+      "phase": "hero",
+      "reason": "load-failed",
+      "guideState": "fallback",
+      "guideStatic": "block",
+      "howReady": "true",
+      "howState": "suspended",
+      "howScenario": 2,
+      "howStep": 0,
+      "howPlaying": "false",
+      "howIntent": "true",
+      "howSusp": "true",
+      "howMode": "expressive",
+      "howSharedPaused": "false",
+      "howDocumentVisible": "true",
+      "progress": 0,
+      "hops": 0,
+      "settles": 0,
+      "blinks": 0,
+      "hop": "idle",
+      "expr": "neutral",
+      "tilt": "",
+      "react": "idle",
+      "proud": "idle",
+      "pointer": "neutral",
+      "canvases": 0,
+      "scrollW": 1440,
+      "vw": 1440,
+      "vh": 900,
+      "docH": 7604,
+      "activeTop": 6920.66,
+      "activeBottom": 7342.59,
+      "tabs": 3,
+      "panels": [
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": true,
+          "steps": 3
+        },
+        {
+          "hidden": false,
+          "steps": 3
+        }
+      ],
+      "listHidden": false,
+      "helpHidden": false,
+      "staticGuideVisible": true,
+      "actionCount": 3,
+      "theme": "light"
+    },
+    "errs": [],
+    "reqs": [
+      "/_astro/runtime.DsngYzVk.js",
+      "/mascot/lunes-rig-v1.json",
+      "/mascot/lunes-clips-v1.json",
+      "/mascot/lunes-mascot-v1.glb"
+    ]
+  },
+  "pauseLoading": {
+    "pausedInfo": {
+      "state": "loading",
+      "canvases": 0
+    },
+    "pausedLoading": {
+      "state": "static",
+      "canvases": 0,
+      "paused": "true",
+      "liveAssets": []
+    },
+    "afterContinue": {
+      "state": "static",
+      "canvases": 0,
+      "liveAssets": []
+    },
+    "resumedLoading": {
+      "state": "live",
+      "canvases": 1,
+      "liveAssets": [
+        "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+        "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+        "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb"
+      ]
+    },
+    "errs": [],
+    "reqs": [
+      "/_astro/runtime.DsngYzVk.js",
+      "/mascot/lunes-rig-v1.json",
+      "/mascot/lunes-clips-v1.json",
+      "/mascot/lunes-mascot-v1.glb"
+    ]
+  }
+}

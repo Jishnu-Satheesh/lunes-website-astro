@@ -1,0 +1,8 @@
+$ astro check
+07:25:20 [types] Generated 238ms
+07:25:20 [check] Getting diagnostics for Astro files in /home/matrix/Documents/lunes-website...
+Result (45 files): 
+- 0 errors
+- 0 warnings
+- 0 hints
+

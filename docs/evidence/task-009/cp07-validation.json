@@ -1,0 +1,226 @@
+{
+  "generatedAt": "2026-12-20T05:02:45Z",
+  "protectedBaseline": {
+    "total": 586,
+    "changed": [
+      "src/lib/mascot/mascot-journey-controller.ts",
+      "src/pages/index.astro"
+    ],
+    "missing": [],
+    "expectedAllowedChanges": [
+      "src/lib/mascot/mascot-journey-controller.ts",
+      "src/pages/index.astro"
+    ],
+    "unexpectedChanged": []
+  },
+  "protectedAssets": {
+    "total": 178,
+    "changed": [],
+    "missing": []
+  },
+  "reference": {
+    "path": "references/lunes-how-it-works-concept-03.html",
+    "sha256": "3d9f11de5c3267e77371dc9d2aae0f0809e39a8f8ee27a67bced108bb933ad8b",
+    "expected": "3d9f11de5c3267e77371dc9d2aae0f0809e39a8f8ee27a67bced108bb933ad8b",
+    "match": true
+  },
+  "referenceLeaksInPublicOrDist": [],
+  "head": "bb7773e3d1c4f56360a9bf9ed39236a10185e560",
+  "gitStatus": [
+    " M src/lib/mascot/mascot-journey-controller.ts",
+    " M src/pages/index.astro",
+    "?? docs/evidence/task-009/",
+    "?? docs/task-009/",
+    "?? lunes-task-009-deepseek.md",
+    "?? references/how-it-works-concept-03-dark.png",
+    "?? references/how-it-works-concept-03-desktop.png",
+    "?? references/how-it-works-concept-03-mobile.png",
+    "?? references/lunes-how-it-works-concept-03.html",
+    "?? src/components/sections/HowItWorks.astro",
+    "?? src/lib/mascot/how-it-works-adapter.ts",
+    "?? src/lib/motion/how-it-works.ts"
+  ],
+  "packageJsonUnchanged": true,
+  "pnpmLockUnchanged": true,
+  "scope": {
+    "modifiedTrackedProduction": [
+      "src/lib/mascot/mascot-journey-controller.ts",
+      "src/pages/index.astro"
+    ],
+    "newProduction": [
+      "src/components/sections/HowItWorks.astro",
+      "src/lib/motion/how-it-works.ts",
+      "src/lib/mascot/how-it-works-adapter.ts"
+    ],
+    "docs": [
+      "docs/task-009/README.md",
+      "docs/task-009/progress.md",
+      "docs/evidence/task-009/"
+    ],
+    "untrackedPrivateTaskAndReference": [
+      "?? lunes-task-009-deepseek.md",
+      "?? references/how-it-works-concept-03-dark.png",
+      "?? references/how-it-works-concept-03-desktop.png",
+      "?? references/how-it-works-concept-03-mobile.png",
+      "?? references/lunes-how-it-works-concept-03.html"
+    ]
+  },
+  "files": {
+    "src/components/sections/HowItWorks.astro": {
+      "lines": 660,
+      "sha256": "98363eaf11ec04d6142341ad240c4c933b57f68acbed66b9dbd52bbb45935466"
+    },
+    "src/lib/motion/how-it-works.ts": {
+      "lines": 1407,
+      "sha256": "e519acf11b0b5bfd524dd2205602ace48c38884af78dcc95483a272729c14a30"
+    },
+    "src/lib/mascot/how-it-works-adapter.ts": {
+      "lines": 141,
+      "sha256": "ab237a40c9810bd7f54b9cfb72d615f29cbc5e10eab35d493af100ef388b0ba4"
+    },
+    "src/lib/mascot/mascot-journey-controller.ts": {
+      "lines": 3633,
+      "sha256": "df7a77a45fcb22fd2bd7772466e811a989b53cc846c5ccde1ff2bc97f0a77675"
+    },
+    "src/pages/index.astro": {
+      "lines": 21,
+      "sha256": "0b72240134d986ea9146cba41ffc92a018cbc1f94afdb004ae3eb160db6b133f"
+    }
+  },
+  "implementationScan": [
+    {
+      "file": "src/components/sections/HowItWorks.astro",
+      "term": "progress-var",
+      "count": 1
+    },
+    {
+      "file": "src/lib/motion/how-it-works.ts",
+      "term": "progress-var",
+      "count": 2
+    }
+  ],
+  "emberTraceOrKeyframesAbsent": true,
+  "distFiles": [
+    {
+      "path": "dist/mascot/lunes-mascot-v1.glb",
+      "bytes": 1343720,
+      "gzipBytes": 796345
+    },
+    {
+      "path": "dist/_astro/runtime.DsngYzVk.js",
+      "bytes": 668735,
+      "gzipBytes": 166562
+    },
+    {
+      "path": "dist/mascot/lunes-clips-v1.json",
+      "bytes": 629759,
+      "gzipBytes": 99554
+    },
+    {
+      "path": "dist/mascot/lunes-fallback-512.png",
+      "bytes": 124141,
+      "gzipBytes": 122780
+    },
+    {
+      "path": "dist/_astro/hero-motion.DAzxlxnF.js",
+      "bytes": 74988,
+      "gzipBytes": 22954
+    },
+    {
+      "path": "dist/_astro/index.C3VTteaH.css",
+      "bytes": 56177,
+      "gzipBytes": 10332
+    },
+    {
+      "path": "dist/index.html",
+      "bytes": 41400,
+      "gzipBytes": 7328
+    },
+    {
+      "path": "dist/mascot/lunes-fallback-256.png",
+      "bytes": 34771,
+      "gzipBytes": 34511
+    },
+    {
+      "path": "dist/fonts/tasaorbiter-latin.woff2",
+      "bytes": 31324,
+      "gzipBytes": 31352
+    },
+    {
+      "path": "dist/fonts/museomoderno-latin.woff2",
+      "bytes": 30700,
+      "gzipBytes": 30728
+    },
+    {
+      "path": "dist/fonts/museomoderno-latin-ext.woff2",
+      "bytes": 24120,
+      "gzipBytes": 24148
+    },
+    {
+      "path": "dist/_astro/HowItWorks.astro_astro_type_script_index_0_lang.khXjz2DH.js",
+      "bytes": 19024,
+      "gzipBytes": 6204
+    },
+    {
+      "path": "dist/fonts/tasaorbiter-latin-ext.woff2",
+      "bytes": 14912,
+      "gzipBytes": 14935
+    },
+    {
+      "path": "dist/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.Chvhk-g4.js",
+      "bytes": 13395,
+      "gzipBytes": 5338
+    },
+    {
+      "path": "dist/_astro/ProductTabs.astro_astro_type_script_index_0_lang.DTvTObSt.js",
+      "bytes": 8628,
+      "gzipBytes": 3089
+    },
+    {
+      "path": "dist/fonts/museomoderno-vietnamese.woff2",
+      "bytes": 7816,
+      "gzipBytes": 7839
+    },
+    {
+      "path": "dist/mascot/lunes-rig-v1.json",
+      "bytes": 5838,
+      "gzipBytes": 2053
+    },
+    {
+      "path": "dist/fonts/tasaorbiter-OFL.txt",
+      "bytes": 4424,
+      "gzipBytes": 1967
+    },
+    {
+      "path": "dist/fonts/museomoderno-OFL.txt",
+      "bytes": 4398,
+      "gzipBytes": 1964
+    },
+    {
+      "path": "dist/favicon.svg",
+      "bytes": 749,
+      "gzipBytes": 454
+    },
+    {
+      "path": "dist/favicon.ico",
+      "bytes": 655,
+      "gzipBytes": 678
+    },
+    {
+      "path": "dist/_astro/Hero.astro_astro_type_script_index_0_lang.DX-GPyqb.js",
+      "bytes": 146,
+      "gzipBytes": 148
+    }
+  ],
+  "distTotals": {
+    "files": 22,
+    "bytes": 3139820,
+    "gzipBytes": 1391263
+  },
+  "checks": {
+    "typecheck": "PASS 60 files, 0 errors, 0 warnings, 0 hints (cp07-check.txt)",
+    "build": "PASS 1 page, only existing lazy runtime chunk warning (cp07-build.txt)",
+    "baselineProtectedHashes": "586 tracked, unexpected changes 0, unexpected missing 0",
+    "assetsCanonicalWorkspace": "178 entries, changed 0"
+  }
+}

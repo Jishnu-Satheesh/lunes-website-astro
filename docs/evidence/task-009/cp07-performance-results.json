@@ -1,0 +1,3357 @@
+{
+  "meta": {
+    "browser": {
+      "protocolVersion": "1.3",
+      "product": "Chrome/159.0.8154.107",
+      "revision": "@2a7b1f031fc4b877e64bbd3fd319b8ebe3d95db2",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "jsVersion": "15.9.128.73"
+    },
+    "env": {
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+      "platform": "Linux x86_64",
+      "hardwareConcurrency": 4,
+      "deviceMemory": 8,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "gpuVendor": "Google Inc. (Google)",
+      "glVersion": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "viewport": [
+        1440,
+        900
+      ],
+      "devicePixelRatio": 1,
+      "quickMode": false
+    }
+  },
+  "checks": {
+    "perf_desktop_gallery_active": {
+      "pass": true,
+      "detail": {
+        "pre": {
+          "label": "gallery_before",
+          "wall": 25560,
+          "y": 3900,
+          "phase": "card-hop",
+          "zone": "gallery",
+          "anchor": "live",
+          "guideHop": "idle",
+          "hops": 0,
+          "settles": 0,
+          "guideQ": 0,
+          "howState": "ready",
+          "scenario": 0,
+          "step": 0,
+          "playing": "false",
+          "completed": "false",
+          "autoplay": null,
+          "activeVisible": "false",
+          "progress": 0,
+          "canvases": 1,
+          "buffer": "157x157",
+          "suspended": "false",
+          "lensSelected": "0",
+          "scrollWidth": 1440,
+          "innerWidth": 1440
+        },
+        "post": {
+          "label": "gallery_after",
+          "wall": 56369,
+          "y": 3900,
+          "phase": "gallery",
+          "zone": "gallery",
+          "anchor": "live",
+          "guideHop": "idle",
+          "hops": 0,
+          "settles": 0,
+          "guideQ": 0,
+          "howState": "ready",
+          "scenario": 0,
+          "step": 0,
+          "playing": "false",
+          "completed": "false",
+          "autoplay": null,
+          "activeVisible": "false",
+          "progress": 0,
+          "canvases": 1,
+          "buffer": "157x157",
+          "suspended": "false",
+          "lensSelected": "0",
+          "scrollWidth": 1440,
+          "innerWidth": 1440
+        },
+        "metrics": {
+          "meanFps": 5,
+          "intervalMs": {
+            "mean": 200.21,
+            "median": 199.9,
+            "p95": 250,
+            "max": 383.3
+          },
+          "longTasks": {
+            "count": 151,
+            "totalMs": 30043,
+            "maxMs": 378
+          },
+          "appRaf": {
+            "scheduledDelta": 183,
+            "executedDelta": 184,
+            "perFrameMean": 1.21,
+            "perFrameMax": 3,
+            "zeroFrameShare": 0,
+            "distribution": {
+              "1": 121,
+              "2": 30,
+              "3": 1
+            },
+            "pendingAtEnd": 1
+          },
+          "buffer": "157x157",
+          "canvases": 1
+        },
+        "errors": []
+      }
+    },
+    "perf_desktop_product_tabs_active": {
+      "pass": true,
+      "detail": {
+        "pre": {
+          "label": "lens_before",
+          "wall": 59519,
+          "y": 5050,
+          "phase": "lens-idle",
+          "zone": "lens",
+          "anchor": "live",
+          "guideHop": "idle",
+          "hops": 0,
+          "settles": 0,
+          "guideQ": 0,
+          "howState": "ready",
+          "scenario": 0,
+          "step": 0,
+          "playing": "false",
+          "completed": "false",
+          "autoplay": null,
+          "activeVisible": "false",
+          "progress": 0,
+          "canvases": 1,
+          "buffer": "157x157",
+          "suspended": "false",
+          "lensSelected": "2",
+          "scrollWidth": 1440,
+          "innerWidth": 1440
+        },
+        "post": {
+          "label": "lens_after",
+          "wall": 90542,
+          "y": 5050,
+          "phase": "lens-idle",
+          "zone": "lens",
+          "anchor": "live",
+          "guideHop": "idle",
+          "hops": 0,
+          "settles": 0,
+          "guideQ": 0,
+          "howState": "ready",
+          "scenario": 0,
+          "step": 0,
+          "playing": "false",
+          "completed": "false",
+          "autoplay": null,
+          "activeVisible": "false",
+          "progress": 0,
+          "canvases": 1,
+          "buffer": "157x157",
+          "suspended": "false",
+          "lensSelected": "2",
+          "scrollWidth": 1440,
+          "innerWidth": 1440
+        },
+        "metrics": {
+          "meanFps": 5,
+          "intervalMs": {
+            "mean": 199.22,
+            "median": 183.3,
+            "p95": 266.7,
+            "max": 533.3
+          },
+          "longTasks": {
+            "count": 151,
+            "totalMs": 30099,
+            "maxMs": 525
+          },
+          "appRaf": {
+            "scheduledDelta": 152,
+            "executedDelta": 152,
+            "perFrameMean": 1,
+            "perFrameMax": 1,
+            "zeroFrameShare": 0,
+            "distribution": {
+              "1": 152
+            },
+            "pendingAtEnd": 1
+          },
+          "buffer": "157x157",
+          "canvases": 1
+        },
+        "errors": []
+      }
+    },
+    "perf_desktop_lens_guide_and_reverse": {
+      "pass": true,
+      "detail": {
+        "timeline": [
+          {
+            "label": "transition_start",
+            "phase": "lens-idle",
+            "y": 5050,
+            "guideHop": "idle",
+            "howState": "ready",
+            "lensSelected": "2",
+            "progress": 0,
+            "elapsed": null
+          },
+          {
+            "label": "transition_guide_arrived",
+            "phase": "guide-idle",
+            "y": 6438,
+            "guideHop": "settled",
+            "howState": "playing",
+            "lensSelected": "2",
+            "progress": 0.07963,
+            "elapsed": 7132
+          },
+          {
+            "label": "transition_guide_held",
+            "phase": "guide-idle",
+            "y": 6438,
+            "guideHop": "settled",
+            "howState": "playing",
+            "lensSelected": "2",
+            "progress": 0.29074,
+            "elapsed": 20000
+          },
+          {
+            "label": "transition_lens_restored",
+            "phase": "lens-idle",
+            "y": 5050,
+            "guideHop": "idle",
+            "howState": "suspended",
+            "lensSelected": "2",
+            "progress": 0.3336,
+            "elapsed": 23406
+          },
+          {
+            "label": "transition_lens_selection_changed",
+            "phase": "lens-idle",
+            "y": 5050,
+            "guideHop": "idle",
+            "howState": "suspended",
+            "lensSelected": "0",
+            "progress": 0.3336,
+            "elapsed": 24645
+          }
+        ],
+        "metrics": {
+          "meanFps": 7,
+          "intervalMs": {
+            "mean": 142.49,
+            "median": 50,
+            "p95": 366.7,
+            "max": 466.7
+          },
+          "longTasks": {
+            "count": 105,
+            "totalMs": 28432,
+            "maxMs": 559
+          },
+          "appRaf": {
+            "scheduledDelta": 557,
+            "executedDelta": 554,
+            "perFrameMean": 2.61,
+            "perFrameMax": 5,
+            "zeroFrameShare": 0,
+            "distribution": {
+              "1": 37,
+              "2": 46,
+              "3": 100,
+              "4": 20,
+              "5": 9
+            },
+            "pendingAtEnd": 1
+          },
+          "buffer": "165x165",
+          "canvases": 1
+        },
+        "errors": []
+      }
+    },
+    "perf_desktop_walkthrough_playback_and_replay": {
+      "pass": true,
+      "detail": {
+        "playStart": {
+          "progress": 0.04444,
+          "step": 0,
+          "scenario": 1,
+          "wall": 125227
+        },
+        "playEnd": {
+          "progress": 0.73889,
+          "step": 2,
+          "wall": 156180
+        },
+        "sampleWallMs": 30952,
+        "completionWallMs": 43910,
+        "completionWaitMs": 12958,
+        "completed": {
+          "progress": 1,
+          "step": 2,
+          "completed": "true"
+        },
+        "playbackProgress": 0.69445,
+        "playbackEligibleMs": 8750,
+        "replayStart": {
+          "progress": 0.02222,
+          "step": 0
+        },
+        "replayEnd": {
+          "progress": 0.85556,
+          "step": 2
+        },
+        "replayProgress": 0.83334,
+        "replayEligibleMs": 10500,
+        "metrics": {
+          "meanFps": 4.1,
+          "intervalMs": {
+            "mean": 246.3,
+            "median": 200,
+            "p95": 400,
+            "max": 850
+          },
+          "longTasks": {
+            "count": 123,
+            "totalMs": 30086,
+            "maxMs": 837
+          },
+          "appRaf": {
+            "scheduledDelta": 248,
+            "executedDelta": 248,
+            "perFrameMean": 2.02,
+            "perFrameMax": 3,
+            "zeroFrameShare": 0,
+            "distribution": {
+              "2": 121,
+              "3": 2
+            },
+            "pendingAtEnd": 2
+          },
+          "buffer": "137x137",
+          "canvases": 1
+        },
+        "replayMetrics": {
+          "meanFps": 4.9,
+          "intervalMs": {
+            "mean": 205.21,
+            "median": 199.9,
+            "p95": 266.7,
+            "max": 583.3
+          },
+          "longTasks": {
+            "count": 146,
+            "totalMs": 29813,
+            "maxMs": 582
+          },
+          "appRaf": {
+            "scheduledDelta": 298,
+            "executedDelta": 298,
+            "perFrameMean": 2.01,
+            "perFrameMax": 3,
+            "zeroFrameShare": 0,
+            "distribution": {
+              "2": 146,
+              "3": 2
+            },
+            "pendingAtEnd": 2
+          },
+          "buffer": "137x137",
+          "canvases": 1
+        },
+        "errors": [],
+        "criteria": "30s active sample may still be playing (software wall time) or complete; progress must advance >0.1, completion must follow, replay must advance >0.05, one canvas/no errors"
+      }
+    },
+    "perf_desktop_rapid_scenario_step": {
+      "pass": true,
+      "detail": {
+        "actions": 85,
+        "sampleMetrics": {
+          "meanFps": 4.3,
+          "intervalMs": {
+            "mean": 232.17,
+            "median": 233.3,
+            "p95": 266.8,
+            "max": 366.6
+          },
+          "longTasks": {
+            "count": 88,
+            "totalMs": 19579,
+            "maxMs": 356
+          },
+          "appRaf": {
+            "scheduledDelta": 238,
+            "executedDelta": 213,
+            "perFrameMean": 2.42,
+            "perFrameMax": 3,
+            "zeroFrameShare": 0,
+            "distribution": {
+              "1": 16,
+              "2": 19,
+              "3": 53
+            },
+            "pendingAtEnd": 3
+          },
+          "buffer": "137x137",
+          "canvases": 1
+        },
+        "end": {
+          "label": "rapid_final",
+          "wall": 222575,
+          "y": 6438,
+          "phase": "guide-idle",
+          "zone": "guide",
+          "anchor": "live",
+          "guideHop": "settled",
+          "hops": 2,
+          "settles": 2,
+          "guideQ": 1,
+          "howState": "playing",
+          "scenario": 1,
+          "step": 1,
+          "playing": "true",
+          "completed": "false",
+          "autoplay": "played",
+          "activeVisible": "true",
+          "progress": 0.34444,
+          "canvases": 1,
+          "buffer": "137x137",
+          "suspended": "false",
+          "lensSelected": "0",
+          "scrollWidth": 1440,
+          "innerWidth": 1440
+        },
+        "errors": []
+      }
+    },
+    "perf_desktop_paused_freeze": {
+      "pass": true,
+      "detail": {
+        "start": {
+          "progress": 0.01111,
+          "state": "paused"
+        },
+        "end": {
+          "progress": 0.01111,
+          "state": "paused"
+        },
+        "drift": 0,
+        "metrics": {
+          "meanFps": 5,
+          "intervalMs": {
+            "mean": 201.32,
+            "median": 183.4,
+            "p95": 266.6,
+            "max": 566.7
+          },
+          "longTasks": {
+            "count": 50,
+            "totalMs": 10025,
+            "maxMs": 574
+          },
+          "appRaf": {
+            "scheduledDelta": 52,
+            "executedDelta": 53,
+            "perFrameMean": 1.04,
+            "perFrameMax": 2,
+            "zeroFrameShare": 0,
+            "distribution": {
+              "1": 49,
+              "2": 2
+            },
+            "pendingAtEnd": 1
+          },
+          "buffer": "137x137",
+          "canvases": 1
+        },
+        "errors": []
+      }
+    },
+    "perf_desktop_offscreen_suspended": {
+      "pass": true,
+      "detail": {
+        "start": {
+          "phase": "hidden",
+          "state": "suspended",
+          "suspended": "true",
+          "progress": 0.02222
+        },
+        "end": {
+          "progress": 0.02222,
+          "state": "suspended"
+        },
+        "drift": 0,
+        "metrics": {
+          "meanFps": 1.2,
+          "intervalMs": {
+            "mean": 836.08,
+            "median": 816.6,
+            "p95": 899.9,
+            "max": 983.3
+          },
+          "longTasks": {
+            "count": 12,
+            "totalMs": 10018,
+            "maxMs": 987
+          },
+          "appRaf": {
+            "scheduledDelta": 13,
+            "executedDelta": 13,
+            "perFrameMean": 1,
+            "perFrameMax": 1,
+            "zeroFrameShare": 0,
+            "distribution": {
+              "1": 13
+            },
+            "pendingAtEnd": 1
+          },
+          "buffer": "157x157",
+          "canvases": 1
+        },
+        "errors": []
+      }
+    },
+    "perf_mobile_visibility_wait_and_active": {
+      "pass": true,
+      "detail": {
+        "geom": {
+          "frameTop": 4942,
+          "selectorTop": 5843,
+          "vh": 844,
+          "maxScroll": 6611,
+          "lensY": 5192,
+          "dw": 236,
+          "ds": 4587,
+          "de": 4824,
+          "rs": 5066,
+          "rsp": 321,
+          "re": 5387,
+          "guideY": 5390,
+          "waitY": 5076
+        },
+        "waitStart": {
+          "phase": "guide-reveal",
+          "state": "suspended",
+          "playing": "false",
+          "progress": 0,
+          "y": 5076,
+          "activeVisible": "false"
+        },
+        "waitEnd": {
+          "progress": 0,
+          "y": 5076,
+          "state": "suspended"
+        },
+        "waitDrift": 0,
+        "mobStart": {
+          "progress": 0.10556,
+          "step": 0,
+          "scenario": 0,
+          "autoplay": null,
+          "buffer": "108x108",
+          "suspended": "false"
+        },
+        "mobEnd": {
+          "progress": 0.33333,
+          "step": 1,
+          "scenario": 0,
+          "buffer": "108x108",
+          "state": "suspended",
+          "playing": "false",
+          "activeVisible": "false"
+        },
+        "mobWallMs": 30819,
+        "mobProgressDelta": 0.22777,
+        "eligibleAdvanceMs": 2870,
+        "metrics": {
+          "meanFps": 5.6,
+          "intervalMs": {
+            "mean": 180.15,
+            "median": 166.7,
+            "p95": 216.7,
+            "max": 383.3
+          },
+          "longTasks": {
+            "count": 169,
+            "totalMs": 30277,
+            "maxMs": 386
+          },
+          "appRaf": {
+            "scheduledDelta": 209,
+            "executedDelta": 210,
+            "perFrameMean": 1.24,
+            "perFrameMax": 2,
+            "zeroFrameShare": 0,
+            "distribution": {
+              "1": 128,
+              "2": 41
+            },
+            "pendingAtEnd": 1
+          },
+          "buffer": "108x108",
+          "canvases": 1
+        },
+        "errors": []
+      }
+    },
+    "performance_core_requests_once_and_loopback": {
+      "pass": true,
+      "detail": {
+        "external": [],
+        "core": [
+          {
+            "url": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+            "count": 1,
+            "encodedBytes": 127,
+            "status": 200,
+            "mime": "image/png",
+            "types": [
+              "Image"
+            ],
+            "cache": false,
+            "failed": false
+          },
+          {
+            "url": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+            "count": 1,
+            "encodedBytes": 179,
+            "status": 200,
+            "mime": "text/javascript",
+            "types": [
+              "Script"
+            ],
+            "cache": false,
+            "failed": false
+          },
+          {
+            "url": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+            "count": 1,
+            "encodedBytes": 127,
+            "status": 200,
+            "mime": "application/json",
+            "types": [
+              "Fetch"
+            ],
+            "cache": false,
+            "failed": false
+          },
+          {
+            "url": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+            "count": 1,
+            "encodedBytes": 127,
+            "status": 200,
+            "mime": "application/json",
+            "types": [
+              "Fetch"
+            ],
+            "cache": false,
+            "failed": false
+          },
+          {
+            "url": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+            "count": 1,
+            "encodedBytes": 127,
+            "status": 200,
+            "mime": "model/gltf-binary",
+            "types": [
+              "Fetch"
+            ],
+            "cache": false,
+            "failed": false
+          },
+          {
+            "url": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+            "count": 1,
+            "encodedBytes": 127,
+            "status": 200,
+            "mime": "image/png",
+            "types": [
+              "Image"
+            ],
+            "cache": false,
+            "failed": false
+          },
+          {
+            "url": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+            "count": 1,
+            "encodedBytes": 179,
+            "status": 200,
+            "mime": "text/javascript",
+            "types": [
+              "Script"
+            ],
+            "cache": false,
+            "failed": false
+          },
+          {
+            "url": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+            "count": 1,
+            "encodedBytes": 127,
+            "status": 200,
+            "mime": "application/json",
+            "types": [
+              "Fetch"
+            ],
+            "cache": false,
+            "failed": false
+          },
+          {
+            "url": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+            "count": 1,
+            "encodedBytes": 127,
+            "status": 200,
+            "mime": "application/json",
+            "types": [
+              "Fetch"
+            ],
+            "cache": false,
+            "failed": false
+          },
+          {
+            "url": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+            "count": 1,
+            "encodedBytes": 127,
+            "status": 200,
+            "mime": "model/gltf-binary",
+            "types": [
+              "Fetch"
+            ],
+            "cache": false,
+            "failed": false
+          }
+        ],
+        "desktopRequests": 14,
+        "mobileRequests": 14,
+        "totalDesktopBytes": 2194,
+        "totalMobileBytes": 2194
+      }
+    },
+    "performance_layout_shift_sources_recorded": {
+      "pass": true,
+      "detail": {
+        "nonInputCount": 1,
+        "nonInputValue": 0.00705,
+        "sources": [
+          {
+            "node": "node",
+            "prev": [
+              340,
+              324,
+              760,
+              160
+            ],
+            "curr": [
+              340,
+              323,
+              760,
+              160
+            ],
+            "value": 0.007054039137517147
+          },
+          {
+            "node": "node",
+            "prev": [
+              340,
+              222,
+              760,
+              160
+            ],
+            "curr": [
+              340,
+              221,
+              760,
+              160
+            ],
+            "value": 0.007054039137517147
+          },
+          {
+            "node": "node",
+            "prev": [
+              450,
+              481,
+              540,
+              52
+            ],
+            "curr": [
+              450,
+              481,
+              540,
+              52
+            ],
+            "value": 0.007054039137517147
+          },
+          {
+            "node": "SPAN.hero-badge",
+            "prev": [
+              580,
+              177,
+              280,
+              70
+            ],
+            "curr": [
+              571,
+              177,
+              297,
+              70
+            ],
+            "value": 0.007054039137517147
+          },
+          {
+            "node": "NAV.site-nav",
+            "prev": [
+              587,
+              18,
+              266,
+              44
+            ],
+            "curr": [
+              576,
+              18,
+              288,
+              44
+            ],
+            "value": 0.007054039137517147
+          }
+        ],
+        "shotNote": "layout shift observer active from document start"
+      }
+    }
+  },
+  "desktop": {
+    "geom": {
+      "frameTop": 5449,
+      "selectorTop": 6921,
+      "vh": 900,
+      "maxScroll": 6704,
+      "lensY": 5699,
+      "dw": 252,
+      "ds": 5071,
+      "de": 5323,
+      "rs": 6093,
+      "rsp": 342,
+      "re": 6435,
+      "guideY": 6438,
+      "waitY": 6103
+    },
+    "gallery": {
+      "pre": {
+        "label": "gallery_before",
+        "wall": 25560,
+        "y": 3900,
+        "phase": "card-hop",
+        "zone": "gallery",
+        "anchor": "live",
+        "guideHop": "idle",
+        "hops": 0,
+        "settles": 0,
+        "guideQ": 0,
+        "howState": "ready",
+        "scenario": 0,
+        "step": 0,
+        "playing": "false",
+        "completed": "false",
+        "autoplay": null,
+        "activeVisible": "false",
+        "progress": 0,
+        "canvases": 1,
+        "buffer": "157x157",
+        "suspended": "false",
+        "lensSelected": "0",
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "post": {
+        "label": "gallery_after",
+        "wall": 56369,
+        "y": 3900,
+        "phase": "gallery",
+        "zone": "gallery",
+        "anchor": "live",
+        "guideHop": "idle",
+        "hops": 0,
+        "settles": 0,
+        "guideQ": 0,
+        "howState": "ready",
+        "scenario": 0,
+        "step": 0,
+        "playing": "false",
+        "completed": "false",
+        "autoplay": null,
+        "activeVisible": "false",
+        "progress": 0,
+        "canvases": 1,
+        "buffer": "157x157",
+        "suspended": "false",
+        "lensSelected": "0",
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "sample": {
+        "requestedMs": 30000,
+        "wallSpanMs": 30232.2,
+        "frameCount": 152,
+        "intervalCount": 151,
+        "meanFps": 5,
+        "intervalMs": {
+          "mean": 200.21,
+          "median": 199.9,
+          "p95": 250,
+          "max": 383.3
+        },
+        "longTasks": {
+          "count": 151,
+          "totalMs": 30043,
+          "maxMs": 378
+        },
+        "layoutShift": {
+          "count": 0,
+          "nonInputCount": 0,
+          "value": 0,
+          "sources": []
+        },
+        "appRaf": {
+          "scheduledDelta": 183,
+          "executedDelta": 184,
+          "perFrameMean": 1.21,
+          "perFrameMax": 3,
+          "zeroFrameShare": 0,
+          "distribution": {
+            "1": 121,
+            "2": 30,
+            "3": 1
+          },
+          "pendingAtEnd": 1
+        },
+        "state": {
+          "y": 3900,
+          "phase": "gallery",
+          "anchor": "live",
+          "visible": "true",
+          "guideHop": "idle",
+          "howState": "ready",
+          "howScenario": 0,
+          "howStep": 0,
+          "howPlaying": "false",
+          "howAutoplay": null,
+          "howCompleted": "false",
+          "howActiveVisible": "false",
+          "progress": 0,
+          "canvases": 1,
+          "runtimeBuffer": "157x157",
+          "runtimeSuspended": "false",
+          "runtimePaused": "false",
+          "scrollWidth": 1440,
+          "innerWidth": 1440,
+          "devicePixelRatio": 1
+        },
+        "perfErrors": []
+      }
+    },
+    "lens": {
+      "pre": {
+        "label": "lens_before",
+        "wall": 59519,
+        "y": 5050,
+        "phase": "lens-idle",
+        "zone": "lens",
+        "anchor": "live",
+        "guideHop": "idle",
+        "hops": 0,
+        "settles": 0,
+        "guideQ": 0,
+        "howState": "ready",
+        "scenario": 0,
+        "step": 0,
+        "playing": "false",
+        "completed": "false",
+        "autoplay": null,
+        "activeVisible": "false",
+        "progress": 0,
+        "canvases": 1,
+        "buffer": "157x157",
+        "suspended": "false",
+        "lensSelected": "2",
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "post": {
+        "label": "lens_after",
+        "wall": 90542,
+        "y": 5050,
+        "phase": "lens-idle",
+        "zone": "lens",
+        "anchor": "live",
+        "guideHop": "idle",
+        "hops": 0,
+        "settles": 0,
+        "guideQ": 0,
+        "howState": "ready",
+        "scenario": 0,
+        "step": 0,
+        "playing": "false",
+        "completed": "false",
+        "autoplay": null,
+        "activeVisible": "false",
+        "progress": 0,
+        "canvases": 1,
+        "buffer": "157x157",
+        "suspended": "false",
+        "lensSelected": "2",
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "sample": {
+        "requestedMs": 30000,
+        "wallSpanMs": 30082.1,
+        "frameCount": 152,
+        "intervalCount": 151,
+        "meanFps": 5,
+        "intervalMs": {
+          "mean": 199.22,
+          "median": 183.3,
+          "p95": 266.7,
+          "max": 533.3
+        },
+        "longTasks": {
+          "count": 151,
+          "totalMs": 30099,
+          "maxMs": 525
+        },
+        "layoutShift": {
+          "count": 0,
+          "nonInputCount": 0,
+          "value": 0,
+          "sources": []
+        },
+        "appRaf": {
+          "scheduledDelta": 152,
+          "executedDelta": 152,
+          "perFrameMean": 1,
+          "perFrameMax": 1,
+          "zeroFrameShare": 0,
+          "distribution": {
+            "1": 152
+          },
+          "pendingAtEnd": 1
+        },
+        "state": {
+          "y": 5050,
+          "phase": "lens-idle",
+          "anchor": "live",
+          "visible": "true",
+          "guideHop": "idle",
+          "howState": "ready",
+          "howScenario": 0,
+          "howStep": 0,
+          "howPlaying": "false",
+          "howAutoplay": null,
+          "howCompleted": "false",
+          "howActiveVisible": "false",
+          "progress": 0,
+          "canvases": 1,
+          "runtimeBuffer": "157x157",
+          "runtimeSuspended": "false",
+          "runtimePaused": "false",
+          "scrollWidth": 1440,
+          "innerWidth": 1440,
+          "devicePixelRatio": 1
+        },
+        "perfErrors": []
+      }
+    },
+    "transition": {
+      "timeline": [
+        {
+          "label": "transition_start",
+          "wall": 91435,
+          "y": 5050,
+          "phase": "lens-idle",
+          "zone": "lens",
+          "anchor": "live",
+          "guideHop": "idle",
+          "hops": 0,
+          "settles": 0,
+          "guideQ": 0,
+          "howState": "ready",
+          "scenario": 0,
+          "step": 0,
+          "playing": "false",
+          "completed": "false",
+          "autoplay": null,
+          "activeVisible": "false",
+          "progress": 0,
+          "canvases": 1,
+          "buffer": "157x157",
+          "suspended": "false",
+          "lensSelected": "2",
+          "scrollWidth": 1440,
+          "innerWidth": 1440
+        },
+        {
+          "label": "transition_guide_arrived",
+          "wall": 98136,
+          "y": 6438,
+          "phase": "guide-idle",
+          "zone": "guide",
+          "anchor": "live",
+          "guideHop": "settled",
+          "hops": 1,
+          "settles": 1,
+          "guideQ": 1,
+          "howState": "playing",
+          "scenario": 0,
+          "step": 0,
+          "playing": "true",
+          "completed": "false",
+          "autoplay": "played",
+          "activeVisible": "true",
+          "progress": 0.07963,
+          "canvases": 1,
+          "buffer": "137x137",
+          "suspended": "false",
+          "lensSelected": "2",
+          "scrollWidth": 1440,
+          "innerWidth": 1440,
+          "elapsed": 7132
+        },
+        {
+          "label": "transition_guide_held",
+          "wall": 110626,
+          "y": 6438,
+          "phase": "guide-idle",
+          "zone": "guide",
+          "anchor": "live",
+          "guideHop": "settled",
+          "hops": 1,
+          "settles": 1,
+          "guideQ": 1,
+          "howState": "playing",
+          "scenario": 0,
+          "step": 0,
+          "playing": "true",
+          "completed": "false",
+          "autoplay": "played",
+          "activeVisible": "true",
+          "progress": 0.29074,
+          "canvases": 1,
+          "buffer": "137x137",
+          "suspended": "false",
+          "lensSelected": "2",
+          "scrollWidth": 1440,
+          "innerWidth": 1440,
+          "elapsed": 20000
+        },
+        {
+          "label": "transition_lens_restored",
+          "wall": 114137,
+          "y": 5050,
+          "phase": "lens-idle",
+          "zone": "lens",
+          "anchor": "live",
+          "guideHop": "idle",
+          "hops": 1,
+          "settles": 1,
+          "guideQ": 0,
+          "howState": "suspended",
+          "scenario": 0,
+          "step": 1,
+          "playing": "false",
+          "completed": "false",
+          "autoplay": "played",
+          "activeVisible": "false",
+          "progress": 0.3336,
+          "canvases": 1,
+          "buffer": "165x165",
+          "suspended": "false",
+          "lensSelected": "2",
+          "scrollWidth": 1440,
+          "innerWidth": 1440,
+          "elapsed": 23406
+        },
+        {
+          "label": "transition_lens_selection_changed",
+          "wall": 115295,
+          "y": 5050,
+          "phase": "lens-idle",
+          "zone": "lens",
+          "anchor": "live",
+          "guideHop": "idle",
+          "hops": 1,
+          "settles": 1,
+          "guideQ": 0,
+          "howState": "suspended",
+          "scenario": 0,
+          "step": 1,
+          "playing": "false",
+          "completed": "false",
+          "autoplay": "played",
+          "activeVisible": "false",
+          "progress": 0.3336,
+          "canvases": 1,
+          "buffer": "165x165",
+          "suspended": "false",
+          "lensSelected": "0",
+          "scrollWidth": 1440,
+          "innerWidth": 1440,
+          "elapsed": 24645
+        }
+      ],
+      "sample": {
+        "requestedMs": 30000,
+        "wallSpanMs": 30065.5,
+        "frameCount": 212,
+        "intervalCount": 211,
+        "meanFps": 7,
+        "intervalMs": {
+          "mean": 142.49,
+          "median": 50,
+          "p95": 366.7,
+          "max": 466.7
+        },
+        "longTasks": {
+          "count": 105,
+          "totalMs": 28432,
+          "maxMs": 559
+        },
+        "layoutShift": {
+          "count": 0,
+          "nonInputCount": 0,
+          "value": 0,
+          "sources": []
+        },
+        "appRaf": {
+          "scheduledDelta": 557,
+          "executedDelta": 554,
+          "perFrameMean": 2.61,
+          "perFrameMax": 5,
+          "zeroFrameShare": 0,
+          "distribution": {
+            "1": 37,
+            "2": 46,
+            "3": 100,
+            "4": 20,
+            "5": 9
+          },
+          "pendingAtEnd": 1
+        },
+        "state": {
+          "y": 5050,
+          "phase": "lens-idle",
+          "anchor": "live",
+          "visible": "true",
+          "guideHop": "idle",
+          "howState": "suspended",
+          "howScenario": 0,
+          "howStep": 1,
+          "howPlaying": "false",
+          "howAutoplay": "played",
+          "howCompleted": "false",
+          "howActiveVisible": "false",
+          "progress": 0.3336,
+          "canvases": 1,
+          "runtimeBuffer": "165x165",
+          "runtimeSuspended": "false",
+          "runtimePaused": "false",
+          "scrollWidth": 1440,
+          "innerWidth": 1440,
+          "devicePixelRatio": 1
+        },
+        "perfErrors": []
+      }
+    },
+    "walkthrough": {
+      "playStart": {
+        "label": "playback_sample_start",
+        "wall": 125227,
+        "y": 6438,
+        "phase": "guide-idle",
+        "zone": "guide",
+        "anchor": "live",
+        "guideHop": "settled",
+        "hops": 2,
+        "settles": 2,
+        "guideQ": 1,
+        "howState": "playing",
+        "scenario": 1,
+        "step": 0,
+        "playing": "true",
+        "completed": "false",
+        "autoplay": "played",
+        "activeVisible": "true",
+        "progress": 0.04444,
+        "canvases": 1,
+        "buffer": "137x137",
+        "suspended": "false",
+        "lensSelected": "0",
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "playbackSample": {
+        "requestedMs": 30000,
+        "wallSpanMs": 30048.8,
+        "frameCount": 123,
+        "intervalCount": 122,
+        "meanFps": 4.1,
+        "intervalMs": {
+          "mean": 246.3,
+          "median": 200,
+          "p95": 400,
+          "max": 850
+        },
+        "longTasks": {
+          "count": 123,
+          "totalMs": 30086,
+          "maxMs": 837
+        },
+        "layoutShift": {
+          "count": 0,
+          "nonInputCount": 0,
+          "value": 0,
+          "sources": []
+        },
+        "appRaf": {
+          "scheduledDelta": 248,
+          "executedDelta": 248,
+          "perFrameMean": 2.02,
+          "perFrameMax": 3,
+          "zeroFrameShare": 0,
+          "distribution": {
+            "2": 121,
+            "3": 2
+          },
+          "pendingAtEnd": 2
+        },
+        "state": {
+          "y": 6438,
+          "phase": "guide-idle",
+          "anchor": "live",
+          "visible": "true",
+          "guideHop": "settled",
+          "howState": "playing",
+          "howScenario": 1,
+          "howStep": 2,
+          "howPlaying": "true",
+          "howAutoplay": "played",
+          "howCompleted": "false",
+          "howActiveVisible": "true",
+          "progress": 0.73333,
+          "canvases": 1,
+          "runtimeBuffer": "137x137",
+          "runtimeSuspended": "false",
+          "runtimePaused": "false",
+          "scrollWidth": 1440,
+          "innerWidth": 1440,
+          "devicePixelRatio": 1
+        },
+        "perfErrors": []
+      },
+      "playSampleEnd": {
+        "label": "playback_sample_end",
+        "wall": 156180,
+        "y": 6438,
+        "phase": "guide-idle",
+        "zone": "guide",
+        "anchor": "live",
+        "guideHop": "settled",
+        "hops": 2,
+        "settles": 2,
+        "guideQ": 1,
+        "howState": "playing",
+        "scenario": 1,
+        "step": 2,
+        "playing": "true",
+        "completed": "false",
+        "autoplay": "played",
+        "activeVisible": "true",
+        "progress": 0.73889,
+        "canvases": 1,
+        "buffer": "137x137",
+        "suspended": "false",
+        "lensSelected": "0",
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "sampleWallMs": 30952,
+      "completedSnap": {
+        "label": "playback_completed",
+        "wall": 169523,
+        "y": 6438,
+        "phase": "guide-idle",
+        "zone": "guide",
+        "anchor": "live",
+        "guideHop": "settled",
+        "hops": 2,
+        "settles": 2,
+        "guideQ": 1,
+        "howState": "complete",
+        "scenario": 1,
+        "step": 2,
+        "playing": "false",
+        "completed": "true",
+        "autoplay": "played",
+        "activeVisible": "true",
+        "progress": 1,
+        "canvases": 1,
+        "buffer": "137x137",
+        "suspended": "false",
+        "lensSelected": "0",
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "completionWallMs": 43910,
+      "completionWaitMs": 12958,
+      "eligibleFullMs": 12600,
+      "replayStart": {
+        "label": "replay_sample_start",
+        "wall": 170807,
+        "y": 6438,
+        "phase": "guide-idle",
+        "zone": "guide",
+        "anchor": "live",
+        "guideHop": "settled",
+        "hops": 2,
+        "settles": 2,
+        "guideQ": 1,
+        "howState": "playing",
+        "scenario": 1,
+        "step": 0,
+        "playing": "true",
+        "completed": "false",
+        "autoplay": "played",
+        "activeVisible": "true",
+        "progress": 0.02222,
+        "canvases": 1,
+        "buffer": "137x137",
+        "suspended": "false",
+        "lensSelected": "0",
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "replaySample": {
+        "requestedMs": 30000,
+        "wallSpanMs": 30165.5,
+        "frameCount": 148,
+        "intervalCount": 147,
+        "meanFps": 4.9,
+        "intervalMs": {
+          "mean": 205.21,
+          "median": 199.9,
+          "p95": 266.7,
+          "max": 583.3
+        },
+        "longTasks": {
+          "count": 146,
+          "totalMs": 29813,
+          "maxMs": 582
+        },
+        "layoutShift": {
+          "count": 0,
+          "nonInputCount": 0,
+          "value": 0,
+          "sources": []
+        },
+        "appRaf": {
+          "scheduledDelta": 298,
+          "executedDelta": 298,
+          "perFrameMean": 2.01,
+          "perFrameMax": 3,
+          "zeroFrameShare": 0,
+          "distribution": {
+            "2": 146,
+            "3": 2
+          },
+          "pendingAtEnd": 2
+        },
+        "state": {
+          "y": 6438,
+          "phase": "guide-idle",
+          "anchor": "live",
+          "visible": "true",
+          "guideHop": "settled",
+          "howState": "playing",
+          "howScenario": 1,
+          "howStep": 2,
+          "howPlaying": "true",
+          "howAutoplay": "played",
+          "howCompleted": "false",
+          "howActiveVisible": "true",
+          "progress": 0.85,
+          "canvases": 1,
+          "runtimeBuffer": "137x137",
+          "runtimeSuspended": "false",
+          "runtimePaused": "false",
+          "scrollWidth": 1440,
+          "innerWidth": 1440,
+          "devicePixelRatio": 1
+        },
+        "perfErrors": []
+      },
+      "replayEnd": {
+        "label": "replay_sample_end",
+        "wall": 201545,
+        "y": 6438,
+        "phase": "guide-idle",
+        "zone": "guide",
+        "anchor": "live",
+        "guideHop": "settled",
+        "hops": 2,
+        "settles": 2,
+        "guideQ": 1,
+        "howState": "playing",
+        "scenario": 1,
+        "step": 2,
+        "playing": "true",
+        "completed": "false",
+        "autoplay": "played",
+        "activeVisible": "true",
+        "progress": 0.85556,
+        "canvases": 1,
+        "buffer": "137x137",
+        "suspended": "false",
+        "lensSelected": "0",
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "replayWallMs": 30738,
+      "playbackProgress": 0.69445,
+      "playbackEligibleMs": 8750,
+      "replayProgress": 0.83334,
+      "replayEligibleMs": 10500
+    },
+    "rapid": {
+      "actions": 85,
+      "trace": [
+        {
+          "label": "rapid_25",
+          "wall": 207318,
+          "y": 6438,
+          "phase": "guide-idle",
+          "zone": "guide",
+          "anchor": "live",
+          "guideHop": "settled",
+          "hops": 2,
+          "settles": 2,
+          "guideQ": 1,
+          "howState": "playing",
+          "scenario": 2,
+          "step": 2,
+          "playing": "true",
+          "completed": "false",
+          "autoplay": "played",
+          "activeVisible": "true",
+          "progress": 0.66667,
+          "canvases": 1,
+          "buffer": "137x137",
+          "suspended": "false",
+          "lensSelected": "0",
+          "scrollWidth": 1440,
+          "innerWidth": 1440
+        },
+        {
+          "label": "rapid_50",
+          "wall": 213253,
+          "y": 6438,
+          "phase": "guide-idle",
+          "zone": "guide",
+          "anchor": "live",
+          "guideHop": "settled",
+          "hops": 2,
+          "settles": 2,
+          "guideQ": 1,
+          "howState": "playing",
+          "scenario": 2,
+          "step": 0,
+          "playing": "true",
+          "completed": "false",
+          "autoplay": "played",
+          "activeVisible": "true",
+          "progress": 0,
+          "canvases": 1,
+          "buffer": "137x137",
+          "suspended": "false",
+          "lensSelected": "0",
+          "scrollWidth": 1440,
+          "innerWidth": 1440
+        },
+        {
+          "label": "rapid_75",
+          "wall": 219428,
+          "y": 6438,
+          "phase": "guide-idle",
+          "zone": "guide",
+          "anchor": "live",
+          "guideHop": "settled",
+          "hops": 2,
+          "settles": 2,
+          "guideQ": 1,
+          "howState": "playing",
+          "scenario": 1,
+          "step": 0,
+          "playing": "true",
+          "completed": "false",
+          "autoplay": "played",
+          "activeVisible": "true",
+          "progress": 0.00556,
+          "canvases": 1,
+          "buffer": "137x137",
+          "suspended": "false",
+          "lensSelected": "0",
+          "scrollWidth": 1440,
+          "innerWidth": 1440
+        }
+      ],
+      "sample": {
+        "requestedMs": 20000,
+        "wallSpanMs": 20199.1,
+        "frameCount": 88,
+        "intervalCount": 87,
+        "meanFps": 4.3,
+        "intervalMs": {
+          "mean": 232.17,
+          "median": 233.3,
+          "p95": 266.8,
+          "max": 366.6
+        },
+        "longTasks": {
+          "count": 88,
+          "totalMs": 19579,
+          "maxMs": 356
+        },
+        "layoutShift": {
+          "count": 0,
+          "nonInputCount": 0,
+          "value": 0,
+          "sources": []
+        },
+        "appRaf": {
+          "scheduledDelta": 238,
+          "executedDelta": 213,
+          "perFrameMean": 2.42,
+          "perFrameMax": 3,
+          "zeroFrameShare": 0,
+          "distribution": {
+            "1": 16,
+            "2": 19,
+            "3": 53
+          },
+          "pendingAtEnd": 3
+        },
+        "state": {
+          "y": 6438,
+          "phase": "guide-idle",
+          "anchor": "live",
+          "visible": "true",
+          "guideHop": "settled",
+          "howState": "playing",
+          "howScenario": 2,
+          "howStep": 0,
+          "howPlaying": "true",
+          "howAutoplay": "played",
+          "howCompleted": "false",
+          "howActiveVisible": "true",
+          "progress": 0,
+          "canvases": 1,
+          "runtimeBuffer": "137x137",
+          "runtimeSuspended": "false",
+          "runtimePaused": "false",
+          "scrollWidth": 1440,
+          "innerWidth": 1440,
+          "devicePixelRatio": 1
+        },
+        "perfErrors": []
+      },
+      "end": {
+        "label": "rapid_final",
+        "wall": 222575,
+        "y": 6438,
+        "phase": "guide-idle",
+        "zone": "guide",
+        "anchor": "live",
+        "guideHop": "settled",
+        "hops": 2,
+        "settles": 2,
+        "guideQ": 1,
+        "howState": "playing",
+        "scenario": 1,
+        "step": 1,
+        "playing": "true",
+        "completed": "false",
+        "autoplay": "played",
+        "activeVisible": "true",
+        "progress": 0.34444,
+        "canvases": 1,
+        "buffer": "137x137",
+        "suspended": "false",
+        "lensSelected": "0",
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      }
+    },
+    "paused": {
+      "start": {
+        "label": "paused_sample_start",
+        "wall": 223643,
+        "y": 6438,
+        "phase": "guide-idle",
+        "zone": "guide",
+        "anchor": "live",
+        "guideHop": "settled",
+        "hops": 2,
+        "settles": 2,
+        "guideQ": 1,
+        "howState": "paused",
+        "scenario": 0,
+        "step": 0,
+        "playing": "false",
+        "completed": "false",
+        "autoplay": "played",
+        "activeVisible": "true",
+        "progress": 0.01111,
+        "canvases": 1,
+        "buffer": "137x137",
+        "suspended": "false",
+        "lensSelected": "0",
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "end": {
+        "label": "paused_sample_end",
+        "wall": 234103,
+        "y": 6438,
+        "phase": "guide-idle",
+        "zone": "guide",
+        "anchor": "live",
+        "guideHop": "settled",
+        "hops": 2,
+        "settles": 2,
+        "guideQ": 1,
+        "howState": "paused",
+        "scenario": 0,
+        "step": 0,
+        "playing": "false",
+        "completed": "false",
+        "autoplay": "played",
+        "activeVisible": "true",
+        "progress": 0.01111,
+        "canvases": 1,
+        "buffer": "137x137",
+        "suspended": "false",
+        "lensSelected": "0",
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "drift": 0,
+      "sample": {
+        "requestedMs": 10000,
+        "wallSpanMs": 10066.2,
+        "frameCount": 51,
+        "intervalCount": 50,
+        "meanFps": 5,
+        "intervalMs": {
+          "mean": 201.32,
+          "median": 183.4,
+          "p95": 266.6,
+          "max": 566.7
+        },
+        "longTasks": {
+          "count": 50,
+          "totalMs": 10025,
+          "maxMs": 574
+        },
+        "layoutShift": {
+          "count": 0,
+          "nonInputCount": 0,
+          "value": 0,
+          "sources": []
+        },
+        "appRaf": {
+          "scheduledDelta": 52,
+          "executedDelta": 53,
+          "perFrameMean": 1.04,
+          "perFrameMax": 2,
+          "zeroFrameShare": 0,
+          "distribution": {
+            "1": 49,
+            "2": 2
+          },
+          "pendingAtEnd": 1
+        },
+        "state": {
+          "y": 6438,
+          "phase": "guide-idle",
+          "anchor": "live",
+          "visible": "true",
+          "guideHop": "settled",
+          "howState": "paused",
+          "howScenario": 0,
+          "howStep": 0,
+          "howPlaying": "false",
+          "howAutoplay": "played",
+          "howCompleted": "false",
+          "howActiveVisible": "true",
+          "progress": 0.01111,
+          "canvases": 1,
+          "runtimeBuffer": "137x137",
+          "runtimeSuspended": "false",
+          "runtimePaused": "false",
+          "scrollWidth": 1440,
+          "innerWidth": 1440,
+          "devicePixelRatio": 1
+        },
+        "perfErrors": []
+      }
+    },
+    "offscreen": {
+      "start": {
+        "label": "offscreen_sample_start",
+        "wall": 237598,
+        "y": 1500,
+        "phase": "hidden",
+        "zone": "passage",
+        "anchor": "live",
+        "guideHop": "idle",
+        "hops": 2,
+        "settles": 2,
+        "guideQ": 0,
+        "howState": "suspended",
+        "scenario": 0,
+        "step": 0,
+        "playing": "false",
+        "completed": "false",
+        "autoplay": "played",
+        "activeVisible": "false",
+        "progress": 0.02222,
+        "canvases": 1,
+        "buffer": "157x157",
+        "suspended": "true",
+        "lensSelected": "0",
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "end": {
+        "label": "offscreen_sample_end",
+        "wall": 250052,
+        "y": 1500,
+        "phase": "hidden",
+        "zone": "passage",
+        "anchor": "live",
+        "guideHop": "idle",
+        "hops": 2,
+        "settles": 2,
+        "guideQ": 0,
+        "howState": "suspended",
+        "scenario": 0,
+        "step": 0,
+        "playing": "false",
+        "completed": "false",
+        "autoplay": "played",
+        "activeVisible": "false",
+        "progress": 0.02222,
+        "canvases": 1,
+        "buffer": "157x157",
+        "suspended": "true",
+        "lensSelected": "0",
+        "scrollWidth": 1440,
+        "innerWidth": 1440
+      },
+      "drift": 0,
+      "sample": {
+        "requestedMs": 10000,
+        "wallSpanMs": 10033,
+        "frameCount": 13,
+        "intervalCount": 12,
+        "meanFps": 1.2,
+        "intervalMs": {
+          "mean": 836.08,
+          "median": 816.6,
+          "p95": 899.9,
+          "max": 983.3
+        },
+        "longTasks": {
+          "count": 12,
+          "totalMs": 10018,
+          "maxMs": 987
+        },
+        "layoutShift": {
+          "count": 0,
+          "nonInputCount": 0,
+          "value": 0,
+          "sources": []
+        },
+        "appRaf": {
+          "scheduledDelta": 13,
+          "executedDelta": 13,
+          "perFrameMean": 1,
+          "perFrameMax": 1,
+          "zeroFrameShare": 0,
+          "distribution": {
+            "1": 13
+          },
+          "pendingAtEnd": 1
+        },
+        "state": {
+          "y": 1500,
+          "phase": "hidden",
+          "anchor": "live",
+          "visible": "false",
+          "guideHop": "idle",
+          "howState": "suspended",
+          "howScenario": 0,
+          "howStep": 0,
+          "howPlaying": "false",
+          "howAutoplay": "played",
+          "howCompleted": "false",
+          "howActiveVisible": "false",
+          "progress": 0.02222,
+          "canvases": 1,
+          "runtimeBuffer": "157x157",
+          "runtimeSuspended": "true",
+          "runtimePaused": "false",
+          "scrollWidth": 1440,
+          "innerWidth": 1440,
+          "devicePixelRatio": 1
+        },
+        "perfErrors": []
+      }
+    },
+    "global": {
+      "shifts": [
+        {
+          "start": 267.6,
+          "value": 0.007054039137517147,
+          "hadRecentInput": false,
+          "sources": [
+            {
+              "node": "node",
+              "prev": [
+                340,
+                324,
+                760,
+                160
+              ],
+              "curr": [
+                340,
+                323,
+                760,
+                160
+              ]
+            },
+            {
+              "node": "node",
+              "prev": [
+                340,
+                222,
+                760,
+                160
+              ],
+              "curr": [
+                340,
+                221,
+                760,
+                160
+              ]
+            },
+            {
+              "node": "node",
+              "prev": [
+                450,
+                481,
+                540,
+                52
+              ],
+              "curr": [
+                450,
+                481,
+                540,
+                52
+              ]
+            },
+            {
+              "node": "SPAN.hero-badge",
+              "prev": [
+                580,
+                177,
+                280,
+                70
+              ],
+              "curr": [
+                571,
+                177,
+                297,
+                70
+              ]
+            },
+            {
+              "node": "NAV.site-nav",
+              "prev": [
+                587,
+                18,
+                266,
+                44
+              ],
+              "curr": [
+                576,
+                18,
+                288,
+                44
+              ]
+            }
+          ]
+        }
+      ],
+      "longtasks": 984,
+      "errors": [],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:4173/_astro/index.C3VTteaH.css",
+          "transfer": 300,
+          "encoded": 10425,
+          "decoded": 56177,
+          "duration": 49
+        },
+        {
+          "name": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+          "transfer": 300,
+          "encoded": 34771,
+          "decoded": 34771,
+          "duration": 57
+        },
+        {
+          "name": "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.DX-GPyqb.js",
+          "transfer": 300,
+          "encoded": 146,
+          "decoded": 146,
+          "duration": 49
+        },
+        {
+          "name": "http://127.0.0.1:4173/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.Chvhk-g4.js",
+          "transfer": 300,
+          "encoded": 5367,
+          "decoded": 13395,
+          "duration": 51
+        },
+        {
+          "name": "http://127.0.0.1:4173/_astro/ProductTabs.astro_astro_type_script_index_0_lang.DTvTObSt.js",
+          "transfer": 300,
+          "encoded": 3092,
+          "decoded": 8628,
+          "duration": 54
+        },
+        {
+          "name": "http://127.0.0.1:4173/_astro/HowItWorks.astro_astro_type_script_index_0_lang.khXjz2DH.js",
+          "transfer": 300,
+          "encoded": 6222,
+          "decoded": 19024,
+          "duration": 54
+        },
+        {
+          "name": "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+          "transfer": 300,
+          "encoded": 31324,
+          "decoded": 31324,
+          "duration": 110
+        },
+        {
+          "name": "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+          "transfer": 300,
+          "encoded": 30700,
+          "decoded": 30700,
+          "duration": 115
+        },
+        {
+          "name": "http://127.0.0.1:4173/_astro/hero-motion.DAzxlxnF.js",
+          "transfer": 300,
+          "encoded": 23157,
+          "decoded": 74988,
+          "duration": 8
+        },
+        {
+          "name": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+          "transfer": 300,
+          "encoded": 168152,
+          "decoded": 668735,
+          "duration": 40
+        },
+        {
+          "name": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+          "transfer": 300,
+          "encoded": 2060,
+          "decoded": 5838,
+          "duration": 6
+        },
+        {
+          "name": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+          "transfer": 300,
+          "encoded": 99478,
+          "decoded": 629759,
+          "duration": 18
+        },
+        {
+          "name": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+          "transfer": 300,
+          "encoded": 1343720,
+          "decoded": 1343720,
+          "duration": 9
+        }
+      ]
+    },
+    "errors": []
+  },
+  "mobile": {
+    "geom": {
+      "frameTop": 4942,
+      "selectorTop": 5843,
+      "vh": 844,
+      "maxScroll": 6611,
+      "lensY": 5192,
+      "dw": 236,
+      "ds": 4587,
+      "de": 4824,
+      "rs": 5066,
+      "rsp": 321,
+      "re": 5387,
+      "guideY": 5390,
+      "waitY": 5076
+    },
+    "active": {
+      "waitStart": {
+        "label": "mobile_wait_start",
+        "wall": 8532,
+        "y": 5076,
+        "phase": "guide-reveal",
+        "zone": "guide",
+        "anchor": "live",
+        "guideHop": "idle",
+        "hops": 0,
+        "settles": 0,
+        "guideQ": 0.0026,
+        "howState": "suspended",
+        "scenario": 0,
+        "step": 0,
+        "playing": "false",
+        "completed": "false",
+        "autoplay": null,
+        "activeVisible": "false",
+        "progress": 0,
+        "canvases": 1,
+        "buffer": "108x108",
+        "suspended": "true",
+        "lensSelected": "0",
+        "scrollWidth": 390,
+        "innerWidth": 390
+      },
+      "waitEnd": {
+        "label": "mobile_wait_end",
+        "wall": 11042,
+        "y": 5076,
+        "phase": "guide-reveal",
+        "zone": "guide",
+        "anchor": "live",
+        "guideHop": "idle",
+        "hops": 0,
+        "settles": 0,
+        "guideQ": 0.0026,
+        "howState": "suspended",
+        "scenario": 0,
+        "step": 0,
+        "playing": "false",
+        "completed": "false",
+        "autoplay": null,
+        "activeVisible": "false",
+        "progress": 0,
+        "canvases": 1,
+        "buffer": "108x108",
+        "suspended": "true",
+        "lensSelected": "0",
+        "scrollWidth": 390,
+        "innerWidth": 390
+      },
+      "waitDrift": 0,
+      "mobStart": {
+        "label": "mobile_sample_start",
+        "wall": 14589,
+        "y": 5390,
+        "phase": "guide-idle",
+        "zone": "guide",
+        "anchor": "live",
+        "guideHop": "settled",
+        "hops": 1,
+        "settles": 1,
+        "guideQ": 1,
+        "howState": "playing",
+        "scenario": 0,
+        "step": 0,
+        "playing": "true",
+        "completed": "false",
+        "autoplay": null,
+        "activeVisible": "true",
+        "progress": 0.10556,
+        "canvases": 1,
+        "buffer": "108x108",
+        "suspended": "false",
+        "lensSelected": "0",
+        "scrollWidth": 390,
+        "innerWidth": 390
+      },
+      "mobEnd": {
+        "label": "mobile_sample_end",
+        "wall": 45397,
+        "y": 5390,
+        "phase": "guide-idle",
+        "zone": "guide",
+        "anchor": "live",
+        "guideHop": "settled",
+        "hops": 1,
+        "settles": 1,
+        "guideQ": 1,
+        "howState": "suspended",
+        "scenario": 0,
+        "step": 1,
+        "playing": "false",
+        "completed": "false",
+        "autoplay": null,
+        "activeVisible": "false",
+        "progress": 0.33333,
+        "canvases": 1,
+        "buffer": "108x108",
+        "suspended": "false",
+        "lensSelected": "0",
+        "scrollWidth": 390,
+        "innerWidth": 390
+      },
+      "mobWallMs": 30819,
+      "mobProgressDelta": 0.22777,
+      "eligibleAdvanceMs": 2870,
+      "sample": {
+        "requestedMs": 30000,
+        "wallSpanMs": 30265.4,
+        "frameCount": 169,
+        "intervalCount": 168,
+        "meanFps": 5.6,
+        "intervalMs": {
+          "mean": 180.15,
+          "median": 166.7,
+          "p95": 216.7,
+          "max": 383.3
+        },
+        "longTasks": {
+          "count": 169,
+          "totalMs": 30277,
+          "maxMs": 386
+        },
+        "layoutShift": {
+          "count": 0,
+          "nonInputCount": 0,
+          "value": 0,
+          "sources": []
+        },
+        "appRaf": {
+          "scheduledDelta": 209,
+          "executedDelta": 210,
+          "perFrameMean": 1.24,
+          "perFrameMax": 2,
+          "zeroFrameShare": 0,
+          "distribution": {
+            "1": 128,
+            "2": 41
+          },
+          "pendingAtEnd": 1
+        },
+        "state": {
+          "y": 5390,
+          "phase": "guide-idle",
+          "anchor": "live",
+          "visible": "true",
+          "guideHop": "settled",
+          "howState": "suspended",
+          "howScenario": 0,
+          "howStep": 1,
+          "howPlaying": "false",
+          "howAutoplay": null,
+          "howCompleted": "false",
+          "howActiveVisible": "false",
+          "progress": 0.33333,
+          "canvases": 1,
+          "runtimeBuffer": "108x108",
+          "runtimeSuspended": "false",
+          "runtimePaused": "false",
+          "scrollWidth": 390,
+          "innerWidth": 390,
+          "devicePixelRatio": 1
+        },
+        "perfErrors": []
+      }
+    },
+    "global": {
+      "shifts": [],
+      "longtasks": 210,
+      "errors": [],
+      "resources": [
+        {
+          "name": "http://127.0.0.1:4173/_astro/index.C3VTteaH.css",
+          "transfer": 300,
+          "encoded": 10425,
+          "decoded": 56177,
+          "duration": 35
+        },
+        {
+          "name": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+          "transfer": 300,
+          "encoded": 34771,
+          "decoded": 34771,
+          "duration": 87
+        },
+        {
+          "name": "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.DX-GPyqb.js",
+          "transfer": 300,
+          "encoded": 146,
+          "decoded": 146,
+          "duration": 81
+        },
+        {
+          "name": "http://127.0.0.1:4173/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.Chvhk-g4.js",
+          "transfer": 300,
+          "encoded": 5367,
+          "decoded": 13395,
+          "duration": 105
+        },
+        {
+          "name": "http://127.0.0.1:4173/_astro/ProductTabs.astro_astro_type_script_index_0_lang.DTvTObSt.js",
+          "transfer": 300,
+          "encoded": 3092,
+          "decoded": 8628,
+          "duration": 99
+        },
+        {
+          "name": "http://127.0.0.1:4173/_astro/HowItWorks.astro_astro_type_script_index_0_lang.khXjz2DH.js",
+          "transfer": 300,
+          "encoded": 6222,
+          "decoded": 19024,
+          "duration": 99
+        },
+        {
+          "name": "http://127.0.0.1:4173/_astro/hero-motion.DAzxlxnF.js",
+          "transfer": 300,
+          "encoded": 23157,
+          "decoded": 74988,
+          "duration": 23
+        },
+        {
+          "name": "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+          "transfer": 300,
+          "encoded": 31324,
+          "decoded": 31324,
+          "duration": 175
+        },
+        {
+          "name": "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+          "transfer": 300,
+          "encoded": 30700,
+          "decoded": 30700,
+          "duration": 176
+        },
+        {
+          "name": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+          "transfer": 300,
+          "encoded": 168152,
+          "decoded": 668735,
+          "duration": 78
+        },
+        {
+          "name": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+          "transfer": 300,
+          "encoded": 2060,
+          "decoded": 5838,
+          "duration": 44
+        },
+        {
+          "name": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+          "transfer": 300,
+          "encoded": 99478,
+          "decoded": 629759,
+          "duration": 61
+        },
+        {
+          "name": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+          "transfer": 300,
+          "encoded": 1343720,
+          "decoded": 1343720,
+          "duration": 95
+        }
+      ]
+    },
+    "errors": []
+  },
+  "network": {
+    "desktop": [
+      {
+        "url": "http://127.0.0.1:4173/",
+        "method": "GET",
+        "type": "Document",
+        "status": 200,
+        "mime": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 127
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/index.C3VTteaH.css",
+        "method": "GET",
+        "type": "Stylesheet",
+        "status": 200,
+        "mime": "text/css",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 127
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+        "method": "GET",
+        "type": "Image",
+        "status": 200,
+        "mime": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 127
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.Chvhk-g4.js",
+        "method": "GET",
+        "type": "Script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/ProductTabs.astro_astro_type_script_index_0_lang.DTvTObSt.js",
+        "method": "GET",
+        "type": "Script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.DX-GPyqb.js",
+        "method": "GET",
+        "type": "Script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/HowItWorks.astro_astro_type_script_index_0_lang.khXjz2DH.js",
+        "method": "GET",
+        "type": "Script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+        "method": "GET",
+        "type": "Font",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+        "method": "GET",
+        "type": "Font",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/hero-motion.DAzxlxnF.js",
+        "method": "GET",
+        "type": "Script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+        "method": "GET",
+        "type": "Script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+        "method": "GET",
+        "type": "Fetch",
+        "status": 200,
+        "mime": "application/json",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 127
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+        "method": "GET",
+        "type": "Fetch",
+        "status": 200,
+        "mime": "application/json",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 127
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+        "method": "GET",
+        "type": "Fetch",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 127
+      }
+    ],
+    "mobile": [
+      {
+        "url": "http://127.0.0.1:4173/",
+        "method": "GET",
+        "type": "Document",
+        "status": 200,
+        "mime": "text/html",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 127
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/index.C3VTteaH.css",
+        "method": "GET",
+        "type": "Stylesheet",
+        "status": 200,
+        "mime": "text/css",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 127
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+        "method": "GET",
+        "type": "Image",
+        "status": 200,
+        "mime": "image/png",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 127
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.DX-GPyqb.js",
+        "method": "GET",
+        "type": "Script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/HowItWorks.astro_astro_type_script_index_0_lang.khXjz2DH.js",
+        "method": "GET",
+        "type": "Script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.Chvhk-g4.js",
+        "method": "GET",
+        "type": "Script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/ProductTabs.astro_astro_type_script_index_0_lang.DTvTObSt.js",
+        "method": "GET",
+        "type": "Script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/hero-motion.DAzxlxnF.js",
+        "method": "GET",
+        "type": "Script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+        "method": "GET",
+        "type": "Font",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+        "method": "GET",
+        "type": "Font",
+        "status": 200,
+        "mime": "font/woff2",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+        "method": "GET",
+        "type": "Script",
+        "status": 200,
+        "mime": "text/javascript",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 179
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+        "method": "GET",
+        "type": "Fetch",
+        "status": 200,
+        "mime": "application/json",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 127
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+        "method": "GET",
+        "type": "Fetch",
+        "status": 200,
+        "mime": "application/json",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 127
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+        "method": "GET",
+        "type": "Fetch",
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "fromDiskCache": false,
+        "fromServiceWorker": false,
+        "protocol": "http/1.1",
+        "encodedDataLength": 127
+      }
+    ],
+    "desktopSummary": [
+      {
+        "url": "http://127.0.0.1:4173/",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "text/html",
+        "types": [
+          "Document"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/index.C3VTteaH.css",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "text/css",
+        "types": [
+          "Stylesheet"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "image/png",
+        "types": [
+          "Image"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.Chvhk-g4.js",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "text/javascript",
+        "types": [
+          "Script"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/ProductTabs.astro_astro_type_script_index_0_lang.DTvTObSt.js",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "text/javascript",
+        "types": [
+          "Script"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.DX-GPyqb.js",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "text/javascript",
+        "types": [
+          "Script"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/HowItWorks.astro_astro_type_script_index_0_lang.khXjz2DH.js",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "text/javascript",
+        "types": [
+          "Script"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "font/woff2",
+        "types": [
+          "Font"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "font/woff2",
+        "types": [
+          "Font"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/hero-motion.DAzxlxnF.js",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "text/javascript",
+        "types": [
+          "Script"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "text/javascript",
+        "types": [
+          "Script"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "application/json",
+        "types": [
+          "Fetch"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "application/json",
+        "types": [
+          "Fetch"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "types": [
+          "Fetch"
+        ],
+        "cache": false,
+        "failed": false
+      }
+    ],
+    "mobileSummary": [
+      {
+        "url": "http://127.0.0.1:4173/",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "text/html",
+        "types": [
+          "Document"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/index.C3VTteaH.css",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "text/css",
+        "types": [
+          "Stylesheet"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "image/png",
+        "types": [
+          "Image"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.DX-GPyqb.js",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "text/javascript",
+        "types": [
+          "Script"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/HowItWorks.astro_astro_type_script_index_0_lang.khXjz2DH.js",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "text/javascript",
+        "types": [
+          "Script"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.Chvhk-g4.js",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "text/javascript",
+        "types": [
+          "Script"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/ProductTabs.astro_astro_type_script_index_0_lang.DTvTObSt.js",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "text/javascript",
+        "types": [
+          "Script"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/hero-motion.DAzxlxnF.js",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "text/javascript",
+        "types": [
+          "Script"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "font/woff2",
+        "types": [
+          "Font"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "font/woff2",
+        "types": [
+          "Font"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "text/javascript",
+        "types": [
+          "Script"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "application/json",
+        "types": [
+          "Fetch"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "application/json",
+        "types": [
+          "Fetch"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "types": [
+          "Fetch"
+        ],
+        "cache": false,
+        "failed": false
+      }
+    ],
+    "external": [],
+    "coreAssets": [
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "image/png",
+        "types": [
+          "Image"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "text/javascript",
+        "types": [
+          "Script"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "application/json",
+        "types": [
+          "Fetch"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "application/json",
+        "types": [
+          "Fetch"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "types": [
+          "Fetch"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "image/png",
+        "types": [
+          "Image"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+        "count": 1,
+        "encodedBytes": 179,
+        "status": 200,
+        "mime": "text/javascript",
+        "types": [
+          "Script"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "application/json",
+        "types": [
+          "Fetch"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "application/json",
+        "types": [
+          "Fetch"
+        ],
+        "cache": false,
+        "failed": false
+      },
+      {
+        "url": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+        "count": 1,
+        "encodedBytes": 127,
+        "status": 200,
+        "mime": "model/gltf-binary",
+        "types": [
+          "Fetch"
+        ],
+        "cache": false,
+        "failed": false
+      }
+    ]
+  },
+  "payload": {},
+  "notes": [
+    "Sampler wraps requestAnimationFrame to count app callbacks/frame; sampler itself uses the unwrapped native rAF.",
+    "Runtime backing-buffer size is read from runtime root dataset; unchanged MascotRuntime measures its transformed bounding box after resize, so buffers can exceed nominal 137/103 CSS square while tilted (e.g. 108x108 at mid-reveal).",
+    "Software SwiftShader headless environment; viewport/touch/media emulation only, no physical mobile or hardware-GPU or field CWV claim.",
+    "Walkthrough performance check accepts a still-playing 30s sample when software frame rate makes eligible completion slower than wall time; this run advanced 0.69445 progress in the 30s sample and completed at 43.9s wall, then replay advanced 0.83334."
+  ],
+  "layoutShifts": {
+    "desktop": [
+      {
+        "start": 267.6,
+        "value": 0.007054039137517147,
+        "hadRecentInput": false,
+        "sources": [
+          {
+            "node": "node",
+            "prev": [
+              340,
+              324,
+              760,
+              160
+            ],
+            "curr": [
+              340,
+              323,
+              760,
+              160
+            ]
+          },
+          {
+            "node": "node",
+            "prev": [
+              340,
+              222,
+              760,
+              160
+            ],
+            "curr": [
+              340,
+              221,
+              760,
+              160
+            ]
+          },
+          {
+            "node": "node",
+            "prev": [
+              450,
+              481,
+              540,
+              52
+            ],
+            "curr": [
+              450,
+              481,
+              540,
+              52
+            ]
+          },
+          {
+            "node": "SPAN.hero-badge",
+            "prev": [
+              580,
+              177,
+              280,
+              70
+            ],
+            "curr": [
+              571,
+              177,
+              297,
+              70
+            ]
+          },
+          {
+            "node": "NAV.site-nav",
+            "prev": [
+              587,
+              18,
+              266,
+              44
+            ],
+            "curr": [
+              576,
+              18,
+              288,
+              44
+            ]
+          }
+        ]
+      }
+    ],
+    "mobile": [],
+    "nonInputValue": 0.00705,
+    "nonInputCount": 1,
+    "sources": [
+      {
+        "node": "node",
+        "prev": [
+          340,
+          324,
+          760,
+          160
+        ],
+        "curr": [
+          340,
+          323,
+          760,
+          160
+        ],
+        "value": 0.007054039137517147
+      },
+      {
+        "node": "node",
+        "prev": [
+          340,
+          222,
+          760,
+          160
+        ],
+        "curr": [
+          340,
+          221,
+          760,
+          160
+        ],
+        "value": 0.007054039137517147
+      },
+      {
+        "node": "node",
+        "prev": [
+          450,
+          481,
+          540,
+          52
+        ],
+        "curr": [
+          450,
+          481,
+          540,
+          52
+        ],
+        "value": 0.007054039137517147
+      },
+      {
+        "node": "SPAN.hero-badge",
+        "prev": [
+          580,
+          177,
+          280,
+          70
+        ],
+        "curr": [
+          571,
+          177,
+          297,
+          70
+        ],
+        "value": 0.007054039137517147
+      },
+      {
+        "node": "NAV.site-nav",
+        "prev": [
+          587,
+          18,
+          266,
+          44
+        ],
+        "curr": [
+          576,
+          18,
+          288,
+          44
+        ],
+        "value": 0.007054039137517147
+      }
+    ]
+  }
+}

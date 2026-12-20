@@ -1,0 +1,1139 @@
+{
+  "checks": {
+    "visual_desktop_journeys_selected": {
+      "pass": true,
+      "detail": {
+        "arrived": {
+          "phase": "guide-idle",
+          "hops": 1,
+          "settles": 1,
+          "expr": "curious",
+          "canvases": 1
+        },
+        "journeys": [
+          {
+            "i": 0,
+            "light": {
+              "scenario": 0,
+              "step": 0,
+              "state": "playing",
+              "progress": 0,
+              "selected": [
+                "true",
+                "false",
+                "false"
+              ],
+              "react": "idle",
+              "theme": "light"
+            },
+            "dark": {
+              "scenario": 0,
+              "step": 0,
+              "state": "playing",
+              "progress": 0.02222,
+              "selected": [
+                "true",
+                "false",
+                "false"
+              ],
+              "theme": "dark",
+              "expr": "curious"
+            }
+          },
+          {
+            "i": 1,
+            "light": {
+              "scenario": 1,
+              "step": 0,
+              "state": "playing",
+              "progress": 0.00556,
+              "selected": [
+                "false",
+                "true",
+                "false"
+              ],
+              "react": "scenario",
+              "theme": "light"
+            },
+            "dark": {
+              "scenario": 1,
+              "step": 0,
+              "state": "playing",
+              "progress": 0.02778,
+              "selected": [
+                "false",
+                "true",
+                "false"
+              ],
+              "theme": "dark",
+              "expr": "curious"
+            }
+          },
+          {
+            "i": 2,
+            "light": {
+              "scenario": 2,
+              "step": 0,
+              "state": "playing",
+              "progress": 0.00556,
+              "selected": [
+                "false",
+                "false",
+                "true"
+              ],
+              "react": "scenario",
+              "theme": "light"
+            },
+            "dark": {
+              "scenario": 2,
+              "step": 0,
+              "state": "playing",
+              "progress": 0.02778,
+              "selected": [
+                "false",
+                "false",
+                "true"
+              ],
+              "theme": "dark",
+              "expr": "curious"
+            }
+          }
+        ]
+      }
+    },
+    "visual_desktop_fill_and_static_states": {
+      "pass": true,
+      "detail": {
+        "initial": {
+          "progress": 0.00556,
+          "state": "playing",
+          "playing": "true",
+          "selected": [
+            "false",
+            "false",
+            "true"
+          ]
+        },
+        "mid": {
+          "progress": 0.12778,
+          "progressAll": [
+            0,
+            0,
+            0.12778
+          ],
+          "step": 0
+        },
+        "staticStep": {
+          "state": "paused",
+          "step": 1,
+          "progress": 0.33889,
+          "activeIndex": 1,
+          "apply": [
+            {
+              "i": 0,
+              "active": false,
+              "display": "list-item"
+            },
+            {
+              "i": 1,
+              "active": true,
+              "display": "list-item"
+            },
+            {
+              "i": 2,
+              "active": false,
+              "display": "list-item"
+            }
+          ]
+        }
+      }
+    },
+    "visual_desktop_partial_and_completed": {
+      "pass": true,
+      "detail": {
+        "dep": {
+          "phase": "guide-departure",
+          "gd": 0.4972,
+          "stageW": 157.05,
+          "react": "idle"
+        },
+        "rev": {
+          "phase": "guide-reveal",
+          "gq": 0.5758,
+          "stageW": 137.07
+        },
+        "complete": {
+          "completed": "true",
+          "progress": 1,
+          "playing": "false",
+          "step": 2,
+          "proud": "active",
+          "expr": "proud",
+          "completionMs": 32186,
+          "wallNote": "software SwiftShader; eligible time capped 70ms/frame"
+        },
+        "completeDark": {
+          "completed": "true",
+          "theme": "dark",
+          "progress": 1,
+          "expr": "curious"
+        },
+        "errsA": []
+      }
+    },
+    "visual_mobile_arrived_journeys_and_fill": {
+      "pass": true,
+      "detail": {
+        "mArrived": {
+          "phase": "guide-idle",
+          "hops": 1,
+          "settles": 1,
+          "autoplay": "skipped",
+          "stageW": 102.8,
+          "ground": 452.87,
+          "selTop": 452.86
+        },
+        "mJourneys": [
+          {
+            "i": 0,
+            "light": {
+              "scenario": 0,
+              "step": 0,
+              "state": "playing",
+              "progress": 0.00556,
+              "selected": [
+                "true",
+                "false",
+                "false"
+              ],
+              "autoplay": "skipped",
+              "hops": 1
+            },
+            "dark": {
+              "scenario": 0,
+              "theme": "dark",
+              "canvases": 1
+            }
+          },
+          {
+            "i": 1,
+            "light": {
+              "scenario": 1,
+              "step": 0,
+              "state": "playing",
+              "progress": 0.01111,
+              "selected": [
+                "false",
+                "true",
+                "false"
+              ],
+              "autoplay": "skipped",
+              "hops": 1
+            },
+            "dark": {
+              "scenario": 1,
+              "theme": "dark",
+              "canvases": 1
+            }
+          },
+          {
+            "i": 2,
+            "light": {
+              "scenario": 2,
+              "step": 0,
+              "state": "playing",
+              "progress": 0.01111,
+              "selected": [
+                "false",
+                "false",
+                "true"
+              ],
+              "autoplay": "skipped",
+              "hops": 1
+            },
+            "dark": {
+              "scenario": 2,
+              "theme": "dark",
+              "canvases": 1
+            }
+          }
+        ],
+        "mMid": {
+          "progress": 0.12778,
+          "state": "playing",
+          "scenario": 0,
+          "canvases": 1,
+          "scrollW": 390
+        },
+        "errsB": []
+      }
+    },
+    "visual_reduced_1440": {
+      "pass": true,
+      "detail": {
+        "canvases": 0,
+        "state": "static",
+        "howReady": "true",
+        "guideStatic": "block",
+        "scrollW": 1440,
+        "vw": 1440
+      }
+    },
+    "visual_reduced_390": {
+      "pass": true,
+      "detail": {
+        "canvases": 0,
+        "state": "static",
+        "howReady": "true",
+        "guideStatic": "block",
+        "scrollW": 390,
+        "vw": 390
+      }
+    },
+    "visual_nojs_1440": {
+      "pass": true,
+      "detail": {
+        "canvases": 0,
+        "tabs": 0,
+        "steps": 9,
+        "scrollW": 1440,
+        "vw": 1440
+      }
+    },
+    "visual_nojs_390": {
+      "pass": true,
+      "detail": {
+        "canvases": 0,
+        "tabs": 0,
+        "steps": 9,
+        "scrollW": 390,
+        "vw": 390
+      }
+    }
+  },
+  "shots": [
+    "cp07-desktop-light-arrived.png",
+    "cp07-desktop-dark-arrived.png",
+    "cp07-desktop-light-journey-0.png",
+    "cp07-desktop-dark-journey-0.png",
+    "cp07-desktop-light-journey-1.png",
+    "cp07-desktop-dark-journey-1.png",
+    "cp07-desktop-light-journey-2.png",
+    "cp07-desktop-dark-journey-2.png",
+    "cp07-desktop-light-initial.png",
+    "cp07-desktop-light-midfill.png",
+    "cp07-desktop-light-static-step.png",
+    "cp07-desktop-light-partial-departure.png",
+    "cp07-desktop-light-partial-reveal.png",
+    "cp07-desktop-light-complete.png",
+    "cp07-desktop-dark-complete.png",
+    "cp07-mobile-light-arrived.png",
+    "cp07-mobile-dark-arrived.png",
+    "cp07-mobile-light-journey-0.png",
+    "cp07-mobile-dark-journey-0.png",
+    "cp07-mobile-light-journey-1.png",
+    "cp07-mobile-dark-journey-1.png",
+    "cp07-mobile-light-journey-2.png",
+    "cp07-mobile-dark-journey-2.png",
+    "cp07-mobile-light-midfill.png",
+    "cp07-reduced-light-1440.png",
+    "cp07-reduced-light-390.png",
+    "cp07-nojs-light-1440.png",
+    "cp07-nojs-light-390.png"
+  ],
+  "desktopGeom": {
+    "frameTop": 5449.46875,
+    "selectorTop": 6920.65625,
+    "vh": 900,
+    "maxScroll": 6704,
+    "dw": 252.00000000000003,
+    "ds": 5071.46875,
+    "de": 5323.46875,
+    "rs": 6092.65625,
+    "rsp": 342,
+    "re": 6434.65625
+  },
+  "desktop": {
+    "arrivedBase": {
+      "y": 6438,
+      "anchor": "live",
+      "phase": "guide-idle",
+      "gd": 1,
+      "gq": 1,
+      "hop": "settled",
+      "hops": 1,
+      "settles": 1,
+      "blinks": 1,
+      "react": "idle",
+      "reactSeq": "0",
+      "proud": "idle",
+      "expr": "curious",
+      "tilt": "rotate(-1.4deg)",
+      "scenario": 0,
+      "step": 0,
+      "howSeq": 0,
+      "completed": "false",
+      "playing": "true",
+      "state": "playing",
+      "autoplay": "played",
+      "progress": 0.05556,
+      "progressAll": [
+        0.05556,
+        0,
+        0
+      ],
+      "selected": [
+        "true",
+        "false",
+        "false"
+      ],
+      "activeStepIndex": 0,
+      "inputs": [
+        {
+          "i": 0,
+          "active": true,
+          "display": "list-item"
+        },
+        {
+          "i": 1,
+          "active": false,
+          "display": "list-item"
+        },
+        {
+          "i": 2,
+          "active": false,
+          "display": "list-item"
+        }
+      ],
+      "stageW": 137.07,
+      "ground": 482.66,
+      "selTop": 482.66,
+      "canvases": 1,
+      "rtBuf": "137x137",
+      "theme": "light",
+      "scrollW": 1440,
+      "animations": 0,
+      "dist": 0
+    },
+    "journeys": [
+      {
+        "i": 0,
+        "light": {
+          "scenario": 0,
+          "step": 0,
+          "state": "playing",
+          "progress": 0,
+          "selected": [
+            "true",
+            "false",
+            "false"
+          ],
+          "react": "idle",
+          "theme": "light"
+        },
+        "dark": {
+          "scenario": 0,
+          "step": 0,
+          "state": "playing",
+          "progress": 0.02222,
+          "selected": [
+            "true",
+            "false",
+            "false"
+          ],
+          "theme": "dark",
+          "expr": "curious"
+        }
+      },
+      {
+        "i": 1,
+        "light": {
+          "scenario": 1,
+          "step": 0,
+          "state": "playing",
+          "progress": 0.00556,
+          "selected": [
+            "false",
+            "true",
+            "false"
+          ],
+          "react": "scenario",
+          "theme": "light"
+        },
+        "dark": {
+          "scenario": 1,
+          "step": 0,
+          "state": "playing",
+          "progress": 0.02778,
+          "selected": [
+            "false",
+            "true",
+            "false"
+          ],
+          "theme": "dark",
+          "expr": "curious"
+        }
+      },
+      {
+        "i": 2,
+        "light": {
+          "scenario": 2,
+          "step": 0,
+          "state": "playing",
+          "progress": 0.00556,
+          "selected": [
+            "false",
+            "false",
+            "true"
+          ],
+          "react": "scenario",
+          "theme": "light"
+        },
+        "dark": {
+          "scenario": 2,
+          "step": 0,
+          "state": "playing",
+          "progress": 0.02778,
+          "selected": [
+            "false",
+            "false",
+            "true"
+          ],
+          "theme": "dark",
+          "expr": "curious"
+        }
+      }
+    ],
+    "initial": {
+      "y": 6438,
+      "anchor": "live",
+      "phase": "guide-idle",
+      "gd": 1,
+      "gq": 1,
+      "hop": "settled",
+      "hops": 1,
+      "settles": 1,
+      "blinks": 1,
+      "react": "idle",
+      "reactSeq": "0",
+      "proud": "idle",
+      "expr": "curious",
+      "tilt": "rotate(-1.4deg)",
+      "scenario": 2,
+      "step": 0,
+      "howSeq": 2,
+      "completed": "false",
+      "playing": "true",
+      "state": "playing",
+      "autoplay": "played",
+      "progress": 0.00556,
+      "progressAll": [
+        0,
+        0,
+        0.00556
+      ],
+      "selected": [
+        "false",
+        "false",
+        "true"
+      ],
+      "activeStepIndex": 0,
+      "inputs": [
+        {
+          "i": 0,
+          "active": true,
+          "display": "list-item"
+        },
+        {
+          "i": 1,
+          "active": false,
+          "display": "list-item"
+        },
+        {
+          "i": 2,
+          "active": false,
+          "display": "list-item"
+        }
+      ],
+      "stageW": 137.07,
+      "ground": 482.66,
+      "selTop": 482.66,
+      "canvases": 1,
+      "rtBuf": "137x137",
+      "theme": "light",
+      "scrollW": 1440,
+      "animations": 29,
+      "dist": 0
+    },
+    "mid": {
+      "y": 6438,
+      "anchor": "live",
+      "phase": "guide-idle",
+      "gd": 1,
+      "gq": 1,
+      "hop": "settled",
+      "hops": 1,
+      "settles": 1,
+      "blinks": 1,
+      "react": "idle",
+      "reactSeq": "0",
+      "proud": "idle",
+      "expr": "curious",
+      "tilt": "rotate(-1.4deg)",
+      "scenario": 2,
+      "step": 0,
+      "howSeq": 2,
+      "completed": "false",
+      "playing": "true",
+      "state": "playing",
+      "autoplay": "played",
+      "progress": 0.12778,
+      "progressAll": [
+        0,
+        0,
+        0.12778
+      ],
+      "selected": [
+        "false",
+        "false",
+        "true"
+      ],
+      "activeStepIndex": 0,
+      "inputs": [
+        {
+          "i": 0,
+          "active": true,
+          "display": "list-item"
+        },
+        {
+          "i": 1,
+          "active": false,
+          "display": "list-item"
+        },
+        {
+          "i": 2,
+          "active": false,
+          "display": "list-item"
+        }
+      ],
+      "stageW": 137.07,
+      "ground": 482.66,
+      "selTop": 482.66,
+      "canvases": 1,
+      "rtBuf": "137x137",
+      "theme": "light",
+      "scrollW": 1440,
+      "animations": 0,
+      "dist": 0
+    },
+    "staticStep": {
+      "y": 6438,
+      "anchor": "live",
+      "phase": "guide-idle",
+      "gd": 1,
+      "gq": 1,
+      "hop": "settled",
+      "hops": 1,
+      "settles": 1,
+      "blinks": 1,
+      "react": "idle",
+      "reactSeq": "0",
+      "proud": "idle",
+      "expr": "focused",
+      "tilt": "",
+      "scenario": 2,
+      "step": 1,
+      "howSeq": 3,
+      "completed": "false",
+      "playing": "false",
+      "state": "paused",
+      "autoplay": "played",
+      "progress": 0.33889,
+      "progressAll": [
+        0,
+        0,
+        0.33889
+      ],
+      "selected": [
+        "false",
+        "false",
+        "true"
+      ],
+      "activeStepIndex": 1,
+      "inputs": [
+        {
+          "i": 0,
+          "active": false,
+          "display": "list-item"
+        },
+        {
+          "i": 1,
+          "active": true,
+          "display": "list-item"
+        },
+        {
+          "i": 2,
+          "active": false,
+          "display": "list-item"
+        }
+      ],
+      "stageW": 137.07,
+      "ground": 482.66,
+      "selTop": 482.66,
+      "canvases": 1,
+      "rtBuf": "137x137",
+      "theme": "light",
+      "scrollW": 1440,
+      "animations": 24,
+      "dist": 0
+    },
+    "dep": {
+      "y": 5197,
+      "anchor": "live",
+      "phase": "guide-departure",
+      "gd": 0.4972,
+      "gq": 0,
+      "hop": "settled",
+      "hops": 1,
+      "settles": 1,
+      "blinks": 1,
+      "react": "idle",
+      "reactSeq": "0",
+      "proud": "idle",
+      "expr": "focused",
+      "tilt": "rotate(1.492deg)",
+      "scenario": 2,
+      "step": 1,
+      "howSeq": 3,
+      "completed": "false",
+      "playing": "false",
+      "state": "paused",
+      "autoplay": "played",
+      "progress": 0.33889,
+      "progressAll": [
+        0,
+        0,
+        0.33889
+      ],
+      "selected": [
+        "false",
+        "false",
+        "true"
+      ],
+      "activeStepIndex": 1,
+      "inputs": [
+        {
+          "i": 0,
+          "active": false,
+          "display": "list-item"
+        },
+        {
+          "i": 1,
+          "active": true,
+          "display": "list-item"
+        },
+        {
+          "i": 2,
+          "active": false,
+          "display": "list-item"
+        }
+      ],
+      "stageW": 157.05,
+      "ground": 339.94,
+      "selTop": 1723.66,
+      "canvases": 1,
+      "rtBuf": "161x161",
+      "theme": "light",
+      "scrollW": 1440,
+      "animations": 0,
+      "dist": 0
+    },
+    "rev": {
+      "y": 6281,
+      "anchor": "live",
+      "phase": "guide-reveal",
+      "gd": 1,
+      "gq": 0.5758,
+      "hop": "settled",
+      "hops": 1,
+      "settles": 1,
+      "blinks": 1,
+      "react": "idle",
+      "reactSeq": "0",
+      "proud": "idle",
+      "expr": "curious",
+      "tilt": "rotate(-1.273deg)",
+      "scenario": 2,
+      "step": 1,
+      "howSeq": 3,
+      "completed": "false",
+      "playing": "false",
+      "state": "paused",
+      "autoplay": "played",
+      "progress": 0.33889,
+      "progressAll": [
+        0,
+        0,
+        0.33889
+      ],
+      "selected": [
+        "false",
+        "false",
+        "true"
+      ],
+      "activeStepIndex": 1,
+      "inputs": [
+        {
+          "i": 0,
+          "active": false,
+          "display": "list-item"
+        },
+        {
+          "i": 1,
+          "active": true,
+          "display": "list-item"
+        },
+        {
+          "i": 2,
+          "active": false,
+          "display": "list-item"
+        }
+      ],
+      "stageW": 137.07,
+      "ground": 704.78,
+      "selTop": 639.66,
+      "canvases": 1,
+      "rtBuf": "140x140",
+      "theme": "light",
+      "scrollW": 1440,
+      "animations": 0,
+      "dist": 0
+    },
+    "complete": {
+      "y": 6438,
+      "anchor": "live",
+      "phase": "guide-idle",
+      "gd": 1,
+      "gq": 1,
+      "hop": "settled",
+      "hops": 1,
+      "settles": 1,
+      "blinks": 1,
+      "react": "idle",
+      "reactSeq": "0",
+      "proud": "active",
+      "expr": "proud",
+      "tilt": "rotate(1.4deg)",
+      "scenario": 0,
+      "step": 2,
+      "howSeq": 7,
+      "completed": "true",
+      "playing": "false",
+      "state": "complete",
+      "autoplay": "played",
+      "progress": 1,
+      "progressAll": [
+        1,
+        0,
+        0
+      ],
+      "selected": [
+        "true",
+        "false",
+        "false"
+      ],
+      "activeStepIndex": 2,
+      "inputs": [
+        {
+          "i": 0,
+          "active": false,
+          "display": "list-item"
+        },
+        {
+          "i": 1,
+          "active": false,
+          "display": "list-item"
+        },
+        {
+          "i": 2,
+          "active": true,
+          "display": "list-item"
+        }
+      ],
+      "stageW": 137.07,
+      "ground": 482.66,
+      "selTop": 482.66,
+      "canvases": 1,
+      "rtBuf": "140x140",
+      "theme": "light",
+      "scrollW": 1440,
+      "animations": 0,
+      "dist": 0,
+      "completionMs": 32186
+    },
+    "completeDark": {
+      "y": 6438,
+      "anchor": "live",
+      "phase": "guide-idle",
+      "gd": 1,
+      "gq": 1,
+      "hop": "settled",
+      "hops": 1,
+      "settles": 1,
+      "blinks": 1,
+      "react": "idle",
+      "reactSeq": "0",
+      "proud": "idle",
+      "expr": "curious",
+      "tilt": "rotate(1.4deg)",
+      "scenario": 0,
+      "step": 2,
+      "howSeq": 7,
+      "completed": "true",
+      "playing": "false",
+      "state": "complete",
+      "autoplay": "played",
+      "progress": 1,
+      "progressAll": [
+        1,
+        0,
+        0
+      ],
+      "selected": [
+        "true",
+        "false",
+        "false"
+      ],
+      "activeStepIndex": 2,
+      "inputs": [
+        {
+          "i": 0,
+          "active": false,
+          "display": "list-item"
+        },
+        {
+          "i": 1,
+          "active": false,
+          "display": "list-item"
+        },
+        {
+          "i": 2,
+          "active": true,
+          "display": "list-item"
+        }
+      ],
+      "stageW": 137.07,
+      "ground": 482.66,
+      "selTop": 482.66,
+      "canvases": 1,
+      "rtBuf": "140x140",
+      "theme": "dark",
+      "scrollW": 1440,
+      "animations": 29,
+      "dist": 0
+    },
+    "errsA": []
+  },
+  "mobileGeom": {
+    "frameTop": 4941.734375,
+    "selectorTop": 5842.859375,
+    "vh": 844,
+    "maxScroll": 6611,
+    "dw": 236.32000000000002,
+    "ds": 4587.254375,
+    "de": 4823.574375,
+    "rs": 5066.379375,
+    "rsp": 320.72,
+    "re": 5387.099375000001
+  },
+  "mobile": {
+    "mArrived": {
+      "y": 5390,
+      "anchor": "live",
+      "phase": "guide-idle",
+      "gd": 1,
+      "gq": 1,
+      "hop": "settled",
+      "hops": 1,
+      "settles": 1,
+      "blinks": 1,
+      "react": "idle",
+      "reactSeq": "0",
+      "proud": "idle",
+      "expr": "curious",
+      "tilt": "rotate(-1.4deg)",
+      "scenario": 0,
+      "step": 0,
+      "howSeq": 0,
+      "completed": "false",
+      "playing": "false",
+      "state": "ready",
+      "autoplay": "skipped",
+      "progress": 0,
+      "progressAll": [
+        0,
+        0,
+        0
+      ],
+      "selected": [
+        "true",
+        "false",
+        "false"
+      ],
+      "activeStepIndex": 0,
+      "inputs": [
+        {
+          "i": 0,
+          "active": true,
+          "display": "list-item"
+        },
+        {
+          "i": 1,
+          "active": false,
+          "display": "list-item"
+        },
+        {
+          "i": 2,
+          "active": false,
+          "display": "list-item"
+        }
+      ],
+      "stageW": 102.8,
+      "ground": 452.87,
+      "selTop": 452.86,
+      "canvases": 1,
+      "rtBuf": "103x103",
+      "theme": "light",
+      "scrollW": 390,
+      "animations": 0,
+      "dist": 0
+    },
+    "mJourneys": [
+      {
+        "i": 0,
+        "light": {
+          "scenario": 0,
+          "step": 0,
+          "state": "playing",
+          "progress": 0.00556,
+          "selected": [
+            "true",
+            "false",
+            "false"
+          ],
+          "autoplay": "skipped",
+          "hops": 1
+        },
+        "dark": {
+          "scenario": 0,
+          "theme": "dark",
+          "canvases": 1
+        }
+      },
+      {
+        "i": 1,
+        "light": {
+          "scenario": 1,
+          "step": 0,
+          "state": "playing",
+          "progress": 0.01111,
+          "selected": [
+            "false",
+            "true",
+            "false"
+          ],
+          "autoplay": "skipped",
+          "hops": 1
+        },
+        "dark": {
+          "scenario": 1,
+          "theme": "dark",
+          "canvases": 1
+        }
+      },
+      {
+        "i": 2,
+        "light": {
+          "scenario": 2,
+          "step": 0,
+          "state": "playing",
+          "progress": 0.01111,
+          "selected": [
+            "false",
+            "false",
+            "true"
+          ],
+          "autoplay": "skipped",
+          "hops": 1
+        },
+        "dark": {
+          "scenario": 2,
+          "theme": "dark",
+          "canvases": 1
+        }
+      }
+    ],
+    "mMid": {
+      "y": 5390,
+      "anchor": "live",
+      "phase": "guide-idle",
+      "gd": 1,
+      "gq": 1,
+      "hop": "settled",
+      "hops": 1,
+      "settles": 1,
+      "blinks": 1,
+      "react": "idle",
+      "reactSeq": "0",
+      "proud": "idle",
+      "expr": "curious",
+      "tilt": "rotate(-1.4deg)",
+      "scenario": 0,
+      "step": 0,
+      "howSeq": 3,
+      "completed": "false",
+      "playing": "true",
+      "state": "playing",
+      "autoplay": "skipped",
+      "progress": 0.12778,
+      "progressAll": [
+        0.12778,
+        0,
+        0
+      ],
+      "selected": [
+        "true",
+        "false",
+        "false"
+      ],
+      "activeStepIndex": 0,
+      "inputs": [
+        {
+          "i": 0,
+          "active": true,
+          "display": "list-item"
+        },
+        {
+          "i": 1,
+          "active": false,
+          "display": "list-item"
+        },
+        {
+          "i": 2,
+          "active": false,
+          "display": "list-item"
+        }
+      ],
+      "stageW": 102.8,
+      "ground": 452.87,
+      "selTop": 452.86,
+      "canvases": 1,
+      "rtBuf": "103x103",
+      "theme": "light",
+      "scrollW": 390,
+      "animations": 0,
+      "dist": 0
+    },
+    "errsB": []
+  }
+}

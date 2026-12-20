@@ -25,6 +25,11 @@ import type { MotionSnapshot } from '../motion/types';
 import type { ExpressionName, MascotEvent, MascotRuntime } from './runtime/index';
 import { getGalleryAdapter } from './gallery-adapter';
 import { getProductTabsAdapter, type ProductTabsAdapter, type ProductTabsGeometry } from './product-tabs-adapter';
+import {
+  getHowItWorksAdapter,
+  type HowItWorksAdapter,
+  type HowItWorksAdapterEvent,
+} from './how-it-works-adapter';
 
 /** Approved framing: neutral silhouette width / orthographic view width. */
 const NEUTRAL_VISIBLE_FRACTION = 1.99612 / 2.85;
@@ -63,6 +68,29 @@ const LENS_ARRIVAL_WOBBLE_START = 580;
 const LENS_ARRIVAL_WOBBLE_END = 780;
 const LENS_REACTION_LEAN_DEG = 3;
 const LENS_IDLE_POINTER_MS = 1800;
+
+const GUIDE_DEPARTURE_VIEWPORT_FRACTION = 0.42;
+const GUIDE_DEPARTURE_WINDOW_FACTOR = 0.28;
+const GUIDE_DEPARTURE_WINDOW_MIN = 150;
+const GUIDE_DEPARTURE_TRANSLATION_FACTOR = 1.12;
+const GUIDE_STAGE_TOP_FACTOR = 0.2230890427429213;
+const GUIDE_REVEAL_VIEWPORT_FRACTION = 0.92;
+const GUIDE_REVEAL_SPAN_FACTOR = 0.38;
+const GUIDE_REVEAL_TRIGGER_Q = 0.995;
+const GUIDE_REVEAL_RESET_Q = 0.82;
+const GUIDE_HOP_PHASE_MS = 780;
+const GUIDE_ARRIVAL_WOBBLE_START = 580;
+const GUIDE_ARRIVAL_WOBBLE_END = 780;
+const GUIDE_ARRIVAL_LEAN_DEG = 2.5;
+const GUIDE_DEPARTURE_LEAN_DEG = 3;
+const GUIDE_REVEAL_LEAN_DEG = 3;
+const GUIDE_STEP_TILT_DEG = 1.4;
+const GUIDE_SCENARIO_LEAN_DEG = 1.1;
+const GUIDE_SCENARIO_GLANCE_MS = 900;
+const GUIDE_IDLE_POINTER_MS = 1800;
+const GUIDE_PROUD_MS = 1200;
+const GUIDE_DEPARTURE_EPSILON = 0.0001;
+
 const OFFSCREEN_STAGE_X = -10000;
 
 const DEPARTURE_EPSILON = 0.002;
@@ -72,16 +100,22 @@ const DEPARTURE_LEFT_RAW = 0.72;
 
 type AnchorState = 'static' | 'loading' | 'live' | 'fallback' | 'runtime-fallback';
 type StartPhase = 'idle' | 'importing' | 'mounting' | 'blocked';
-type HopKind = 'hero' | 'arrival' | 'gallery' | 'card' | 'lens-arrival';
+type HopKind = 'hero' | 'arrival' | 'gallery' | 'card' | 'lens-arrival' | 'guide-arrival';
 type JourneyPhase = 'hero' | 'departure' | 'hidden' | 'arrival' | 'arrival-hop' | 'learn'
   | 'learn-departure' | 'gallery-hidden' | 'gallery-reveal' | 'gallery-arrival' | 'gallery' | 'card-hop'
-  | 'lens-departure' | 'lens-hidden' | 'lens-reveal' | 'lens-arrival' | 'lens-idle';
-type JourneyZone = 'hero' | 'passage' | 'learn' | 'gallery' | 'lens';
+  | 'lens-departure' | 'lens-hidden' | 'lens-reveal' | 'lens-arrival' | 'lens-idle'
+  | 'guide-departure' | 'guide-hidden' | 'guide-reveal' | 'guide-arrival' | 'guide-idle';
+type JourneyZone = 'hero' | 'passage' | 'learn' | 'gallery' | 'lens' | 'guide';
 type ClipSide = '' | 'top' | 'bottom' | 'none';
 
 function isLensPhase(phase: JourneyPhase | string | null): boolean {
   return phase === 'lens-departure' || phase === 'lens-hidden' || phase === 'lens-reveal'
     || phase === 'lens-arrival' || phase === 'lens-idle';
+}
+
+function isGuidePhase(phase: JourneyPhase | string | null): boolean {
+  return phase === 'guide-departure' || phase === 'guide-hidden' || phase === 'guide-reveal'
+    || phase === 'guide-arrival' || phase === 'guide-idle';
 }
 
 interface MascotGeometry {
@@ -134,6 +168,8 @@ interface JourneyState {
   visible: boolean;
   lensQ: number;
   lensDeparture: number;
+  guideQ: number;
+  guideDeparture: number;
 }
 
 export interface MascotJourneyController {
@@ -151,6 +187,15 @@ function smoothstepValue(value: number): number {
 
 function roundPx(value: number): number {
   return Math.round(value * 1000) / 1000;
+}
+
+function clampAttentionVector(x: number, y: number): { x: number; y: number } {
+  const magnitude = Math.hypot(x, y);
+  if (magnitude > ATTENTION_LIMIT && magnitude > 0) {
+    const scale = ATTENTION_LIMIT / magnitude;
+    return { x: x * scale, y: y * scale };
+  }
+  return { x, y };
 }
 
 function isLiveMotionMode(snapshot: Readonly<MotionSnapshot>): boolean {
@@ -184,6 +229,7 @@ export function createMascotJourneyController(
   const lensSection = document.querySelector<HTMLElement>('[data-product-tabs]');
   const lensShowcase = document.querySelector<HTMLElement>('[data-lens-showcase]');
   const lensAnchor = document.querySelector<HTMLElement>('[data-lens-anchor]');
+  const guideSection = document.querySelector<HTMLElement>('[data-how-it-works]');
   const journeyLayer = document.querySelector<HTMLElement>('[data-mascot-journey]');
   const journeyStage =
     journeyLayer?.querySelector<HTMLElement>('[data-mascot-journey-stage]') ?? null;
@@ -308,6 +354,38 @@ export function createMascotJourneyController(
   let lensPointerTimer = 0;
   let lensArrivalTimer = 0;
 
+  // How It Works / Workflow Guide state (fifth destination; same live runtime).
+  let boundHowItWorks: HowItWorksAdapter | null = null;
+  let unsubscribeHowItWorks: (() => void) | null = null;
+  let guideCorridorPrev = false;
+  let guideOwned = false;
+  let guideArmed = true;
+  let guideEpoch: number | null = null;
+  let guideArrivalPending = false;
+  let guideArrivalStarted = false;
+  let guideArrivalSettled = false;
+  let guideArrivalSuppressed = false;
+  let guideArrivalHops = 0;
+  let guideArrivalSettles = 0;
+  let guideArrivalBlinks = 0;
+  let guideArrivalBlinkRequested = false;
+  let guideArrivalTimer = 0;
+  let guideScenarioReaction: {
+    start: number;
+    until: number;
+    sequence: number;
+    scenarioAx: number;
+    scenarioAy: number;
+    stepAx: number;
+    stepAy: number;
+  } | null = null;
+  let guideReactionTimer = 0;
+  let guidePointer: { x: number; y: number; t: number } | null = null;
+  let guidePointerTimer = 0;
+  let guideProudUntil = 0;
+  let guideProudTimer = 0;
+  let guideLastEventSequence = -1;
+
   // Host motion clock freezes for pause / hidden document so transient lens motion resumes cleanly.
   let motionClockFrozenAt: number | null = null;
   let motionClockPausedTotal = 0;
@@ -377,6 +455,73 @@ export function createMascotJourneyController(
   };
 
   let layoutObserver: ResizeObserver | null = null;
+
+  const setGuideHopData = (state: string): void => {
+    setData(journeyLayer, 'mascotJourneyGuideHop', state);
+  };
+  const syncGuideCounts = (): void => {
+    setData(journeyLayer, 'mascotJourneyGuideHops', String(guideArrivalHops));
+    setData(journeyLayer, 'mascotJourneyGuideSettles', String(guideArrivalSettles));
+    setData(journeyLayer, 'mascotJourneyGuideBlinks', String(guideArrivalBlinks));
+  };
+  const clearGuideReactionTimer = (): void => {
+    if (guideReactionTimer) {
+      window.clearTimeout(guideReactionTimer);
+      guideReactionTimer = 0;
+    }
+  };
+  const clearGuideProudTimer = (): void => {
+    if (guideProudTimer) {
+      window.clearTimeout(guideProudTimer);
+      guideProudTimer = 0;
+    }
+  };
+  const clearGuidePointerTimer = (): void => {
+    if (guidePointerTimer) {
+      window.clearTimeout(guidePointerTimer);
+      guidePointerTimer = 0;
+    }
+  };
+  const clearGuideScenarioReaction = (): void => {
+    clearGuideReactionTimer();
+    if (!guideScenarioReaction) return;
+    guideScenarioReaction = null;
+    setData(journeyLayer, 'mascotJourneyGuideReaction', 'idle');
+    setData(journeyLayer, 'mascotJourneyGuideReactionSeq', '0');
+  };
+  const clearGuideProud = (): void => {
+    clearGuideProudTimer();
+    guideProudUntil = 0;
+    setData(journeyLayer, 'mascotJourneyGuideProud', 'idle');
+    setData(journeyLayer, 'mascotJourneyGuideProudSeq', '0');
+  };
+  const resetGuideTransient = (): void => {
+    clearGuideReactionTimer();
+    clearGuideProudTimer();
+    clearGuidePointerTimer();
+    guideScenarioReaction = null;
+    guidePointer = null;
+    guideProudUntil = 0;
+    setData(journeyLayer, 'mascotJourneyGuideReaction', 'idle');
+    setData(journeyLayer, 'mascotJourneyGuideReactionSeq', '0');
+    setData(journeyLayer, 'mascotJourneyGuideProud', 'idle');
+    setData(journeyLayer, 'mascotJourneyGuideProudSeq', '0');
+    setData(journeyLayer, 'mascotJourneyGuidePointer', 'neutral');
+  };
+  const resetGuideArrivalCycle = (arm: boolean): void => {
+    if (guideArrivalTimer) {
+      window.clearTimeout(guideArrivalTimer);
+      guideArrivalTimer = 0;
+    }
+    guideArmed = arm;
+    guideEpoch = null;
+    guideArrivalPending = false;
+    guideArrivalStarted = false;
+    guideArrivalSettled = false;
+    guideArrivalSuppressed = false;
+    guideArrivalBlinkRequested = false;
+    setGuideHopData('idle');
+  };
 
   const setData = (
     el: HTMLElement,
@@ -464,6 +609,11 @@ export function createMascotJourneyController(
       setData(lensAnchor, 'lensMascotState', state);
     }
     if (galleryAnchor && state !== 'live') getGalleryAdapter()?.setJourneyState(null, false);
+    const guide = getHowItWorksAdapter();
+    if (guide) {
+      guide.setMascotState(state);
+      if (state !== 'live') guide.setJourneyState(null, false);
+    }
     if (heroAnchor.dataset.heroMascotState !== state) {
       heroAnchor.dataset.heroMascotState = state;
     }
@@ -517,7 +667,8 @@ export function createMascotJourneyController(
       inViewport(learnAnchor) || (!!gallery && inViewport(gallery.stage)) ||
       (!!lens && (inViewport(lens.section) || inViewport(lens.frame))) ||
       (!!lensShowcase && inViewport(lensShowcase)) ||
-      (!!lensSection && inViewport(lensSection));
+      (!!lensSection && inViewport(lensSection)) ||
+      (!!guideSection && inViewport(guideSection));
   };
 
   const canActivateRuntime = (
@@ -643,10 +794,6 @@ export function createMascotJourneyController(
       lens,
     };
 
-    if (runtime && Math.abs(visibleWidth - lastRuntimeVisibleWidth) > 0.5) {
-      lastRuntimeVisibleWidth = visibleWidth;
-      runtime.setSize(visibleWidth);
-    }
     return journeyLayout;
   };
 
@@ -668,6 +815,17 @@ export function createMascotJourneyController(
       lastStageDocumentLeft = dataLeft;
       lastStageDocumentTop = dataTop;
       journeyStage.style.transform = `translate3d(${dataLeft}px, ${dataTop}px, 0)`;
+    }
+  };
+
+  const syncRuntimeVisibleWidth = (visibleWidth: number): void => {
+    if (!runtime || visibleWidth <= 0) return;
+    if (Math.abs(visibleWidth - lastRuntimeVisibleWidth) <= 0.5) return;
+    lastRuntimeVisibleWidth = visibleWidth;
+    try {
+      runtime.setSize(visibleWidth);
+    } catch {
+      /* runtime resize is best-effort while context is recovering */
     }
   };
 
@@ -694,6 +852,15 @@ export function createMascotJourneyController(
     lensOwnsPrev = false;
     resetLensArrivalCycle(true);
     resetLensTransient();
+    guideCorridorPrev = false;
+    guideOwned = false;
+    guideArrivalHops = 0;
+    guideArrivalSettles = 0;
+    guideArrivalBlinks = 0;
+    guideLastEventSequence = -1;
+    resetGuideArrivalCycle(true);
+    resetGuideTransient();
+    syncGuideCounts();
     journeyState = null;
     lastExpressionApplied = 'neutral';
     resetAttentionTracking();
@@ -726,6 +893,17 @@ export function createMascotJourneyController(
     setData(journeyLayer, 'mascotJourneyLensBlinks', '0');
     setData(journeyLayer, 'mascotJourneyLensReaction', 'idle');
     setData(journeyLayer, 'mascotJourneyLensReactionSeq', '0');
+    setData(journeyLayer, 'mascotJourneyGuideDeparture', '0.0000');
+    setData(journeyLayer, 'mascotJourneyGuideQ', '0.0000');
+    setData(journeyLayer, 'mascotJourneyGuideHop', 'idle');
+    setData(journeyLayer, 'mascotJourneyGuideHops', '0');
+    setData(journeyLayer, 'mascotJourneyGuideSettles', '0');
+    setData(journeyLayer, 'mascotJourneyGuideBlinks', '0');
+    setData(journeyLayer, 'mascotJourneyGuideReaction', 'idle');
+    setData(journeyLayer, 'mascotJourneyGuideReactionSeq', '0');
+    setData(journeyLayer, 'mascotJourneyGuideProud', 'idle');
+    setData(journeyLayer, 'mascotJourneyGuideProudSeq', '0');
+    setData(journeyLayer, 'mascotJourneyGuidePointer', 'neutral');
     setData(journeyLayer, 'mascotJourneyClip', '');
     setData(journeyLayer, 'mascotJourneyExpression', 'neutral');
     setData(journeyLayer, 'mascotJourneyAttention', 'neutral');
@@ -859,6 +1037,32 @@ export function createMascotJourneyController(
     const layout = journeyLayout;
     if (!layout) return;
 
+    const guideAdapter = isGuidePhase(state.phase)
+      ? boundHowItWorks ?? getHowItWorksAdapter()
+      : null;
+    const stageCenterX = state.stageDocLeft + state.side / 2 - window.scrollX;
+    const stageCenterY = state.stageDocTop + state.side / 2 - window.scrollY;
+    const guideRadius = Math.max(
+      1,
+      (state.side * NEUTRAL_VISIBLE_FRACTION) / 2,
+    );
+    const guideTargetFromRect = (
+      rect: DOMRect | null,
+    ): { x: number; y: number } | null => {
+      if (!rect) return null;
+      const vw = window.innerWidth || document.documentElement.clientWidth;
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      const left = Math.max(0, rect.left);
+      const right = Math.min(vw, rect.right);
+      const top = Math.max(0, rect.top);
+      const bottom = Math.min(vh, rect.bottom);
+      if (right <= left || bottom <= top) return null;
+      return clampAttentionVector(
+        (left + (right - left) / 2 - stageCenterX) / guideRadius,
+        -(top + (bottom - top) / 2 - stageCenterY) / guideRadius,
+      );
+    };
+
     let expression: ExpressionName = 'neutral';
     let attentionX: number | null = null;
     let attentionY = 0;
@@ -944,6 +1148,82 @@ export function createMascotJourneyController(
       } else {
         expression = 'neutral';
       }
+    } else if (state.phase === 'guide-departure') {
+      expression = 'focused';
+      attentionX = 0.2;
+      attentionY = -0.95;
+    } else if (state.phase === 'guide-reveal') {
+      expression = state.guideQ < 0.46 ? 'discovery' : 'curious';
+      attentionX = state.guideQ < 0.5 ? -0.38 : 0.26;
+      attentionY = state.guideQ < 0.5 ? -0.42 : 0.12;
+    } else if (state.phase === 'guide-arrival') {
+      expression = 'curious';
+      const stepTarget = guideTargetFromRect(
+        guideAdapter?.getActiveStepDemoRect() ?? null,
+      );
+      if (stepTarget) {
+        attentionX = stepTarget.x * 0.6;
+        attentionY = stepTarget.y * 0.6;
+      } else {
+        attentionX = 0;
+        attentionY = 0.5;
+      }
+    } else if (state.phase === 'guide-idle') {
+      const clock = motionNow(performance.now());
+      const quiet = snapshot.motionMode !== 'expressive';
+      const stepIndex = guideAdapter?.getState().step ?? 0;
+      const stepTarget = guideTargetFromRect(
+        guideAdapter?.getActiveStepDemoRect() ?? null,
+      );
+      const pointerFresh =
+        !!guidePointer && clock - guidePointer.t < GUIDE_IDLE_POINTER_MS;
+      const pointerTarget = pointerFresh && guidePointer
+        ? clampAttentionVector(
+            (guidePointer.x - stageCenterX) / guideRadius,
+            -(guidePointer.y - stageCenterY) / guideRadius,
+          )
+        : null;
+      let target: { x: number; y: number } | null = null;
+      expression = 'neutral';
+      if (quiet) {
+        // Quiet: ambient/idle only; no choreography reactions or step tilt.
+        // Direct pointer attention from the visitor remains allowed.
+        if (pointerTarget) {
+          expression = 'curious';
+          target = pointerTarget;
+        }
+      } else {
+        expression = stepIndex === 1 ? 'focused' : 'curious';
+        target = stepTarget;
+        if (guideScenarioReaction && clock < guideScenarioReaction.until) {
+          const span = Math.max(
+            1,
+            guideScenarioReaction.until - guideScenarioReaction.start,
+          );
+          const firstPhase =
+            clock < guideScenarioReaction.start + span * 0.42;
+          target = firstPhase
+            ? {
+                x: guideScenarioReaction.scenarioAx,
+                y: guideScenarioReaction.scenarioAy,
+              }
+            : { x: guideScenarioReaction.stepAx, y: guideScenarioReaction.stepAy };
+          expression = firstPhase
+            ? 'curious'
+            : stepIndex === 1
+              ? 'focused'
+              : 'curious';
+        } else if (guideProudUntil > clock) {
+          expression = 'proud';
+          target = stepTarget ?? { x: 0, y: 0 };
+        } else if (pointerTarget) {
+          target = pointerTarget;
+        }
+      }
+      if (target) {
+        attentionX = target.x;
+        attentionY = target.y;
+      }
     } else {
       expression = 'neutral';
     }
@@ -1024,6 +1304,11 @@ export function createMascotJourneyController(
       syncLensCounts();
       setLensHopData('hopstart');
     }
+    if (kind === 'guide-arrival') {
+      guideArrivalHops += 1;
+      syncGuideCounts();
+      setGuideHopData('hopstart');
+    }
     return ok;
   };
 
@@ -1065,6 +1350,46 @@ export function createMascotJourneyController(
     }
     lensArrivalBlinks += 1;
     syncLensCounts();
+  };
+
+  const maybeRequestGuideBlink = (instance: MascotRuntime): void => {
+    if (
+      guideArrivalBlinkRequested ||
+      !guideArrivalStarted ||
+      !guideArrivalSettled ||
+      guideArrivalSuppressed
+    ) {
+      return;
+    }
+    if (
+      disposed ||
+      runtime !== instance ||
+      !liveReady ||
+      instance.getMode() !== 'live' ||
+      !instance.isReady() ||
+      instance.getStats().suspended
+    ) {
+      return;
+    }
+    const snapshot = coordinator.getSnapshot();
+    if (
+      snapshot.paused ||
+      instance.isPaused() ||
+      !snapshot.documentVisible ||
+      document.hidden ||
+      snapshot.motionMode !== 'expressive'
+    ) {
+      return;
+    }
+    guideArrivalBlinkRequested = true;
+    try {
+      instance.requestBlink('both');
+    } catch {
+      guideArrivalBlinkRequested = false;
+      return;
+    }
+    guideArrivalBlinks += 1;
+    syncGuideCounts();
   };
 
   const maybeRequestArrivalBlink = (instance: MascotRuntime): void => {
@@ -1219,7 +1544,73 @@ export function createMascotJourneyController(
     }
     const lensInitial = lensOwns && journeyState === null && lensQ >= LENS_REVEAL_TRIGGER_Q;
 
-    const side = layout.side;
+    // How It Works guide geometry: departure begins when the real Product
+    // Lens frame top crosses 42% of the viewport; reveal starts near 92% and
+    // fits the remaining document scroll so full reveal is reachable at the
+    // real document end without any artificial trailing spacer.
+    const guideAdapter = getHowItWorksAdapter();
+    const guideGeom = guideAdapter?.getGeometry() ?? null;
+    const guideVisibleWidth = guideGeom ? guideGeom.guideVisibleWidth : 0;
+    const guideSide = guideVisibleWidth > 0
+      ? guideVisibleWidth / NEUTRAL_VISIBLE_FRACTION
+      : 0;
+    const guideDepartureWindow = Math.max(
+      GUIDE_DEPARTURE_WINDOW_MIN,
+      layout.vh * GUIDE_DEPARTURE_WINDOW_FACTOR,
+    );
+    const guideDepartureRaw = guideGeom && lensGeom
+      ? clamp(
+          (
+            layout.vh * GUIDE_DEPARTURE_VIEWPORT_FRACTION -
+            (lensGeom.frameDocTop - scrollY)
+          ) / guideDepartureWindow,
+          0,
+          1,
+        )
+      : 0;
+    const guideDeparture = smoothstepValue(guideDepartureRaw);
+    const guideDepartureEndDoc = lensGeom
+      ? lensGeom.frameDocTop -
+        layout.vh * GUIDE_DEPARTURE_VIEWPORT_FRACTION +
+        guideDepartureWindow
+      : 0;
+    const guideReferenceStart = guideGeom
+      ? guideGeom.selectorDocTop - layout.vh * GUIDE_REVEAL_VIEWPORT_FRACTION
+      : 0;
+    const guideMinimumStart = Math.max(0, guideDepartureEndDoc + 24);
+    let guideRevealStart = guideGeom
+      ? Math.max(guideReferenceStart, guideMinimumStart)
+      : 0;
+    if (guideGeom && guideRevealStart > layout.maxScroll - 1) {
+      guideRevealStart = Math.max(
+        0,
+        Math.min(guideReferenceStart, layout.maxScroll - 1),
+      );
+    }
+    const guideRevealSpan = guideGeom
+      ? Math.max(
+          1,
+          Math.min(
+            layout.vh * GUIDE_REVEAL_SPAN_FACTOR,
+            layout.maxScroll - guideRevealStart,
+          ),
+        )
+      : 1;
+    const guideQ = guideGeom
+      ? smoothstepValue((scrollY - guideRevealStart) / guideRevealSpan)
+      : 0;
+    const guideCorridor = !!(
+      guideAdapter &&
+      guideGeom &&
+      lensGeom &&
+      guideDeparture > GUIDE_DEPARTURE_EPSILON
+    );
+    const guideInitial =
+      guideCorridor &&
+      journeyState === null &&
+      guideQ >= GUIDE_REVEAL_TRIGGER_Q;
+
+    let side = layout.side;
     const heroAnchorLeft = layout.heroAnchorDocLeft;
     const heroAnchorTop = layout.heroAnchorDocTop;
     const learnAnchorLeft = layout.learnAnchorDocLeft;
@@ -1408,6 +1799,53 @@ export function createMascotJourneyController(
       }
     }
 
+    // Workflow Guide (fifth destination): depart from the actual Product Lens
+    // anchor at its unchanged 110px/80px size, concealed behind the real lens
+    // frame top; swap anchor/size only during the hidden passage, then reveal
+    // 96px/72px behind the scenario-selector top edge. Reverse mirrors the
+    // concealment without disturbing Liquid Selection or prior arrivals.
+    const guidePlaced = guideCorridor && !!guideGeom;
+    if (guidePlaced && guideGeom) {
+      clipTop = 0;
+      clipBottom = 0;
+      visible = true;
+      if (guideDeparture < 1) {
+        phaseNow = 'guide-departure';
+        side = layout.side;
+        stageLeft = lensGeom!.anchorDocLeft - (side - lensGeom!.anchorWidth) / 2;
+        stageTop =
+          lensGeom!.anchorDocTop +
+          layout.stageTopOffset +
+          guideDeparture * side * GUIDE_DEPARTURE_TRANSLATION_FACTOR;
+        plane = lensGeom!.frameDocTop;
+        clipSide = 'bottom';
+        clipBottom = clamp(stageTop + side - plane, 0, side);
+        if (clipBottom >= side - 0.1) visible = false;
+      } else if (guideQ > 0) {
+        phaseNow = 'guide-reveal';
+        side = guideSide > 0 ? guideSide : layout.side;
+        stageLeft = guideGeom.anchorDocLeft - (side - guideGeom.anchorWidth) / 2;
+        const guideBaseTop =
+          guideGeom.anchorDocTop - guideGeom.guideVisibleWidth * GUIDE_STAGE_TOP_FACTOR;
+        stageTop =
+          guideBaseTop +
+          (1 - guideQ) * side * GUIDE_DEPARTURE_TRANSLATION_FACTOR;
+        plane = guideGeom.selectorDocTop;
+        clipSide = 'bottom';
+        clipBottom = clamp(stageTop + side - plane, 0, side);
+        if (clipBottom >= side - 0.1) visible = false;
+      } else {
+        phaseNow = 'guide-hidden';
+        side = guideSide > 0 ? guideSide : layout.side;
+        visible = false;
+        stageLeft = OFFSCREEN_STAGE_X - side;
+        stageTop = 0;
+        clipTop = side;
+        clipBottom = 0;
+        clipSide = 'none';
+      }
+    }
+
     // Move/place the stage before any runtime reset or arrival hop trigger so
     // offscreen passage placement and Learn relocation are already coherent.
     if (!onward || lensOwns) applyStagePlacement(stageLeft, stageTop, side);
@@ -1439,8 +1877,36 @@ export function createMascotJourneyController(
     }
     lensOwnsPrev = lensOwns;
 
+    if (guideCorridor && !guideCorridorPrev) {
+      // Stop Product Lens reactions and consume its arrival so the handoff
+      // cannot replay a stale lens hop or tab reaction.
+      resetLensTransient();
+      lensArmed = false;
+      lensEpoch = clockNow - LENS_HOP_PHASE_MS;
+      lensArrivalPending = false;
+      lensArrivalStarted = true;
+      lensArrivalSettled = true;
+      lensArrivalSuppressed = true;
+      setLensHopData('suppressed');
+      resetGuideArrivalCycle(true);
+      resetGuideTransient();
+      guideOwned = false;
+    } else if (!guideCorridor && guideCorridorPrev) {
+      if (
+        activeHopKind === 'guide-arrival' ||
+        (guideArrivalStarted && !guideArrivalSettled)
+      ) {
+        resetRuntimeNow = true;
+      }
+      resetGuideArrivalCycle(true);
+      resetGuideTransient();
+      guideOwned = false;
+    }
+    guideCorridorPrev = guideCorridor;
+
     const expressive = runtimeLiveNow && snapshot.motionMode === 'expressive';
     const playing = expressive && !snapshot.paused && snapshot.documentVisible;
+    const lensActive = lensOwns && !guideCorridor;
     if (lensOwns) {
       // The lens owns the stage now; keep the gallery's consumed entrance
       // state so reversing returns to the occupied card without replaying it.
@@ -1554,7 +2020,7 @@ export function createMascotJourneyController(
       phaseNow = 'hidden';
     }
 
-    if (lensOwns) {
+    if (lensActive) {
       const flushRuntimeReset = (): void => {
         if (!resetRuntimeNow) return;
         resetRuntimeNow = false;
@@ -1733,6 +2199,207 @@ export function createMascotJourneyController(
       }
     }
 
+    if (guidePlaced && guideGeom) {
+      if (guideDeparture >= 1) guideOwned = true;
+      if (guideDeparture < 1) {
+        if (guideArrivalTimer) {
+          window.clearTimeout(guideArrivalTimer);
+          guideArrivalTimer = 0;
+        }
+        clearGuideScenarioReaction();
+        clearGuideProud();
+        if (guidePointer) {
+          guidePointer = null;
+          setData(journeyLayer, 'mascotJourneyGuidePointer', 'neutral');
+        }
+        clearGuidePointerTimer();
+      } else if (guideQ >= GUIDE_REVEAL_RESET_Q) {
+        if (guideQ >= GUIDE_REVEAL_TRIGGER_Q) {
+          if (guideInitial && guideArmed) {
+            // Direct/restored load resolves immediately without replay.
+            guideArmed = false;
+            guideOwned = true;
+            guideEpoch = clockNow - GUIDE_HOP_PHASE_MS;
+            guideArrivalPending = false;
+            guideArrivalStarted = true;
+            guideArrivalSettled = true;
+            guideArrivalSuppressed = true;
+            setGuideHopData('suppressed');
+          } else if (guideArmed) {
+            if (
+              !snapshot.paused &&
+              snapshot.documentVisible &&
+              !document.hidden &&
+              snapshot.motionMode === 'quiet'
+            ) {
+              guideArmed = false;
+              guideEpoch = clockNow;
+              guideArrivalPending = false;
+              guideArrivalStarted = true;
+              guideArrivalSettled = true;
+              guideArrivalSuppressed = true;
+              setGuideHopData('suppressed');
+            } else if (
+              guideOwned &&
+              playing &&
+              runtimeLiveNow &&
+              !instance.getStats().suspended &&
+              !runtimeSuspendedNow &&
+              !!guideAdapter &&
+              isGuideOnScreen(guideAdapter)
+            ) {
+              const started = requestHop(instance, 'guide-arrival');
+              guideArmed = false;
+              guideEpoch = clockNow;
+              guideArrivalPending = !started;
+              guideArrivalStarted = started;
+              guideArrivalSettled = false;
+              guideArrivalSuppressed = false;
+              if (started) {
+                if (guideArrivalTimer) window.clearTimeout(guideArrivalTimer);
+                guideArrivalTimer = window.setTimeout(() => {
+                  guideArrivalTimer = 0;
+                  if (!disposed) scheduleJourney();
+                }, GUIDE_HOP_PHASE_MS + 160);
+              }
+            }
+          } else if (
+            guideArrivalPending &&
+            playing &&
+            runtimeLiveNow &&
+            !instance.getStats().suspended &&
+            !runtimeSuspendedNow &&
+            !!guideAdapter &&
+            isGuideOnScreen(guideAdapter)
+          ) {
+            if (requestHop(instance, 'guide-arrival')) {
+              guideArrivalPending = false;
+              guideArrivalStarted = true;
+              guideEpoch = clockNow;
+              guideArrivalSettled = false;
+              guideArrivalSuppressed = false;
+              if (guideArrivalTimer) window.clearTimeout(guideArrivalTimer);
+              guideArrivalTimer = window.setTimeout(() => {
+                guideArrivalTimer = 0;
+                if (!disposed) scheduleJourney();
+              }, GUIDE_HOP_PHASE_MS + 160);
+            }
+          }
+          // The runtime emits `settled` when the authored 780ms clip actually
+          // lands; never synthesize it from wall time (low-FPS frames advance
+          // both clips more slowly than the host clock).
+          phaseNow =
+            guideArrivalStarted &&
+            !guideArrivalSettled &&
+            guideEpoch !== null
+              ? 'guide-arrival'
+              : 'guide-idle';
+        } else {
+          phaseNow = 'guide-reveal';
+        }
+      } else {
+        // Reverse below the reset threshold cancels any in-flight arrival but
+        // keeps it consumed; only genuine corridor departure re-arms it.
+        if (
+          guideArrivalPending ||
+          (guideArrivalStarted && !guideArrivalSettled)
+        ) {
+          resetRuntimeNow = true;
+          guideArrivalPending = false;
+          guideArrivalStarted = false;
+          guideArrivalSettled = true;
+          guideArrivalSuppressed = true;
+          guideArmed = false;
+          setGuideHopData('suppressed');
+        }
+        clearGuideScenarioReaction();
+        clearGuideProud();
+        if (guideQ <= 0) {
+          if (guidePointer) {
+            guidePointer = null;
+            setData(journeyLayer, 'mascotJourneyGuidePointer', 'neutral');
+          }
+          clearGuidePointerTimer();
+        }
+        phaseNow = guideQ > 0 ? 'guide-reveal' : 'guide-hidden';
+      }
+
+      if (phaseNow === 'guide-idle' && guideQ >= GUIDE_REVEAL_TRIGGER_Q) {
+        if (guideScenarioReaction) {
+          if (clockNow >= guideScenarioReaction.until) {
+            clearGuideScenarioReaction();
+          } else {
+            if (
+              !snapshot.paused &&
+              !runtimeSuspendedNow &&
+              !guideReactionTimer
+            ) {
+              guideReactionTimer = window.setTimeout(() => {
+                guideReactionTimer = 0;
+                if (!disposed) scheduleJourney();
+              }, Math.max(20, guideScenarioReaction.until - clockNow + 30));
+            }
+            if (
+              playing &&
+              runtimeLiveNow &&
+              !runtimeSuspendedNow &&
+              snapshot.documentVisible &&
+              !document.hidden
+            ) {
+              scheduleJourney();
+            }
+          }
+        }
+        if (guideProudUntil > 0) {
+          if (clockNow >= guideProudUntil) {
+            guideProudUntil = 0;
+            clearGuideProudTimer();
+            setData(journeyLayer, 'mascotJourneyGuideProud', 'idle');
+            scheduleJourney();
+          } else if (
+            !snapshot.paused &&
+            !runtimeSuspendedNow &&
+            !guideProudTimer
+          ) {
+            guideProudTimer = window.setTimeout(() => {
+              guideProudTimer = 0;
+              if (!disposed) scheduleJourney();
+            }, Math.max(20, guideProudUntil - clockNow + 30));
+          }
+        }
+        if (guidePointer) {
+          const pointerAge = clockNow - guidePointer.t;
+          if (pointerAge >= GUIDE_IDLE_POINTER_MS) {
+            guidePointer = null;
+            setData(journeyLayer, 'mascotJourneyGuidePointer', 'neutral');
+            scheduleJourney();
+          } else if (
+            !snapshot.paused &&
+            !runtimeSuspendedNow &&
+            !guidePointerTimer
+          ) {
+            guidePointerTimer = window.setTimeout(() => {
+              guidePointerTimer = 0;
+              if (!disposed) scheduleJourney();
+            }, Math.max(20, GUIDE_IDLE_POINTER_MS - pointerAge + 30));
+          }
+        }
+      }
+      if (
+        phaseNow === 'guide-arrival' &&
+        guideEpoch !== null &&
+        guideArrivalStarted &&
+        !guideArrivalSettled &&
+        playing &&
+        runtimeLiveNow &&
+        !runtimeSuspendedNow &&
+        snapshot.documentVisible &&
+        !document.hidden
+      ) {
+        scheduleJourney();
+      }
+    }
+
     if (resetRuntimeNow) {
       resetRuntimeNow = false;
       if (runtime === instance && instance.getMode() === 'live') {
@@ -1757,7 +2424,7 @@ export function createMascotJourneyController(
         resetLiveRuntimeState(instance);
     }
     if (onward) applyStagePlacement(stageLeft, stageTop, side);
-    if (lensOwns) {
+    if (lensActive) {
       if (lensTabReaction) {
         const remaining = clamp(
           (lensTabReaction.until - clockNow) / LENS_TAB_REACTION_MS,
@@ -1776,6 +2443,61 @@ export function createMascotJourneyController(
         }
       }
     }
+    if (guidePlaced) {
+      if (phaseNow === 'guide-departure' && expressive) {
+        tilt = GUIDE_DEPARTURE_LEAN_DEG * guideDeparture;
+      } else if (phaseNow === 'guide-reveal' && expressive) {
+        tilt = -GUIDE_REVEAL_LEAN_DEG * (1 - guideQ);
+      } else if (
+        phaseNow === 'guide-arrival' &&
+        expressive &&
+        guideEpoch !== null
+      ) {
+        const gt = clockNow - guideEpoch;
+        if (gt >= GUIDE_ARRIVAL_WOBBLE_START && gt < GUIDE_ARRIVAL_WOBBLE_END) {
+          const v =
+            (gt - GUIDE_ARRIVAL_WOBBLE_START) /
+            (GUIDE_ARRIVAL_WOBBLE_END - GUIDE_ARRIVAL_WOBBLE_START);
+          tilt = GUIDE_ARRIVAL_LEAN_DEG * Math.sin(v * Math.PI * 3) * (1 - v);
+        }
+      } else if (phaseNow === 'guide-idle' && expressive) {
+        const gState = guideAdapter?.getState();
+        const stepIndex = gState?.step ?? 0;
+        let desired = (stepIndex - 1) * GUIDE_STEP_TILT_DEG;
+        if (guideScenarioReaction && clockNow < guideScenarioReaction.until) {
+          const span = Math.max(
+            1,
+            guideScenarioReaction.until - guideScenarioReaction.start,
+          );
+          const p = clamp(
+            (clockNow - guideScenarioReaction.start) / span,
+            0,
+            1,
+          );
+          const env =
+            smoothstepValue(clamp((p - 0.08) / 0.5, 0, 1)) *
+            (1 - smoothstepValue(clamp((p - 0.76) / 0.24, 0, 1)));
+          desired +=
+            GUIDE_SCENARIO_LEAN_DEG *
+            clamp(guideScenarioReaction.scenarioAx, -1, 1) *
+            env;
+        }
+        tilt = desired;
+      }
+    }
+    const guideSizing =
+      guidePlaced &&
+      (phaseNow === 'guide-hidden' ||
+        phaseNow === 'guide-reveal' ||
+        phaseNow === 'guide-arrival' ||
+        phaseNow === 'guide-idle');
+    syncRuntimeVisibleWidth(
+      guideSizing
+        ? (guideGeom?.guideVisibleWidth ?? layout.heroWidth)
+        : lensOwns && lensGeom
+          ? lensGeom.anchorWidth
+          : layout.heroWidth,
+    );
     if (phaseNow !== 'gallery' || !playing) {
       clearGalleryTimer();
       galleryPointer = null;
@@ -1791,32 +2513,44 @@ export function createMascotJourneyController(
     runtimeMount.style.transform = tilt ? `rotate(${roundPx(tilt)}deg)` : '';
     gallery?.setJourneyState(phaseNow, runtimeLiveNow);
     lensAdapter?.setJourneyState(phaseNow, runtimeLiveNow);
+    guideAdapter?.setJourneyState(phaseNow, runtimeLiveNow);
     // Keep the stage geometrically clipped to the occluding edge and hidden
     // during the offscreen suspended passage.
-    const showStage = visible && phaseNow !== 'hidden' && phaseNow !== 'lens-hidden';
+    const showStage =
+      visible &&
+      phaseNow !== 'hidden' &&
+      phaseNow !== 'lens-hidden' &&
+      phaseNow !== 'guide-hidden';
     journeyStage.style.clipPath = `inset(${roundPx(clipTop)}px 0px ${roundPx(clipBottom)}px 0px)`;
     journeyStage.style.visibility = showStage ? 'visible' : 'hidden';
 
     const lensPhase = isLensPhase(phaseNow);
-    const zone: JourneyZone = lensPhase
-      ? 'lens'
-      : phaseNow === 'hero' || phaseNow === 'departure'
-        ? 'hero'
-        : phaseNow === 'hidden' || phaseNow === 'gallery-hidden'
-          ? 'passage'
-          : onward && phaseNow !== 'learn-departure' ? 'gallery' : 'learn';
+    const guidePhase = isGuidePhase(phaseNow);
+    const zone: JourneyZone = guidePhase
+      ? 'guide'
+      : lensPhase
+        ? 'lens'
+        : phaseNow === 'hero' || phaseNow === 'departure'
+          ? 'hero'
+          : phaseNow === 'hidden' || phaseNow === 'gallery-hidden'
+            ? 'passage'
+            : onward && phaseNow !== 'learn-departure' ? 'gallery' : 'learn';
     const reveal =
-      phaseNow === 'hidden' || phaseNow === 'lens-hidden'
+      phaseNow === 'hidden' || phaseNow === 'lens-hidden' || phaseNow === 'guide-hidden'
         ? 0
-        : lensPhase
-          ? phaseNow === 'lens-departure'
-            ? lensDeparture
-            : lensQ
-          : raw < 1
-            ? plane === null
-              ? 1
-              : 1 - clamp(clipBottom / side, 0, 1)
-            : q;
+        : guidePhase
+          ? phaseNow === 'guide-departure'
+            ? guideDeparture
+            : guideQ
+          : lensPhase
+            ? phaseNow === 'lens-departure'
+              ? lensDeparture
+              : lensQ
+            : raw < 1
+              ? plane === null
+                ? 1
+                : 1 - clamp(clipBottom / side, 0, 1)
+              : q;
 
     setData(journeyLayer, 'mascotJourneyPhase', phaseNow);
     setData(journeyLayer, 'mascotJourneyZone', zone);
@@ -1835,6 +2569,8 @@ export function createMascotJourneyController(
       lensDeparture.toFixed(4),
     );
     setData(journeyLayer, 'mascotJourneyLensQ', lensQ.toFixed(4));
+    setData(journeyLayer, 'mascotJourneyGuideDeparture', guideDeparture.toFixed(4));
+    setData(journeyLayer, 'mascotJourneyGuideQ', guideQ.toFixed(4));
 
     const nextState: JourneyState = {
       phase: phaseNow,
@@ -1851,6 +2587,8 @@ export function createMascotJourneyController(
       visible: showStage,
       lensQ,
       lensDeparture,
+      guideQ,
+      guideDeparture,
     };
     journeyState = nextState;
 
@@ -1987,6 +2725,23 @@ export function createMascotJourneyController(
       lensArrivalSuppressed = true;
       setLensHopData('suppressed');
     }
+    const guideConsumed =
+      guideEpoch !== null ||
+      guideArrivalStarted ||
+      guideArrivalPending ||
+      guideArrivalSuppressed ||
+      !guideArmed;
+    resetGuideArrivalCycle(!guideConsumed);
+    resetGuideTransient();
+    if (guideConsumed) {
+      guideArmed = false;
+      guideEpoch = performance.now() - GUIDE_HOP_PHASE_MS;
+      guideArrivalPending = false;
+      guideArrivalStarted = true;
+      guideArrivalSettled = true;
+      guideArrivalSuppressed = true;
+      setGuideHopData('suppressed');
+    }
     resetAttentionTracking();
     lastExpressionApplied = 'neutral';
     setData(journeyLayer, 'mascotJourneyExpression', 'neutral');
@@ -2100,21 +2855,25 @@ export function createMascotJourneyController(
         }
         if (activeHopKind === 'arrival') setArrivalHopState('hopstart');
         if (activeHopKind === 'lens-arrival') setLensHopData('hopstart');
+        if (activeHopKind === 'guide-arrival') setGuideHopData('hopstart');
         break;
       }
       case 'takeoff': {
         if (activeHopKind === 'arrival') setArrivalHopState('takeoff');
         if (activeHopKind === 'lens-arrival') setLensHopData('takeoff');
+        if (activeHopKind === 'guide-arrival') setGuideHopData('takeoff');
         break;
       }
       case 'apex': {
         if (activeHopKind === 'arrival') setArrivalHopState('apex');
         if (activeHopKind === 'lens-arrival') setLensHopData('apex');
+        if (activeHopKind === 'guide-arrival') setGuideHopData('apex');
         break;
       }
       case 'landing': {
         if (activeHopKind === 'arrival') setArrivalHopState('landing');
         if (activeHopKind === 'lens-arrival') setLensHopData('landing');
+        if (activeHopKind === 'guide-arrival') setGuideHopData('landing');
         handleLanding(instance, eventGeneration);
         break;
       }
@@ -2135,6 +2894,16 @@ export function createMascotJourneyController(
             syncLensCounts();
             setLensHopData('settled');
             maybeRequestLensBlink(instance);
+          }
+          scheduleJourney();
+        } else if (kind === 'guide-arrival') {
+          guideArrivalPending = false;
+          if (!guideArrivalSettled) {
+            guideArrivalSettled = true;
+            guideArrivalSettles += 1;
+            syncGuideCounts();
+            setGuideHopData('settled');
+            maybeRequestGuideBlink(instance);
           }
           scheduleJourney();
         } else if (kind === 'gallery' || kind === 'card') {
@@ -2181,7 +2950,19 @@ export function createMascotJourneyController(
           syncButton(fresh);
           return;
         }
-        const visibleWidth = heroGeo.visibleWidth;
+        const startGuideGeom = getHowItWorksAdapter()?.getGeometry() ?? null;
+        const startScroll = window.scrollY || 0;
+        const startVh =
+          window.innerHeight || document.documentElement.clientHeight || 0;
+        const guideStartWidth =
+          startGuideGeom &&
+          startScroll >
+            startGuideGeom.selectorDocTop -
+              startVh * GUIDE_REVEAL_VIEWPORT_FRACTION
+            ? startGuideGeom.guideVisibleWidth
+            : 0;
+        const visibleWidth =
+          guideStartWidth > 0 ? guideStartWidth : heroGeo.visibleWidth;
         let instance: MascotRuntime;
         try {
           instance = new mod.MascotRuntime({
@@ -2225,6 +3006,16 @@ export function createMascotJourneyController(
         resetLensArrivalCycle(true);
         resetLensTransient();
         syncLensCounts();
+        guideCorridorPrev = false;
+        guideOwned = false;
+        guideArrivalHops = 0;
+        guideArrivalSettles = 0;
+        guideArrivalBlinks = 0;
+        guideLastEventSequence =
+          boundHowItWorks?.getState().sequence ?? -1;
+        resetGuideArrivalCycle(true);
+        resetGuideTransient();
+        syncGuideCounts();
         setData(journeyLayer, 'mascotJourneyClip', '');
         setData(journeyLayer, 'mascotJourneyExpression', 'neutral');
         setData(journeyLayer, 'mascotJourneyAttention', 'neutral');
@@ -2384,6 +3175,7 @@ export function createMascotJourneyController(
         if (snapshot.motionMode === 'expressive' && !snapshot.paused) {
           maybeRequestArrivalBlink(runtime);
           maybeRequestLensBlink(runtime);
+          maybeRequestGuideBlink(runtime);
         }
         if (
           pausedChanged ||
@@ -2391,7 +3183,10 @@ export function createMascotJourneyController(
           geometryDirty ||
           arrivalPending ||
           lensArrivalPending ||
-          lensTabReaction
+          lensTabReaction ||
+          guideArrivalPending ||
+          guideScenarioReaction ||
+          guideProudUntil > 0
         ) {
           scheduleJourney();
         }
@@ -2528,6 +3323,158 @@ export function createMascotJourneyController(
     scheduleJourney();
   };
 
+  const guideAttentionTarget = (
+    state: JourneyState,
+    rect: DOMRect | null,
+  ): { x: number; y: number } | null => {
+    if (!rect) return null;
+    const vw = window.innerWidth || document.documentElement.clientWidth;
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    const left = Math.max(0, rect.left);
+    const right = Math.min(vw, rect.right);
+    const top = Math.max(0, rect.top);
+    const bottom = Math.min(vh, rect.bottom);
+    if (right <= left || bottom <= top) return null;
+    const centerX = state.stageDocLeft + state.side / 2 - (window.scrollX || 0);
+    const centerY = state.stageDocTop + state.side / 2 - (window.scrollY || 0);
+    const radius = Math.max(1, (state.side * NEUTRAL_VISIBLE_FRACTION) / 2);
+    return clampAttentionVector(
+      (left + (right - left) / 2 - centerX) / radius,
+      -(top + (bottom - top) / 2 - centerY) / radius,
+    );
+  };
+
+  const isGuideOnScreen = (adapter: HowItWorksAdapter): boolean => {
+    const geom = adapter.getGeometry();
+    if (!geom) return false;
+    const scrollX = window.scrollX || 0;
+    const scrollY = window.scrollY || 0;
+    const vw = window.innerWidth || document.documentElement.clientWidth || 0;
+    const vh = window.innerHeight || document.documentElement.clientHeight || 0;
+    const selectorTop = geom.selectorDocTop - scrollY;
+    const anchorLeft = geom.anchorDocLeft - scrollX;
+    return (
+      selectorTop - geom.anchorHeight > geom.headerClearance &&
+      selectorTop < vh &&
+      anchorLeft + geom.anchorWidth > 0 &&
+      anchorLeft < vw
+    );
+  };
+
+  const canGuideReact = (adapter: HowItWorksAdapter): boolean => {
+    if (disposed || !liveReady || !runtime) return false;
+    const state = journeyState;
+    if (!state || state.phase !== 'guide-idle' || !state.visible) return false;
+    const snapshot = coordinator.getSnapshot();
+    if (
+      !isLiveMotionMode(snapshot) ||
+      snapshot.motionMode !== 'expressive' ||
+      snapshot.paused ||
+      !snapshot.documentVisible ||
+      document.hidden
+    ) {
+      return false;
+    }
+    if (
+      runtime.getMode() !== 'live' ||
+      !runtime.isReady() ||
+      runtime.isPaused() ||
+      runtime.getStats().suspended
+    ) {
+      return false;
+    }
+    return isGuideOnScreen(adapter);
+  };
+
+  const onGuideEvent = (
+    adapter: HowItWorksAdapter,
+    event: HowItWorksAdapterEvent,
+  ): void => {
+    if (disposed) return;
+    if (event.type === 'geometry') {
+      geometryDirty = true;
+      scheduleJourney();
+      return;
+    }
+    if (event.sequence <= guideLastEventSequence) return;
+    guideLastEventSequence = event.sequence;
+    if (!canGuideReact(adapter)) return;
+    const state = journeyState;
+    if (!state) return;
+    const clock = motionNow(performance.now());
+    if (event.type === 'scenario') {
+      // Latest relevant reaction wins: replace any transient glance/proud.
+      clearGuideProud();
+      const scenarioTarget = guideAttentionTarget(
+        state,
+        adapter.getSelectedScenarioRect(),
+      );
+      const stepTarget = guideAttentionTarget(
+        state,
+        adapter.getActiveStepDemoRect(),
+      );
+      clearGuideScenarioReaction();
+      guideScenarioReaction = {
+        start: clock,
+        until: clock + GUIDE_SCENARIO_GLANCE_MS,
+        sequence: event.sequence,
+        scenarioAx: scenarioTarget?.x ?? 0,
+        scenarioAy: scenarioTarget?.y ?? -0.35,
+        stepAx: stepTarget?.x ?? 0,
+        stepAy: stepTarget?.y ?? 0,
+      };
+      setData(journeyLayer, 'mascotJourneyGuideReaction', 'scenario');
+      setData(
+        journeyLayer,
+        'mascotJourneyGuideReactionSeq',
+        String(event.sequence),
+      );
+      scheduleJourney();
+    } else if (event.type === 'complete') {
+      clearGuideScenarioReaction();
+      guideProudUntil = clock + GUIDE_PROUD_MS;
+      setData(journeyLayer, 'mascotJourneyGuideProud', 'active');
+      setData(
+        journeyLayer,
+        'mascotJourneyGuideProudSeq',
+        String(event.sequence),
+      );
+      clearGuideProudTimer();
+      guideProudTimer = window.setTimeout(() => {
+        guideProudTimer = 0;
+        if (!disposed) scheduleJourney();
+      }, GUIDE_PROUD_MS + 40);
+      scheduleJourney();
+    } else if (event.type === 'step') {
+      clearGuideProud();
+      clearGuideScenarioReaction();
+      scheduleJourney();
+    }
+  };
+
+  const onGuidePointer = (event: PointerEvent): void => {
+    if (disposed || !guideSection || !liveReady) return;
+    if (event.type === 'pointermove' && event.pointerType !== 'touch') {
+      guidePointer = {
+        x: event.clientX,
+        y: event.clientY,
+        t: motionNow(performance.now()),
+      };
+      clearGuidePointerTimer();
+      guidePointerTimer = window.setTimeout(() => {
+        guidePointerTimer = 0;
+        if (!disposed) scheduleJourney();
+      }, GUIDE_IDLE_POINTER_MS + 40);
+      setData(journeyLayer, 'mascotJourneyGuidePointer', 'tracking');
+      if (journeyState?.phase === 'guide-idle') scheduleJourney();
+    } else {
+      guidePointer = null;
+      clearGuidePointerTimer();
+      setData(journeyLayer, 'mascotJourneyGuidePointer', 'neutral');
+      if (journeyState?.phase === 'guide-idle') scheduleJourney();
+    }
+  };
+
   const onGalleryPointer = (event: PointerEvent): void => {
     if (journeyState?.phase !== 'gallery') return;
     clearGalleryTimer();
@@ -2571,9 +3518,27 @@ export function createMascotJourneyController(
   };
   bindProductTabs();
   window.addEventListener('lunes:product-tabs-ready', bindProductTabs);
+  const bindHowItWorks = (): void => {
+    const adapter = getHowItWorksAdapter();
+    if (!adapter || adapter === boundHowItWorks) return;
+    unsubscribeHowItWorks?.();
+    boundHowItWorks = adapter;
+    guideLastEventSequence = adapter.getState().sequence;
+    adapter.setMascotState(currentAnchorState);
+    if (journeyState) adapter.setJourneyState(journeyState.phase, liveReady);
+    unsubscribeHowItWorks = adapter.subscribe((event) => {
+      if (disposed) return;
+      onGuideEvent(adapter, event);
+    });
+    geometryDirty = true;
+    scheduleJourney();
+  };
+  bindHowItWorks();
+  window.addEventListener('lunes:how-it-works-ready', bindHowItWorks);
   for (const type of pointerEvents) galleryHost?.addEventListener(type, onGalleryPointer, { passive: true });
   for (const type of pointerEvents) shift.addEventListener(type, onShiftPointer, { passive: true });
   for (const type of pointerEvents) lensSection?.addEventListener(type, onLensPointer, { passive: true });
+  for (const type of pointerEvents) guideSection?.addEventListener(type, onGuidePointer, { passive: true });
   button.addEventListener('click', onHopClick);
   window.addEventListener('resize', onWindowResize, { passive: true });
   window.addEventListener('scroll', onWindowScroll, { passive: true });
@@ -2615,8 +3580,12 @@ export function createMascotJourneyController(
       disposed = true;
       unsubscribeGallery?.();
       unsubscribeProductTabs?.();
+      unsubscribeHowItWorks?.();
+      unsubscribeHowItWorks = null;
+      boundHowItWorks = null;
       window.removeEventListener('lunes:gallery-ready', bindGallery);
       window.removeEventListener('lunes:product-tabs-ready', bindProductTabs);
+      window.removeEventListener('lunes:how-it-works-ready', bindHowItWorks);
       if (lensReactionTimer) {
         window.clearTimeout(lensReactionTimer);
         lensReactionTimer = 0;
@@ -2629,9 +3598,26 @@ export function createMascotJourneyController(
         window.clearTimeout(lensArrivalTimer);
         lensArrivalTimer = 0;
       }
+      if (guideArrivalTimer) {
+        window.clearTimeout(guideArrivalTimer);
+        guideArrivalTimer = 0;
+      }
+      if (guideReactionTimer) {
+        window.clearTimeout(guideReactionTimer);
+        guideReactionTimer = 0;
+      }
+      if (guideProudTimer) {
+        window.clearTimeout(guideProudTimer);
+        guideProudTimer = 0;
+      }
+      if (guidePointerTimer) {
+        window.clearTimeout(guidePointerTimer);
+        guidePointerTimer = 0;
+      }
       for (const type of pointerEvents) galleryHost?.removeEventListener(type, onGalleryPointer);
       for (const type of pointerEvents) shift.removeEventListener(type, onShiftPointer);
       for (const type of pointerEvents) lensSection?.removeEventListener(type, onLensPointer);
+      for (const type of pointerEvents) guideSection?.removeEventListener(type, onGuidePointer);
       button.removeEventListener('click', onHopClick);
       window.removeEventListener('resize', onWindowResize);
       window.removeEventListener('scroll', onWindowScroll);
