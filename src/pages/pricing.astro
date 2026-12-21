@@ -1,0 +1,66 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/navigation/SiteHeader.astro';
+import SiteFooter from '../components/layout/SiteFooter.astro';
+import { plans, billingLabels, highlights, comparisonGroups, pricingFaq, PENDING } from '../lib/pricing/data';
+import '../styles/pricing.scss';
+---
+<BaseLayout title="Lunes — Pricing preview" description="A private preview of proposed Lunes plan and subscription information. Details are pending approval." noindex>
+  <SiteHeader slot="header" />
+  <section id="plans" class="pricing-hero">
+    <div class="pricing-wrap">
+      <div class="pricing-section-head pricing-hero-head">
+        <div class="pricing-kicker">Pricing</div>
+        <h1>A plan for the way <span class="pricing-muted">you market.</span></h1>
+        <p>Compare workspace access, usage and support to find the right fit for your business.</p>
+      </div>
+      <div class="plan-stage">
+        <div class="billing-row">
+          <div class="billing" role="group" aria-label="Illustrative billing options" data-billing-selector>
+            <span class="billing-pill" aria-hidden="true"></span>
+            {Object.keys(billingLabels).map((period) => <button type="button" aria-pressed={period === 'Monthly' ? 'true' : 'false'} data-period={period}>{period}</button>)}
+          </div>
+          <span class="subnote">Billing selector is a layout study. Terms and plan count are unconfirmed.</span>
+        </div>
+        <div class="plan-grid">
+          {plans.map((plan) => <article class:list={['plan', { featured: plan.number === '02' }]} id={plan.number === '02' ? 'featured-plan' : undefined}>
+            {plan.number === '02' && <span class="plan-mascot" data-entry="pending"><img src="/mascot/lunes-fallback-256.png" alt="" /><button type="button" class="plan-mascot-interact" aria-label="Make the Lunes mascot hop" hidden disabled></button></span>}
+            <div class="plan-head">
+              <div class="plan-label-row"><span class="plan-kicker">Subscription slot {plan.number}</span>{plan.number === '02' && <span class="popular-chip">Most popular</span>}</div>
+              <h2>Plan {plan.number}</h2><p>Scope and positioning to be confirmed.</p>
+            </div>
+            <div class="price"><span>{plan.price.label}</span><small data-billing>{billingLabels.Monthly}</small></div>
+            <button class="plan-cta" disabled>Selection unavailable <span aria-hidden="true">↗</span></button>
+            <div class="plan-foot"><h3>Details to confirm</h3>{highlights.map((name) => <div class="plan-item"><span>{name}</span><small>{plan.details.label}</small></div>)}</div>
+          </article>)}
+        </div>
+      </div>
+      <p class="below-plans">Need the full picture? <a href="#comparison">Compare plan details ↓</a></p>
+    </div>
+  </section>
+  <section class="comparison" id="comparison"><div class="pricing-wrap">
+    <div class="pricing-section-head"><div class="pricing-kicker">Plan comparison</div><h2 class="pricing-display">Find the right <span class="pricing-muted">balance.</span></h2><p>Review the details side by side, from workspace access to marketing tools, usage and support.</p></div>
+    <div class="table-stage">
+      <div class="table-shell" tabindex="0" role="region" aria-label="Plan comparison, scroll horizontally on narrow screens">
+        <table><caption class="pricing-sr">Provisional comparison categories. All plan entitlements pending approval.</caption>
+          <thead><tr><th scope="col">What to compare</th>{plans.map((plan) => <th scope="col">Plan {plan.number}<small>{plan.price.label}</small></th>)}</tr></thead>
+          {comparisonGroups.map((group) => <tbody><tr class="group"><th colspan="4" scope="rowgroup">{group.name}</th></tr>{group.rows.map((row) => <tr><th scope="row">{row}</th>{plans.map(() => <td>{PENDING.label}</td>)}</tr>)}</tbody>)}
+        </table>
+      </div>
+      <p class="compare-note">Private review: categories are proposed, not a statement of current plan entitlements. On small screens, scroll the table horizontally.</p>
+      <div class="compare-callout"><div><strong>Questions about subscription details?</strong><p>Review the proposed plan-related FAQ below.</p></div><a href="#pricing-faq" class="quiet-link">Pricing FAQs ↗</a></div>
+    </div>
+  </div></section>
+  <section class="faq-section" id="pricing-faq"><div class="pricing-wrap faq-layout">
+    <div class="faq-head"><div class="pricing-kicker">Pricing FAQ</div><h2 class="pricing-display">A little more <span class="pricing-muted">clarity.</span></h2><p>Questions to resolve about subscriptions, credits, trial access and approvals.</p><span class="subnote">Draft answers — verify before release.</span></div>
+    <div class="faq-list">{pricingFaq.map(([question, answer], index) => <details open={index === 0}><summary>{question}<span aria-hidden="true" class="plus"></span></summary><p>{answer}</p></details>)}</div>
+  </div></section>
+  <section class="stories" id="customer-stories"><div class="pricing-wrap"><div class="pricing-section-head"><div class="pricing-kicker">Customer stories</div><h2 class="pricing-display">Real experiences. <span class="pricing-muted">Real voices.</span></h2><p>Reserved for verified, permissioned customer feedback. No testimonials or results have been supplied for this concept.</p></div><div class="story-stage"><div class="story-grid">{plans.map((plan) => <article class="story"><div class="quote-space">Approved quotation goes here</div><div><strong>Customer story {plan.number}</strong><small>Identity and consent pending</small></div></article>)}</div></div></div></section>
+  <SiteFooter slot="footer" />
+</BaseLayout>
+<script>
+  import { initPricingBilling } from '../lib/pricing/billing';
+  import { initPricingMascot } from '../lib/pricing/mascot';
+  initPricingBilling();
+  initPricingMascot();
+</script>

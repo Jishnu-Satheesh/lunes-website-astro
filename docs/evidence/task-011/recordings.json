@@ -1,0 +1,56 @@
+[
+  {
+    "route": "/",
+    "width": 1440,
+    "rawFrames": 232,
+    "wallSeconds": 15.238,
+    "file": "docs/evidence/task-011/home-1440-motion.mp4",
+    "bytes": 363639,
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "r_frame_rate": "30/1",
+          "duration": "7.633333",
+          "nb_frames": "229"
+        }
+      ]
+    }
+  },
+  {
+    "route": "pricing/",
+    "width": 1440,
+    "rawFrames": 296,
+    "wallSeconds": 12.806,
+    "file": "docs/evidence/task-011/pricing-1440-motion.mp4",
+    "bytes": 955010,
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "r_frame_rate": "30/1",
+          "duration": "7.933333",
+          "nb_frames": "238"
+        }
+      ]
+    }
+  },
+  {
+    "route": "pricing/",
+    "width": 390,
+    "rawFrames": 365,
+    "wallSeconds": 9.433,
+    "file": "docs/evidence/task-011/pricing-390-motion.mp4",
+    "bytes": 643953,
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "r_frame_rate": "30/1",
+          "duration": "7.533333",
+          "nb_frames": "226"
+        }
+      ]
+    }
+  }
+]

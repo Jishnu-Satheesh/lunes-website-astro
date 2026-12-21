@@ -1,0 +1,1 @@
+Task-owned loopback Astro preview on 127.0.0.1:4173 was stopped with `pnpm astro preview stop`; subsequent `pnpm astro preview status` reported no running preview server. CDP helpers closed their successful task-owned Chrome sessions. No deployment, upload, commit, push, or other Git write was performed.

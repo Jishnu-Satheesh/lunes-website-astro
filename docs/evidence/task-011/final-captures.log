@@ -1,0 +1,8 @@
+ 390 light { theme: 'light', live: 'true', canvas: 1, overflow: 0 }
+ 390 dark { theme: 'dark', live: 'true', canvas: 1, overflow: 0 }
+ 1440 light { theme: 'light', live: 'true', canvas: 1, overflow: 0 }
+ 1440 dark { theme: 'dark', live: 'true', canvas: 1, overflow: 0 }
+pricing/ 390 light { theme: 'light', live: 'true', canvas: 1, overflow: 0 }
+pricing/ 390 dark { theme: 'dark', live: 'true', canvas: 1, overflow: 0 }
+pricing/ 1440 light { theme: 'light', live: 'true', canvas: 1, overflow: 0 }
+pricing/ 1440 dark { theme: 'dark', live: 'true', canvas: 1, overflow: 0 }

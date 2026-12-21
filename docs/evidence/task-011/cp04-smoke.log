@@ -1,0 +1,86 @@
+[
+  {
+    width: 319,
+    scrollWidth: 319,
+    plans: 3,
+    rows: 17,
+    faqs: 7,
+    active: 2,
+    billing: 'Monthly billing · terms pending',
+    mascots: 1,
+    annual: 'Annual billing · terms pending',
+    pill: [ 123, 88, 122.703125, 87.78125 ]
+  },
+  {
+    width: 390,
+    scrollWidth: 390,
+    plans: 3,
+    rows: 17,
+    faqs: 7,
+    active: 2,
+    billing: 'Monthly billing · terms pending',
+    mascots: 1,
+    annual: 'Annual billing · terms pending',
+    pill: [ 123, 88, 122.703125, 87.78125 ]
+  },
+  {
+    width: 740,
+    scrollWidth: 740,
+    plans: 3,
+    rows: 17,
+    faqs: 7,
+    active: 2,
+    billing: 'Monthly billing · terms pending',
+    mascots: 1,
+    annual: 'Annual billing · terms pending',
+    pill: [ 123, 88, 122.703125, 87.78125 ]
+  },
+  {
+    width: 741,
+    scrollWidth: 741,
+    plans: 3,
+    rows: 17,
+    faqs: 7,
+    active: 2,
+    billing: 'Monthly billing · terms pending',
+    mascots: 1,
+    annual: 'Annual billing · terms pending',
+    pill: [ 131, 88, 130.703125, 87.78125 ]
+  },
+  {
+    width: 1000,
+    scrollWidth: 1000,
+    plans: 3,
+    rows: 17,
+    faqs: 7,
+    active: 2,
+    billing: 'Monthly billing · terms pending',
+    mascots: 1,
+    annual: 'Annual billing · terms pending',
+    pill: [ 131, 88, 130.703125, 87.78125 ]
+  },
+  {
+    width: 1001,
+    scrollWidth: 1001,
+    plans: 3,
+    rows: 17,
+    faqs: 7,
+    active: 2,
+    billing: 'Monthly billing · terms pending',
+    mascots: 1,
+    annual: 'Annual billing · terms pending',
+    pill: [ 153.046875, 88, 152.75, 87.78125 ]
+  },
+  {
+    width: 1440,
+    scrollWidth: 1440,
+    plans: 3,
+    rows: 17,
+    faqs: 7,
+    active: 2,
+    billing: 'Monthly billing · terms pending',
+    mascots: 1,
+    annual: 'Annual billing · terms pending',
+    pill: [ 263, 88, 262.703125, 87.78125 ]
+  }
+]

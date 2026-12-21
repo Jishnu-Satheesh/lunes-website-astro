@@ -1,0 +1,129 @@
+{
+  "before": {
+    "runtime": "false",
+    "pointer": "none",
+    "live": "true"
+  },
+  "frames": 162,
+  "durationMs": 4966.5,
+  "frameP95": 50,
+  "maxDeltaY": 0.15499999999997272,
+  "zeroDeltaFrames": 0,
+  "bufferChanges": 1,
+  "first": [
+    {
+      "t": 9350.1,
+      "y": 445.212,
+      "x": 1052.43,
+      "transform": "translate(-50%, -98.6%) rotate(-3.13deg)",
+      "buffer": 137
+    },
+    {
+      "t": 9366.8,
+      "y": 445.182,
+      "x": 1052.44,
+      "transform": "translate(-50%, -98.6%) rotate(-3.15deg)",
+      "buffer": 137
+    },
+    {
+      "t": 9400.2,
+      "y": 445.124,
+      "x": 1052.46,
+      "transform": "translate(-50%, -98.6%) rotate(-3.18deg)",
+      "buffer": 137
+    },
+    {
+      "t": 9466.8,
+      "y": 445.034,
+      "x": 1052.49,
+      "transform": "translate(-50%, -98.6%) rotate(-3.22deg)",
+      "buffer": 137
+    },
+    {
+      "t": 9533.5,
+      "y": 444.943,
+      "x": 1052.52,
+      "transform": "translate(-50%, -98.6%) rotate(-3.26deg)",
+      "buffer": 137
+    },
+    {
+      "t": 9583.5,
+      "y": 444.851,
+      "x": 1052.54,
+      "transform": "translate(-50%, -98.6%) rotate(-3.3deg)",
+      "buffer": 137
+    },
+    {
+      "t": 9666.8,
+      "y": 444.757,
+      "x": 1052.57,
+      "transform": "translate(-50%, -98.6%) rotate(-3.34deg)",
+      "buffer": 137
+    },
+    {
+      "t": 9733.5,
+      "y": 444.661,
+      "x": 1052.6,
+      "transform": "translate(-50%, -98.6%) rotate(-3.39deg)",
+      "buffer": 137
+    }
+  ],
+  "last": [
+    {
+      "t": 14116.6,
+      "y": 432.711,
+      "x": 1054.58,
+      "transform": "translate(-50%, -98.6%) rotate(-5deg)",
+      "buffer": 137
+    },
+    {
+      "t": 14150,
+      "y": 432.61,
+      "x": 1054.59,
+      "transform": "translate(-50%, -98.6%) rotate(-5deg)",
+      "buffer": 137
+    },
+    {
+      "t": 14166.7,
+      "y": 432.559,
+      "x": 1054.59,
+      "transform": "translate(-50%, -98.6%) rotate(-5deg)",
+      "buffer": 137
+    },
+    {
+      "t": 14200,
+      "y": 432.458,
+      "x": 1054.6,
+      "transform": "translate(-50%, -98.6%) rotate(-5deg)",
+      "buffer": 137
+    },
+    {
+      "t": 14233.4,
+      "y": 432.357,
+      "x": 1054.61,
+      "transform": "translate(-50%, -98.6%) rotate(-5deg)",
+      "buffer": 137
+    },
+    {
+      "t": 14266.7,
+      "y": 432.257,
+      "x": 1054.62,
+      "transform": "translate(-50%, -98.6%) rotate(-5deg)",
+      "buffer": 137
+    },
+    {
+      "t": 14300,
+      "y": 432.156,
+      "x": 1054.63,
+      "transform": "translate(-50%, -98.6%) rotate(-5deg)",
+      "buffer": 137
+    },
+    {
+      "t": 14316.6,
+      "y": 432.106,
+      "x": 1054.64,
+      "transform": "translate(-50%, -98.6%) rotate(-5deg)",
+      "buffer": 137
+    }
+  ]
+}

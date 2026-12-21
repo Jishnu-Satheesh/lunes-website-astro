@@ -1,0 +1,28 @@
+[
+  {
+    route: '',
+    frames: 138,
+    fps: 27.6,
+    p95: 50.099999999999454,
+    metrics: {
+      TaskDuration: 1.9065599999999998,
+      ScriptDuration: 0.938647,
+      LayoutDuration: 0.083757,
+      RecalcStyleDuration: 0.033644,
+      JSHeapUsedSize: -302184
+    }
+  },
+  {
+    route: 'pricing/',
+    frames: 166,
+    fps: 33.2,
+    p95: 50,
+    metrics: {
+      TaskDuration: 1.930834,
+      ScriptDuration: 1.305975,
+      LayoutDuration: 0.107109,
+      RecalcStyleDuration: 0.048884,
+      JSHeapUsedSize: 708340
+    }
+  }
+]

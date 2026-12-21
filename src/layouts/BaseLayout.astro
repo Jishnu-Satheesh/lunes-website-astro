@@ -21,6 +21,9 @@ const { title, description, lang = 'en', noindex } = Astro.props;
         if (localStorage.getItem('lunes-theme') === 'dark') {
           document.documentElement.dataset.theme = 'dark';
         }
+        if (localStorage.getItem('lunes-motion-paused') === 'true') {
+          document.documentElement.dataset.motionPaused = 'true';
+        }
       } catch {}
     </script>
     <title>{title}</title>
@@ -29,6 +32,7 @@ const { title, description, lang = 'en', noindex } = Astro.props;
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
+    <a class="skip skip-motion" href="#footer-motion">Skip to motion control</a>
     <slot name="header" />
     <main id="main" tabindex="-1"><slot /></main>
     <slot name="footer" />

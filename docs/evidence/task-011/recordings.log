@@ -1,0 +1,29 @@
+[
+  {
+    route: '/',
+    width: 1440,
+    rawFrames: 227,
+    wallSeconds: 13.78,
+    file: 'docs/evidence/task-011/home-1440-motion.mp4',
+    bytes: 334629,
+    probe: { programs: [], streams: [Array] }
+  },
+  {
+    route: 'pricing/',
+    width: 1440,
+    rawFrames: 275,
+    wallSeconds: 12.361,
+    file: 'docs/evidence/task-011/pricing-1440-motion.mp4',
+    bytes: 951397,
+    probe: { programs: [], streams: [Array] }
+  },
+  {
+    route: 'pricing/',
+    width: 390,
+    rawFrames: 357,
+    wallSeconds: 9.288,
+    file: 'docs/evidence/task-011/pricing-390-motion.mp4',
+    bytes: 641614,
+    probe: { programs: [], streams: [Array] }
+  }
+]

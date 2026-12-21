@@ -1,0 +1,79 @@
+[
+  [
+    "plan",
+    {
+      "url": "/pricing/",
+      "scrollY": 0,
+      "canvas": 0,
+      "live": 0,
+      "button": "Pause motion"
+    }
+  ],
+  [
+    "footer",
+    {
+      "url": "/pricing/",
+      "scrollY": 4474,
+      "plan": "false",
+      "footer": "true",
+      "canvas": 1,
+      "live": 1,
+      "mode": "live",
+      "button": "Pause motion",
+      "owner": "landscape-rider"
+    }
+  ],
+  [
+    "paused",
+    {
+      "url": "/pricing/",
+      "scrollY": 4474,
+      "plan": "false",
+      "footer": "true",
+      "canvas": 1,
+      "live": 1,
+      "mode": "live",
+      "paused": "true",
+      "button": "Resume motion",
+      "owner": "landscape-rider"
+    }
+  ],
+  [
+    "paused-plan",
+    {
+      "url": "/pricing/",
+      "scrollY": 0,
+      "plan": "true",
+      "footer": "false",
+      "canvas": 1,
+      "live": 1,
+      "mode": "live",
+      "paused": "true",
+      "button": "Resume motion",
+      "owner": "plan-mascot"
+    }
+  ],
+  [
+    "resumed-plan",
+    {
+      "url": "/pricing/",
+      "scrollY": 0,
+      "plan": "true",
+      "footer": "false",
+      "canvas": 1,
+      "live": 1,
+      "mode": "live",
+      "button": "Pause motion",
+      "owner": "plan-mascot"
+    }
+  ],
+  [
+    "home",
+    {
+      "hero": "webgl",
+      "oldControl": false,
+      "footerControl": true,
+      "canvas": 2
+    }
+  ]
+]

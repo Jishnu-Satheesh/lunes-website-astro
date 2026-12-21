@@ -1,0 +1,85 @@
+$ astro check
+18:24:10 [types] Generated 92ms
+18:24:10 [check] Getting diagnostics for Astro files in /home/matrix/Documents/lunes-website...
+[96mdocs/evidence/task-009a/a-acceptance.mjs[0m:[93m291[0m:[93m13[0m - [93mwarning[0m[90m ts(6133): [0m't' is declared but its value is never read.
+
+[7m291[0m       const t = cap.tabs[0];
+[7m   [0m [93m            ~[0m
+[96mdocs/evidence/task-009a/a-acceptance.mjs[0m:[93m171[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'selectedBg' is declared but its value is never read.
+
+[7m171[0m   const selectedBg = parseRgb(selected.backgroundColor);
+[7m   [0m [93m        ~~~~~~~~~~[0m
+[96mdocs/evidence/task-009a/a-acceptance.mjs[0m:[93m159[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'canvas' is declared but its value is never read.
+
+[7m159[0m   const canvas = parseRgb(getComputedStyleColorFromCap(cap));
+[7m   [0m [93m        ~~~~~~[0m
+[96mdocs/evidence/task-009a/a-acceptance.mjs[0m:[93m153[0m:[93m10[0m - [93mwarning[0m[90m ts(6133): [0m'contrastReport' is declared but its value is never read.
+
+[7m153[0m function contrastReport(cap) {
+[7m   [0m [93m         ~~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-009a/c-benchmark.mjs[0m:[93m887[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'mobileCompleteWallMs' is declared but its value is never read.
+
+[7m887[0m   const mobileCompleteWallMs = Date.now() - mobileCompleteMark.t;
+[7m   [0m [93m        ~~~~~~~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-009a/c-benchmark.mjs[0m:[93m819[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'mobileWaitMark' is declared but its value is never read.
+
+[7m819[0m   const mobileWaitMark = await mark(page, 'mobile_wait_click');
+[7m   [0m [93m        ~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-009a/c-benchmark.mjs[0m:[93m719[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'resumePrepMark' is declared but its value is never read.
+
+[7m719[0m   const resumePrepMark = await mark(page, 'shared_pause_replay_prep');
+[7m   [0m [93m        ~~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-009a/c-hardware-probe.mjs[0m:[93m2[0m:[93m46[0m - [93mwarning[0m[90m ts(6133): [0m'sleep' is declared but its value is never read.
+
+[7m2[0m import { launchChrome, newPage, closeChrome, sleep } from './lib/cdp.mjs';
+[7m [0m [93m                                             ~~~~~[0m
+
+[96mdocs/evidence/task-010/cp03-browser-tests.mjs[0m:[93m512[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'fgRetainedIndex' is declared but its value is never read.
+
+[7m512[0m   const fgRetainedIndex = fgNext ? 1 : 0;
+[7m   [0m [93m        ~~~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp03-controller-tests.mjs[0m:[93m314[0m:[93m10[0m - [93mwarning[0m[90m ts(6133): [0m'maxActiveDuring' is declared but its value is never read.
+
+[7m314[0m function maxActiveDuring(env, cards, from, to, step = 10) {
+[7m   [0m [93m         ~~~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp05-validate.mjs[0m:[93m158[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'hopEventOrder' is declared but its value is never read.
+
+[7m158[0m   const hopEventOrder = ['feature-grid-arrival', 'feature-grid-idle'];
+[7m   [0m [93m        ~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp06-lifecycle.mjs[0m:[93m648[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'pausedCaptured' is declared but its value is never read.
+
+[7m648[0m   const pausedCaptured = await waitFor(page, `true`, 100);
+[7m   [0m [93m        ~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-010/cp06-lifecycle.mjs[0m:[93m448[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'waitLoopReduced' is declared but its value is never read.
+
+[7m448[0m   const waitLoopReduced = await waitFor(page, `document.querySelectorAll('[data-feature-grid-card].ember-active').length === 1 && document.querySelector('.bento').classList.contains('ember-loop-on')`, 3000);
+[7m   [0m [93m        ~~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-010/cp06-lifecycle.mjs[0m:[93m439[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'waitLoopOff' is declared but its value is never read.
+
+[7m439[0m   const waitLoopOff = await waitFor(page, `document.querySelectorAll('[data-feature-grid-card].ember-active').length === 1 && document.querySelector('.bento').classList.contains('ember-loop-on')`, 3000);
+[7m   [0m [93m        ~~~~~~~~~~~[0m
+[96mdocs/evidence/task-010/cp06-lifecycle.mjs[0m:[93m329[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'preFlight' is declared but its value is never read.
+
+[7m329[0m   const preFlight = await page.evaluate(stateExpr);
+[7m   [0m [93m        ~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp07-recording.mjs[0m:[93m6[0m:[93m54[0m - [93mwarning[0m[90m ts(6133): [0m'existsSync' is declared but its value is never read.
+
+[7m6[0m import { writeFileSync, mkdirSync, rmSync, statSync, existsSync } from 'node:fs';
+[7m [0m [93m                                                     ~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp07-responsive.mjs[0m:[93m4[0m:[93m25[0m - [93mwarning[0m[90m ts(6133): [0m'mkdirSync' is declared but its value is never read.
+
+[7m4[0m import { writeFileSync, mkdirSync } from 'node:fs';
+[7m [0m [93m                        ~~~~~~~~~[0m
+
+Result (95 files): 
+- 0 errors
+- 0 warnings
+- 17 hints
+

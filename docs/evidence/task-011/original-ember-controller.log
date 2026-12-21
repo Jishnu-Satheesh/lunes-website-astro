@@ -1,0 +1,15 @@
+PASS constants_dwell_fade_cycle
+file:///home/matrix/Documents/lunes-website/src/lib/motion/ember-grid.ts:306
+    card.addEventListener('pointerenter', onEnter);
+         ^
+
+TypeError: card.addEventListener is not a function
+    at file:///home/matrix/Documents/lunes-website/src/lib/motion/ember-grid.ts:306:10
+    at Array.map (<anonymous>)
+    at initSequentialEmberGrid (file:///home/matrix/Documents/lunes-website/src/lib/motion/ember-grid.ts:299:36)
+    at file:///home/matrix/Documents/lunes-website/docs/evidence/task-010/cp03-controller-tests.mjs:352:22
+    at ModuleJob.run (node:internal/modules/esm/module_job:569:25)
+    at async node:internal/modules/esm/loader:650:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:105:5)
+
+Node.js v26.13.0

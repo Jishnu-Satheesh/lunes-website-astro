@@ -1,0 +1,90 @@
+[
+  {
+    "width": 390,
+    "before": {
+      "entry": "revealed",
+      "entryHops": "1",
+      "button": true,
+      "live": "true",
+      "canvas": 1,
+      "footerText": "Make your next move.",
+      "scrollY": 635
+    },
+    "afterClick": {
+      "entry": "revealed",
+      "entryHops": "1",
+      "clickHops": "1",
+      "button": true,
+      "live": "true",
+      "canvas": 1,
+      "footerText": "Make your next move.",
+      "scrollY": 635
+    },
+    "footer": {
+      "entry": "pending",
+      "entryHops": "1",
+      "clickHops": "1",
+      "button": false,
+      "live": "false",
+      "canvas": 1,
+      "footerText": "Make your next move.",
+      "scrollY": 5677
+    },
+    "returned": {
+      "entry": "pending",
+      "entryHops": "1",
+      "clickHops": "1",
+      "button": false,
+      "live": "false",
+      "canvas": 1,
+      "footerText": "Make your next move.",
+      "scrollY": 0
+    }
+  },
+  {
+    "width": 1440,
+    "before": {
+      "entry": "revealed",
+      "entryHops": "1",
+      "button": true,
+      "live": "true",
+      "canvas": 1,
+      "footerText": "Make your next move.",
+      "scrollY": 0
+    },
+    "afterClick": {
+      "entry": "revealed",
+      "entryHops": "1",
+      "clickHops": "1",
+      "button": true,
+      "live": "true",
+      "canvas": 1,
+      "footerText": "Make your next move.",
+      "scrollY": 0
+    },
+    "footer": {
+      "entry": "pending",
+      "entryHops": "1",
+      "clickHops": "1",
+      "button": false,
+      "live": "false",
+      "canvas": 1,
+      "footerText": "Make your next move.",
+      "scrollY": 4387
+    },
+    "returned": {
+      "entry": "revealed",
+      "entryHops": "2",
+      "clickHops": "1",
+      "button": true,
+      "live": "true",
+      "canvas": 1,
+      "footerText": "Make your next move.",
+      "scrollY": 0
+    }
+  },
+  {
+    "homeFooterText": "Make them look.",
+    "homeFooterDescription": "An agentic AI marketing platform designed to understand your brand and turn marketing ideas into action."
+  }
+]

@@ -145,7 +145,7 @@ export class MotionCoordinator {
       motionMode: readMotionMode(this.reduceQuery.matches),
       heroVisible: true,
       documentVisible: !document.hidden,
-      paused: false,
+      paused: document.documentElement.dataset.motionPaused === 'true',
       finePointer: this.finePrimaryQuery.matches || this.fineAnyQuery.matches,
       frame: { delta: 0, ambientTime: 0, interactionTime: 0 },
       heroSize: { width: 0, height: 0 },
@@ -185,6 +185,8 @@ export class MotionCoordinator {
   setPaused(paused: boolean): void {
     if (this.disposed || this.state.paused === paused) return;
     this.state.paused = paused;
+    if (paused) document.documentElement.dataset.motionPaused = 'true';
+    else delete document.documentElement.dataset.motionPaused;
     this.externalChange();
   }
 
@@ -272,7 +274,7 @@ export class MotionCoordinator {
     this.mutationObserver = new MutationObserver(this.onRootMutation);
     this.mutationObserver.observe(document.documentElement, {
       attributes: true,
-      attributeFilter: ['data-theme', 'data-motion'],
+      attributeFilter: ['data-theme', 'data-motion', 'data-motion-paused'],
     });
 
     if ('ResizeObserver' in window) {
@@ -430,6 +432,7 @@ export class MotionCoordinator {
     if (this.disposed) return;
     this.state.theme = readTheme();
     this.state.motionMode = readMotionMode(this.reduceQuery.matches);
+    this.state.paused = document.documentElement.dataset.motionPaused === 'true';
     this.externalChange();
   };
 

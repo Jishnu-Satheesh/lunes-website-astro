@@ -1,0 +1,28 @@
+[
+  {
+    "route": "/",
+    "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+    "frames": 1252,
+    "fps": 41.733333333333334,
+    "mean": 23.974041533546384,
+    "median": 16.700000000000728,
+    "p95": 50,
+    "max": 116.60000000000218,
+    "longFrames": 23,
+    "canvases": 1,
+    "footerLive": "true"
+  },
+  {
+    "route": "/pricing/",
+    "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+    "frames": 1737,
+    "fps": 57.9,
+    "mean": 17.280080598733527,
+    "median": 16.699999999999818,
+    "p95": 16.800000000000182,
+    "max": 33.400000000001455,
+    "longFrames": 0,
+    "canvases": 1,
+    "footerLive": "true"
+  }
+]

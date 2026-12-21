@@ -1,0 +1,3 @@
+afterLeft { scrollY: 0, entryHops: '1' }
+afterRight { scrollY: 0, entryHops: '1' }
+{ entryHops: '1', clickHops: '1', entry: 'revealed', canvas: 1 }

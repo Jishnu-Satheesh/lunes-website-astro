@@ -1,0 +1,14 @@
+public/favicon.ico: OK
+public/favicon.svg: OK
+public/fonts/museomoderno-OFL.txt: OK
+public/fonts/museomoderno-latin-ext.woff2: OK
+public/fonts/museomoderno-latin.woff2: OK
+public/fonts/museomoderno-vietnamese.woff2: OK
+public/fonts/tasaorbiter-OFL.txt: OK
+public/fonts/tasaorbiter-latin-ext.woff2: OK
+public/fonts/tasaorbiter-latin.woff2: OK
+public/mascot/lunes-clips-v1.json: OK
+public/mascot/lunes-fallback-256.png: OK
+public/mascot/lunes-fallback-512.png: OK
+public/mascot/lunes-mascot-v1.glb: OK
+public/mascot/lunes-rig-v1.json: OK

@@ -266,6 +266,7 @@ export function createMascotJourneyController(
   const guideSection = document.querySelector<HTMLElement>('[data-how-it-works]');
   const featureGridSection = document.querySelector<HTMLElement>('[data-feature-grid]');
   const featureGridAnchor = document.querySelector<HTMLElement>('[data-feature-grid-anchor]');
+  const footerLandscape = document.querySelector<HTMLElement>('[data-landscape]');
   const journeyLayer = document.querySelector<HTMLElement>('[data-mascot-journey]');
   const journeyStage =
     journeyLayer?.querySelector<HTMLElement>('[data-mascot-journey-stage]') ?? null;
@@ -763,7 +764,8 @@ export function createMascotJourneyController(
       (!!lensSection && inViewport(lensSection)) ||
       (!!guideSection && inViewport(guideSection)) ||
       (!!featureGridSection && inViewport(featureGridSection)) ||
-      (!!featureGridAnchor && inViewport(featureGridAnchor));
+      (!!featureGridAnchor && inViewport(featureGridAnchor)) ||
+      (!!footerLandscape && inViewport(footerLandscape));
   };
 
   const canActivateRuntime = (

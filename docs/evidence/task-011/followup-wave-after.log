@@ -1,0 +1,131 @@
+{
+  before: {
+    planEntry: 'revealed',
+    button: '<button type="button" class="plan-mascot-interact" aria-label="Make the Lunes mascot hop"></button>',
+    runtime: 'false',
+    pointer: 'none',
+    live: 'true'
+  },
+  frames: 193,
+  durationMs: 5016.5,
+  frameP95: 33.400000000001455,
+  maxDeltaY: 0.18200000000001637,
+  zeroDeltaFrames: 0,
+  bufferChanges: 1,
+  first: [
+    {
+      t: 7977.1,
+      y: 446.341,
+      x: 1051.98,
+      transform: 'translate(-50%, -98.6%) rotate(-2.42deg)',
+      buffer: 137
+    },
+    {
+      t: 8010.5,
+      y: 446.3,
+      x: 1052,
+      transform: 'translate(-50%, -98.6%) rotate(-2.46deg)',
+      buffer: 137
+    },
+    {
+      t: 8027.2,
+      y: 446.28,
+      x: 1052.01,
+      transform: 'translate(-50%, -98.6%) rotate(-2.47deg)',
+      buffer: 137
+    },
+    {
+      t: 8060.5,
+      y: 446.238,
+      x: 1052.03,
+      transform: 'translate(-50%, -98.6%) rotate(-2.51deg)',
+      buffer: 137
+    },
+    {
+      t: 8077.1,
+      y: 446.217,
+      x: 1052.04,
+      transform: 'translate(-50%, -98.6%) rotate(-2.52deg)',
+      buffer: 137
+    },
+    {
+      t: 8093.8,
+      y: 446.196,
+      x: 1052.05,
+      transform: 'translate(-50%, -98.6%) rotate(-2.54deg)',
+      buffer: 137
+    },
+    {
+      t: 8110.5,
+      y: 446.174,
+      x: 1052.06,
+      transform: 'translate(-50%, -98.6%) rotate(-2.56deg)',
+      buffer: 137
+    },
+    {
+      t: 8143.8,
+      y: 446.131,
+      x: 1052.08,
+      transform: 'translate(-50%, -98.6%) rotate(-2.59deg)',
+      buffer: 137
+    }
+  ],
+  last: [
+    {
+      t: 12843.6,
+      y: 434.503,
+      x: 1054.38,
+      transform: 'translate(-50%, -98.6%) rotate(-4.99deg)',
+      buffer: 137
+    },
+    {
+      t: 12860.2,
+      y: 434.452,
+      x: 1054.38,
+      transform: 'translate(-50%, -98.6%) rotate(-4.99deg)',
+      buffer: 137
+    },
+    {
+      t: 12893.6,
+      y: 434.349,
+      x: 1054.39,
+      transform: 'translate(-50%, -98.6%) rotate(-4.99deg)',
+      buffer: 137
+    },
+    {
+      t: 12910.3,
+      y: 434.297,
+      x: 1054.4,
+      transform: 'translate(-50%, -98.6%) rotate(-4.99deg)',
+      buffer: 137
+    },
+    {
+      t: 12926.9,
+      y: 434.246,
+      x: 1054.41,
+      transform: 'translate(-50%, -98.6%) rotate(-4.99deg)',
+      buffer: 137
+    },
+    {
+      t: 12960.3,
+      y: 434.142,
+      x: 1054.42,
+      transform: 'translate(-50%, -98.6%) rotate(-5deg)',
+      buffer: 137
+    },
+    {
+      t: 12976.9,
+      y: 434.091,
+      x: 1054.42,
+      transform: 'translate(-50%, -98.6%) rotate(-5deg)',
+      buffer: 137
+    },
+    {
+      t: 12993.6,
+      y: 434.04,
+      x: 1054.43,
+      transform: 'translate(-50%, -98.6%) rotate(-5deg)',
+      buffer: 137
+    }
+  ]
+}

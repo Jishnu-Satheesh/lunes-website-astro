@@ -1,0 +1,10 @@
+PASS shift_two_loops_order_wrap
+PASS shift_two_loops_cycle_16080ms
+PASS shift_two_loops_max_one_active_16_tiles_no_overlap
+PASS shift_two_loops_dwell_3600_fade_420_nonoverlap
+PASS feature_grid_two_loops_dom_order_wrap
+PASS feature_grid_two_loops_cycle_20100ms
+PASS feature_grid_two_loops_max_one_active_16_tiles_no_overlap
+PASS feature_grid_two_loops_dwell_3600_fade_420_nonoverlap
+
+CP03 loop timing: 8/8 passed

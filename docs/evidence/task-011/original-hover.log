@@ -1,0 +1,62 @@
+{
+  "checks": {
+    "featureHoverStopsLoop": true,
+    "featureLeaveRestarts": true,
+    "shiftHoverStopsLoop": true,
+    "shiftLeaveRestarts": true
+  },
+  "result": {
+    "feature": {
+      "before": {
+        "fgLoop": true,
+        "fgHover": false,
+        "fgActive": 0,
+        "shLoop": false,
+        "shHover": false,
+        "shActive": -1
+      },
+      "over": {
+        "fgLoop": false,
+        "fgHover": true,
+        "fgActive": 4,
+        "shLoop": false,
+        "shHover": false,
+        "shActive": -1
+      },
+      "leave": {
+        "fgLoop": true,
+        "fgHover": false,
+        "fgActive": 4,
+        "shLoop": false,
+        "shHover": false,
+        "shActive": -1
+      }
+    },
+    "shift": {
+      "before": {
+        "fgLoop": false,
+        "fgHover": false,
+        "fgActive": -1,
+        "shLoop": true,
+        "shHover": false,
+        "shActive": 0
+      },
+      "over": {
+        "fgLoop": false,
+        "fgHover": false,
+        "fgActive": -1,
+        "shLoop": false,
+        "shHover": true,
+        "shActive": 1
+      },
+      "leave": {
+        "fgLoop": false,
+        "fgHover": false,
+        "fgActive": -1,
+        "shLoop": true,
+        "shHover": false,
+        "shActive": 1
+      }
+    }
+  }
+}

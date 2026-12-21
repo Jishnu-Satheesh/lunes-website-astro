@@ -1,0 +1,27 @@
+footer {
+  scrollY: 8669,
+  footerLive: 'true',
+  runtimeInFooter: true,
+  runtimeCount: 1,
+  canvasCount: 1,
+  mode: 'live',
+  journey: 'live'
+}
+bento {
+  scrollY: 7795,
+  footerLive: 'false',
+  runtimeInFooter: false,
+  runtimeCount: 1,
+  canvasCount: 1,
+  mode: 'live',
+  journey: 'live'
+}
+return {
+  scrollY: 8669,
+  footerLive: 'true',
+  runtimeInFooter: true,
+  runtimeCount: 1,
+  canvasCount: 1,
+  mode: 'live',
+  journey: 'live'
+}

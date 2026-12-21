@@ -23,13 +23,7 @@ export const PRIMARY_NAVIGATION: readonly NavigationItem[] = [
     plannedHref: '/#workflow',
     note: 'Inactive until the workflow section exists.',
   },
-  {
-    label: 'Pricing',
-    state: 'pending',
-    href: null,
-    plannedHref: '/pricing',
-    note: 'Inactive until the dedicated /pricing page exists.',
-  },
+  { label: 'Pricing', state: 'available', href: '/pricing' },
   {
     label: 'FAQ',
     state: 'pending',

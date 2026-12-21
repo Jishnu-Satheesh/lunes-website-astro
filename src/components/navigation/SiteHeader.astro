@@ -8,6 +8,8 @@ import {
   SCROLL_ENTER,
   SCROLL_EXIT,
 } from '../../lib/navigation/navigation';
+
+const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
 ---
 <div class="site-header-slot">
   <header
@@ -26,7 +28,7 @@ import {
         {PRIMARY_NAVIGATION.map((item) => (
           <li>
             {item.state === 'available' ? (
-              <a class="nav-link" href={item.href}>{item.label}</a>
+              <a class="nav-link" href={item.href} aria-current={onPricing && item.label === 'Pricing' ? 'page' : undefined}>{item.label}</a>
             ) : (
               <span class="nav-link is-pending" aria-disabled="true" data-destination-state="pending">
                 {item.label}<span class="sr-only"> (coming soon)</span>
@@ -60,7 +62,7 @@ import {
           {PRIMARY_NAVIGATION.map((item) => (
             <li>
               {item.state === 'available' ? (
-                <a class="mobile-link" href={item.href}>{item.label}</a>
+                <a class="mobile-link" href={item.href} aria-current={onPricing && item.label === 'Pricing' ? 'page' : undefined}>{item.label}</a>
               ) : (
                 <span class="mobile-link is-pending" aria-disabled="true" data-destination-state="pending">
                   {item.label}<span class="sr-only"> (coming soon)</span>
@@ -183,6 +185,7 @@ import {
   }
 
   .nav-link {
+    &[aria-current='page'] { color: var(--brand); font-weight: 650; }
     display: inline-flex;
     align-items: center;
     min-height: 44px;
@@ -246,6 +249,7 @@ import {
   }
 
   .mobile-link {
+    &[aria-current='page'] { color: var(--brand); font-weight: 650; }
     display: flex;
     align-items: center;
     min-height: 48px;

@@ -1,0 +1,90 @@
+$ astro check
+19:47:37 [types] Generated 153ms
+19:47:37 [check] Getting diagnostics for Astro files in /home/matrix/Documents/lunes-website...
+[96mdocs/evidence/task-009a/a-acceptance.mjs[0m:[93m291[0m:[93m13[0m - [93mwarning[0m[90m ts(6133): [0m't' is declared but its value is never read.
+
+[7m291[0m       const t = cap.tabs[0];
+[7m   [0m [93m            ~[0m
+[96mdocs/evidence/task-009a/a-acceptance.mjs[0m:[93m171[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'selectedBg' is declared but its value is never read.
+
+[7m171[0m   const selectedBg = parseRgb(selected.backgroundColor);
+[7m   [0m [93m        ~~~~~~~~~~[0m
+[96mdocs/evidence/task-009a/a-acceptance.mjs[0m:[93m159[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'canvas' is declared but its value is never read.
+
+[7m159[0m   const canvas = parseRgb(getComputedStyleColorFromCap(cap));
+[7m   [0m [93m        ~~~~~~[0m
+[96mdocs/evidence/task-009a/a-acceptance.mjs[0m:[93m153[0m:[93m10[0m - [93mwarning[0m[90m ts(6133): [0m'contrastReport' is declared but its value is never read.
+
+[7m153[0m function contrastReport(cap) {
+[7m   [0m [93m         ~~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-009a/c-benchmark.mjs[0m:[93m887[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'mobileCompleteWallMs' is declared but its value is never read.
+
+[7m887[0m   const mobileCompleteWallMs = Date.now() - mobileCompleteMark.t;
+[7m   [0m [93m        ~~~~~~~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-009a/c-benchmark.mjs[0m:[93m819[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'mobileWaitMark' is declared but its value is never read.
+
+[7m819[0m   const mobileWaitMark = await mark(page, 'mobile_wait_click');
+[7m   [0m [93m        ~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-009a/c-benchmark.mjs[0m:[93m719[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'resumePrepMark' is declared but its value is never read.
+
+[7m719[0m   const resumePrepMark = await mark(page, 'shared_pause_replay_prep');
+[7m   [0m [93m        ~~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-009a/c-hardware-probe.mjs[0m:[93m2[0m:[93m46[0m - [93mwarning[0m[90m ts(6133): [0m'sleep' is declared but its value is never read.
+
+[7m2[0m import { launchChrome, newPage, closeChrome, sleep } from './lib/cdp.mjs';
+[7m [0m [93m                                             ~~~~~[0m
+
+[96mdocs/evidence/task-010/cp03-browser-tests.mjs[0m:[93m512[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'fgRetainedIndex' is declared but its value is never read.
+
+[7m512[0m   const fgRetainedIndex = fgNext ? 1 : 0;
+[7m   [0m [93m        ~~~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp03-controller-tests.mjs[0m:[93m314[0m:[93m10[0m - [93mwarning[0m[90m ts(6133): [0m'maxActiveDuring' is declared but its value is never read.
+
+[7m314[0m function maxActiveDuring(env, cards, from, to, step = 10) {
+[7m   [0m [93m         ~~~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp05-validate.mjs[0m:[93m158[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'hopEventOrder' is declared but its value is never read.
+
+[7m158[0m   const hopEventOrder = ['feature-grid-arrival', 'feature-grid-idle'];
+[7m   [0m [93m        ~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp06-lifecycle.mjs[0m:[93m648[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'pausedCaptured' is declared but its value is never read.
+
+[7m648[0m   const pausedCaptured = await waitFor(page, `true`, 100);
+[7m   [0m [93m        ~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-010/cp06-lifecycle.mjs[0m:[93m448[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'waitLoopReduced' is declared but its value is never read.
+
+[7m448[0m   const waitLoopReduced = await waitFor(page, `document.querySelectorAll('[data-feature-grid-card].ember-active').length === 1 && document.querySelector('.bento').classList.contains('ember-loop-on')`, 3000);
+[7m   [0m [93m        ~~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-010/cp06-lifecycle.mjs[0m:[93m439[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'waitLoopOff' is declared but its value is never read.
+
+[7m439[0m   const waitLoopOff = await waitFor(page, `document.querySelectorAll('[data-feature-grid-card].ember-active').length === 1 && document.querySelector('.bento').classList.contains('ember-loop-on')`, 3000);
+[7m   [0m [93m        ~~~~~~~~~~~[0m
+[96mdocs/evidence/task-010/cp06-lifecycle.mjs[0m:[93m329[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'preFlight' is declared but its value is never read.
+
+[7m329[0m   const preFlight = await page.evaluate(stateExpr);
+[7m   [0m [93m        ~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp07-recording.mjs[0m:[93m6[0m:[93m54[0m - [93mwarning[0m[90m ts(6133): [0m'existsSync' is declared but its value is never read.
+
+[7m6[0m import { writeFileSync, mkdirSync, rmSync, statSync, existsSync } from 'node:fs';
+[7m [0m [93m                                                     ~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp07-responsive.mjs[0m:[93m4[0m:[93m25[0m - [93mwarning[0m[90m ts(6133): [0m'mkdirSync' is declared but its value is never read.
+
+[7m4[0m import { writeFileSync, mkdirSync } from 'node:fs';
+[7m [0m [93m                        ~~~~~~~~~[0m
+
+[96mdocs/evidence/task-011/followup-interactions.mjs[0m:[93m1[0m:[93m2413[0m - [93mwarning[0m[90m ts(6133): [0m'x' is declared but its value is never read.
+
+[7m1[0m import{writeFileSync}from'node:fs';import{launchChrome,closeChrome,newPage,sleep}from'../task-010/lib/cdp.mjs';await launchChrome(['--ignore-gpu-blocklist','--use-gl=angle','--use-angle=gl','--enable-gpu','--blink-settings=primaryPointerType=4,availablePointerTypes=4,primaryHoverType=2,availableHoverTypes=2']);const p=await newPage();await p.enableDomains();await p.setViewport(1440,900,{dpr:1,coarse:false});await p.navigate('http://127.0.0.1:4173/pricing/',100);const states=[];for(let i=0;i<35;i++){states.push(await p.evaluate(`(()=>({t:performance.now(),entry:document.querySelector('.plan-mascot')?.dataset.entry,live:document.querySelector('.plan-mascot')?.dataset.live,root:document.querySelector('.plan-mascot .lunes-runtime')?.dataset.mode,button:!!document.querySelector('.plan-mascot-interact')&&!document.querySelector('.plan-mascot-interact').hidden,entryHops:document.querySelector('.plan-mascot')?.dataset.pricingEntryHops,clickHops:document.querySelector('.plan-mascot')?.dataset.pricingClickHops}))()`));await sleep(100)}const rect=await p.evaluate(`(()=>{const r=document.querySelector('.plan-mascot').getBoundingClientRect();return{x:r.x,y:r.y,w:r.width,h:r.height}})()`);const shot=async name=>{const {data}=await p.send('Page.captureScreenshot',{format:'png',clip:{x:Math.max(0,rect.x-15),y:Math.max(0,rect.y-15),width:rect.w+30,height:rect.h+30,scale:1},captureBeyondViewport:true});writeFileSync(`docs/evidence/task-011/followup-${name}.png`,Buffer.from(data,'base64'))};await p.send('Input.dispatchMouseEvent',{type:'mouseMoved',x:rect.x+rect.w*.3,y:rect.y+rect.h*.5});await sleep(400);await shot('gaze-left');await p.send('Input.dispatchMouseEvent',{type:'mouseMoved',x:rect.x+rect.w*.7,y:rect.y+rect.h*.5});await sleep(400);await shot('gaze-right');await p.send('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,x:rect.x+rect.w*.5,y:rect.y+rect.h*.5});await p.send('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,x:rect.x+rect.w*.5,y:rect.y+rect.h*.5});await sleep(300);await shot('click-reaction');console.log('afterClick',await p.evaluate(`({entryHops:document.querySelector('.plan-mascot')?.dataset.pricingEntryHops,clickHops:document.querySelector('.plan-mascot')?.dataset.pricingClickHops})`));writeFileSync('docs/evidence/task-011/followup-interactions.json',JSON.stringify({states,rect},null,2));console.log(states.filter((x,i)=>i%5===0),rect);await p.close();await closeChrome();
+[7m [0m [93m                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ~[0m
+
+Result (111 files): 
+- 0 errors
+- 0 warnings
+- 18 hints
+

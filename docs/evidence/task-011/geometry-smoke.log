@@ -1,0 +1,92 @@
+[
+  {
+    width: 319,
+    overflow: 0,
+    cardGap: 94,
+    mascotClearance: -6.796875,
+    billingClearance: 503.3125,
+    planWidth: 279,
+    mascotWidth: 102.796875
+  },
+  {
+    width: 390,
+    overflow: 0,
+    cardGap: 94,
+    mascotClearance: -6.796875,
+    billingClearance: 483.171875,
+    planWidth: 350,
+    mascotWidth: 102.796875
+  },
+  {
+    width: 640,
+    overflow: 0,
+    cardGap: 94,
+    mascotClearance: -6.796875,
+    billingClearance: 483.171875,
+    planWidth: 600,
+    mascotWidth: 102.796875
+  },
+  {
+    width: 740,
+    overflow: 0,
+    cardGap: 94,
+    mascotClearance: -6.796875,
+    billingClearance: 483.171875,
+    planWidth: 700,
+    mascotWidth: 102.796875
+  },
+  {
+    width: 741,
+    overflow: 0,
+    cardGap: -509,
+    mascotClearance: -644.0625,
+    billingClearance: -117.0625,
+    planWidth: 220.328125,
+    mascotWidth: 137.0625
+  },
+  {
+    width: 768,
+    overflow: 0,
+    cardGap: -509,
+    mascotClearance: -644.0625,
+    billingClearance: -117.0625,
+    planWidth: 229.328125,
+    mascotWidth: 137.0625
+  },
+  {
+    width: 1000,
+    overflow: 0,
+    cardGap: -467.21875,
+    mascotClearance: -602.28125,
+    billingClearance: -117.0625,
+    planWidth: 306.671875,
+    mascotWidth: 137.0625
+  },
+  {
+    width: 1001,
+    overflow: 0,
+    cardGap: -477.25,
+    mascotClearance: -612.3125,
+    billingClearance: -117.0625,
+    planWidth: 289.625,
+    mascotWidth: 137.0625
+  },
+  {
+    width: 1440,
+    overflow: 0,
+    cardGap: -488.71875,
+    mascotClearance: -623.78125,
+    billingClearance: -117.0625,
+    planWidth: 362.671875,
+    mascotWidth: 137.0625
+  },
+  {
+    width: 1920,
+    overflow: 0,
+    cardGap: -488.71875,
+    mascotClearance: -623.78125,
+    billingClearance: -117.0625,
+    planWidth: 362.671875,
+    mascotWidth: 137.0625
+  }
+]

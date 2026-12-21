@@ -1,0 +1,7 @@
+pricing/ { paused: 'true', button: 'Resume motion', mascotCanvas: 0 }
+ {
+  paused: 'true',
+  button: 'Resume motion',
+  mascotCanvas: 0,
+  heroRunning: 'false'
+}

@@ -70,13 +70,6 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
     ></div>
   </Container>
 
-  <Button
-    variant="secondary"
-    class="hero-motion-toggle"
-    data-hero-motion-toggle
-    aria-pressed="false"
-    hidden
-  >Pause motion</Button>
 </section>
 
 <style lang="scss">
@@ -150,23 +143,6 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
     }
   }
 
-  .hero :global(.hero-motion-toggle.button) {
-    position: absolute;
-    right: var(--gutter);
-    bottom: 12px;
-    z-index: 2;
-    min-height: 44px;
-    padding: 6px 12px;
-    border-color: var(--control-line);
-    background-color: var(--surface);
-    color: var(--ink);
-    font-size: 13px;
-    line-height: 1.2;
-  }
-
-  .hero :global(.hero-motion-toggle.button[aria-pressed="true"]) {
-    background-color: var(--active-bg);
-  }
 
   :global(html[data-motion="off"]) .hero-cursor :global(.hero-cursor-ring),
   .hero[data-hero-motion-state="paused"] .hero-cursor :global(.hero-cursor-ring),
@@ -383,9 +359,6 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
       right: 12px;
     }
 
-    .hero :global(.hero-motion-toggle.button) {
-      bottom: 8px;
-    }
   }
 </style>
 
