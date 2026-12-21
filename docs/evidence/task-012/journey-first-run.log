@@ -1,0 +1,39 @@
+1440 900 { grid: 7923.46875, faq: 8685.375, ledge: 9243.03125 } {
+  y: 8595,
+  phase: 'faq-idle',
+  q: '1.0000',
+  depart: '1.0000',
+  hops: 1,
+  hop: 'settled',
+  visible: 'true',
+  attention: 'neutral',
+  clip: '',
+  clipBottom: '21.74',
+  runtime: 1,
+  canvas: 1,
+  footer: 'false',
+  suspended: 'false',
+  stage: { left: 193.468994140625, top: 540.708984375, width: 137.0625 },
+  ledge: { top: 648.03125, height: 16 },
+  anchor: { left: 193.46875, top: 540.28125, width: 137.0625 },
+  static: 'hidden',
+  tilt: ''
+}
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(reverse.phase.startsWith('feature-grid'))
+
+    at file:///home/matrix/Documents/lunes-website/docs/evidence/task-012/journey.mjs:15:184 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.13.0

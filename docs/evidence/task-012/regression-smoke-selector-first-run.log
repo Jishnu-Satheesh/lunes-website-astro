@@ -1,0 +1,64 @@
+how-state {
+  playing: {
+    howItWorks: '',
+    astroCidWkshis2o: '',
+    howReady: 'true',
+    howScenario: '1',
+    howStep: '0',
+    howCompleted: 'false',
+    howPlaying: 'true',
+    howIntent: 'true',
+    howSuspended: 'false',
+    howUserPaused: 'false',
+    howMode: 'expressive',
+    howSharedPaused: 'false',
+    howDocumentVisible: 'true',
+    howActiveStepVisible: 'true',
+    howWorkflowVisible: 'true',
+    howSequence: '1',
+    howState: 'playing',
+    howJourneyPhase: 'guide-arrival',
+    howJourneyLive: 'true',
+    howAutoplay: 'skipped'
+  },
+  paused: {
+    howItWorks: '',
+    astroCidWkshis2o: '',
+    howReady: 'true',
+    howScenario: '1',
+    howStep: '0',
+    howCompleted: 'false',
+    howPlaying: 'true',
+    howIntent: 'true',
+    howSuspended: 'false',
+    howUserPaused: 'false',
+    howMode: 'expressive',
+    howSharedPaused: 'false',
+    howDocumentVisible: 'true',
+    howActiveStepVisible: 'true',
+    howWorkflowVisible: 'true',
+    howSequence: '1',
+    howState: 'playing',
+    howJourneyPhase: 'guide-arrival',
+    howJourneyLive: 'true',
+    howAutoplay: 'skipped'
+  }
+}
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+'false' !== 'true'
+
+    at file:///home/matrix/Documents/lunes-website/docs/evidence/task-012/regression-smoke.mjs:8:455 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'false',
+  expected: 'true',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.13.0

@@ -1,0 +1,24 @@
+{
+  "changed": [
+    "src/lib/mascot/mascot-journey-controller.ts",
+    "src/lib/navigation/navigation.ts",
+    "src/pages/index.astro"
+  ],
+  "newSource": [
+    "src/components/sections/HomepageFaq.astro",
+    "src/lib/mascot/faq-adapter.ts",
+    "src/lib/motion/faq.ts"
+  ],
+  "missing": [],
+  "onlyApprovedFilesChanged": true,
+  "protectedUnchanged": true,
+  "canonicalMascotFiles": {
+    "public/mascot/lunes-mascot-v1.glb": "a27c8abc9cdc3915eab70fd67fa28bf191e757e95d442d065bddb5d9f94d0a7e",
+    "public/mascot/lunes-rig-v1.json": "e53d3ab8b95f2a2d79f2cdd5d1b189d1b4e98238e0f5c8d55fa62878dfb852db",
+    "public/mascot/lunes-fallback-256.png": "a5e184cbb008d388051682228ced5d2835158588ed7b29ac826150ab919117e7",
+    "public/mascot/lunes-clips-v1.json": "c5f9019d6becef687f839fb1b2640e011ade72031ee8270ccc934de762a51dd2",
+    "public/mascot/lunes-fallback-512.png": "5b0ecc509e2b4118e6789446e8b98c7f815a4009ab57816fcac1955e42a7c77d"
+  },
+  "reference": "af8a634863fa23ed37976dafc78e1c224470c45550707bf9e492fa8da8244d64",
+  "existingTrackedEvidenceUnchanged": true
+}

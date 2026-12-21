@@ -1,0 +1,28 @@
+✔ position mapping derives step, local elapsed and progress from authoritative total (3.443517ms)
+✔ eligible clock accumulates only while open and resets anchor at boundaries (0.664367ms)
+▶ frame-rate independent completion for 60/30/15/10/5/4 fps
+  ✔ 60fps (0.451591ms)
+  ✔ 30fps (0.356669ms)
+  ✔ 15fps (0.370306ms)
+  ✔ 10fps (0.231278ms)
+  ✔ 5fps (0.410545ms)
+  ✔ 4fps (0.422546ms)
+✔ frame-rate independent completion for 60/30/15/10/5/4 fps (9.671514ms)
+✔ irregular frame intervals preserve authoritative elapsed time and single events (0.962897ms)
+✔ long main-thread stalls and multiple crossed boundaries resolve final state once (0.683352ms)
+✔ pause during a delayed frame excludes post-pause time and resume uses a fresh interval (0.447653ms)
+✔ boundary crossing is resolved when closing an eligible interval at pause (0.378514ms)
+✔ hidden-document and offscreen suspension accumulate no elapsed time (0.472329ms)
+✔ mobile next-step visibility suspension stops at boundary and does not consume unseen time (0.831476ms)
+✔ rapid scenario replacement resets clock without residual time (0.480776ms)
+✔ manual step selection, completion and replay (0.758006ms)
+✔ reduced/off changes during playback stop static and never auto-resume on release (0.52115ms)
+✔ completed state holds and cannot emit another completion (0.37987ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 42.163859

@@ -23,6 +23,7 @@
 import type { MotionCoordinator } from '../motion/motion-coordinator';
 import type { MotionSnapshot } from '../motion/types';
 import type { ExpressionName, MascotEvent, MascotRuntime } from './runtime/index';
+import { getFaqAdapter, type FaqAdapter } from './faq-adapter';
 import { getGalleryAdapter } from './gallery-adapter';
 import { getProductTabsAdapter, type ProductTabsAdapter, type ProductTabsGeometry } from './product-tabs-adapter';
 import {
@@ -124,13 +125,14 @@ const DEPARTURE_LEFT_RAW = 0.72;
 
 type AnchorState = 'static' | 'loading' | 'live' | 'fallback' | 'runtime-fallback';
 type StartPhase = 'idle' | 'importing' | 'mounting' | 'blocked';
-type HopKind = 'hero' | 'arrival' | 'gallery' | 'card' | 'lens-arrival' | 'guide-arrival' | 'feature-grid-arrival';
+type HopKind = 'hero' | 'arrival' | 'gallery' | 'card' | 'lens-arrival' | 'guide-arrival' | 'feature-grid-arrival' | 'faq-arrival';
 type JourneyPhase = 'hero' | 'departure' | 'hidden' | 'arrival' | 'arrival-hop' | 'learn'
   | 'learn-departure' | 'gallery-hidden' | 'gallery-reveal' | 'gallery-arrival' | 'gallery' | 'card-hop'
   | 'lens-departure' | 'lens-hidden' | 'lens-reveal' | 'lens-arrival' | 'lens-idle'
   | 'guide-departure' | 'guide-hidden' | 'guide-reveal' | 'guide-arrival' | 'guide-idle'
-  | 'feature-grid-departure' | 'feature-grid-hidden' | 'feature-grid-reveal' | 'feature-grid-arrival' | 'feature-grid-idle';
-type JourneyZone = 'hero' | 'passage' | 'learn' | 'gallery' | 'lens' | 'guide' | 'feature-grid';
+  | 'feature-grid-departure' | 'feature-grid-hidden' | 'feature-grid-reveal' | 'feature-grid-arrival' | 'feature-grid-idle'
+  | 'faq-departure' | 'faq-hidden' | 'faq-reveal' | 'faq-arrival' | 'faq-idle' | 'footer';
+type JourneyZone = 'hero' | 'passage' | 'learn' | 'gallery' | 'lens' | 'guide' | 'feature-grid' | 'faq' | 'footer';
 type ClipSide = '' | 'top' | 'bottom' | 'none';
 
 function isLensPhase(phase: JourneyPhase | string | null): boolean {
@@ -266,6 +268,7 @@ export function createMascotJourneyController(
   const guideSection = document.querySelector<HTMLElement>('[data-how-it-works]');
   const featureGridSection = document.querySelector<HTMLElement>('[data-feature-grid]');
   const featureGridAnchor = document.querySelector<HTMLElement>('[data-feature-grid-anchor]');
+  const faqSection = document.querySelector<HTMLElement>('[data-home-faq]');
   const footerLandscape = document.querySelector<HTMLElement>('[data-landscape]');
   const journeyLayer = document.querySelector<HTMLElement>('[data-mascot-journey]');
   const journeyStage =
@@ -442,6 +445,14 @@ export function createMascotJourneyController(
   let featureGridArrivalBlinkRequested = false;
   let featureGridArrivalTimer = 0;
   let featureGridLean = 0;
+  let boundFaq: FaqAdapter | null = null;
+  let unsubscribeFaq: (() => void) | undefined;
+  let faqPreviousQ: number | null = null;
+  let faqPreviousScroll: number | null = null;
+  let faqArmed = false;
+  let faqHopSettled = true;
+  let faqHops = 0;
+
 
   // Host motion clock freezes for pause / hidden document so transient lens motion resumes cleanly.
   let motionClockFrozenAt: number | null = null;
@@ -701,6 +712,7 @@ export function createMascotJourneyController(
       guide.setMascotState(state);
       if (state !== 'live') guide.setJourneyState(null, false);
     }
+    getFaqAdapter()?.setMascotState(state);
     const featureGrid = getFeatureGridAdapter();
     if (featureGrid) {
       featureGrid.setMascotState(state);
@@ -765,6 +777,7 @@ export function createMascotJourneyController(
       (!!guideSection && inViewport(guideSection)) ||
       (!!featureGridSection && inViewport(featureGridSection)) ||
       (!!featureGridAnchor && inViewport(featureGridAnchor)) ||
+      (!!faqSection && inViewport(faqSection)) ||
       (!!footerLandscape && inViewport(footerLandscape));
   };
 
@@ -940,6 +953,8 @@ export function createMascotJourneyController(
       journeyRaf = 0;
     }
     resetArrivalCycleState();
+    getFaqAdapter()?.clearAttention();
+    faqPreviousQ = null; faqPreviousScroll = null; faqArmed = false; faqHopSettled = true; faqHops = 0;
     learnPointer = null;
     arrivalHops = 0;
     arrivalSettles = 0;
@@ -1376,6 +1391,17 @@ export function createMascotJourneyController(
       } else {
         expression = 'neutral';
       }
+    } else if (state.phase === 'faq-idle') {
+      const target = getFaqAdapter()?.getAttention();
+      expression = target ? 'curious' : 'neutral';
+      if (target && snapshot.motionMode === 'expressive') {
+        const vector = clampAttentionVector(
+          (target.x - window.scrollX - stageCenterX) / guideRadius,
+          -(target.y - window.scrollY - stageCenterY) / guideRadius,
+        );
+        attentionX = vector.x; attentionY = vector.y;
+        attentionModeOverride = 'host';
+      }
     } else {
       expression = 'neutral';
     }
@@ -1466,6 +1492,10 @@ export function createMascotJourneyController(
       featureGridArrivalHops += 1;
       syncFeatureGridCounts();
       setFeatureGridHopData('hopstart');
+    }
+    if (kind === 'faq-arrival') {
+      faqHops += 1;
+      setData(journeyLayer, 'mascotJourneyFaqHops', String(faqHops));
     }
     return ok;
   };
@@ -1879,6 +1909,23 @@ export function createMascotJourneyController(
       journeyState === null &&
       featureGridQ >= FEATURE_GRID_REVEAL_TRIGGER_Q;
 
+    const faqAdapter = getFaqAdapter();
+    const faqGeom = faqAdapter?.getGeometry();
+    const faqDepartureSpan = Math.max(130, layout.vh * .26);
+    const faqDepartureStart = featureGridGeom
+      ? featureGridGeom.destinationCardDocTop - layout.vh * .54 : Infinity;
+    const faqDepartureRaw = faqGeom && featureGridGeom
+      ? clamp((scrollY - faqDepartureStart) / faqDepartureSpan, 0, 1) : 0;
+    const faqDeparture = smoothstepValue(faqDepartureRaw);
+    const faqRevealStart = faqGeom
+      ? Math.max(faqGeom.sectionTop - layout.vh * .86, faqDepartureStart + faqDepartureSpan + 24) : Infinity;
+    // Ledge must be on screen at settle, including tall desktop viewports.
+    const faqRevealSpan = faqGeom
+      ? Math.max(125, layout.vh * .53, faqGeom.ledgeY - layout.vh * .91 - faqRevealStart) : 1;
+    const faqQ = smoothstepValue((scrollY - faqRevealStart) / faqRevealSpan);
+    const faqPlaced = !!faqGeom && !!featureGridGeom && faqDepartureRaw > .0001;
+    const footerOwns = !!faqGeom && faqPlaced && faqGeom.footerTop < scrollY + layout.vh && faqGeom.footerBottom > scrollY;
+
     let side = layout.side;
     const heroAnchorLeft = layout.heroAnchorDocLeft;
     const heroAnchorTop = layout.heroAnchorDocTop;
@@ -2120,7 +2167,7 @@ export function createMascotJourneyController(
     // transfer while hidden, then reveal from above the actual destination
     // card top (Card 04 desktop, first card tablet/mobile). The live framing
     // keeps the approved 96px/72px visible silhouette width.
-    const featureGridPlaced = featureGridCorridor && !!featureGridGeom;
+    const featureGridPlaced = featureGridCorridor && !!featureGridGeom && !faqPlaced;
     if (featureGridPlaced && featureGridGeom) {
       clipTop = 0;
       clipBottom = 0;
@@ -2173,6 +2220,32 @@ export function createMascotJourneyController(
         clipBottom = 0;
         clipSide = 'none';
       }
+    }
+
+    if (faqPlaced && faqGeom && featureGridGeom) {
+      clipTop = 0; clipBottom = 0; visible = true;
+      side = faqGeom.side;
+      stageLeft = faqGeom.anchorLeft;
+      stageTop = faqGeom.ledgeY - side * GROUND_FRACTION_FROM_TOP;
+      plane = faqGeom.ledgeY;
+      clipSide = 'bottom';
+      if (footerOwns) {
+        phaseNow = 'footer'; visible = false;
+      } else if (faqDepartureRaw < 1) {
+        phaseNow = 'faq-departure';
+        side = featureGridGeom.anchorVisibleWidth / NEUTRAL_VISIBLE_FRACTION;
+        stageLeft = featureGridGeom.anchorDocLeft - (side - featureGridGeom.anchorWidth) / 2;
+        stageTop = featureGridGeom.anchorDocTop - featureGridGeom.anchorWidth * GUIDE_STAGE_TOP_FACTOR + faqDeparture * side * 1.12;
+        plane = featureGridGeom.destinationCardDocTop;
+      } else if (faqQ > 0) {
+        phaseNow = 'faq-reveal';
+        stageTop += (1 - faqQ) * side;
+      } else {
+        phaseNow = 'faq-hidden'; visible = false;
+        stageLeft = OFFSCREEN_STAGE_X - side; stageTop = 0; plane = null;
+      }
+      clipBottom = plane === null ? side : clamp(stageTop + side - plane, 0, side);
+      if (clipBottom >= side - .1) visible = false;
     }
 
     // Move/place the stage before any runtime reset or arrival hop trigger so
@@ -2917,6 +2990,55 @@ export function createMascotJourneyController(
       }
     }
 
+    if (faqPlaced && faqGeom) {
+      if (activeHopKind && activeHopKind !== 'faq-arrival') resetRuntimeNow = true;
+      if (featureGridArrivalPending || (featureGridArrivalStarted && !featureGridArrivalSettled)) {
+        // FAQ takes ownership of the outgoing grid presentation. Consume its
+        // interrupted arrival epoch so reversing cannot wait for a canceled hop.
+        resetFeatureGridArrivalCycle(false);
+        resetFeatureGridTransient();
+        setFeatureGridHopData('suppressed');
+      }
+      const forward = faqPreviousScroll !== null && scrollY > faqPreviousScroll && scrollY - faqPreviousScroll < layout.vh * 1.2;
+      if (faqPreviousQ === null) faqArmed = faqQ < .995;
+      if (faqQ < .82) {
+        faqArmed = true;
+        if (activeHopKind === 'faq-arrival') resetRuntimeNow = true;
+        faqHopSettled = true;
+      }
+      if (footerOwns) {
+        faqArmed = false; faqHopSettled = true; faqAdapter?.clearAttention();
+        if (!snapshot.paused) { applyAttentionDesired(instance, null, 0, 0, 'neutral'); applyExpression(instance, 'neutral'); }
+        if (activeHopKind === 'faq-arrival') resetRuntimeNow = true;
+      } else if (faqDepartureRaw >= 1 && faqQ >= .995) {
+        if (faqArmed) {
+          // Real forward crossing only. Direct hash/restoration/large jumps settle.
+          faqArmed = false;
+          if (forward && faqPreviousQ !== null && faqPreviousQ < .995 && expressive && playing && runtimeLiveNow && !runtimeSuspendedNow && visible && snapshot.documentVisible && !document.hidden) {
+            if (resetRuntimeNow) { resetLiveRuntimeState(instance); resetRuntimeNow = false; }
+            faqHopSettled = !requestHop(instance, 'faq-arrival');
+          } else faqHopSettled = true;
+        }
+        phaseNow = activeHopKind === 'faq-arrival' && !faqHopSettled ? 'faq-arrival' : 'faq-idle';
+      }
+      if (phaseNow === 'faq-idle' && expressive && playing && visible) {
+        const target = faqAdapter?.getAttention();
+        if (target) {
+          const elapsed = clamp((now - target.startedAt) / 650, 0, 1);
+          tilt = Math.sign(target.x - (stageLeft + side/2)) * 4 * Math.sin(Math.PI * elapsed);
+          scheduleJourney();
+        }
+      } else faqAdapter?.clearAttention();
+    } else {
+      if (activeHopKind === 'faq-arrival') resetRuntimeNow = true;
+      faqArmed = true; faqHopSettled = true;
+      faqAdapter?.clearAttention();
+    }
+    faqPreviousQ = faqQ; faqPreviousScroll = scrollY;
+    setData(journeyLayer, 'mascotJourneyFaqQ', faqQ.toFixed(4));
+    setData(journeyLayer, 'mascotJourneyFaqDeparture', faqDeparture.toFixed(4));
+    setData(journeyLayer, 'mascotJourneyFaqHops', String(faqHops));
+
     if (resetRuntimeNow) {
       resetRuntimeNow = false;
       if (runtime === instance && instance.getMode() === 'live') {
@@ -3082,7 +3204,9 @@ export function createMascotJourneyController(
     const featureGridDepartureSizing =
       featureGridPlaced && phaseNow === 'feature-grid-departure';
     syncRuntimeVisibleWidth(
-      featureGridSizing
+      faqPlaced && faqGeom
+        ? (phaseNow === 'faq-departure' ? featureGridGeom!.anchorVisibleWidth : faqGeom.visibleWidth)
+        : featureGridSizing
         ? (featureGridGeom?.anchorVisibleWidth ?? layout.heroWidth)
         : featureGridDepartureSizing
           ? (guideGeom?.guideVisibleWidth ?? layout.heroWidth)
@@ -3109,6 +3233,7 @@ export function createMascotJourneyController(
     lensAdapter?.setJourneyState(phaseNow, runtimeLiveNow);
     guideAdapter?.setJourneyState(phaseNow, runtimeLiveNow);
     featureGridAdapter?.setJourneyState(phaseNow, runtimeLiveNow);
+    faqAdapter?.setJourneyState(phaseNow, runtimeLiveNow);
     // Keep the stage geometrically clipped to the occluding edge and hidden
     // during the offscreen suspended passage.
     const showStage =
@@ -3116,14 +3241,14 @@ export function createMascotJourneyController(
       phaseNow !== 'hidden' &&
       phaseNow !== 'lens-hidden' &&
       phaseNow !== 'guide-hidden' &&
-      phaseNow !== 'feature-grid-hidden';
+      phaseNow !== 'feature-grid-hidden' && phaseNow !== 'faq-hidden' && phaseNow !== 'footer';
     journeyStage.style.clipPath = `inset(${roundPx(clipTop)}px 0px ${roundPx(clipBottom)}px 0px)`;
     journeyStage.style.visibility = showStage ? 'visible' : 'hidden';
 
     const lensPhase = isLensPhase(phaseNow);
     const guidePhase = isGuidePhase(phaseNow);
     const featureGridPhase = isFeatureGridPhase(phaseNow);
-    const zone: JourneyZone = featureGridPhase
+    const zone: JourneyZone = phaseNow === 'footer' ? 'footer' : faqPlaced ? 'faq' : featureGridPhase
       ? 'feature-grid'
       : guidePhase
         ? 'guide'
@@ -3485,6 +3610,7 @@ export function createMascotJourneyController(
         if (activeHopKind === 'lens-arrival') setLensHopData('hopstart');
         if (activeHopKind === 'guide-arrival') setGuideHopData('hopstart');
         if (activeHopKind === 'feature-grid-arrival') setFeatureGridHopData('hopstart');
+        if (activeHopKind === 'faq-arrival') setData(journeyLayer, 'mascotJourneyFaqHop', 'hopstart');
         break;
       }
       case 'takeoff': {
@@ -3492,6 +3618,7 @@ export function createMascotJourneyController(
         if (activeHopKind === 'lens-arrival') setLensHopData('takeoff');
         if (activeHopKind === 'guide-arrival') setGuideHopData('takeoff');
         if (activeHopKind === 'feature-grid-arrival') setFeatureGridHopData('takeoff');
+        if (activeHopKind === 'faq-arrival') setData(journeyLayer, 'mascotJourneyFaqHop', 'takeoff');
         break;
       }
       case 'apex': {
@@ -3499,6 +3626,7 @@ export function createMascotJourneyController(
         if (activeHopKind === 'lens-arrival') setLensHopData('apex');
         if (activeHopKind === 'guide-arrival') setGuideHopData('apex');
         if (activeHopKind === 'feature-grid-arrival') setFeatureGridHopData('apex');
+        if (activeHopKind === 'faq-arrival') setData(journeyLayer, 'mascotJourneyFaqHop', 'apex');
         break;
       }
       case 'landing': {
@@ -3506,6 +3634,7 @@ export function createMascotJourneyController(
         if (activeHopKind === 'lens-arrival') setLensHopData('landing');
         if (activeHopKind === 'guide-arrival') setGuideHopData('landing');
         if (activeHopKind === 'feature-grid-arrival') setFeatureGridHopData('landing');
+        if (activeHopKind === 'faq-arrival') setData(journeyLayer, 'mascotJourneyFaqHop', 'landing');
         handleLanding(instance, eventGeneration);
         break;
       }
@@ -3553,6 +3682,10 @@ export function createMascotJourneyController(
             }
             scheduleJourney();
           }
+        } else if (kind === 'faq-arrival') {
+          faqHopSettled = true;
+          setData(journeyLayer, 'mascotJourneyFaqHop', 'settled');
+          scheduleJourney();
         } else if (kind === 'gallery' || kind === 'card') {
           instance.requestBlink('both');
           if (kind === 'gallery') {
@@ -3916,6 +4049,7 @@ export function createMascotJourneyController(
   const invalidateResponsiveAdapters = (): void => {
     getHowItWorksAdapter()?.invalidateGeometry();
     getFeatureGridAdapter()?.invalidateGeometry();
+    getFaqAdapter()?.invalidateGeometry();
   };
 
   const onWindowResize = (): void => {
@@ -3923,6 +4057,8 @@ export function createMascotJourneyController(
     invalidateResponsiveAdapters();
     geometryDirty = true;
     syncDevicePixelRatio();
+    if (activeHopKind === 'faq-arrival' && runtime) { resetLiveRuntimeState(runtime); faqHopSettled = true; faqArmed = false; }
+    getFaqAdapter()?.clearAttention();
     scheduleJourney();
   };
 
@@ -4273,6 +4409,20 @@ export function createMascotJourneyController(
   };
   bindFeatureGrid();
   window.addEventListener('lunes:feature-grid-ready', bindFeatureGrid);
+  const bindFaq = (): void => {
+    const adapter = getFaqAdapter();
+    if (!adapter || adapter === boundFaq) return;
+    unsubscribeFaq?.(); boundFaq = adapter;
+    adapter.setMascotState(currentAnchorState);
+    unsubscribeFaq = adapter.subscribe(type => {
+      if (disposed) return;
+      if (type === 'geometry') geometryDirty = true;
+      scheduleJourney();
+    });
+    geometryDirty = true; scheduleJourney();
+  };
+  bindFaq();
+  window.addEventListener('lunes:faq-ready', bindFaq);
   for (const type of pointerEvents) galleryHost?.addEventListener(type, onGalleryPointer, { passive: true });
   for (const type of pointerEvents) shift.addEventListener(type, onShiftPointer, { passive: true });
   for (const type of pointerEvents) lensSection?.addEventListener(type, onLensPointer, { passive: true });
@@ -4319,6 +4469,9 @@ export function createMascotJourneyController(
     dispose(): void {
       if (disposed) return;
       disposed = true;
+      unsubscribeFaq?.(); boundFaq = null;
+      window.removeEventListener('lunes:faq-ready', bindFaq);
+      getFaqAdapter()?.clearAttention();
       unsubscribeGallery?.();
       unsubscribeProductTabs?.();
       unsubscribeHowItWorks?.();

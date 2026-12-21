@@ -1,0 +1,42 @@
+[
+  {
+    "width": 1440,
+    "before": {
+      "pricingActive": 2,
+      "footerFaq": "#pricing-faq",
+      "faq": 2
+    },
+    "destination": {
+      "route": "/",
+      "hash": "#faq",
+      "top": 90.375,
+      "headerBottom": 74.15521335601807,
+      "open": 0,
+      "menu": "false"
+    },
+    "backForward": true,
+    "samePage": true,
+    "menuChecks": true,
+    "hysteresis": true
+  },
+  {
+    "width": 390,
+    "before": {
+      "pricingActive": 2,
+      "footerFaq": "#pricing-faq",
+      "faq": 2
+    },
+    "destination": {
+      "route": "/",
+      "hash": "#faq",
+      "top": 90.484375,
+      "headerBottom": 64,
+      "open": 0,
+      "menu": "false"
+    },
+    "backForward": true,
+    "samePage": true,
+    "menuChecks": true,
+    "hysteresis": true
+  }
+]

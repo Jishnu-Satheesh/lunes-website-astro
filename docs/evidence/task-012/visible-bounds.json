@@ -1,0 +1,47 @@
+[
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "thresholdedOrangeBounds": [
+      215,
+      564,
+      308,
+      655
+    ],
+    "widthCssPx": 94,
+    "bottomOffsetFromLedgeCenterPx": -1.03125,
+    "method": "Threshold of orange silhouette in actual arrival screenshot, DPR1. Excludes antialias fringe/black details; approximate image-space check; animated neutral breath may vary silhouette."
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "thresholdedOrangeBounds": [
+      287,
+      343,
+      358,
+      412
+    ],
+    "widthCssPx": 72,
+    "bottomOffsetFromLedgeCenterPx": -0.546875,
+    "method": "Threshold of orange silhouette in actual arrival screenshot, DPR1. Excludes antialias fringe/black details; approximate image-space check; animated neutral breath may vary silhouette."
+  },
+  {
+    "viewport": [
+      1440,
+      1400
+    ],
+    "thresholdedOrangeBounds": [
+      215,
+      661,
+      308,
+      753
+    ],
+    "widthCssPx": 94,
+    "bottomOffsetFromLedgeCenterPx": -1.03125,
+    "method": "Threshold of orange silhouette in actual arrival screenshot, DPR1. Excludes antialias fringe/black details; approximate image-space check; animated neutral breath may vary silhouette."
+  }
+]

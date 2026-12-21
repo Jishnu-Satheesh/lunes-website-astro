@@ -1,0 +1,47 @@
+{
+  ".html": {
+    "baselineBytes": 80454,
+    "finalBytes": 87662,
+    "deltaBytes": 7208
+  },
+  ".js": {
+    "baselineBytes": 818910,
+    "finalBytes": 827467,
+    "deltaBytes": 8557
+  },
+  ".css": {
+    "baselineBytes": 80411,
+    "finalBytes": 86091,
+    "deltaBytes": 5680
+  },
+  ".glb": {
+    "baselineBytes": 1343720,
+    "finalBytes": 1343720,
+    "deltaBytes": 0
+  },
+  ".json": {
+    "baselineBytes": 635597,
+    "finalBytes": 635597,
+    "deltaBytes": 0
+  },
+  ".woff2": {
+    "baselineBytes": 108872,
+    "finalBytes": 108872,
+    "deltaBytes": 0
+  },
+  ".png": {
+    "baselineBytes": 158912,
+    "finalBytes": 158912,
+    "deltaBytes": 0
+  },
+  "homeHtml": {
+    "baselineBytes": 56895,
+    "finalBytes": 64353,
+    "deltaBytes": 7458
+  },
+  "currentGzip": {
+    ".js": 219767,
+    ".css": 17501,
+    ".html": 15072
+  }
+}

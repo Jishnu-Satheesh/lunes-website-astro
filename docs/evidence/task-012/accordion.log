@@ -1,0 +1,6 @@
+keyboard-before {
+  active: '<summary data-astro-cid-nklnew3l=""><span data-astro-cid-nklnew3l="">Where can I learn about plans and billing?</span><span class="faq-disclosure" aria-hidden="true" data-astro-cid-nklnew3l=""><svg width="16" height="16" viewBox="0 0 24 24" data-astro-cid-nklnew3l=""><path d="M5 12h14" data-astro-cid-nklnew3l=""></path><path class="faq-vertical" d="M12 5v14" data-astro-cid-nklnew3l=""></path></svg></span></summary>',
+  focus: true,
+  hidden: false
+}
+PASS 38 checks

@@ -1,0 +1,2508 @@
+{
+  "matrix": [
+    {
+      "initial": {
+        "width": 319,
+        "theme": "light",
+        "overflow": 0,
+        "columns": "279px",
+        "stagePosition": "relative",
+        "anchor": {
+          "left": 15.6015625,
+          "right": 118.3984375,
+          "top": 428.453125,
+          "bottom": 531.25
+        },
+        "ledge": {
+          "left": 20,
+          "right": 114,
+          "top": 508.953125
+        },
+        "link": {
+          "right": 194.828125,
+          "bottom": 421.953125
+        },
+        "description": {
+          "right": 299,
+          "bottom": 367.953125
+        },
+        "headerBottom": 68.44644165039062,
+        "sectionTop": 89.890625
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 245.65625,
+          "summary": 64,
+          "answerBottom": 789.609375,
+          "cardBottom": 790.609375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 268.75,
+          "summary": 64,
+          "answerBottom": 888.703125,
+          "cardBottom": 889.703125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 245.65625,
+          "summary": 64,
+          "answerBottom": 941.609375,
+          "cardBottom": 942.609375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 275.9375,
+          "summary": 71.1875,
+          "answerBottom": 1047.890625,
+          "cardBottom": 1048.890625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 1061.796875,
+          "cardBottom": 1062.796875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 252.84375,
+          "summary": 71.1875,
+          "answerBottom": 1191.171875,
+          "cardBottom": 1192.171875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 252.84375,
+          "summary": 71.1875,
+          "answerBottom": 1274.359375,
+          "cardBottom": 1275.359375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 1311.359375,
+          "cardBottom": 1312.359375,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 319,
+        "theme": "dark",
+        "overflow": 0,
+        "columns": "279px",
+        "stagePosition": "relative",
+        "anchor": {
+          "left": 15.6015625,
+          "right": 118.3984375,
+          "top": 428.453125,
+          "bottom": 531.25
+        },
+        "ledge": {
+          "left": 20,
+          "right": 114,
+          "top": 508.953125
+        },
+        "link": {
+          "right": 194.828125,
+          "bottom": 421.953125
+        },
+        "description": {
+          "right": 299,
+          "bottom": 367.953125
+        },
+        "headerBottom": 68,
+        "sectionTop": 89.890625
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 245.65625,
+          "summary": 64,
+          "answerBottom": 789.609375,
+          "cardBottom": 790.609375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 268.75,
+          "summary": 64,
+          "answerBottom": 888.703125,
+          "cardBottom": 889.703125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 245.65625,
+          "summary": 64,
+          "answerBottom": 941.609375,
+          "cardBottom": 942.609375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 275.9375,
+          "summary": 71.1875,
+          "answerBottom": 1047.890625,
+          "cardBottom": 1048.890625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 1061.796875,
+          "cardBottom": 1062.796875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 252.84375,
+          "summary": 71.1875,
+          "answerBottom": 1191.171875,
+          "cardBottom": 1192.171875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 252.84375,
+          "summary": 71.1875,
+          "answerBottom": 1274.359375,
+          "cardBottom": 1275.359375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 1311.359375,
+          "cardBottom": 1312.359375,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 360,
+        "theme": "light",
+        "overflow": 0,
+        "columns": "320px",
+        "stagePosition": "relative",
+        "anchor": {
+          "left": 15.6015625,
+          "right": 118.3984375,
+          "top": 404.25,
+          "bottom": 507.046875
+        },
+        "ledge": {
+          "left": 20,
+          "right": 114,
+          "top": 484.75
+        },
+        "link": {
+          "right": 194.828125,
+          "bottom": 397.75
+        },
+        "description": {
+          "right": 340,
+          "bottom": 343.75
+        },
+        "headerBottom": 68,
+        "sectionTop": 89.6875
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 742.3125,
+          "cardBottom": 743.3125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 818.3125,
+          "cardBottom": 819.3125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 894.3125,
+          "cardBottom": 895.3125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 252.84375,
+          "summary": 71.1875,
+          "answerBottom": 1000.59375,
+          "cardBottom": 1001.59375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 1037.59375,
+          "cardBottom": 1038.59375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 229.75,
+          "summary": 71.1875,
+          "answerBottom": 1143.875,
+          "cardBottom": 1144.875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 252.84375,
+          "summary": 71.1875,
+          "answerBottom": 1250.15625,
+          "cardBottom": 1251.15625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 1287.15625,
+          "cardBottom": 1288.15625,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 360,
+        "theme": "dark",
+        "overflow": 0,
+        "columns": "320px",
+        "stagePosition": "relative",
+        "anchor": {
+          "left": 15.6015625,
+          "right": 118.3984375,
+          "top": 404.25,
+          "bottom": 507.046875
+        },
+        "ledge": {
+          "left": 20,
+          "right": 114,
+          "top": 484.75
+        },
+        "link": {
+          "right": 194.828125,
+          "bottom": 397.75
+        },
+        "description": {
+          "right": 340,
+          "bottom": 343.75
+        },
+        "headerBottom": 68,
+        "sectionTop": 89.6875
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 742.3125,
+          "cardBottom": 743.3125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 818.3125,
+          "cardBottom": 819.3125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 894.3125,
+          "cardBottom": 895.3125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 252.84375,
+          "summary": 71.1875,
+          "answerBottom": 1000.59375,
+          "cardBottom": 1001.59375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 1037.59375,
+          "cardBottom": 1038.59375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 229.75,
+          "summary": 71.1875,
+          "answerBottom": 1143.875,
+          "cardBottom": 1144.875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 252.84375,
+          "summary": 71.1875,
+          "answerBottom": 1250.15625,
+          "cardBottom": 1251.15625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 1287.15625,
+          "cardBottom": 1288.15625,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 361,
+        "theme": "light",
+        "overflow": 0,
+        "columns": "321px",
+        "stagePosition": "absolute",
+        "anchor": {
+          "left": 242.6015625,
+          "right": 345.3984375,
+          "top": 360.6875,
+          "bottom": 463.484375
+        },
+        "ledge": {
+          "left": 247,
+          "right": 341,
+          "top": 441.1875
+        },
+        "link": {
+          "right": 194.828125,
+          "bottom": 457.1875
+        },
+        "description": {
+          "right": 236,
+          "bottom": 403.1875
+        },
+        "headerBottom": 68,
+        "sectionTop": 89.9375
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 710.75,
+          "cardBottom": 711.75,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 786.75,
+          "cardBottom": 787.75,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 862.75,
+          "cardBottom": 863.75,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 252.84375,
+          "summary": 71.1875,
+          "answerBottom": 969.03125,
+          "cardBottom": 970.03125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 1006.03125,
+          "cardBottom": 1007.03125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 229.75,
+          "summary": 71.1875,
+          "answerBottom": 1112.3125,
+          "cardBottom": 1113.3125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 229.75,
+          "summary": 71.1875,
+          "answerBottom": 1195.5,
+          "cardBottom": 1196.5,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 1255.59375,
+          "cardBottom": 1256.59375,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 361,
+        "theme": "dark",
+        "overflow": 0,
+        "columns": "321px",
+        "stagePosition": "absolute",
+        "anchor": {
+          "left": 242.6015625,
+          "right": 345.3984375,
+          "top": 360.6875,
+          "bottom": 463.484375
+        },
+        "ledge": {
+          "left": 247,
+          "right": 341,
+          "top": 441.1875
+        },
+        "link": {
+          "right": 194.828125,
+          "bottom": 457.1875
+        },
+        "description": {
+          "right": 236,
+          "bottom": 403.1875
+        },
+        "headerBottom": 68,
+        "sectionTop": 89.9375
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 710.75,
+          "cardBottom": 711.75,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 786.75,
+          "cardBottom": 787.75,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 862.75,
+          "cardBottom": 863.75,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 252.84375,
+          "summary": 71.1875,
+          "answerBottom": 969.03125,
+          "cardBottom": 970.03125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 1006.03125,
+          "cardBottom": 1007.03125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 229.75,
+          "summary": 71.1875,
+          "answerBottom": 1112.3125,
+          "cardBottom": 1113.3125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 229.75,
+          "summary": 71.1875,
+          "answerBottom": 1195.5,
+          "cardBottom": 1196.5,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 1255.59375,
+          "cardBottom": 1256.59375,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 390,
+        "theme": "light",
+        "overflow": 0,
+        "columns": "350px",
+        "stagePosition": "absolute",
+        "anchor": {
+          "left": 271.6015625,
+          "right": 374.3984375,
+          "top": 326.046875,
+          "bottom": 428.84375
+        },
+        "ledge": {
+          "left": 276,
+          "right": 370,
+          "top": 406.546875
+        },
+        "link": {
+          "right": 194.828125,
+          "bottom": 422.546875
+        },
+        "description": {
+          "right": 265,
+          "bottom": 368.546875
+        },
+        "headerBottom": 68,
+        "sectionTop": 90.484375
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 676.109375,
+          "cardBottom": 677.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 752.109375,
+          "cardBottom": 753.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 199.46875,
+          "summary": 64,
+          "answerBottom": 805.015625,
+          "cardBottom": 806.015625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 229.75,
+          "summary": 71.1875,
+          "answerBottom": 911.296875,
+          "cardBottom": 912.296875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 971.390625,
+          "cardBottom": 972.390625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 1054.578125,
+          "cardBottom": 1055.578125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 229.75,
+          "summary": 71.1875,
+          "answerBottom": 1160.859375,
+          "cardBottom": 1161.859375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 176.375,
+          "summary": 64,
+          "answerBottom": 1190.671875,
+          "cardBottom": 1191.671875,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 390,
+        "theme": "dark",
+        "overflow": 0,
+        "columns": "350px",
+        "stagePosition": "absolute",
+        "anchor": {
+          "left": 271.6015625,
+          "right": 374.3984375,
+          "top": 326.046875,
+          "bottom": 428.84375
+        },
+        "ledge": {
+          "left": 276,
+          "right": 370,
+          "top": 406.546875
+        },
+        "link": {
+          "right": 194.828125,
+          "bottom": 422.546875
+        },
+        "description": {
+          "right": 265,
+          "bottom": 368.546875
+        },
+        "headerBottom": 68,
+        "sectionTop": 90.484375
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 676.109375,
+          "cardBottom": 677.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 222.5625,
+          "summary": 64,
+          "answerBottom": 752.109375,
+          "cardBottom": 753.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 199.46875,
+          "summary": 64,
+          "answerBottom": 805.015625,
+          "cardBottom": 806.015625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 229.75,
+          "summary": 71.1875,
+          "answerBottom": 911.296875,
+          "cardBottom": 912.296875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 971.390625,
+          "cardBottom": 972.390625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 206.65625,
+          "summary": 71.1875,
+          "answerBottom": 1054.578125,
+          "cardBottom": 1055.578125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 229.75,
+          "summary": 71.1875,
+          "answerBottom": 1160.859375,
+          "cardBottom": 1161.859375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 176.375,
+          "summary": 64,
+          "answerBottom": 1190.671875,
+          "cardBottom": 1191.671875,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 768,
+        "theme": "light",
+        "overflow": 0,
+        "columns": "728px",
+        "stagePosition": "absolute",
+        "anchor": {
+          "left": 649.6015625,
+          "right": 752.3984375,
+          "top": 336.328125,
+          "bottom": 439.125
+        },
+        "ledge": {
+          "left": 654,
+          "right": 748,
+          "top": 416.828125
+        },
+        "link": {
+          "right": 194.828125,
+          "bottom": 432.828125
+        },
+        "description": {
+          "right": 360,
+          "bottom": 378.828125
+        },
+        "headerBottom": 73.53794860839844,
+        "sectionTop": 89.546875
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 617.109375,
+          "cardBottom": 618.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 693.109375,
+          "cardBottom": 694.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 769.109375,
+          "cardBottom": 770.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 845.109375,
+          "cardBottom": 846.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 130.1875,
+          "summary": 64,
+          "answerBottom": 898.015625,
+          "cardBottom": 899.015625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 997.109375,
+          "cardBottom": 998.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 1073.109375,
+          "cardBottom": 1074.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 130.1875,
+          "summary": 64,
+          "answerBottom": 1126.015625,
+          "cardBottom": 1127.015625,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 768,
+        "theme": "dark",
+        "overflow": 0,
+        "columns": "728px",
+        "stagePosition": "absolute",
+        "anchor": {
+          "left": 649.6015625,
+          "right": 752.3984375,
+          "top": 336.328125,
+          "bottom": 439.125
+        },
+        "ledge": {
+          "left": 654,
+          "right": 748,
+          "top": 416.828125
+        },
+        "link": {
+          "right": 194.828125,
+          "bottom": 432.828125
+        },
+        "description": {
+          "right": 360,
+          "bottom": 378.828125
+        },
+        "headerBottom": 74,
+        "sectionTop": 89.546875
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 617.109375,
+          "cardBottom": 618.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 693.109375,
+          "cardBottom": 694.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 769.109375,
+          "cardBottom": 770.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 845.109375,
+          "cardBottom": 846.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 130.1875,
+          "summary": 64,
+          "answerBottom": 898.015625,
+          "cardBottom": 899.015625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 997.109375,
+          "cardBottom": 998.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 1073.109375,
+          "cardBottom": 1074.109375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 130.1875,
+          "summary": 64,
+          "answerBottom": 1126.015625,
+          "cardBottom": 1127.015625,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 820,
+        "theme": "light",
+        "overflow": 0,
+        "columns": "780px",
+        "stagePosition": "absolute",
+        "anchor": {
+          "left": 701.6015625,
+          "right": 804.3984375,
+          "top": 337.15625,
+          "bottom": 439.953125
+        },
+        "ledge": {
+          "left": 706,
+          "right": 800,
+          "top": 417.65625
+        },
+        "link": {
+          "right": 194.828125,
+          "bottom": 433.65625
+        },
+        "description": {
+          "right": 360,
+          "bottom": 379.65625
+        },
+        "headerBottom": 74,
+        "sectionTop": 90.375
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 617.9375,
+          "cardBottom": 618.9375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 693.9375,
+          "cardBottom": 694.9375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 130.1875,
+          "summary": 64,
+          "answerBottom": 746.84375,
+          "cardBottom": 747.84375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 845.9375,
+          "cardBottom": 846.9375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 130.1875,
+          "summary": 64,
+          "answerBottom": 898.84375,
+          "cardBottom": 899.84375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 130.1875,
+          "summary": 64,
+          "answerBottom": 974.84375,
+          "cardBottom": 975.84375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 1073.9375,
+          "cardBottom": 1074.9375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 130.1875,
+          "summary": 64,
+          "answerBottom": 1126.84375,
+          "cardBottom": 1127.84375,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 820,
+        "theme": "dark",
+        "overflow": 0,
+        "columns": "780px",
+        "stagePosition": "absolute",
+        "anchor": {
+          "left": 701.6015625,
+          "right": 804.3984375,
+          "top": 337.15625,
+          "bottom": 439.953125
+        },
+        "ledge": {
+          "left": 706,
+          "right": 800,
+          "top": 417.65625
+        },
+        "link": {
+          "right": 194.828125,
+          "bottom": 433.65625
+        },
+        "description": {
+          "right": 360,
+          "bottom": 379.65625
+        },
+        "headerBottom": 74,
+        "sectionTop": 90.375
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 617.9375,
+          "cardBottom": 618.9375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 693.9375,
+          "cardBottom": 694.9375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 130.1875,
+          "summary": 64,
+          "answerBottom": 746.84375,
+          "cardBottom": 747.84375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 845.9375,
+          "cardBottom": 846.9375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 130.1875,
+          "summary": 64,
+          "answerBottom": 898.84375,
+          "cardBottom": 899.84375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 130.1875,
+          "summary": 64,
+          "answerBottom": 974.84375,
+          "cardBottom": 975.84375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 153.28125,
+          "summary": 64,
+          "answerBottom": 1073.9375,
+          "cardBottom": 1074.9375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 130.1875,
+          "summary": 64,
+          "answerBottom": 1126.84375,
+          "cardBottom": 1127.84375,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 821,
+        "theme": "light",
+        "overflow": 0,
+        "columns": "286.203px 403.438px",
+        "stagePosition": "relative",
+        "anchor": {
+          "left": 54.515625,
+          "right": 191.578125,
+          "top": 494.6875,
+          "bottom": 631.75
+        },
+        "ledge": {
+          "left": 41.046875,
+          "right": 205.046875,
+          "top": 602.015625
+        },
+        "link": {
+          "right": 215.875,
+          "bottom": 452.015625
+        },
+        "description": {
+          "right": 327.25,
+          "bottom": 398.015625
+        },
+        "headerBottom": 74,
+        "sectionTop": 89.578125
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 229.5625,
+          "summary": 68,
+          "answerBottom": 406.140625,
+          "cardBottom": 407.140625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 206.46875,
+          "summary": 68,
+          "answerBottom": 463.046875,
+          "cardBottom": 464.046875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 206.46875,
+          "summary": 68,
+          "answerBottom": 543.046875,
+          "cardBottom": 544.046875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 239.5625,
+          "summary": 78,
+          "answerBottom": 656.140625,
+          "cardBottom": 657.140625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 193.375,
+          "summary": 78,
+          "answerBottom": 699.953125,
+          "cardBottom": 700.953125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 216.46875,
+          "summary": 78,
+          "answerBottom": 813.046875,
+          "cardBottom": 814.046875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 216.46875,
+          "summary": 78,
+          "answerBottom": 903.046875,
+          "cardBottom": 904.046875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 959.953125,
+          "cardBottom": 960.953125,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 821,
+        "theme": "dark",
+        "overflow": 0,
+        "columns": "286.203px 403.438px",
+        "stagePosition": "relative",
+        "anchor": {
+          "left": 54.515625,
+          "right": 191.578125,
+          "top": 494.6875,
+          "bottom": 631.75
+        },
+        "ledge": {
+          "left": 41.046875,
+          "right": 205.046875,
+          "top": 602.015625
+        },
+        "link": {
+          "right": 215.875,
+          "bottom": 452.015625
+        },
+        "description": {
+          "right": 327.25,
+          "bottom": 398.015625
+        },
+        "headerBottom": 74,
+        "sectionTop": 89.578125
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 229.5625,
+          "summary": 68,
+          "answerBottom": 406.140625,
+          "cardBottom": 407.140625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 206.46875,
+          "summary": 68,
+          "answerBottom": 463.046875,
+          "cardBottom": 464.046875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 206.46875,
+          "summary": 68,
+          "answerBottom": 543.046875,
+          "cardBottom": 544.046875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 239.5625,
+          "summary": 78,
+          "answerBottom": 656.140625,
+          "cardBottom": 657.140625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 193.375,
+          "summary": 78,
+          "answerBottom": 699.953125,
+          "cardBottom": 700.953125,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 216.46875,
+          "summary": 78,
+          "answerBottom": 813.046875,
+          "cardBottom": 814.046875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 216.46875,
+          "summary": 78,
+          "answerBottom": 903.046875,
+          "cardBottom": 904.046875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 959.953125,
+          "cardBottom": 960.953125,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 1000,
+        "theme": "light",
+        "overflow": 0,
+        "columns": "348.594px 491.406px",
+        "stagePosition": "relative",
+        "anchor": {
+          "left": 63.46875,
+          "right": 200.53125,
+          "top": 470.3125,
+          "bottom": 607.375
+        },
+        "ledge": {
+          "left": 50,
+          "right": 214,
+          "top": 577.640625
+        },
+        "link": {
+          "right": 224.828125,
+          "bottom": 427.640625
+        },
+        "description": {
+          "right": 390,
+          "bottom": 373.640625
+        },
+        "headerBottom": 74,
+        "sectionTop": 90.390625
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 362.765625,
+          "cardBottom": 363.765625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 442.765625,
+          "cardBottom": 443.765625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 522.765625,
+          "cardBottom": 523.765625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 206.46875,
+          "summary": 68,
+          "answerBottom": 625.859375,
+          "cardBottom": 626.859375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 659.671875,
+          "cardBottom": 660.671875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 762.765625,
+          "cardBottom": 763.765625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 842.765625,
+          "cardBottom": 843.765625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 922.765625,
+          "cardBottom": 923.765625,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 1000,
+        "theme": "dark",
+        "overflow": 0,
+        "columns": "348.594px 491.406px",
+        "stagePosition": "relative",
+        "anchor": {
+          "left": 63.46875,
+          "right": 200.53125,
+          "top": 470.3125,
+          "bottom": 607.375
+        },
+        "ledge": {
+          "left": 50,
+          "right": 214,
+          "top": 577.640625
+        },
+        "link": {
+          "right": 224.828125,
+          "bottom": 427.640625
+        },
+        "description": {
+          "right": 390,
+          "bottom": 373.640625
+        },
+        "headerBottom": 74,
+        "sectionTop": 90.390625
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 362.765625,
+          "cardBottom": 363.765625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 442.765625,
+          "cardBottom": 443.765625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 522.765625,
+          "cardBottom": 523.765625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 206.46875,
+          "summary": 68,
+          "answerBottom": 625.859375,
+          "cardBottom": 626.859375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 659.671875,
+          "cardBottom": 660.671875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 762.765625,
+          "cardBottom": 763.765625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 842.765625,
+          "cardBottom": 843.765625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 922.765625,
+          "cardBottom": 923.765625,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 1001,
+        "theme": "light",
+        "overflow": 0,
+        "columns": "348.953px 491.891px",
+        "stagePosition": "relative",
+        "anchor": {
+          "left": 63.515625,
+          "right": 200.578125,
+          "top": 470.4375,
+          "bottom": 607.5
+        },
+        "ledge": {
+          "left": 50.046875,
+          "right": 214.046875,
+          "top": 577.765625
+        },
+        "link": {
+          "right": 224.875,
+          "bottom": 427.765625
+        },
+        "description": {
+          "right": 390.046875,
+          "bottom": 373.765625
+        },
+        "headerBottom": 74,
+        "sectionTop": 90.4375
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 362.890625,
+          "cardBottom": 363.890625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 442.890625,
+          "cardBottom": 443.890625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 522.890625,
+          "cardBottom": 523.890625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 206.46875,
+          "summary": 68,
+          "answerBottom": 625.984375,
+          "cardBottom": 626.984375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 659.796875,
+          "cardBottom": 660.796875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 762.890625,
+          "cardBottom": 763.890625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 842.890625,
+          "cardBottom": 843.890625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 922.890625,
+          "cardBottom": 923.890625,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 1001,
+        "theme": "dark",
+        "overflow": 0,
+        "columns": "348.953px 491.891px",
+        "stagePosition": "relative",
+        "anchor": {
+          "left": 63.515625,
+          "right": 200.578125,
+          "top": 470.4375,
+          "bottom": 607.5
+        },
+        "ledge": {
+          "left": 50.046875,
+          "right": 214.046875,
+          "top": 577.765625
+        },
+        "link": {
+          "right": 224.875,
+          "bottom": 427.765625
+        },
+        "description": {
+          "right": 390.046875,
+          "bottom": 373.765625
+        },
+        "headerBottom": 74,
+        "sectionTop": 90.4375
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 362.890625,
+          "cardBottom": 363.890625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 442.890625,
+          "cardBottom": 443.890625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 522.890625,
+          "cardBottom": 523.890625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 206.46875,
+          "summary": 68,
+          "answerBottom": 625.984375,
+          "cardBottom": 626.984375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 659.796875,
+          "cardBottom": 660.796875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 762.890625,
+          "cardBottom": 763.890625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 842.890625,
+          "cardBottom": 843.890625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 922.890625,
+          "cardBottom": 923.890625,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 1440,
+        "theme": "light",
+        "overflow": 0,
+        "columns": "412.5px 581.5px",
+        "stagePosition": "relative",
+        "anchor": {
+          "left": 193.46875,
+          "right": 330.53125,
+          "top": 540.703125,
+          "bottom": 677.765625
+        },
+        "ledge": {
+          "left": 180,
+          "right": 344,
+          "top": 648.03125
+        },
+        "link": {
+          "right": 354.828125,
+          "bottom": 498.03125
+        },
+        "description": {
+          "right": 520,
+          "bottom": 444.03125
+        },
+        "headerBottom": 74,
+        "sectionTop": 90.375
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 402.34375,
+          "cardBottom": 403.34375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 482.34375,
+          "cardBottom": 483.34375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 539.25,
+          "cardBottom": 540.25,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 642.34375,
+          "cardBottom": 643.34375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 699.25,
+          "cardBottom": 700.25,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 779.25,
+          "cardBottom": 780.25,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 882.34375,
+          "cardBottom": 883.34375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 939.25,
+          "cardBottom": 940.25,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 1440,
+        "theme": "dark",
+        "overflow": 0,
+        "columns": "412.5px 581.5px",
+        "stagePosition": "relative",
+        "anchor": {
+          "left": 193.46875,
+          "right": 330.53125,
+          "top": 540.703125,
+          "bottom": 677.765625
+        },
+        "ledge": {
+          "left": 180,
+          "right": 344,
+          "top": 648.03125
+        },
+        "link": {
+          "right": 354.828125,
+          "bottom": 498.03125
+        },
+        "description": {
+          "right": 520,
+          "bottom": 444.03125
+        },
+        "headerBottom": 74,
+        "sectionTop": 90.375
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 402.34375,
+          "cardBottom": 403.34375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 482.34375,
+          "cardBottom": 483.34375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 539.25,
+          "cardBottom": 540.25,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 642.34375,
+          "cardBottom": 643.34375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 699.25,
+          "cardBottom": 700.25,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 779.25,
+          "cardBottom": 780.25,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 882.34375,
+          "cardBottom": 883.34375,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 939.25,
+          "cardBottom": 940.25,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 1920,
+        "theme": "light",
+        "overflow": 0,
+        "columns": "412.5px 581.5px",
+        "stagePosition": "relative",
+        "anchor": {
+          "left": 433.46875,
+          "right": 570.53125,
+          "top": 542.421875,
+          "bottom": 679.484375
+        },
+        "ledge": {
+          "left": 420,
+          "right": 584,
+          "top": 649.75
+        },
+        "link": {
+          "right": 594.828125,
+          "bottom": 499.75
+        },
+        "description": {
+          "right": 760,
+          "bottom": 445.75
+        },
+        "headerBottom": 74,
+        "sectionTop": 89.6875
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 404.0625,
+          "cardBottom": 405.0625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 484.0625,
+          "cardBottom": 485.0625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 540.96875,
+          "cardBottom": 541.96875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 644.0625,
+          "cardBottom": 645.0625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 700.96875,
+          "cardBottom": 701.96875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 780.96875,
+          "cardBottom": 781.96875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 884.0625,
+          "cardBottom": 885.0625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 940.96875,
+          "cardBottom": 941.96875,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "initial": {
+        "width": 1920,
+        "theme": "dark",
+        "overflow": 0,
+        "columns": "412.5px 581.5px",
+        "stagePosition": "relative",
+        "anchor": {
+          "left": 433.46875,
+          "right": 570.53125,
+          "top": 542.421875,
+          "bottom": 679.484375
+        },
+        "ledge": {
+          "left": 420,
+          "right": 584,
+          "top": 649.75
+        },
+        "link": {
+          "right": 594.828125,
+          "bottom": 499.75
+        },
+        "description": {
+          "right": 760,
+          "bottom": 445.75
+        },
+        "headerBottom": 74,
+        "sectionTop": 89.6875
+      },
+      "answers": [
+        {
+          "i": 0,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 404.0625,
+          "cardBottom": 405.0625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 1,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 484.0625,
+          "cardBottom": 485.0625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 2,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 540.96875,
+          "cardBottom": 541.96875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 3,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 644.0625,
+          "cardBottom": 645.0625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 4,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 700.96875,
+          "cardBottom": 701.96875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 5,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 780.96875,
+          "cardBottom": 781.96875,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 6,
+          "open": true,
+          "height": 183.375,
+          "summary": 68,
+          "answerBottom": 884.0625,
+          "cardBottom": 885.0625,
+          "overflow": 0,
+          "selected": 1
+        },
+        {
+          "i": 7,
+          "open": true,
+          "height": 160.28125,
+          "summary": 68,
+          "answerBottom": 940.96875,
+          "cardBottom": 941.96875,
+          "overflow": 0,
+          "selected": 1
+        }
+      ]
+    },
+    {
+      "reflow": {
+        "width": 1440,
+        "height": 500,
+        "dpr": 1,
+        "overflow": 0
+      }
+    },
+    {
+      "reflow": {
+        "width": 844,
+        "height": 390,
+        "dpr": 2,
+        "overflow": 0
+      }
+    },
+    {
+      "reflow": {
+        "width": 720,
+        "height": 900,
+        "dpr": 2,
+        "overflow": 0
+      }
+    },
+    {
+      "pinchZoom": {
+        "scale": 2,
+        "width": 360
+      }
+    },
+    {
+      "focus": {
+        "tag": "SUMMARY",
+        "outline": "2px",
+        "offset": "-4px"
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "limitations": "Chromium emulation; no physical mobile, Safari/Firefox/Edge or assistive screen reader. 720 CSS-px reflow is zoom-equivalent, not browser toolbar zoom."
+}

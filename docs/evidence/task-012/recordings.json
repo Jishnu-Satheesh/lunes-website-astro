@@ -1,0 +1,52 @@
+[
+  {
+    "output": "docs/evidence/task-012/home-1440-journey.mp4",
+    "width": 1440,
+    "height": 900,
+    "wallMs": 16610,
+    "actualCapturedFrames": 308,
+    "captureTimestampSpanSeconds": 7.799688100814819,
+    "actualCaptureMeanFps": 39.36054827217107,
+    "bytes": 1006903,
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1440,
+          "height": 900,
+          "r_frame_rate": "30/1",
+          "nb_frames": "242"
+        }
+      ],
+      "format": {
+        "duration": "8.066667"
+      }
+    }
+  },
+  {
+    "output": "docs/evidence/task-012/home-390-journey.mp4",
+    "width": 390,
+    "height": 844,
+    "wallMs": 11170,
+    "actualCapturedFrames": 438,
+    "captureTimestampSpanSeconds": 7.799688100814819,
+    "actualCaptureMeanFps": 56.02788141673862,
+    "bytes": 569228,
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 390,
+          "height": 844,
+          "r_frame_rate": "30/1",
+          "nb_frames": "236"
+        }
+      ],
+      "format": {
+        "duration": "7.866667"
+      }
+    }
+  }
+]

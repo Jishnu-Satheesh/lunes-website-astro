@@ -1,0 +1,48 @@
+[
+  {
+    "label": "actual arrival frozen by global pause then settles without replay",
+    "before": {
+      "phase": "faq-arrival",
+      "hop": "hopstart",
+      "hops": 1,
+      "clip": "A05_HOP_780",
+      "paused": "false",
+      "stage": "translate3d(193.469px, 9135.71px, 0px)"
+    },
+    "paused": {
+      "phase": "faq-arrival",
+      "hop": "hopstart",
+      "hops": 1,
+      "clip": "A05_HOP_780",
+      "paused": "true",
+      "stage": "translate3d(193.469px, 9135.71px, 0px)"
+    },
+    "resumed": {
+      "phase": "faq-idle",
+      "hop": "settled",
+      "hops": 1,
+      "clip": "",
+      "paused": "false",
+      "stage": "translate3d(193.469px, 9135.71px, 0px)"
+    }
+  },
+  {
+    "label": "actual arrival resize cancels stale arc",
+    "beforeResize": {
+      "phase": "faq-arrival",
+      "hop": "hopstart",
+      "hops": 2,
+      "clip": "A05_HOP_780",
+      "paused": "false",
+      "stage": "translate3d(193.469px, 9135.71px, 0px)"
+    },
+    "resized": {
+      "phase": "faq-idle",
+      "hop": "hopstart",
+      "hops": 2,
+      "clip": "",
+      "paused": "false",
+      "stage": "translate3d(271.602px, 9807.06px, 0px)"
+    }
+  }
+]

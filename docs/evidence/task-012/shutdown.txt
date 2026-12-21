@@ -1,0 +1,8 @@
+$ astro preview stop
+{"message":"Stopped preview server (pid 97466).","label":"SKIP_FORMAT","level":"info"}
+$ astro preview status
+{"message":"No preview server is running.","label":"SKIP_FORMAT","level":"info"}
+$ astro preview stop
+{"message":"Stopped preview server (pid 110523).","label":"SKIP_FORMAT","level":"info"}
+$ astro preview status
+{"message":"No preview server is running.","label":"SKIP_FORMAT","level":"info"}

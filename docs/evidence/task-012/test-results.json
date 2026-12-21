@@ -1,0 +1,125 @@
+{
+  "overall": "PASS (scoped local technical validation; founder visual/release approval separate)",
+  "baselineHead": "0fbd686aac23f1c95fb387e14113a17a4ea71815",
+  "referenceSha256": "af8a634863fa23ed37976dafc78e1c224470c45550707bf9e492fa8da8244d64",
+  "gates": {
+    "1": "PASS",
+    "2": "PASS",
+    "3": "PASS",
+    "4": "PASS",
+    "5": "PASS",
+    "6": "PASS",
+    "7": "PASS"
+  },
+  "checks": [
+    {
+      "name": "baseline",
+      "status": "PASS",
+      "evidence": "baseline-smoke.json"
+    },
+    {
+      "name": "static FAQ",
+      "status": "PASS",
+      "evidence": "static-html.json"
+    },
+    {
+      "name": "accordion: 38 checks",
+      "status": "PASS",
+      "evidence": "accordion.json"
+    },
+    {
+      "name": "journey: desktop/mobile/tall",
+      "status": "PASS",
+      "evidence": "journey.json"
+    },
+    {
+      "name": "rapid/repeated crossings after scoped fix",
+      "status": "PASS",
+      "evidence": "crossings.json"
+    },
+    {
+      "name": "actual hop pause and resize",
+      "status": "PASS",
+      "evidence": "hop-interruptions.json"
+    },
+    {
+      "name": "fallback/direct/quiet/off/reduced/no-JS",
+      "status": "PASS",
+      "evidence": "fallbacks.json"
+    },
+    {
+      "name": "navigation",
+      "status": "PASS",
+      "evidence": "navigation.json"
+    },
+    {
+      "name": "responsive: 22 width/theme cases, 176 expanded answers",
+      "status": "PASS",
+      "evidence": "responsive.json"
+    },
+    {
+      "name": "lifecycle and preference persistence",
+      "status": "PASS",
+      "evidence": "lifecycle.json"
+    },
+    {
+      "name": "clock: 19/19",
+      "status": "PASS",
+      "evidence": "clock-test-results.json"
+    },
+    {
+      "name": "Shift/Feature Grid sequence: 8/8",
+      "status": "PASS",
+      "evidence": "cp03-loop-timing-results.json"
+    },
+    {
+      "name": "hover override: 4/4",
+      "status": "PASS",
+      "evidence": "hover-override.log"
+    },
+    {
+      "name": "protected-section/pricing smoke",
+      "status": "PASS",
+      "evidence": "regression-smoke.json"
+    },
+    {
+      "name": "original synthetic Ember controller",
+      "status": "FAIL (historical harness)",
+      "evidence": "original-controller.log"
+    },
+    {
+      "name": "hardware FAQ samples",
+      "status": "PASS",
+      "evidence": "performance.json"
+    },
+    {
+      "name": "actual recordings, ffprobe",
+      "status": "PASS",
+      "evidence": "recordings.json"
+    },
+    {
+      "name": "protected hashes",
+      "status": "PASS",
+      "evidence": "protected-hashes.json"
+    },
+    {
+      "name": "shutdown",
+      "status": "PASS",
+      "evidence": "shutdown.json"
+    },
+    {
+      "name": "normal-route console errors and exceptions",
+      "status": "PASS",
+      "evidence": "console-smoke.json"
+    }
+  ],
+  "limitations": [
+    "Chromium emulation only; no physical mobile or other-browser/screen-reader coverage",
+    "720 CSS-px reflow equivalent and scale-2 pinch; browser toolbar 200% zoom not exercised",
+    "Synthetic lifecycle plus real history navigation, not comprehensive BFCache eviction coverage",
+    "Browser RAF performance samples; not application draw-call timings or field CWV",
+    "Task 011 remains PARTIAL, including its deferred travel/grounding/frame/buffer work and historical harness failure"
+  ],
+  "loopRunnerExitCode": 0,
+  "loopRunnerAudit": "First run printed/wrote 8 passing assertions but collected runner termination 143 after shared browser teardown. Repeated alone, unchanged assertions: 8/8 and clean exit 0."
+}

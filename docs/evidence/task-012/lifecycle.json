@@ -1,0 +1,60 @@
+{
+  "results": [
+    {
+      "keyReaction": {
+        "theme": "light",
+        "paused": "false",
+        "phase": "faq-idle",
+        "hops": 0,
+        "attention": "host:1.431,0.717",
+        "canvases": 1,
+        "mode": "live",
+        "anchor": "live",
+        "open": 1
+      },
+      "paused": {
+        "theme": "light",
+        "paused": "true",
+        "phase": "faq-idle",
+        "hops": 0,
+        "attention": "neutral",
+        "canvases": 1,
+        "mode": "live",
+        "anchor": "live",
+        "open": 1
+      },
+      "touchReaction": {
+        "theme": "light",
+        "paused": "false",
+        "phase": "faq-idle",
+        "hops": 0,
+        "attention": "host:-1.213,-1.043",
+        "canvases": 1,
+        "mode": "live",
+        "anchor": "live",
+        "open": 2
+      },
+      "lost": {
+        "theme": "light",
+        "paused": "false",
+        "phase": "faq-idle",
+        "hops": 0,
+        "attention": "neutral",
+        "canvases": 1,
+        "mode": "fallback",
+        "anchor": "runtime-fallback",
+        "open": 1
+      }
+    },
+    {
+      "preference": {
+        "theme": "dark",
+        "paused": "true"
+      },
+      "pricingUnchanged": true,
+      "resumeAndRoutePersistence": true
+    }
+  ],
+  "errors": [],
+  "restoration": "Synthetic pagehide/pageshow plus real browser back/forward in navigation gate; no claim of comprehensive BFCache eviction coverage."
+}

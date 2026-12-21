@@ -1,0 +1,328 @@
+[
+  {
+    "width": 1440,
+    "height": 900,
+    "elapsedMs": 30007.80000000447,
+    "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+    "frames": 1800,
+    "meanFps": 59.98440405493678,
+    "meanIntervalMs": 16.666000000000082,
+    "medianMs": 16.69999999999891,
+    "p95Ms": 16.799999999999272,
+    "maxMs": 16.80000000000291,
+    "longFrames": 0,
+    "longTasks": [],
+    "layoutShifts": [],
+    "faqIdleAttributeChanges": [],
+    "canvases": 1,
+    "runtimes": 1,
+    "canvasPixels": {
+      "width": 137,
+      "height": 137
+    },
+    "phase": "faq-idle",
+    "resources": [
+      {
+        "name": "http://127.0.0.1:4173/_astro/SiteFooter.Dcvz7tBb.css",
+        "transfer": 5668,
+        "encoded": 5368,
+        "decoded": 21148
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/index.CXCbtCDc.css",
+        "transfer": 9662,
+        "encoded": 9362,
+        "decoded": 54199
+      },
+      {
+        "name": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+        "transfer": 35071,
+        "encoded": 34771,
+        "decoded": 34771
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.C6-Xzey5.js",
+        "transfer": 446,
+        "encoded": 146,
+        "decoded": 146
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/TheShift.astro_astro_type_script_index_0_lang.B903Zg6i.js",
+        "transfer": 1193,
+        "encoded": 893,
+        "decoded": 1748
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.CA7SgB6R.js",
+        "transfer": 5667,
+        "encoded": 5367,
+        "decoded": 13395
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/ProductTabs.astro_astro_type_script_index_0_lang.CkeTg_P2.js",
+        "transfer": 3393,
+        "encoded": 3093,
+        "decoded": 8628
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/HowItWorks.astro_astro_type_script_index_0_lang.DVWPW4d8.js",
+        "transfer": 7220,
+        "encoded": 6920,
+        "decoded": 21788
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/FeatureGrid.astro_astro_type_script_index_0_lang.CUUtUCZi.js",
+        "transfer": 601,
+        "encoded": 301,
+        "decoded": 301
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/HomepageFaq.astro_astro_type_script_index_0_lang.UQnbGRC_.js",
+        "transfer": 1622,
+        "encoded": 1322,
+        "decoded": 2854
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/SiteFooter.astro_astro_type_script_index_0_lang.ssjtE9kp.js",
+        "transfer": 2936,
+        "encoded": 2636,
+        "decoded": 6952
+      },
+      {
+        "name": "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+        "transfer": 31624,
+        "encoded": 31324,
+        "decoded": 31324
+      },
+      {
+        "name": "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+        "transfer": 31000,
+        "encoded": 30700,
+        "decoded": 30700
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/hero-motion.B9KJZrBE.js",
+        "transfer": 25180,
+        "encoded": 24880,
+        "decoded": 83020
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/ember-grid.B8lqBSAm.js",
+        "transfer": 1791,
+        "encoded": 1491,
+        "decoded": 3766
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/feature-grid-adapter.CgKwsTwa.js",
+        "transfer": 2523,
+        "encoded": 2223,
+        "decoded": 6293
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/faq-adapter.B-WdacHC.js",
+        "transfer": 1566,
+        "encoded": 1266,
+        "decoded": 2787
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/preload-helper.C_TS3VOc.js",
+        "transfer": 1235,
+        "encoded": 935,
+        "decoded": 1863
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+        "transfer": 168452,
+        "encoded": 168152,
+        "decoded": 668735
+      },
+      {
+        "name": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+        "transfer": 2360,
+        "encoded": 2060,
+        "decoded": 5838
+      },
+      {
+        "name": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+        "transfer": 99778,
+        "encoded": 99478,
+        "decoded": 629759
+      },
+      {
+        "name": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+        "transfer": 1344020,
+        "encoded": 1343720,
+        "decoded": 1343720
+      }
+    ],
+    "external": [],
+    "canonicalRequests": [
+      "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+      "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+      "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb"
+    ]
+  },
+  {
+    "width": 390,
+    "height": 844,
+    "elapsedMs": 10005.89999999851,
+    "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+    "frames": 600,
+    "meanFps": 59.964620873693455,
+    "meanIntervalMs": 16.665833333333342,
+    "medianMs": 16.699999999999818,
+    "p95Ms": 16.700000000000728,
+    "maxMs": 16.80000000000109,
+    "longFrames": 0,
+    "longTasks": [],
+    "layoutShifts": [],
+    "faqIdleAttributeChanges": [],
+    "canvases": 1,
+    "runtimes": 1,
+    "canvasPixels": {
+      "width": 102,
+      "height": 102
+    },
+    "phase": "faq-idle",
+    "resources": [
+      {
+        "name": "http://127.0.0.1:4173/_astro/SiteFooter.Dcvz7tBb.css",
+        "transfer": 5668,
+        "encoded": 5368,
+        "decoded": 21148
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/index.CXCbtCDc.css",
+        "transfer": 9662,
+        "encoded": 9362,
+        "decoded": 54199
+      },
+      {
+        "name": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+        "transfer": 35071,
+        "encoded": 34771,
+        "decoded": 34771
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.C6-Xzey5.js",
+        "transfer": 446,
+        "encoded": 146,
+        "decoded": 146
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/TheShift.astro_astro_type_script_index_0_lang.B903Zg6i.js",
+        "transfer": 1193,
+        "encoded": 893,
+        "decoded": 1748
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.CA7SgB6R.js",
+        "transfer": 5667,
+        "encoded": 5367,
+        "decoded": 13395
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/ProductTabs.astro_astro_type_script_index_0_lang.CkeTg_P2.js",
+        "transfer": 3393,
+        "encoded": 3093,
+        "decoded": 8628
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/HowItWorks.astro_astro_type_script_index_0_lang.DVWPW4d8.js",
+        "transfer": 7220,
+        "encoded": 6920,
+        "decoded": 21788
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/FeatureGrid.astro_astro_type_script_index_0_lang.CUUtUCZi.js",
+        "transfer": 601,
+        "encoded": 301,
+        "decoded": 301
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/HomepageFaq.astro_astro_type_script_index_0_lang.UQnbGRC_.js",
+        "transfer": 1622,
+        "encoded": 1322,
+        "decoded": 2854
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/SiteFooter.astro_astro_type_script_index_0_lang.ssjtE9kp.js",
+        "transfer": 2936,
+        "encoded": 2636,
+        "decoded": 6952
+      },
+      {
+        "name": "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+        "transfer": 31624,
+        "encoded": 31324,
+        "decoded": 31324
+      },
+      {
+        "name": "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+        "transfer": 31000,
+        "encoded": 30700,
+        "decoded": 30700
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/hero-motion.B9KJZrBE.js",
+        "transfer": 25180,
+        "encoded": 24880,
+        "decoded": 83020
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/ember-grid.B8lqBSAm.js",
+        "transfer": 1791,
+        "encoded": 1491,
+        "decoded": 3766
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/feature-grid-adapter.CgKwsTwa.js",
+        "transfer": 2523,
+        "encoded": 2223,
+        "decoded": 6293
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/faq-adapter.B-WdacHC.js",
+        "transfer": 1566,
+        "encoded": 1266,
+        "decoded": 2787
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/preload-helper.C_TS3VOc.js",
+        "transfer": 1235,
+        "encoded": 935,
+        "decoded": 1863
+      },
+      {
+        "name": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+        "transfer": 168452,
+        "encoded": 168152,
+        "decoded": 668735
+      },
+      {
+        "name": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+        "transfer": 2360,
+        "encoded": 2060,
+        "decoded": 5838
+      },
+      {
+        "name": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+        "transfer": 99778,
+        "encoded": 99478,
+        "decoded": 629759
+      },
+      {
+        "name": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+        "transfer": 1344020,
+        "encoded": 1343720,
+        "decoded": 1343720
+      }
+    ],
+    "external": [],
+    "canonicalRequests": [
+      "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+      "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+      "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb"
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "errors": [],
+  "allEightQuestions": true,
+  "footerReturn": true,
+  "scope": "Normal production route; deliberate network/context failure modes excluded."
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "route": "/",
+    "noindex": "noindex",
+    "canvases": 1,
+    "runtimes": 1,
+    "footer": "false",
+    "pricingQuestions": 0,
+    "overflow": 0
+  },
+  {
+    "route": "/#footer",
+    "noindex": "noindex",
+    "canvases": 1,
+    "runtimes": 1,
+    "footer": "true",
+    "pricingQuestions": 0,
+    "overflow": 0
+  },
+  {
+    "route": "/pricing/",
+    "noindex": "noindex",
+    "canvases": 1,
+    "runtimes": 1,
+    "footer": "false",
+    "pricingQuestions": 7,
+    "overflow": 0
+  }
+]

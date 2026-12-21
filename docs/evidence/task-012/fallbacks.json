@@ -1,0 +1,212 @@
+[
+  {
+    "initial": {
+      "mode": "direct",
+      "phase": "faq-idle",
+      "state": "live",
+      "hops": 0,
+      "canvases": 1,
+      "runtimes": 1,
+      "anchor": "live",
+      "static": "hidden",
+      "open": 0,
+      "attention": "neutral"
+    },
+    "assets": [
+      "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+      "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+      "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb"
+    ],
+    "after": {
+      "mode": "direct",
+      "phase": "faq-idle",
+      "state": "live",
+      "hops": 0,
+      "canvases": 1,
+      "runtimes": 1,
+      "anchor": "live",
+      "static": "hidden",
+      "open": 1,
+      "attention": "host:-1.213,-1.043"
+    }
+  },
+  {
+    "label": "rapid latest, pause clear, restored selection",
+    "after": {
+      "mode": "direct",
+      "phase": "faq-idle",
+      "state": "live",
+      "hops": 0,
+      "canvases": 1,
+      "runtimes": 1,
+      "anchor": "live",
+      "static": "hidden",
+      "open": 1,
+      "attention": "neutral"
+    }
+  },
+  {
+    "initial": {
+      "mode": "paused",
+      "phase": "hero",
+      "state": "static",
+      "hops": 0,
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "visible",
+      "open": 0,
+      "attention": "neutral"
+    },
+    "assets": [],
+    "after": {
+      "mode": "paused",
+      "phase": "hero",
+      "state": "static",
+      "hops": 0,
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "visible",
+      "open": 1,
+      "attention": "neutral"
+    }
+  },
+  {
+    "initial": {
+      "mode": "reduced",
+      "phase": "hero",
+      "state": "static",
+      "hops": 0,
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "visible",
+      "open": 0,
+      "attention": "neutral"
+    },
+    "assets": [],
+    "after": {
+      "mode": "reduced",
+      "phase": "hero",
+      "state": "static",
+      "hops": 0,
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "visible",
+      "open": 1,
+      "attention": "neutral"
+    }
+  },
+  {
+    "initial": {
+      "mode": "off",
+      "phase": "hero",
+      "state": "static",
+      "hops": 0,
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "visible",
+      "open": 0,
+      "attention": "neutral"
+    },
+    "assets": [],
+    "after": {
+      "mode": "off",
+      "phase": "hero",
+      "state": "static",
+      "hops": 0,
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "visible",
+      "open": 1,
+      "attention": "neutral"
+    }
+  },
+  {
+    "initial": {
+      "mode": "quiet",
+      "phase": "faq-idle",
+      "state": "live",
+      "hops": 0,
+      "canvases": 1,
+      "runtimes": 1,
+      "anchor": "live",
+      "static": "hidden",
+      "open": 0,
+      "attention": "neutral"
+    },
+    "assets": [
+      "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+      "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+      "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb"
+    ],
+    "after": {
+      "mode": "quiet",
+      "phase": "faq-idle",
+      "state": "live",
+      "hops": 0,
+      "canvases": 1,
+      "runtimes": 1,
+      "anchor": "live",
+      "static": "hidden",
+      "open": 1,
+      "attention": "neutral"
+    }
+  },
+  {
+    "initial": {
+      "mode": "failed",
+      "phase": "hero",
+      "state": "fallback",
+      "hops": 0,
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "fallback",
+      "static": "visible",
+      "open": 0,
+      "attention": "neutral"
+    },
+    "assets": [
+      "http://127.0.0.1:4173/mascot/lunes-rig-v1.json"
+    ],
+    "after": {
+      "mode": "failed",
+      "phase": "hero",
+      "state": "fallback",
+      "hops": 0,
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "fallback",
+      "static": "visible",
+      "open": 1,
+      "attention": "neutral"
+    }
+  },
+  {
+    "initial": {
+      "mode": "nojs",
+      "state": "static",
+      "hops": 0,
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "visible",
+      "open": 0
+    },
+    "assets": [],
+    "after": {
+      "mode": "nojs",
+      "state": "static",
+      "hops": 0,
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "visible",
+      "open": 1
+    }
+  }
+]

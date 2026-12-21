@@ -1,0 +1,3418 @@
+{
+  "all": [
+    {
+      "width": 1440,
+      "height": 900,
+      "geo": {
+        "grid": 7923.46875,
+        "faq": 8685.375,
+        "ledge": 9243.03125,
+        "footer": 9957.0625
+      },
+      "samples": [
+        {
+          "y": 7428,
+          "phase": "feature-grid-reveal",
+          "q": "0.0000",
+          "depart": "0.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "scripted:0.150,0.100",
+          "clip": "",
+          "clipBottom": "28.02",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 1121.467041015625,
+            "top": 386.421875,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1815.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1707.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": "rotate(-0.179deg)"
+        },
+        {
+          "y": 7478,
+          "phase": "feature-grid-reveal",
+          "q": "0.0000",
+          "depart": "0.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "scripted:0.150,0.100",
+          "clip": "",
+          "clipBottom": "28.02",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 1121.467041015625,
+            "top": 336.421875,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1765.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1657.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": "rotate(-0.179deg)"
+        },
+        {
+          "y": 7527,
+          "phase": "feature-grid-reveal",
+          "q": "0.0000",
+          "depart": "0.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "scripted:0.150,0.100",
+          "clip": "",
+          "clipBottom": "28.02",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 1121.467041015625,
+            "top": 287.421875,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1716.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1608.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": "rotate(-0.179deg)"
+        },
+        {
+          "y": 7577,
+          "phase": "feature-grid-reveal",
+          "q": "0.0000",
+          "depart": "0.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "scripted:0.150,0.100",
+          "clip": "",
+          "clipBottom": "28.02",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 1121.467041015625,
+            "top": 237.421875,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1666.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1558.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": "rotate(-0.179deg)"
+        },
+        {
+          "y": 7626,
+          "phase": "feature-grid-reveal",
+          "q": "0.0000",
+          "depart": "0.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "scripted:0.150,0.100",
+          "clip": "",
+          "clipBottom": "28.02",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 1121.467041015625,
+            "top": 188.421875,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1617.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1509.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": "rotate(-0.179deg)"
+        },
+        {
+          "y": 7676,
+          "phase": "feature-grid-reveal",
+          "q": "0.0000",
+          "depart": "0.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "scripted:0.150,0.100",
+          "clip": "",
+          "clipBottom": "28.02",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 1121.467041015625,
+            "top": 138.421875,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1567.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1459.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": "rotate(-0.179deg)"
+        },
+        {
+          "y": 7725,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "scripted:0.150,0.100",
+          "clip": "",
+          "clipBottom": "137.063",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": -10137.0615234375,
+            "top": -7725,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1518.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1410.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7775,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "scripted:0.150,0.100",
+          "clip": "",
+          "clipBottom": "137.063",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10137.0615234375,
+            "top": -7775,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1468.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1360.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7824,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "scripted:0.150,0.100",
+          "clip": "",
+          "clipBottom": "137.063",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10137.0615234375,
+            "top": -7824,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1419.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1311.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7874,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "scripted:0.150,0.100",
+          "clip": "",
+          "clipBottom": "137.063",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10137.0615234375,
+            "top": -7874,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1369.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1261.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7923,
+          "phase": "faq-reveal",
+          "q": "0.0015",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "scripted:0.150,0.100",
+          "clip": "",
+          "clipBottom": "137.063",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 1349.5703125,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1320.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1212.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7973,
+          "phase": "faq-reveal",
+          "q": "0.0387",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "scripted:0.150,0.100",
+          "clip": "",
+          "clipBottom": "137.063",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 1294.4658203125,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1270.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1162.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8022,
+          "phase": "faq-reveal",
+          "q": "0.1162",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "scripted:0.150,0.100",
+          "clip": "",
+          "clipBottom": "137.063",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 1234.837890625,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1221.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1113.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8072,
+          "phase": "faq-reveal",
+          "q": "0.2268",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "127.717",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 1169.685546875,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1171.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1063.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8121,
+          "phase": "faq-reveal",
+          "q": "0.3558",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "110.04",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 1103.0087890625,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1122.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1014.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8171,
+          "phase": "faq-reveal",
+          "q": "0.4980",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "90.549",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 1033.517578125,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1072.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 964.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8220,
+          "phase": "faq-reveal",
+          "q": "0.6375",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "71.419",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 965.3876953125,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1023.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 915.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8270,
+          "phase": "faq-reveal",
+          "q": "0.7697",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "53.301",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 897.26953125,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 973.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 865.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8319,
+          "phase": "faq-reveal",
+          "q": "0.8791",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "38.315",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 833.2841796875,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 924.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 816.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8369,
+          "phase": "faq-reveal",
+          "q": "0.9596",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "27.28",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 772.2490234375,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 874.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 766.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8418,
+          "phase": "faq-arrival",
+          "q": "0.9979",
+          "depart": "1.0000",
+          "hops": 1,
+          "hop": "hopstart",
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "A05_HOP_780",
+          "clipBottom": "22.034",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 718.001953125,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 825.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 717.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8468,
+          "phase": "faq-arrival",
+          "q": "1.0000",
+          "depart": "1.0000",
+          "hops": 1,
+          "hop": "takeoff",
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "A05_HOP_780",
+          "clipBottom": "21.74",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 667.708984375,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 775.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 667.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8517,
+          "phase": "faq-arrival",
+          "q": "1.0000",
+          "depart": "1.0000",
+          "hops": 1,
+          "hop": "apex",
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "A05_HOP_780",
+          "clipBottom": "21.74",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 618.708984375,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 726.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 618.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8567,
+          "phase": "faq-arrival",
+          "q": "1.0000",
+          "depart": "1.0000",
+          "hops": 1,
+          "hop": "apex",
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "A05_HOP_780",
+          "clipBottom": "21.74",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 568.708984375,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 676.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 568.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        }
+      ],
+      "settled": {
+        "y": 8595,
+        "phase": "faq-idle",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "true",
+        "attention": "neutral",
+        "clip": "",
+        "clipBottom": "21.74",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "false",
+        "stage": {
+          "left": 193.468994140625,
+          "top": 540.708984375,
+          "width": 137.0625
+        },
+        "ledge": {
+          "top": 648.03125,
+          "height": 16
+        },
+        "anchor": {
+          "left": 193.46875,
+          "top": 540.703125,
+          "width": 137.0625
+        },
+        "static": "hidden",
+        "tilt": ""
+      },
+      "reaction": {
+        "y": 8595,
+        "phase": "faq-idle",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "true",
+        "attention": "host:1.431,0.717",
+        "clip": "",
+        "clipBottom": "21.74",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "false",
+        "stage": {
+          "left": 193.468994140625,
+          "top": 540.708984375,
+          "width": 137.0625
+        },
+        "ledge": {
+          "top": 648.03125,
+          "height": 16
+        },
+        "anchor": {
+          "left": 193.46875,
+          "top": 540.703125,
+          "width": 137.0625
+        },
+        "static": "hidden",
+        "tilt": "rotate(3.7deg)"
+      },
+      "neutral": {
+        "y": 8595,
+        "phase": "faq-idle",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "true",
+        "attention": "neutral",
+        "clip": "",
+        "clipBottom": "21.74",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "false",
+        "stage": {
+          "left": 193.468994140625,
+          "top": 540.708984375,
+          "width": 137.0625
+        },
+        "ledge": {
+          "top": 648.03125,
+          "height": 16
+        },
+        "anchor": {
+          "left": 193.46875,
+          "top": 540.703125,
+          "width": 137.0625
+        },
+        "static": "hidden",
+        "tilt": ""
+      },
+      "footer": {
+        "y": 9703,
+        "phase": "footer",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "false",
+        "attention": "neutral",
+        "clip": "",
+        "clipBottom": "21.74",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "true",
+        "suspended": "false",
+        "stage": {
+          "left": 193.468994140625,
+          "top": -567.291015625,
+          "width": 137.0625
+        },
+        "ledge": {
+          "top": -459.96875,
+          "height": 16
+        },
+        "anchor": {
+          "left": 193.46875,
+          "top": -567.296875,
+          "width": 137.0625
+        },
+        "static": "hidden",
+        "tilt": ""
+      },
+      "returned": {
+        "y": 8595,
+        "phase": "faq-idle",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "true",
+        "attention": "neutral",
+        "clip": "",
+        "clipBottom": "21.74",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "false",
+        "stage": {
+          "left": 193.468994140625,
+          "top": 540.708984375,
+          "width": 137.0625
+        },
+        "ledge": {
+          "top": 648.03125,
+          "height": 16
+        },
+        "anchor": {
+          "left": 193.46875,
+          "top": 540.703125,
+          "width": 137.0625
+        },
+        "static": "hidden",
+        "tilt": ""
+      },
+      "reverse": {
+        "y": 7338,
+        "phase": "feature-grid-reveal",
+        "q": "0.0000",
+        "depart": "0.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "true",
+        "attention": "scripted:0.150,0.100",
+        "clip": "",
+        "clipBottom": "28.02",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "false",
+        "stage": {
+          "left": 1121.467041015625,
+          "top": 476.421875,
+          "width": 137.0625
+        },
+        "ledge": {
+          "top": 1905.03125,
+          "height": 16
+        },
+        "anchor": {
+          "left": 193.46875,
+          "top": 1797.703125,
+          "width": 137.0625
+        },
+        "static": "hidden",
+        "tilt": "rotate(-0.179deg)"
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "geo": {
+        "grid": 7712.34375,
+        "faq": 9571.484375,
+        "ledge": 9887.546875,
+        "footer": 11084.296875
+      },
+      "samples": [
+        {
+          "y": 7248,
+          "phase": "feature-grid-arrival",
+          "q": "0.0000",
+          "depart": "0.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "scripted:0.000,-0.250",
+          "clip": "A05_HOP_780",
+          "clipBottom": "16.315",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 266.6000061035156,
+            "top": 377.85888671875,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 2639.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 2559.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7295,
+          "phase": "faq-departure",
+          "q": "0.0000",
+          "depart": "0.0812",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "25.666",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 266.6000061035156,
+            "top": 340.2099609375,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 2592.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 2512.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7341,
+          "phase": "faq-departure",
+          "q": "0.0000",
+          "depart": "0.3301",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "54.321",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 266.6000061035156,
+            "top": 322.8662109375,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 2546.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 2466.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7387,
+          "phase": "faq-departure",
+          "q": "0.0000",
+          "depart": "0.6398",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "89.978",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 266.6000061035156,
+            "top": 312.52197265625,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 2500.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 2420.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7434,
+          "phase": "faq-departure",
+          "q": "0.0000",
+          "depart": "0.9040",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.799",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 266.6000061035156,
+            "top": 295.94482421875,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 2453.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 2373.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7480,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -7480,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 2407.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 2327.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7527,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -7527,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 2360.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 2280.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7573,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -7573,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 2314.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 2234.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7620,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -7620,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 2267.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 2187.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7666,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -7666,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 2221.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 2141.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7712,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -7712,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 2175.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 2095.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7759,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -7759,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 2128.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 2048.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7805,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -7805,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 2082.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 2002.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7852,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -7852,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 2035.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1955.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7898,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -7898,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1989.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1909.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7944,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -7944,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1943.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1863.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7991,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -7991,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1896.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1816.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8037,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8037,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1850.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1770.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8084,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8084,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1803.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1723.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8130,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8130,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1757.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1677.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8177,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8177,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1710.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1630.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8223,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8223,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1664.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1584.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8269,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8269,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1618.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1538.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8316,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8316,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1571.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1491.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8362,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8362,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1525.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1445.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8409,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8409,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1478.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1398.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8455,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8455,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1432.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1352.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8501,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8501,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1386.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1306.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8548,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8548,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1339.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1259.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8594,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8594,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1293.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1213.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8641,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8641,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1246.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1166.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8687,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8687,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1200.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1120.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8734,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8734,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1153.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1073.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8780,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8780,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1107.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 1027.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8826,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10102.796875,
+            "top": -8826,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1061.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 981.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8873,
+          "phase": "faq-reveal",
+          "q": "0.0108",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 271.60198974609375,
+            "top": 1035.74609375,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 1014.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 934.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8919,
+          "phase": "faq-reveal",
+          "q": "0.0719",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "102.797",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 271.60198974609375,
+            "top": 983.46484375,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 968.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 888.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8966,
+          "phase": "faq-reveal",
+          "q": "0.1782",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "100.781",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 271.60198974609375,
+            "top": 925.53125,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 921.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 841.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 9012,
+          "phase": "faq-reveal",
+          "q": "0.3120",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "87.025",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 271.60198974609375,
+            "top": 865.775390625,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 875.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 795.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 9059,
+          "phase": "faq-reveal",
+          "q": "0.4655",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "71.253",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 271.60198974609375,
+            "top": 803.0029296875,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 828.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 748.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 9105,
+          "phase": "faq-reveal",
+          "q": "0.6187",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "55.504",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 271.60198974609375,
+            "top": 741.25390625,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 782.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 702.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 9151,
+          "phase": "faq-reveal",
+          "q": "0.7618",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "40.795",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 271.60198974609375,
+            "top": 680.544921875,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 736.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 656.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 9198,
+          "phase": "faq-reveal",
+          "q": "0.8839",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "28.237",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 271.60198974609375,
+            "top": 620.9873046875,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 689.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 609.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 9244,
+          "phase": "faq-reveal",
+          "q": "0.9667",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "19.731",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 271.60198974609375,
+            "top": 566.4814453125,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 643.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 563.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 9291,
+          "phase": "faq-arrival",
+          "q": "0.9999",
+          "depart": "1.0000",
+          "hops": 1,
+          "hop": "hopstart",
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "A05_HOP_780",
+          "clipBottom": "16.311",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 271.60198974609375,
+            "top": 516.060546875,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 596.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 516.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 9337,
+          "phase": "faq-arrival",
+          "q": "1.0000",
+          "depart": "1.0000",
+          "hops": 1,
+          "hop": "takeoff",
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "A05_HOP_780",
+          "clipBottom": "16.305",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 271.60198974609375,
+            "top": 470.0546875,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 550.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 470.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 9383,
+          "phase": "faq-arrival",
+          "q": "1.0000",
+          "depart": "1.0000",
+          "hops": 1,
+          "hop": "takeoff",
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "A05_HOP_780",
+          "clipBottom": "16.305",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 271.60198974609375,
+            "top": 424.0546875,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 504.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 424.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 9430,
+          "phase": "faq-arrival",
+          "q": "1.0000",
+          "depart": "1.0000",
+          "hops": 1,
+          "hop": "takeoff",
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "A05_HOP_780",
+          "clipBottom": "16.305",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 271.60198974609375,
+            "top": 377.0546875,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 457.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 377.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 9476,
+          "phase": "faq-arrival",
+          "q": "1.0000",
+          "depart": "1.0000",
+          "hops": 1,
+          "hop": "apex",
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "A05_HOP_780",
+          "clipBottom": "16.305",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 271.60198974609375,
+            "top": 331.0546875,
+            "width": 102.796875
+          },
+          "ledge": {
+            "top": 411.546875,
+            "height": 12
+          },
+          "anchor": {
+            "left": 271.6015625,
+            "top": 331.046875,
+            "width": 102.796875
+          },
+          "static": "hidden",
+          "tilt": ""
+        }
+      ],
+      "settled": {
+        "y": 9481,
+        "phase": "faq-idle",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "true",
+        "attention": "neutral",
+        "clip": "",
+        "clipBottom": "16.305",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "false",
+        "stage": {
+          "left": 271.60198974609375,
+          "top": 326.0546875,
+          "width": 102.796875
+        },
+        "ledge": {
+          "top": 406.546875,
+          "height": 12
+        },
+        "anchor": {
+          "left": 271.6015625,
+          "top": 326.046875,
+          "width": 102.796875
+        },
+        "static": "hidden",
+        "tilt": ""
+      },
+      "reaction": {
+        "y": 9481,
+        "phase": "faq-idle",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "true",
+        "attention": "host:-1.213,-1.043",
+        "clip": "",
+        "clipBottom": "16.305",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "false",
+        "stage": {
+          "left": 271.60198974609375,
+          "top": 326.0546875,
+          "width": 102.796875
+        },
+        "ledge": {
+          "top": 406.546875,
+          "height": 12
+        },
+        "anchor": {
+          "left": 271.6015625,
+          "top": 326.046875,
+          "width": 102.796875
+        },
+        "static": "hidden",
+        "tilt": "rotate(-3.521deg)"
+      },
+      "neutral": {
+        "y": 9481,
+        "phase": "faq-idle",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "true",
+        "attention": "neutral",
+        "clip": "",
+        "clipBottom": "16.305",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "false",
+        "stage": {
+          "left": 271.60198974609375,
+          "top": 326.0546875,
+          "width": 102.796875
+        },
+        "ledge": {
+          "top": 406.546875,
+          "height": 12
+        },
+        "anchor": {
+          "left": 271.6015625,
+          "top": 326.046875,
+          "width": 102.796875
+        },
+        "static": "hidden",
+        "tilt": ""
+      },
+      "footer": {
+        "y": 10597,
+        "phase": "footer",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "false",
+        "attention": "neutral",
+        "clip": "",
+        "clipBottom": "16.305",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "true",
+        "suspended": "false",
+        "stage": {
+          "left": 271.60198974609375,
+          "top": -789.9453125,
+          "width": 102.796875
+        },
+        "ledge": {
+          "top": -709.453125,
+          "height": 12
+        },
+        "anchor": {
+          "left": 271.6015625,
+          "top": -789.953125,
+          "width": 102.796875
+        },
+        "static": "hidden",
+        "tilt": ""
+      },
+      "returned": {
+        "y": 9481,
+        "phase": "faq-idle",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "true",
+        "attention": "neutral",
+        "clip": "",
+        "clipBottom": "16.305",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "false",
+        "stage": {
+          "left": 271.60198974609375,
+          "top": 326.0546875,
+          "width": 102.796875
+        },
+        "ledge": {
+          "top": 406.546875,
+          "height": 12
+        },
+        "anchor": {
+          "left": 271.6015625,
+          "top": 326.046875,
+          "width": 102.796875
+        },
+        "static": "hidden",
+        "tilt": ""
+      },
+      "reverse": {
+        "y": 7164,
+        "phase": "feature-grid-reveal",
+        "q": "0.0000",
+        "depart": "0.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "true",
+        "attention": "scripted:0.150,0.100",
+        "clip": "",
+        "clipBottom": "20.878",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "false",
+        "stage": {
+          "left": 266.6000061035156,
+          "top": 466.421875,
+          "width": 102.796875
+        },
+        "ledge": {
+          "top": 2723.546875,
+          "height": 12
+        },
+        "anchor": {
+          "left": 271.6015625,
+          "top": 2643.046875,
+          "width": 102.796875
+        },
+        "static": "hidden",
+        "tilt": "rotate(-0.174deg)"
+      }
+    },
+    {
+      "width": 1440,
+      "height": 1400,
+      "geo": {
+        "grid": 7923.46875,
+        "faq": 8685.375,
+        "ledge": 9243.03125,
+        "footer": 9957.0625
+      },
+      "samples": [
+        {
+          "y": 7153,
+          "phase": "feature-grid-reveal",
+          "q": "0.0000",
+          "depart": "0.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "scripted:-0.250,-0.500",
+          "clip": "",
+          "clipBottom": "113.515",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 1121.467041015625,
+            "top": 746.91796875,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 2090.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1982.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": "rotate(-2.618deg)"
+        },
+        {
+          "y": 7230,
+          "phase": "faq-departure",
+          "q": "0.0000",
+          "depart": "0.0784",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "33.778",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 1121.467041015625,
+            "top": 590.18115234375,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 2013.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1905.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7307,
+          "phase": "faq-departure",
+          "q": "0.0000",
+          "depart": "0.3282",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "72.121",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 1121.467041015625,
+            "top": 551.52392578125,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1936.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1828.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7384,
+          "phase": "faq-departure",
+          "q": "0.0000",
+          "depart": "0.6406",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "120.083",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 1121.467041015625,
+            "top": 522.48583984375,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1859.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1751.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7461,
+          "phase": "faq-departure",
+          "q": "0.0000",
+          "depart": "0.9021",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "137.066",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 1121.467041015625,
+            "top": 485.626953125,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1782.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1674.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7538,
+          "phase": "faq-hidden",
+          "q": "0.0000",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "137.063",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": -10137.0615234375,
+            "top": -7538,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1705.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1597.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7615,
+          "phase": "faq-reveal",
+          "q": "0.0183",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "137.063",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 1655.265625,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1628.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1520.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7692,
+          "phase": "faq-reveal",
+          "q": "0.0891",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "false",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "137.063",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 1568.5576171875,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1551.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1443.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7769,
+          "phase": "faq-reveal",
+          "q": "0.2008",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "131.283",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "true",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 1476.251953125,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1474.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1366.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7846,
+          "phase": "faq-reveal",
+          "q": "0.3399",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "112.218",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 1380.1865234375,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1397.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1289.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 7923,
+          "phase": "faq-reveal",
+          "q": "0.4930",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "91.233",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 1282.201171875,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1320.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1212.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8000,
+          "phase": "faq-reveal",
+          "q": "0.6467",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "70.164",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 1184.1328125,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1243.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1135.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8077,
+          "phase": "faq-reveal",
+          "q": "0.7876",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "50.851",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 1087.8203125,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1166.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 1058.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8154,
+          "phase": "faq-reveal",
+          "q": "0.9023",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "35.131",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 995.099609375,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1089.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 981.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8231,
+          "phase": "faq-reveal",
+          "q": "0.9774",
+          "depart": "1.0000",
+          "hops": 0,
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "",
+          "clipBottom": "24.843",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 907.8115234375,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 1012.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 904.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8308,
+          "phase": "faq-arrival",
+          "q": "1.0000",
+          "depart": "1.0000",
+          "hops": 1,
+          "hop": "hopstart",
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "A05_HOP_780",
+          "clipBottom": "21.74",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 827.708984375,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 935.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 827.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        },
+        {
+          "y": 8385,
+          "phase": "faq-arrival",
+          "q": "1.0000",
+          "depart": "1.0000",
+          "hops": 1,
+          "hop": "takeoff",
+          "visible": "true",
+          "attention": "neutral",
+          "clip": "A05_HOP_780",
+          "clipBottom": "21.74",
+          "runtime": 1,
+          "canvas": 1,
+          "footer": "false",
+          "suspended": "false",
+          "stage": {
+            "left": 193.468994140625,
+            "top": 750.708984375,
+            "width": 137.0625
+          },
+          "ledge": {
+            "top": 858.03125,
+            "height": 16
+          },
+          "anchor": {
+            "left": 193.46875,
+            "top": 750.703125,
+            "width": 137.0625
+          },
+          "static": "hidden",
+          "tilt": ""
+        }
+      ],
+      "settled": {
+        "y": 8497,
+        "phase": "faq-idle",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "true",
+        "attention": "neutral",
+        "clip": "",
+        "clipBottom": "21.74",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "false",
+        "stage": {
+          "left": 193.468994140625,
+          "top": 638.708984375,
+          "width": 137.0625
+        },
+        "ledge": {
+          "top": 746.03125,
+          "height": 16
+        },
+        "anchor": {
+          "left": 193.46875,
+          "top": 638.703125,
+          "width": 137.0625
+        },
+        "static": "hidden",
+        "tilt": ""
+      },
+      "reaction": {
+        "y": 8497,
+        "phase": "faq-idle",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "true",
+        "attention": "host:1.431,0.717",
+        "clip": "",
+        "clipBottom": "21.74",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "false",
+        "stage": {
+          "left": 193.468994140625,
+          "top": 638.708984375,
+          "width": 137.0625
+        },
+        "ledge": {
+          "top": 746.03125,
+          "height": 16
+        },
+        "anchor": {
+          "left": 193.46875,
+          "top": 638.703125,
+          "width": 137.0625
+        },
+        "static": "hidden",
+        "tilt": "rotate(3.511deg)"
+      },
+      "neutral": {
+        "y": 8497,
+        "phase": "faq-idle",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "true",
+        "attention": "neutral",
+        "clip": "",
+        "clipBottom": "21.74",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "false",
+        "stage": {
+          "left": 193.468994140625,
+          "top": 638.708984375,
+          "width": 137.0625
+        },
+        "ledge": {
+          "top": 746.03125,
+          "height": 16
+        },
+        "anchor": {
+          "left": 193.46875,
+          "top": 638.703125,
+          "width": 137.0625
+        },
+        "static": "hidden",
+        "tilt": ""
+      },
+      "footer": {
+        "y": 9203,
+        "phase": "footer",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "false",
+        "attention": "neutral",
+        "clip": "",
+        "clipBottom": "21.74",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "true",
+        "suspended": "false",
+        "stage": {
+          "left": 193.468994140625,
+          "top": -67.291015625,
+          "width": 137.0625
+        },
+        "ledge": {
+          "top": 40.03125,
+          "height": 16
+        },
+        "anchor": {
+          "left": 193.46875,
+          "top": -67.296875,
+          "width": 137.0625
+        },
+        "static": "hidden",
+        "tilt": ""
+      },
+      "returned": {
+        "y": 8497,
+        "phase": "faq-idle",
+        "q": "1.0000",
+        "depart": "1.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "true",
+        "attention": "neutral",
+        "clip": "",
+        "clipBottom": "21.74",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "false",
+        "stage": {
+          "left": 193.468994140625,
+          "top": 638.708984375,
+          "width": 137.0625
+        },
+        "ledge": {
+          "top": 746.03125,
+          "height": 16
+        },
+        "anchor": {
+          "left": 193.46875,
+          "top": 638.703125,
+          "width": 137.0625
+        },
+        "static": "hidden",
+        "tilt": ""
+      },
+      "reverse": {
+        "y": 7013,
+        "phase": "feature-grid-hidden",
+        "q": "0.0000",
+        "depart": "0.0000",
+        "hops": 1,
+        "hop": "settled",
+        "visible": "false",
+        "attention": "scripted:-0.250,-0.500",
+        "clip": "",
+        "clipBottom": "0",
+        "runtime": 1,
+        "canvas": 1,
+        "footer": "false",
+        "suspended": "true",
+        "stage": {
+          "left": -10137.06640625,
+          "top": -7013,
+          "width": 137.0625
+        },
+        "ledge": {
+          "top": 2230.03125,
+          "height": 16
+        },
+        "anchor": {
+          "left": 193.46875,
+          "top": 2122.703125,
+          "width": 137.0625
+        },
+        "static": "hidden",
+        "tilt": ""
+      }
+    }
+  ],
+  "errors": []
+}

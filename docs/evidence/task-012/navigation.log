@@ -1,0 +1,16 @@
+back 1440
+forward 1440
+samepage 1440
+finished 1440
+back 390
+forward 390
+samepage 390
+menu checks 390
+finished 390
+PASS
+unsettled top-level await at file:///home/matrix/Documents/lunes-website/docs/evidence/task-012/navigation.mjs:10
+await p.evaluate(`document.querySelector('[data-menu-toggle]').click()`);await p.send('Input.dispatchMouseEvent',{type:'mousePressed',x:2,y:500,button:'left',clickCount:1});await p.send('Input.dispatchMouseEvent',{type:'mouseReleased',x:2,y:500,button:'left',clickCount:1});assert.equal(await p.evaluate(`document.querySelector('[data-menu-toggle]').getAttribute('aria-expanded')`),'false');
+                                                                         ^
+
+
+

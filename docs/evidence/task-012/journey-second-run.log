@@ -1,0 +1,125 @@
+1440 900 { grid: 7923.46875, faq: 8685.375, ledge: 9243.03125 } {
+  y: 8595,
+  phase: 'faq-idle',
+  q: '1.0000',
+  depart: '1.0000',
+  hops: 1,
+  hop: 'settled',
+  visible: 'true',
+  attention: 'neutral',
+  clip: '',
+  clipBottom: '21.74',
+  runtime: 1,
+  canvas: 1,
+  footer: 'false',
+  suspended: 'false',
+  stage: { left: 193.468994140625, top: 540.708984375, width: 137.0625 },
+  ledge: { top: 648.03125, height: 16 },
+  anchor: { left: 193.46875, top: 540.703125, width: 137.0625 },
+  static: 'hidden',
+  tilt: ''
+}
+reverse {
+  y: 7338,
+  phase: 'feature-grid-reveal',
+  q: '0.0000',
+  depart: '0.0000',
+  hops: 1,
+  hop: 'settled',
+  visible: 'true',
+  attention: 'scripted:0.150,0.100',
+  clip: '',
+  clipBottom: '28.02',
+  runtime: 1,
+  canvas: 1,
+  footer: 'false',
+  suspended: 'false',
+  stage: { left: 1121.467041015625, top: 476.421875, width: 137.0625 },
+  ledge: { top: 1905.03125, height: 16 },
+  anchor: { left: 193.46875, top: 1797.703125, width: 137.0625 },
+  static: 'hidden',
+  tilt: 'rotate(-0.179deg)'
+}
+390 844 { grid: 7712.34375, faq: 9571.484375, ledge: 9887.546875 } {
+  y: 9481,
+  phase: 'faq-idle',
+  q: '1.0000',
+  depart: '1.0000',
+  hops: 1,
+  hop: 'settled',
+  visible: 'true',
+  attention: 'neutral',
+  clip: '',
+  clipBottom: '16.305',
+  runtime: 1,
+  canvas: 1,
+  footer: 'false',
+  suspended: 'false',
+  stage: { left: 271.60198974609375, top: 326.0546875, width: 102.796875 },
+  ledge: { top: 406.546875, height: 12 },
+  anchor: { left: 271.6015625, top: 326.046875, width: 102.796875 },
+  static: 'hidden',
+  tilt: ''
+}
+reverse {
+  y: 7164,
+  phase: 'feature-grid-reveal',
+  q: '0.0000',
+  depart: '0.0000',
+  hops: 1,
+  hop: 'settled',
+  visible: 'true',
+  attention: 'scripted:0.150,0.100',
+  clip: '',
+  clipBottom: '20.878',
+  runtime: 1,
+  canvas: 1,
+  footer: 'false',
+  suspended: 'false',
+  stage: { left: 266.6000061035156, top: 466.421875, width: 102.796875 },
+  ledge: { top: 2723.546875, height: 12 },
+  anchor: { left: 271.6015625, top: 2643.046875, width: 102.796875 },
+  static: 'hidden',
+  tilt: 'rotate(-0.174deg)'
+}
+1440 1400 { grid: 7923.46875, faq: 8685.375, ledge: 9243.03125 } {
+  y: 8595,
+  phase: 'footer',
+  q: '1.0000',
+  depart: '1.0000',
+  hops: 1,
+  hop: 'takeoff',
+  visible: 'false',
+  attention: 'neutral',
+  clip: '',
+  clipBottom: '21.74',
+  runtime: 1,
+  canvas: 1,
+  footer: 'true',
+  suspended: 'true',
+  stage: { left: 193.468994140625, top: 540.708984375, width: 137.0625 },
+  ledge: { top: 648.03125, height: 16 },
+  anchor: { left: 193.46875, top: 540.703125, width: 137.0625 },
+  static: 'hidden',
+  tilt: ''
+}
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 'footer'
+- 'faq-idle'
+
+    at file:///home/matrix/Documents/lunes-website/docs/evidence/task-012/journey.mjs:10:165 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'footer',
+  expected: 'faq-idle',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.13.0

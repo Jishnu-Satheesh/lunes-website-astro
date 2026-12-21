@@ -1,0 +1,15 @@
+{
+  "allSevenGatesRecorded": true,
+  "requiredReportsPresent": true,
+  "manifestEvidencePresent": true,
+  "sourceAndProtectedHashesStillMatch": true,
+  "twoRoutesNoindex": true,
+  "referenceNotInPublicBuild": true,
+  "gitDiffCheck": true,
+  "screenshots": 36,
+  "recordings": 2,
+  "allManifestEvidencePresent": true,
+  "allTaskProcessesStopped": true,
+  "loopRunnerCleanExit": 0,
+  "consoleSmokeErrors": 0
+}

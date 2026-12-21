@@ -24,13 +24,7 @@ export const PRIMARY_NAVIGATION: readonly NavigationItem[] = [
     note: 'Inactive until the workflow section exists.',
   },
   { label: 'Pricing', state: 'available', href: '/pricing' },
-  {
-    label: 'FAQ',
-    state: 'pending',
-    href: null,
-    plannedHref: '/#faq',
-    note: 'Inactive until the FAQ section exists.',
-  },
+  { label: 'FAQ', state: 'available', href: '/#faq' },
 ];
 
 export const EXPLORE_CTA = {

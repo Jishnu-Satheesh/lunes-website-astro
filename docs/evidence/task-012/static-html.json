@@ -1,0 +1,47 @@
+{
+  "copy": [
+    [
+      "What is Lunes?",
+      true,
+      true
+    ],
+    [
+      "Who is Lunes designed for?",
+      true,
+      true
+    ],
+    [
+      "What is Brand DNA?",
+      true,
+      true
+    ],
+    [
+      "How is Lunes different from a standalone AI generator?",
+      true,
+      true
+    ],
+    [
+      "Does Lunes make decisions or publish on my behalf?",
+      true,
+      true
+    ],
+    [
+      "What information does Lunes use for research?",
+      true,
+      true
+    ],
+    [
+      "Can Lunes help me understand marketing performance?",
+      true,
+      true
+    ],
+    [
+      "Where can I learn about plans and billing?",
+      true,
+      true
+    ]
+  ],
+  "collapsed": true,
+  "h1": 1,
+  "noindex": true
+}

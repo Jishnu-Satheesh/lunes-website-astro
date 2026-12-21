@@ -1,0 +1,11 @@
+node --version
+v26.13.0
+
+pnpm --version
+12.18.0
+
+/usr/bin/google-chrome --version
+Google Chrome 159.0.8154.107 
+
+ffprobe -version
+ffprobe version 6.1.1-3ubuntu5 Copyright (c) 2007-2023 the FFmpeg developers
