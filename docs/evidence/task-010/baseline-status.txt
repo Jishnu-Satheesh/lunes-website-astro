@@ -1,0 +1,8 @@
+34af5ed3cdc11fa54c3a1f670f4fc064cea81df0
+?? docs/evidence/task-010/
+?? lunes-task-010-deepseek.md
+?? references/feature-grid-concept-02-dark.png
+?? references/feature-grid-concept-02-desktop.png
+?? references/lunes-feature-grid-concept-02.html
+?? references/lunes-shift-concept-05.html
+?? references/shift-concept-05-desktop.png

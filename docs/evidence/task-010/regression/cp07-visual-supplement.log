@@ -1,0 +1,3 @@
+PASS visual_desktop_dark_fill_static_partials
+PASS visual_mobile_complete_light_and_dark
+SUMMARY 2 checks, failed: [] shots: 6 fatal: none

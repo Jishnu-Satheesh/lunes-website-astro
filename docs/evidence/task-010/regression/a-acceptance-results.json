@@ -1,0 +1,4764 @@
+{
+  "generatedAt": "2026-12-21T07:36:47.983Z",
+  "checks": {
+    "a_desktop_light_computed_typography": {
+      "pass": true,
+      "detail": {
+        "scenarioTexts": [
+          {
+            "strong": {
+              "text": "Establish your brand",
+              "display": "block",
+              "fontSize": "17px",
+              "fontWeight": "650",
+              "lineHeight": "22.1px",
+              "color": "rgb(34, 33, 32)"
+            },
+            "small": {
+              "text": "Give Lunes the context it needs.",
+              "display": "block",
+              "fontSize": "13px",
+              "lineHeight": "18.85px",
+              "color": "rgb(85, 80, 76)",
+              "marginTop": "5px"
+            },
+            "separateLines": true,
+            "lineGap": 5,
+            "padding": "19px 18px",
+            "minHeight": "92px",
+            "borderRadius": "18px"
+          },
+          {
+            "strong": {
+              "text": "Run a campaign",
+              "display": "block",
+              "fontSize": "17px",
+              "fontWeight": "650",
+              "lineHeight": "22.1px",
+              "color": "rgb(34, 33, 32)"
+            },
+            "small": {
+              "text": "Take an opportunity into action.",
+              "display": "block",
+              "fontSize": "13px",
+              "lineHeight": "18.85px",
+              "color": "rgb(85, 80, 76)",
+              "marginTop": "5px"
+            },
+            "separateLines": true,
+            "lineGap": 5,
+            "padding": "19px 18px",
+            "minHeight": "92px",
+            "borderRadius": "18px"
+          },
+          {
+            "strong": {
+              "text": "Learn and improve",
+              "display": "block",
+              "fontSize": "17px",
+              "fontWeight": "650",
+              "lineHeight": "22.1px",
+              "color": "rgb(34, 33, 32)"
+            },
+            "small": {
+              "text": "Make the next decision better informed.",
+              "display": "block",
+              "fontSize": "13px",
+              "lineHeight": "18.85px",
+              "color": "rgb(85, 80, 76)",
+              "marginTop": "5px"
+            },
+            "separateLines": true,
+            "lineGap": 5,
+            "padding": "19px 18px",
+            "minHeight": "92px",
+            "borderRadius": "18px"
+          }
+        ]
+      }
+    },
+    "a_desktop_light_copy_all_journeys_nine_steps": {
+      "pass": true,
+      "detail": {
+        "copy": [
+          {
+            "title": "Establish your brand",
+            "support": "Give Lunes the context it needs.",
+            "steps": [
+              {
+                "num": "01",
+                "title": "01 Share your business context.",
+                "copy": "Describe your identity, audience, offers and voice.",
+                "copyId": "how-step-copy-0-0"
+              },
+              {
+                "num": "02",
+                "title": "02 Review your Brand DNA.",
+                "copy": "Refine the proposed brand foundation until it reflects your business.",
+                "copyId": "how-step-copy-0-1"
+              },
+              {
+                "num": "03",
+                "title": "03 Approve your foundation.",
+                "copy": "Confirm Brand DNA before operational marketing work begins.",
+                "copyId": "how-step-copy-0-2"
+              }
+            ]
+          },
+          {
+            "title": "Run a campaign",
+            "support": "Take an opportunity into action.",
+            "steps": [
+              {
+                "num": "01",
+                "title": "01 Find a direction.",
+                "copy": "Explore authorized signals and choose an opportunity to pursue.",
+                "copyId": "how-step-copy-1-0"
+              },
+              {
+                "num": "02",
+                "title": "02 Plan and create.",
+                "copy": "Prepare a campaign proposal and brand-aware creative for review.",
+                "copyId": "how-step-copy-1-1"
+              },
+              {
+                "num": "03",
+                "title": "03 Review and approve.",
+                "copy": "Approve supported publication and any spend separately before execution.",
+                "copyId": "how-step-copy-1-2"
+              }
+            ]
+          },
+          {
+            "title": "Learn and improve",
+            "support": "Make the next decision better informed.",
+            "steps": [
+              {
+                "num": "01",
+                "title": "01 Observe performance.",
+                "copy": "Review available performance signals from authorized channels.",
+                "copyId": "how-step-copy-2-0"
+              },
+              {
+                "num": "02",
+                "title": "02 Understand what happened.",
+                "copy": "Consider the results, context and uncertainties before drawing conclusions.",
+                "copyId": "how-step-copy-2-1"
+              },
+              {
+                "num": "03",
+                "title": "03 Shape the next move.",
+                "copy": "Use reviewed insights to guide the next marketing proposal.",
+                "copyId": "how-step-copy-2-2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "a_desktop_light_active_inactive_and_aria": {
+      "pass": true,
+      "detail": {
+        "active": {
+          "active": true,
+          "demo": {
+            "borderColor": "rgb(230, 106, 54)",
+            "boxShadow": "rgba(230, 106, 54, 0.1) 0px 8px 24px 0px, rgba(230, 106, 54, 0.125) 0px 0px 0px 1px inset",
+            "filter": "none",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgb(167, 72, 33)",
+            "color": "rgb(245, 242, 238)",
+            "borderColor": "rgb(167, 72, 33)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": "step",
+            "ariaLabel": "01 Share your business context.",
+            "ariaDescribedby": "how-step-copy-0-0",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        "inactive": {
+          "active": false,
+          "demo": {
+            "borderColor": "rgb(217, 210, 202)",
+            "boxShadow": "none",
+            "filter": "saturate(0.68)",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(85, 80, 76)",
+            "borderColor": "rgb(217, 210, 202)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": null,
+            "ariaLabel": "02 Review your Brand DNA.",
+            "ariaDescribedby": "how-step-copy-0-1",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        "selected": {
+          "background": "rgb(237, 228, 219)",
+          "border": "rgb(217, 210, 202)",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(242, 200, 172), rgb(246, 216, 196))",
+            "opacity": "1",
+            "transform": "matrix(0.01681, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          }
+        },
+        "inactiveTab": {
+          "background": "rgba(0, 0, 0, 0)",
+          "text": "rgb(34, 33, 32)",
+          "beforeOpacity": "0",
+          "beforeTransform": "matrix(0, 0, 0, 1, 0, 0)"
+        },
+        "aria": {
+          "tabs": [
+            {
+              "role": "tab",
+              "selected": "true",
+              "tabIndex": 0,
+              "controls": "how-scenario-panel-0",
+              "describedby": "how-scenario-action-0"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-1",
+              "describedby": "how-scenario-action-1"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-2",
+              "describedby": "how-scenario-action-2"
+            }
+          ],
+          "tablist": {
+            "role": "tablist",
+            "label": "Marketing journeys",
+            "orientation": "vertical",
+            "describedby": "how-journey-help"
+          },
+          "panels": [
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-0",
+              "hidden": false
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-1",
+              "hidden": true
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-2",
+              "hidden": true
+            }
+          ],
+          "captions": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "01 Share your business context.",
+              "ariaDescribedby": "how-step-copy-0-0",
+              "ariaCurrent": "step",
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "02 Review your Brand DNA.",
+              "ariaDescribedby": "how-step-copy-0-1",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "03 Approve your foundation.",
+              "ariaDescribedby": "how-step-copy-0-2",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            }
+          ],
+          "status": {
+            "role": "status",
+            "live": "polite",
+            "atomic": "true"
+          },
+          "help": {
+            "id": "how-journey-help",
+            "hidden": false
+          }
+        },
+        "animations": 0,
+        "svgs": 0
+      }
+    },
+    "a_desktop_light_contrast_ember_fill": {
+      "pass": true,
+      "detail": {
+        "fillStops": [
+          [
+            242,
+            200,
+            172
+          ],
+          [
+            246,
+            216,
+            196
+          ]
+        ],
+        "inkColor": "rgb(34, 33, 32)",
+        "mutedColor": "rgb(85, 80, 76)",
+        "minInkOnFill": 10.44,
+        "minMutedOnFill": 5.17,
+        "inkOnCanvas": 14.4,
+        "mutedOnCanvas": 7.13,
+        "inkOnSelectedBg": 12.8,
+        "mutedOnSelectedBg": 6.34,
+        "activeChip": {
+          "background": "rgb(167, 72, 33)",
+          "color": "rgb(245, 242, 238)",
+          "border": "rgb(167, 72, 33)",
+          "contrast": 5.24
+        },
+        "fillSamples": 21
+      }
+    },
+    "a_desktop_light_no_horizontal_overflow": {
+      "pass": true,
+      "detail": {
+        "w": 1440,
+        "h": 900,
+        "dpr": 1,
+        "scrollW": 1440
+      }
+    },
+    "a_desktop_dark_computed_typography": {
+      "pass": true,
+      "detail": {
+        "scenarioTexts": [
+          {
+            "strong": {
+              "text": "Establish your brand",
+              "display": "block",
+              "fontSize": "17px",
+              "fontWeight": "650",
+              "lineHeight": "22.1px",
+              "color": "rgb(251, 245, 239)"
+            },
+            "small": {
+              "text": "Give Lunes the context it needs.",
+              "display": "block",
+              "fontSize": "13px",
+              "lineHeight": "18.85px",
+              "color": "rgb(209, 203, 198)",
+              "marginTop": "5px"
+            },
+            "separateLines": true,
+            "lineGap": 5,
+            "padding": "19px 18px",
+            "minHeight": "92px",
+            "borderRadius": "18px"
+          },
+          {
+            "strong": {
+              "text": "Run a campaign",
+              "display": "block",
+              "fontSize": "17px",
+              "fontWeight": "650",
+              "lineHeight": "22.1px",
+              "color": "rgb(251, 245, 239)"
+            },
+            "small": {
+              "text": "Take an opportunity into action.",
+              "display": "block",
+              "fontSize": "13px",
+              "lineHeight": "18.85px",
+              "color": "rgb(209, 203, 198)",
+              "marginTop": "5px"
+            },
+            "separateLines": true,
+            "lineGap": 5,
+            "padding": "19px 18px",
+            "minHeight": "92px",
+            "borderRadius": "18px"
+          },
+          {
+            "strong": {
+              "text": "Learn and improve",
+              "display": "block",
+              "fontSize": "17px",
+              "fontWeight": "650",
+              "lineHeight": "22.1px",
+              "color": "rgb(251, 245, 239)"
+            },
+            "small": {
+              "text": "Make the next decision better informed.",
+              "display": "block",
+              "fontSize": "13px",
+              "lineHeight": "18.85px",
+              "color": "rgb(209, 203, 198)",
+              "marginTop": "5px"
+            },
+            "separateLines": true,
+            "lineGap": 5,
+            "padding": "19px 18px",
+            "minHeight": "92px",
+            "borderRadius": "18px"
+          }
+        ]
+      }
+    },
+    "a_desktop_dark_copy_all_journeys_nine_steps": {
+      "pass": true,
+      "detail": {
+        "copy": [
+          {
+            "title": "Establish your brand",
+            "support": "Give Lunes the context it needs.",
+            "steps": [
+              {
+                "num": "01",
+                "title": "01 Share your business context.",
+                "copy": "Describe your identity, audience, offers and voice.",
+                "copyId": "how-step-copy-0-0"
+              },
+              {
+                "num": "02",
+                "title": "02 Review your Brand DNA.",
+                "copy": "Refine the proposed brand foundation until it reflects your business.",
+                "copyId": "how-step-copy-0-1"
+              },
+              {
+                "num": "03",
+                "title": "03 Approve your foundation.",
+                "copy": "Confirm Brand DNA before operational marketing work begins.",
+                "copyId": "how-step-copy-0-2"
+              }
+            ]
+          },
+          {
+            "title": "Run a campaign",
+            "support": "Take an opportunity into action.",
+            "steps": [
+              {
+                "num": "01",
+                "title": "01 Find a direction.",
+                "copy": "Explore authorized signals and choose an opportunity to pursue.",
+                "copyId": "how-step-copy-1-0"
+              },
+              {
+                "num": "02",
+                "title": "02 Plan and create.",
+                "copy": "Prepare a campaign proposal and brand-aware creative for review.",
+                "copyId": "how-step-copy-1-1"
+              },
+              {
+                "num": "03",
+                "title": "03 Review and approve.",
+                "copy": "Approve supported publication and any spend separately before execution.",
+                "copyId": "how-step-copy-1-2"
+              }
+            ]
+          },
+          {
+            "title": "Learn and improve",
+            "support": "Make the next decision better informed.",
+            "steps": [
+              {
+                "num": "01",
+                "title": "01 Observe performance.",
+                "copy": "Review available performance signals from authorized channels.",
+                "copyId": "how-step-copy-2-0"
+              },
+              {
+                "num": "02",
+                "title": "02 Understand what happened.",
+                "copy": "Consider the results, context and uncertainties before drawing conclusions.",
+                "copyId": "how-step-copy-2-1"
+              },
+              {
+                "num": "03",
+                "title": "03 Shape the next move.",
+                "copy": "Use reviewed insights to guide the next marketing proposal.",
+                "copyId": "how-step-copy-2-2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "a_desktop_dark_active_inactive_and_aria": {
+      "pass": true,
+      "detail": {
+        "active": {
+          "active": true,
+          "demo": {
+            "borderColor": "rgb(230, 106, 54)",
+            "boxShadow": "rgba(230, 106, 54, 0.1) 0px 8px 24px 0px, rgba(230, 106, 54, 0.125) 0px 0px 0px 1px inset",
+            "filter": "none",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgb(247, 183, 143)",
+            "color": "rgb(29, 29, 30)",
+            "borderColor": "rgb(247, 183, 143)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": "step",
+            "ariaLabel": "01 Share your business context.",
+            "ariaDescribedby": "how-step-copy-0-0",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        "inactive": {
+          "active": false,
+          "demo": {
+            "borderColor": "rgb(81, 73, 68)",
+            "boxShadow": "none",
+            "filter": "saturate(0.68)",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(209, 203, 198)",
+            "borderColor": "rgb(81, 73, 68)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": null,
+            "ariaLabel": "02 Review your Brand DNA.",
+            "ariaDescribedby": "how-step-copy-0-1",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        "selected": {
+          "background": "rgb(60, 48, 41)",
+          "border": "rgb(81, 73, 68)",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(98, 64, 49), rgb(80, 54, 43))",
+            "opacity": "1",
+            "transform": "matrix(0.01127, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          }
+        },
+        "inactiveTab": {
+          "background": "rgba(0, 0, 0, 0)",
+          "text": "rgb(251, 245, 239)",
+          "beforeOpacity": "0",
+          "beforeTransform": "matrix(0, 0, 0, 1, 0, 0)"
+        },
+        "aria": {
+          "tabs": [
+            {
+              "role": "tab",
+              "selected": "true",
+              "tabIndex": 0,
+              "controls": "how-scenario-panel-0",
+              "describedby": "how-scenario-action-0"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-1",
+              "describedby": "how-scenario-action-1"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-2",
+              "describedby": "how-scenario-action-2"
+            }
+          ],
+          "tablist": {
+            "role": "tablist",
+            "label": "Marketing journeys",
+            "orientation": "vertical",
+            "describedby": "how-journey-help"
+          },
+          "panels": [
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-0",
+              "hidden": false
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-1",
+              "hidden": true
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-2",
+              "hidden": true
+            }
+          ],
+          "captions": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "01 Share your business context.",
+              "ariaDescribedby": "how-step-copy-0-0",
+              "ariaCurrent": "step",
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "02 Review your Brand DNA.",
+              "ariaDescribedby": "how-step-copy-0-1",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "03 Approve your foundation.",
+              "ariaDescribedby": "how-step-copy-0-2",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            }
+          ],
+          "status": {
+            "role": "status",
+            "live": "polite",
+            "atomic": "true"
+          },
+          "help": {
+            "id": "how-journey-help",
+            "hidden": false
+          }
+        },
+        "animations": 0,
+        "svgs": 0
+      }
+    },
+    "a_desktop_dark_contrast_ember_fill": {
+      "pass": true,
+      "detail": {
+        "fillStops": [
+          [
+            98,
+            64,
+            49
+          ],
+          [
+            80,
+            54,
+            43
+          ]
+        ],
+        "inkColor": "rgb(251, 245, 239)",
+        "mutedColor": "rgb(209, 203, 198)",
+        "minInkOnFill": 8.45,
+        "minMutedOnFill": 5.69,
+        "inkOnCanvas": 15.57,
+        "mutedOnCanvas": 10.48,
+        "inkOnSelectedBg": 11.79,
+        "mutedOnSelectedBg": 7.94,
+        "activeChip": {
+          "background": "rgb(247, 183, 143)",
+          "color": "rgb(29, 29, 30)",
+          "border": "rgb(247, 183, 143)",
+          "contrast": 9.73
+        },
+        "fillSamples": 21
+      }
+    },
+    "a_desktop_dark_no_horizontal_overflow": {
+      "pass": true,
+      "detail": {
+        "w": 1440,
+        "h": 900,
+        "dpr": 1,
+        "scrollW": 1440
+      }
+    },
+    "a_mobile_light_computed_typography": {
+      "pass": true,
+      "detail": {
+        "scenarioTexts": [
+          {
+            "strong": {
+              "text": "Establish your brand",
+              "display": "block",
+              "fontSize": "15px",
+              "fontWeight": "650",
+              "lineHeight": "19.5px",
+              "color": "rgb(34, 33, 32)"
+            },
+            "small": {
+              "text": "Give Lunes the context it needs.",
+              "display": "block",
+              "fontSize": "12px",
+              "lineHeight": "17.4px",
+              "color": "rgb(85, 80, 76)",
+              "marginTop": "5px"
+            },
+            "separateLines": true,
+            "lineGap": 5,
+            "padding": "12px 14px",
+            "minHeight": "64px",
+            "borderRadius": "18px"
+          },
+          {
+            "strong": {
+              "text": "Run a campaign",
+              "display": "block",
+              "fontSize": "15px",
+              "fontWeight": "650",
+              "lineHeight": "19.5px",
+              "color": "rgb(34, 33, 32)"
+            },
+            "small": {
+              "text": "Take an opportunity into action.",
+              "display": "block",
+              "fontSize": "12px",
+              "lineHeight": "17.4px",
+              "color": "rgb(85, 80, 76)",
+              "marginTop": "5px"
+            },
+            "separateLines": true,
+            "lineGap": 5,
+            "padding": "12px 14px",
+            "minHeight": "64px",
+            "borderRadius": "18px"
+          },
+          {
+            "strong": {
+              "text": "Learn and improve",
+              "display": "block",
+              "fontSize": "15px",
+              "fontWeight": "650",
+              "lineHeight": "19.5px",
+              "color": "rgb(34, 33, 32)"
+            },
+            "small": {
+              "text": "Make the next decision better informed.",
+              "display": "block",
+              "fontSize": "12px",
+              "lineHeight": "17.4px",
+              "color": "rgb(85, 80, 76)",
+              "marginTop": "5px"
+            },
+            "separateLines": true,
+            "lineGap": 5,
+            "padding": "12px 14px",
+            "minHeight": "64px",
+            "borderRadius": "18px"
+          }
+        ]
+      }
+    },
+    "a_mobile_light_copy_all_journeys_nine_steps": {
+      "pass": true,
+      "detail": {
+        "copy": [
+          {
+            "title": "Establish your brand",
+            "support": "Give Lunes the context it needs.",
+            "steps": [
+              {
+                "num": "01",
+                "title": "01 Share your business context.",
+                "copy": "Describe your identity, audience, offers and voice.",
+                "copyId": "how-step-copy-0-0"
+              },
+              {
+                "num": "02",
+                "title": "02 Review your Brand DNA.",
+                "copy": "Refine the proposed brand foundation until it reflects your business.",
+                "copyId": "how-step-copy-0-1"
+              },
+              {
+                "num": "03",
+                "title": "03 Approve your foundation.",
+                "copy": "Confirm Brand DNA before operational marketing work begins.",
+                "copyId": "how-step-copy-0-2"
+              }
+            ]
+          },
+          {
+            "title": "Run a campaign",
+            "support": "Take an opportunity into action.",
+            "steps": [
+              {
+                "num": "01",
+                "title": "01 Find a direction.",
+                "copy": "Explore authorized signals and choose an opportunity to pursue.",
+                "copyId": "how-step-copy-1-0"
+              },
+              {
+                "num": "02",
+                "title": "02 Plan and create.",
+                "copy": "Prepare a campaign proposal and brand-aware creative for review.",
+                "copyId": "how-step-copy-1-1"
+              },
+              {
+                "num": "03",
+                "title": "03 Review and approve.",
+                "copy": "Approve supported publication and any spend separately before execution.",
+                "copyId": "how-step-copy-1-2"
+              }
+            ]
+          },
+          {
+            "title": "Learn and improve",
+            "support": "Make the next decision better informed.",
+            "steps": [
+              {
+                "num": "01",
+                "title": "01 Observe performance.",
+                "copy": "Review available performance signals from authorized channels.",
+                "copyId": "how-step-copy-2-0"
+              },
+              {
+                "num": "02",
+                "title": "02 Understand what happened.",
+                "copy": "Consider the results, context and uncertainties before drawing conclusions.",
+                "copyId": "how-step-copy-2-1"
+              },
+              {
+                "num": "03",
+                "title": "03 Shape the next move.",
+                "copy": "Use reviewed insights to guide the next marketing proposal.",
+                "copyId": "how-step-copy-2-2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "a_mobile_light_active_inactive_and_aria": {
+      "pass": true,
+      "detail": {
+        "active": {
+          "active": true,
+          "demo": {
+            "borderColor": "rgb(230, 106, 54)",
+            "boxShadow": "rgba(230, 106, 54, 0.1) 0px 8px 24px 0px, rgba(230, 106, 54, 0.125) 0px 0px 0px 1px inset",
+            "filter": "none",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgb(167, 72, 33)",
+            "color": "rgb(245, 242, 238)",
+            "borderColor": "rgb(167, 72, 33)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": "step",
+            "ariaLabel": "01 Share your business context.",
+            "ariaDescribedby": "how-step-copy-0-0",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        "inactive": {
+          "active": false,
+          "demo": {
+            "borderColor": "rgb(217, 210, 202)",
+            "boxShadow": "none",
+            "filter": "saturate(0.68)",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(85, 80, 76)",
+            "borderColor": "rgb(217, 210, 202)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": null,
+            "ariaLabel": "02 Review your Brand DNA.",
+            "ariaDescribedby": "how-step-copy-0-1",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        "selected": {
+          "background": "rgb(237, 228, 219)",
+          "border": "rgb(217, 210, 202)",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(242, 200, 172), rgb(246, 216, 196))",
+            "opacity": "1",
+            "transform": "matrix(0, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          }
+        },
+        "inactiveTab": {
+          "background": "rgba(0, 0, 0, 0)",
+          "text": "rgb(34, 33, 32)",
+          "beforeOpacity": "0",
+          "beforeTransform": "matrix(0, 0, 0, 1, 0, 0)"
+        },
+        "aria": {
+          "tabs": [
+            {
+              "role": "tab",
+              "selected": "true",
+              "tabIndex": 0,
+              "controls": "how-scenario-panel-0",
+              "describedby": "how-scenario-action-0"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-1",
+              "describedby": "how-scenario-action-1"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-2",
+              "describedby": "how-scenario-action-2"
+            }
+          ],
+          "tablist": {
+            "role": "tablist",
+            "label": "Marketing journeys",
+            "orientation": "vertical",
+            "describedby": "how-journey-help"
+          },
+          "panels": [
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-0",
+              "hidden": false
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-1",
+              "hidden": true
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-2",
+              "hidden": true
+            }
+          ],
+          "captions": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "01 Share your business context.",
+              "ariaDescribedby": "how-step-copy-0-0",
+              "ariaCurrent": "step",
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "02 Review your Brand DNA.",
+              "ariaDescribedby": "how-step-copy-0-1",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "03 Approve your foundation.",
+              "ariaDescribedby": "how-step-copy-0-2",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            }
+          ],
+          "status": {
+            "role": "status",
+            "live": "polite",
+            "atomic": "true"
+          },
+          "help": {
+            "id": "how-journey-help",
+            "hidden": false
+          }
+        },
+        "animations": 0,
+        "svgs": 0
+      }
+    },
+    "a_mobile_light_contrast_ember_fill": {
+      "pass": true,
+      "detail": {
+        "fillStops": [
+          [
+            242,
+            200,
+            172
+          ],
+          [
+            246,
+            216,
+            196
+          ]
+        ],
+        "inkColor": "rgb(34, 33, 32)",
+        "mutedColor": "rgb(85, 80, 76)",
+        "minInkOnFill": 10.44,
+        "minMutedOnFill": 5.17,
+        "inkOnCanvas": 14.4,
+        "mutedOnCanvas": 7.13,
+        "inkOnSelectedBg": 12.8,
+        "mutedOnSelectedBg": 6.34,
+        "activeChip": {
+          "background": "rgb(167, 72, 33)",
+          "color": "rgb(245, 242, 238)",
+          "border": "rgb(167, 72, 33)",
+          "contrast": 5.24
+        },
+        "fillSamples": 21
+      }
+    },
+    "a_mobile_light_no_horizontal_overflow": {
+      "pass": true,
+      "detail": {
+        "w": 390,
+        "h": 844,
+        "dpr": 1,
+        "scrollW": 390
+      }
+    },
+    "a_mobile_dark_computed_typography": {
+      "pass": true,
+      "detail": {
+        "scenarioTexts": [
+          {
+            "strong": {
+              "text": "Establish your brand",
+              "display": "block",
+              "fontSize": "15px",
+              "fontWeight": "650",
+              "lineHeight": "19.5px",
+              "color": "rgb(251, 245, 239)"
+            },
+            "small": {
+              "text": "Give Lunes the context it needs.",
+              "display": "block",
+              "fontSize": "12px",
+              "lineHeight": "17.4px",
+              "color": "rgb(209, 203, 198)",
+              "marginTop": "5px"
+            },
+            "separateLines": true,
+            "lineGap": 5,
+            "padding": "12px 14px",
+            "minHeight": "64px",
+            "borderRadius": "18px"
+          },
+          {
+            "strong": {
+              "text": "Run a campaign",
+              "display": "block",
+              "fontSize": "15px",
+              "fontWeight": "650",
+              "lineHeight": "19.5px",
+              "color": "rgb(251, 245, 239)"
+            },
+            "small": {
+              "text": "Take an opportunity into action.",
+              "display": "block",
+              "fontSize": "12px",
+              "lineHeight": "17.4px",
+              "color": "rgb(209, 203, 198)",
+              "marginTop": "5px"
+            },
+            "separateLines": true,
+            "lineGap": 5,
+            "padding": "12px 14px",
+            "minHeight": "64px",
+            "borderRadius": "18px"
+          },
+          {
+            "strong": {
+              "text": "Learn and improve",
+              "display": "block",
+              "fontSize": "15px",
+              "fontWeight": "650",
+              "lineHeight": "19.5px",
+              "color": "rgb(251, 245, 239)"
+            },
+            "small": {
+              "text": "Make the next decision better informed.",
+              "display": "block",
+              "fontSize": "12px",
+              "lineHeight": "17.4px",
+              "color": "rgb(209, 203, 198)",
+              "marginTop": "5px"
+            },
+            "separateLines": true,
+            "lineGap": 5,
+            "padding": "12px 14px",
+            "minHeight": "64px",
+            "borderRadius": "18px"
+          }
+        ]
+      }
+    },
+    "a_mobile_dark_copy_all_journeys_nine_steps": {
+      "pass": true,
+      "detail": {
+        "copy": [
+          {
+            "title": "Establish your brand",
+            "support": "Give Lunes the context it needs.",
+            "steps": [
+              {
+                "num": "01",
+                "title": "01 Share your business context.",
+                "copy": "Describe your identity, audience, offers and voice.",
+                "copyId": "how-step-copy-0-0"
+              },
+              {
+                "num": "02",
+                "title": "02 Review your Brand DNA.",
+                "copy": "Refine the proposed brand foundation until it reflects your business.",
+                "copyId": "how-step-copy-0-1"
+              },
+              {
+                "num": "03",
+                "title": "03 Approve your foundation.",
+                "copy": "Confirm Brand DNA before operational marketing work begins.",
+                "copyId": "how-step-copy-0-2"
+              }
+            ]
+          },
+          {
+            "title": "Run a campaign",
+            "support": "Take an opportunity into action.",
+            "steps": [
+              {
+                "num": "01",
+                "title": "01 Find a direction.",
+                "copy": "Explore authorized signals and choose an opportunity to pursue.",
+                "copyId": "how-step-copy-1-0"
+              },
+              {
+                "num": "02",
+                "title": "02 Plan and create.",
+                "copy": "Prepare a campaign proposal and brand-aware creative for review.",
+                "copyId": "how-step-copy-1-1"
+              },
+              {
+                "num": "03",
+                "title": "03 Review and approve.",
+                "copy": "Approve supported publication and any spend separately before execution.",
+                "copyId": "how-step-copy-1-2"
+              }
+            ]
+          },
+          {
+            "title": "Learn and improve",
+            "support": "Make the next decision better informed.",
+            "steps": [
+              {
+                "num": "01",
+                "title": "01 Observe performance.",
+                "copy": "Review available performance signals from authorized channels.",
+                "copyId": "how-step-copy-2-0"
+              },
+              {
+                "num": "02",
+                "title": "02 Understand what happened.",
+                "copy": "Consider the results, context and uncertainties before drawing conclusions.",
+                "copyId": "how-step-copy-2-1"
+              },
+              {
+                "num": "03",
+                "title": "03 Shape the next move.",
+                "copy": "Use reviewed insights to guide the next marketing proposal.",
+                "copyId": "how-step-copy-2-2"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "a_mobile_dark_active_inactive_and_aria": {
+      "pass": true,
+      "detail": {
+        "active": {
+          "active": true,
+          "demo": {
+            "borderColor": "rgb(230, 106, 54)",
+            "boxShadow": "rgba(230, 106, 54, 0.1) 0px 8px 24px 0px, rgba(230, 106, 54, 0.125) 0px 0px 0px 1px inset",
+            "filter": "none",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgb(247, 183, 143)",
+            "color": "rgb(29, 29, 30)",
+            "borderColor": "rgb(247, 183, 143)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": "step",
+            "ariaLabel": "01 Share your business context.",
+            "ariaDescribedby": "how-step-copy-0-0",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        "inactive": {
+          "active": false,
+          "demo": {
+            "borderColor": "rgb(81, 73, 68)",
+            "boxShadow": "none",
+            "filter": "saturate(0.68)",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(209, 203, 198)",
+            "borderColor": "rgb(81, 73, 68)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": null,
+            "ariaLabel": "02 Review your Brand DNA.",
+            "ariaDescribedby": "how-step-copy-0-1",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        "selected": {
+          "background": "rgb(60, 48, 41)",
+          "border": "rgb(81, 73, 68)",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(98, 64, 49), rgb(80, 54, 43))",
+            "opacity": "1",
+            "transform": "matrix(0, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          }
+        },
+        "inactiveTab": {
+          "background": "rgba(0, 0, 0, 0)",
+          "text": "rgb(251, 245, 239)",
+          "beforeOpacity": "0",
+          "beforeTransform": "matrix(0, 0, 0, 1, 0, 0)"
+        },
+        "aria": {
+          "tabs": [
+            {
+              "role": "tab",
+              "selected": "true",
+              "tabIndex": 0,
+              "controls": "how-scenario-panel-0",
+              "describedby": "how-scenario-action-0"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-1",
+              "describedby": "how-scenario-action-1"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-2",
+              "describedby": "how-scenario-action-2"
+            }
+          ],
+          "tablist": {
+            "role": "tablist",
+            "label": "Marketing journeys",
+            "orientation": "vertical",
+            "describedby": "how-journey-help"
+          },
+          "panels": [
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-0",
+              "hidden": false
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-1",
+              "hidden": true
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-2",
+              "hidden": true
+            }
+          ],
+          "captions": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "01 Share your business context.",
+              "ariaDescribedby": "how-step-copy-0-0",
+              "ariaCurrent": "step",
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "02 Review your Brand DNA.",
+              "ariaDescribedby": "how-step-copy-0-1",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "03 Approve your foundation.",
+              "ariaDescribedby": "how-step-copy-0-2",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            }
+          ],
+          "status": {
+            "role": "status",
+            "live": "polite",
+            "atomic": "true"
+          },
+          "help": {
+            "id": "how-journey-help",
+            "hidden": false
+          }
+        },
+        "animations": 0,
+        "svgs": 0
+      }
+    },
+    "a_mobile_dark_contrast_ember_fill": {
+      "pass": true,
+      "detail": {
+        "fillStops": [
+          [
+            98,
+            64,
+            49
+          ],
+          [
+            80,
+            54,
+            43
+          ]
+        ],
+        "inkColor": "rgb(251, 245, 239)",
+        "mutedColor": "rgb(209, 203, 198)",
+        "minInkOnFill": 8.45,
+        "minMutedOnFill": 5.69,
+        "inkOnCanvas": 15.57,
+        "mutedOnCanvas": 10.48,
+        "inkOnSelectedBg": 11.79,
+        "mutedOnSelectedBg": 7.94,
+        "activeChip": {
+          "background": "rgb(247, 183, 143)",
+          "color": "rgb(29, 29, 30)",
+          "border": "rgb(247, 183, 143)",
+          "contrast": 9.73
+        },
+        "fillSamples": 21
+      }
+    },
+    "a_mobile_dark_no_horizontal_overflow": {
+      "pass": true,
+      "detail": {
+        "w": 390,
+        "h": 844,
+        "dpr": 1,
+        "scrollW": 390
+      }
+    },
+    "a_narrow_319_no_overflow_natural_wrapping": {
+      "pass": true,
+      "detail": {
+        "scrollW": 319,
+        "innerW": 319,
+        "bodyScrollW": 319,
+        "whiteSpace": [
+          {
+            "strong": "normal",
+            "small": "normal",
+            "overflowWrap": "anywhere"
+          },
+          {
+            "strong": "normal",
+            "small": "normal",
+            "overflowWrap": "anywhere"
+          },
+          {
+            "strong": "normal",
+            "small": "normal",
+            "overflowWrap": "anywhere"
+          }
+        ],
+        "tabs": [
+          {
+            "text": "Establish your brand | Give Lunes the context it needs.",
+            "w": 279,
+            "scrollW": 277,
+            "clientW": 277,
+            "strong": {
+              "text": "Establish your brand",
+              "h": 19.5,
+              "w": 249,
+              "lines": 1
+            },
+            "small": {
+              "h": 17.39,
+              "w": 249,
+              "lines": 1
+            },
+            "separate": true
+          },
+          {
+            "text": "Run a campaign | Take an opportunity into action.",
+            "w": 279,
+            "scrollW": 277,
+            "clientW": 277,
+            "strong": {
+              "text": "Run a campaign",
+              "h": 19.5,
+              "w": 249,
+              "lines": 1
+            },
+            "small": {
+              "h": 17.39,
+              "w": 249,
+              "lines": 1
+            },
+            "separate": true
+          },
+          {
+            "text": "Learn and improve | Make the next decision better informed.",
+            "w": 279,
+            "scrollW": 277,
+            "clientW": 277,
+            "strong": {
+              "text": "Learn and improve",
+              "h": 19.5,
+              "w": 249,
+              "lines": 1
+            },
+            "small": {
+              "h": 17.39,
+              "w": 249,
+              "lines": 1
+            },
+            "separate": true
+          }
+        ]
+      }
+    },
+    "a_keyboard_focus_and_roving_tabs": {
+      "pass": true,
+      "detail": {
+        "focusTab": {
+          "activeId": "how-scenario-tab-1",
+          "focusVisible": true,
+          "outlineWidth": "2px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(135, 61, 32)",
+          "outlineOffset": "3px"
+        },
+        "focusCaption": {
+          "tag": "BUTTON",
+          "focusVisible": true,
+          "outlineWidth": "2px",
+          "outlineStyle": "solid",
+          "outlineColor": "rgb(135, 61, 32)",
+          "outlineOffset": "4px"
+        },
+        "keyboard": {
+          "scenario": 1,
+          "activeId": "how-scenario-tab-1",
+          "tabIndex": [
+            -1,
+            0,
+            -1
+          ],
+          "selected": [
+            "false",
+            "true",
+            "false"
+          ],
+          "focusVisible": true
+        }
+      }
+    },
+    "a_acceptance_no_errors": {
+      "pass": true,
+      "detail": {
+        "errors": []
+      }
+    }
+  },
+  "captures": {
+    "desktop-light": {
+      "viewport": {
+        "w": 1440,
+        "h": 900,
+        "dpr": 1,
+        "scrollW": 1440
+      },
+      "theme": "light",
+      "scenario": 0,
+      "mode": "expressive",
+      "state": "playing",
+      "tabs": [
+        {
+          "selected": "true",
+          "rect": {
+            "width": 283.2,
+            "height": 92,
+            "top": 159.66
+          },
+          "padding": "19px 18px",
+          "minHeight": "92px",
+          "borderRadius": "18px",
+          "backgroundColor": "rgb(237, 228, 219)",
+          "borderColor": "rgb(217, 210, 202)",
+          "transitionDuration": "0.38s, 0.38s",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(242, 200, 172), rgb(246, 216, 196))",
+            "opacity": "1",
+            "transform": "matrix(0.01681, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          },
+          "strong": {
+            "tag": "STRONG",
+            "text": "Establish your brand",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "17px",
+            "fontWeight": "650",
+            "lineHeight": "22.1px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 182.69,
+              "bottom": 204.78,
+              "width": 245.2,
+              "height": 22.09
+            }
+          },
+          "small": {
+            "tag": "SMALL",
+            "text": "Give Lunes the context it needs.",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "13px",
+            "fontWeight": "400",
+            "lineHeight": "18.85px",
+            "color": "rgb(85, 80, 76)",
+            "marginTop": "5px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 209.78,
+              "bottom": 228.63,
+              "width": 245.2,
+              "height": 18.84
+            }
+          },
+          "separateLines": true,
+          "lineGap": 5
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 283.2,
+            "height": 92,
+            "top": 261.66
+          },
+          "padding": "19px 18px",
+          "minHeight": "92px",
+          "borderRadius": "18px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "transitionDuration": "0.38s, 0.38s",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(242, 200, 172), rgb(246, 216, 196))",
+            "opacity": "0",
+            "transform": "matrix(0, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          },
+          "strong": {
+            "tag": "STRONG",
+            "text": "Run a campaign",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "17px",
+            "fontWeight": "650",
+            "lineHeight": "22.1px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 284.69,
+              "bottom": 306.78,
+              "width": 245.2,
+              "height": 22.09
+            }
+          },
+          "small": {
+            "tag": "SMALL",
+            "text": "Take an opportunity into action.",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "13px",
+            "fontWeight": "400",
+            "lineHeight": "18.85px",
+            "color": "rgb(85, 80, 76)",
+            "marginTop": "5px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 311.78,
+              "bottom": 330.63,
+              "width": 245.2,
+              "height": 18.84
+            }
+          },
+          "separateLines": true,
+          "lineGap": 5
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 283.2,
+            "height": 92,
+            "top": 363.66
+          },
+          "padding": "19px 18px",
+          "minHeight": "92px",
+          "borderRadius": "18px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "transitionDuration": "0.38s, 0.38s",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(242, 200, 172), rgb(246, 216, 196))",
+            "opacity": "0",
+            "transform": "matrix(0, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          },
+          "strong": {
+            "tag": "STRONG",
+            "text": "Learn and improve",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "17px",
+            "fontWeight": "650",
+            "lineHeight": "22.1px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 386.69,
+              "bottom": 408.78,
+              "width": 245.2,
+              "height": 22.09
+            }
+          },
+          "small": {
+            "tag": "SMALL",
+            "text": "Make the next decision better informed.",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "13px",
+            "fontWeight": "400",
+            "lineHeight": "18.85px",
+            "color": "rgb(85, 80, 76)",
+            "marginTop": "5px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 413.78,
+              "bottom": 432.63,
+              "width": 245.2,
+              "height": 18.84
+            }
+          },
+          "separateLines": true,
+          "lineGap": 5
+        }
+      ],
+      "steps": [
+        {
+          "active": true,
+          "demo": {
+            "borderColor": "rgb(230, 106, 54)",
+            "boxShadow": "rgba(230, 106, 54, 0.1) 0px 8px 24px 0px, rgba(230, 106, 54, 0.125) 0px 0px 0px 1px inset",
+            "filter": "none",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgb(167, 72, 33)",
+            "color": "rgb(245, 242, 238)",
+            "borderColor": "rgb(167, 72, 33)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": "step",
+            "ariaLabel": "01 Share your business context.",
+            "ariaDescribedby": "how-step-copy-0-0",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        {
+          "active": false,
+          "demo": {
+            "borderColor": "rgb(217, 210, 202)",
+            "boxShadow": "none",
+            "filter": "saturate(0.68)",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(85, 80, 76)",
+            "borderColor": "rgb(217, 210, 202)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": null,
+            "ariaLabel": "02 Review your Brand DNA.",
+            "ariaDescribedby": "how-step-copy-0-1",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        {
+          "active": false,
+          "demo": {
+            "borderColor": "rgb(217, 210, 202)",
+            "boxShadow": "none",
+            "filter": "saturate(0.68)",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(85, 80, 76)",
+            "borderColor": "rgb(217, 210, 202)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": null,
+            "ariaLabel": "03 Approve your foundation.",
+            "ariaDescribedby": "how-step-copy-0-2",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        }
+      ],
+      "allCopy": [
+        {
+          "title": "Establish your brand",
+          "support": "Give Lunes the context it needs.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "01 Share your business context.",
+              "copy": "Describe your identity, audience, offers and voice.",
+              "copyId": "how-step-copy-0-0"
+            },
+            {
+              "num": "02",
+              "title": "02 Review your Brand DNA.",
+              "copy": "Refine the proposed brand foundation until it reflects your business.",
+              "copyId": "how-step-copy-0-1"
+            },
+            {
+              "num": "03",
+              "title": "03 Approve your foundation.",
+              "copy": "Confirm Brand DNA before operational marketing work begins.",
+              "copyId": "how-step-copy-0-2"
+            }
+          ]
+        },
+        {
+          "title": "Run a campaign",
+          "support": "Take an opportunity into action.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "01 Find a direction.",
+              "copy": "Explore authorized signals and choose an opportunity to pursue.",
+              "copyId": "how-step-copy-1-0"
+            },
+            {
+              "num": "02",
+              "title": "02 Plan and create.",
+              "copy": "Prepare a campaign proposal and brand-aware creative for review.",
+              "copyId": "how-step-copy-1-1"
+            },
+            {
+              "num": "03",
+              "title": "03 Review and approve.",
+              "copy": "Approve supported publication and any spend separately before execution.",
+              "copyId": "how-step-copy-1-2"
+            }
+          ]
+        },
+        {
+          "title": "Learn and improve",
+          "support": "Make the next decision better informed.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "01 Observe performance.",
+              "copy": "Review available performance signals from authorized channels.",
+              "copyId": "how-step-copy-2-0"
+            },
+            {
+              "num": "02",
+              "title": "02 Understand what happened.",
+              "copy": "Consider the results, context and uncertainties before drawing conclusions.",
+              "copyId": "how-step-copy-2-1"
+            },
+            {
+              "num": "03",
+              "title": "03 Shape the next move.",
+              "copy": "Use reviewed insights to guide the next marketing proposal.",
+              "copyId": "how-step-copy-2-2"
+            }
+          ]
+        }
+      ],
+      "sectionAnimations": 0,
+      "sectionSvgs": 0,
+      "buttons": {
+        "tabs": [
+          {
+            "role": "tab",
+            "controls": "how-scenario-panel-0",
+            "tabIndex": 0,
+            "describedby": "how-scenario-action-0",
+            "tag": "BUTTON",
+            "type": "button"
+          },
+          {
+            "role": "tab",
+            "controls": "how-scenario-panel-1",
+            "tabIndex": -1,
+            "describedby": "how-scenario-action-1",
+            "tag": "BUTTON",
+            "type": "button"
+          },
+          {
+            "role": "tab",
+            "controls": "how-scenario-panel-2",
+            "tabIndex": -1,
+            "describedby": "how-scenario-action-2",
+            "tag": "BUTTON",
+            "type": "button"
+          }
+        ],
+        "tablist": {
+          "role": "tablist",
+          "label": "Marketing journeys",
+          "orientation": "vertical"
+        },
+        "help": {
+          "id": "how-journey-help",
+          "hidden": false,
+          "describedby": "how-journey-help"
+        },
+        "status": {
+          "role": "status",
+          "live": "polite",
+          "atomic": "true"
+        },
+        "captions": [
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "ariaLabel": "01 Share your business context.",
+            "ariaDescribedby": "how-step-copy-0-0",
+            "ariaCurrent": "step",
+            "minHeight": "44px"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "ariaLabel": "02 Review your Brand DNA.",
+            "ariaDescribedby": "how-step-copy-0-1",
+            "ariaCurrent": null,
+            "minHeight": "44px"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "ariaLabel": "03 Approve your foundation.",
+            "ariaDescribedby": "how-step-copy-0-2",
+            "ariaCurrent": null,
+            "minHeight": "44px"
+          }
+        ]
+      },
+      "extras": {
+        "bodyBackground": "rgb(245, 242, 238)",
+        "activeNum": {
+          "background": "rgb(167, 72, 33)",
+          "color": "rgb(245, 242, 238)",
+          "border": "rgb(167, 72, 33)"
+        },
+        "inactiveDemoFilter": "saturate(0.68)",
+        "selectedTab": {
+          "background": "rgb(237, 228, 219)",
+          "border": "rgb(217, 210, 202)",
+          "text": "rgb(34, 33, 32)"
+        },
+        "inactiveTab": {
+          "background": "rgba(0, 0, 0, 0)",
+          "text": "rgb(34, 33, 32)",
+          "beforeOpacity": "0",
+          "beforeTransform": "matrix(0, 0, 0, 1, 0, 0)"
+        },
+        "aria": {
+          "tabs": [
+            {
+              "role": "tab",
+              "selected": "true",
+              "tabIndex": 0,
+              "controls": "how-scenario-panel-0",
+              "describedby": "how-scenario-action-0"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-1",
+              "describedby": "how-scenario-action-1"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-2",
+              "describedby": "how-scenario-action-2"
+            }
+          ],
+          "tablist": {
+            "role": "tablist",
+            "label": "Marketing journeys",
+            "orientation": "vertical",
+            "describedby": "how-journey-help"
+          },
+          "panels": [
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-0",
+              "hidden": false
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-1",
+              "hidden": true
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-2",
+              "hidden": true
+            }
+          ],
+          "captions": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "01 Share your business context.",
+              "ariaDescribedby": "how-step-copy-0-0",
+              "ariaCurrent": "step",
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "02 Review your Brand DNA.",
+              "ariaDescribedby": "how-step-copy-0-1",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "03 Approve your foundation.",
+              "ariaDescribedby": "how-step-copy-0-2",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            }
+          ],
+          "status": {
+            "role": "status",
+            "live": "polite",
+            "atomic": "true"
+          },
+          "help": {
+            "id": "how-journey-help",
+            "hidden": false
+          }
+        }
+      },
+      "contrast": {
+        "fillStops": [
+          [
+            242,
+            200,
+            172
+          ],
+          [
+            246,
+            216,
+            196
+          ]
+        ],
+        "inkColor": "rgb(34, 33, 32)",
+        "mutedColor": "rgb(85, 80, 76)",
+        "minInkOnFill": 10.44,
+        "minMutedOnFill": 5.17,
+        "inkOnCanvas": 14.4,
+        "mutedOnCanvas": 7.13,
+        "inkOnSelectedBg": 12.8,
+        "mutedOnSelectedBg": 6.34,
+        "activeChip": {
+          "background": "rgb(167, 72, 33)",
+          "color": "rgb(245, 242, 238)",
+          "border": "rgb(167, 72, 33)",
+          "contrast": 5.24
+        },
+        "fillSamples": [
+          {
+            "t": 0,
+            "bg": [
+              242,
+              200,
+              172
+            ],
+            "ink": 10.44,
+            "muted": 5.17
+          },
+          {
+            "t": 0.05,
+            "bg": [
+              242,
+              201,
+              173
+            ],
+            "ink": 10.51,
+            "muted": 5.21
+          },
+          {
+            "t": 0.1,
+            "bg": [
+              242,
+              202,
+              174
+            ],
+            "ink": 10.59,
+            "muted": 5.24
+          },
+          {
+            "t": 0.15,
+            "bg": [
+              243,
+              202,
+              176
+            ],
+            "ink": 10.63,
+            "muted": 5.26
+          },
+          {
+            "t": 0.2,
+            "bg": [
+              243,
+              203,
+              177
+            ],
+            "ink": 10.71,
+            "muted": 5.3
+          },
+          {
+            "t": 0.25,
+            "bg": [
+              243,
+              204,
+              178
+            ],
+            "ink": 10.79,
+            "muted": 5.34
+          },
+          {
+            "t": 0.3,
+            "bg": [
+              243,
+              205,
+              179
+            ],
+            "ink": 10.87,
+            "muted": 5.38
+          },
+          {
+            "t": 0.35,
+            "bg": [
+              243,
+              206,
+              180
+            ],
+            "ink": 10.94,
+            "muted": 5.42
+          },
+          {
+            "t": 0.4,
+            "bg": [
+              244,
+              206,
+              182
+            ],
+            "ink": 10.98,
+            "muted": 5.44
+          },
+          {
+            "t": 0.45,
+            "bg": [
+              244,
+              207,
+              183
+            ],
+            "ink": 11.07,
+            "muted": 5.48
+          },
+          {
+            "t": 0.5,
+            "bg": [
+              244,
+              208,
+              184
+            ],
+            "ink": 11.15,
+            "muted": 5.52
+          },
+          {
+            "t": 0.55,
+            "bg": [
+              244,
+              209,
+              185
+            ],
+            "ink": 11.23,
+            "muted": 5.56
+          },
+          {
+            "t": 0.6,
+            "bg": [
+              244,
+              210,
+              186
+            ],
+            "ink": 11.31,
+            "muted": 5.6
+          },
+          {
+            "t": 0.65,
+            "bg": [
+              245,
+              210,
+              188
+            ],
+            "ink": 11.35,
+            "muted": 5.62
+          },
+          {
+            "t": 0.7,
+            "bg": [
+              245,
+              211,
+              189
+            ],
+            "ink": 11.43,
+            "muted": 5.66
+          },
+          {
+            "t": 0.75,
+            "bg": [
+              245,
+              212,
+              190
+            ],
+            "ink": 11.52,
+            "muted": 5.7
+          },
+          {
+            "t": 0.8,
+            "bg": [
+              245,
+              213,
+              191
+            ],
+            "ink": 11.6,
+            "muted": 5.74
+          },
+          {
+            "t": 0.85,
+            "bg": [
+              245,
+              214,
+              192
+            ],
+            "ink": 11.68,
+            "muted": 5.79
+          },
+          {
+            "t": 0.9,
+            "bg": [
+              246,
+              214,
+              194
+            ],
+            "ink": 11.72,
+            "muted": 5.81
+          },
+          {
+            "t": 0.95,
+            "bg": [
+              246,
+              215,
+              195
+            ],
+            "ink": 11.81,
+            "muted": 5.85
+          },
+          {
+            "t": 1,
+            "bg": [
+              246,
+              216,
+              196
+            ],
+            "ink": 11.89,
+            "muted": 5.89
+          }
+        ]
+      }
+    },
+    "desktop-light-errors": [],
+    "desktop-dark": {
+      "viewport": {
+        "w": 1440,
+        "h": 900,
+        "dpr": 1,
+        "scrollW": 1440
+      },
+      "theme": "dark",
+      "scenario": 0,
+      "mode": "expressive",
+      "state": "playing",
+      "tabs": [
+        {
+          "selected": "true",
+          "rect": {
+            "width": 283.2,
+            "height": 92,
+            "top": 159.66
+          },
+          "padding": "19px 18px",
+          "minHeight": "92px",
+          "borderRadius": "18px",
+          "backgroundColor": "rgb(60, 48, 41)",
+          "borderColor": "rgb(81, 73, 68)",
+          "transitionDuration": "0.38s, 0.38s",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(98, 64, 49), rgb(80, 54, 43))",
+            "opacity": "1",
+            "transform": "matrix(0.01127, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          },
+          "strong": {
+            "tag": "STRONG",
+            "text": "Establish your brand",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "17px",
+            "fontWeight": "650",
+            "lineHeight": "22.1px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 182.69,
+              "bottom": 204.78,
+              "width": 245.2,
+              "height": 22.09
+            }
+          },
+          "small": {
+            "tag": "SMALL",
+            "text": "Give Lunes the context it needs.",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "13px",
+            "fontWeight": "400",
+            "lineHeight": "18.85px",
+            "color": "rgb(209, 203, 198)",
+            "marginTop": "5px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 209.78,
+              "bottom": 228.63,
+              "width": 245.2,
+              "height": 18.84
+            }
+          },
+          "separateLines": true,
+          "lineGap": 5
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 283.2,
+            "height": 92,
+            "top": 261.66
+          },
+          "padding": "19px 18px",
+          "minHeight": "92px",
+          "borderRadius": "18px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "transitionDuration": "0.38s, 0.38s",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(98, 64, 49), rgb(80, 54, 43))",
+            "opacity": "0",
+            "transform": "matrix(0, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          },
+          "strong": {
+            "tag": "STRONG",
+            "text": "Run a campaign",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "17px",
+            "fontWeight": "650",
+            "lineHeight": "22.1px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 284.69,
+              "bottom": 306.78,
+              "width": 245.2,
+              "height": 22.09
+            }
+          },
+          "small": {
+            "tag": "SMALL",
+            "text": "Take an opportunity into action.",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "13px",
+            "fontWeight": "400",
+            "lineHeight": "18.85px",
+            "color": "rgb(209, 203, 198)",
+            "marginTop": "5px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 311.78,
+              "bottom": 330.63,
+              "width": 245.2,
+              "height": 18.84
+            }
+          },
+          "separateLines": true,
+          "lineGap": 5
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 283.2,
+            "height": 92,
+            "top": 363.66
+          },
+          "padding": "19px 18px",
+          "minHeight": "92px",
+          "borderRadius": "18px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "transitionDuration": "0.38s, 0.38s",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(98, 64, 49), rgb(80, 54, 43))",
+            "opacity": "0",
+            "transform": "matrix(0, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          },
+          "strong": {
+            "tag": "STRONG",
+            "text": "Learn and improve",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "17px",
+            "fontWeight": "650",
+            "lineHeight": "22.1px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 386.69,
+              "bottom": 408.78,
+              "width": 245.2,
+              "height": 22.09
+            }
+          },
+          "small": {
+            "tag": "SMALL",
+            "text": "Make the next decision better informed.",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "13px",
+            "fontWeight": "400",
+            "lineHeight": "18.85px",
+            "color": "rgb(209, 203, 198)",
+            "marginTop": "5px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 413.78,
+              "bottom": 432.63,
+              "width": 245.2,
+              "height": 18.84
+            }
+          },
+          "separateLines": true,
+          "lineGap": 5
+        }
+      ],
+      "steps": [
+        {
+          "active": true,
+          "demo": {
+            "borderColor": "rgb(230, 106, 54)",
+            "boxShadow": "rgba(230, 106, 54, 0.1) 0px 8px 24px 0px, rgba(230, 106, 54, 0.125) 0px 0px 0px 1px inset",
+            "filter": "none",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgb(247, 183, 143)",
+            "color": "rgb(29, 29, 30)",
+            "borderColor": "rgb(247, 183, 143)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": "step",
+            "ariaLabel": "01 Share your business context.",
+            "ariaDescribedby": "how-step-copy-0-0",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        {
+          "active": false,
+          "demo": {
+            "borderColor": "rgb(81, 73, 68)",
+            "boxShadow": "none",
+            "filter": "saturate(0.68)",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(209, 203, 198)",
+            "borderColor": "rgb(81, 73, 68)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": null,
+            "ariaLabel": "02 Review your Brand DNA.",
+            "ariaDescribedby": "how-step-copy-0-1",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        {
+          "active": false,
+          "demo": {
+            "borderColor": "rgb(81, 73, 68)",
+            "boxShadow": "none",
+            "filter": "saturate(0.68)",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(209, 203, 198)",
+            "borderColor": "rgb(81, 73, 68)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": null,
+            "ariaLabel": "03 Approve your foundation.",
+            "ariaDescribedby": "how-step-copy-0-2",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        }
+      ],
+      "allCopy": [
+        {
+          "title": "Establish your brand",
+          "support": "Give Lunes the context it needs.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "01 Share your business context.",
+              "copy": "Describe your identity, audience, offers and voice.",
+              "copyId": "how-step-copy-0-0"
+            },
+            {
+              "num": "02",
+              "title": "02 Review your Brand DNA.",
+              "copy": "Refine the proposed brand foundation until it reflects your business.",
+              "copyId": "how-step-copy-0-1"
+            },
+            {
+              "num": "03",
+              "title": "03 Approve your foundation.",
+              "copy": "Confirm Brand DNA before operational marketing work begins.",
+              "copyId": "how-step-copy-0-2"
+            }
+          ]
+        },
+        {
+          "title": "Run a campaign",
+          "support": "Take an opportunity into action.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "01 Find a direction.",
+              "copy": "Explore authorized signals and choose an opportunity to pursue.",
+              "copyId": "how-step-copy-1-0"
+            },
+            {
+              "num": "02",
+              "title": "02 Plan and create.",
+              "copy": "Prepare a campaign proposal and brand-aware creative for review.",
+              "copyId": "how-step-copy-1-1"
+            },
+            {
+              "num": "03",
+              "title": "03 Review and approve.",
+              "copy": "Approve supported publication and any spend separately before execution.",
+              "copyId": "how-step-copy-1-2"
+            }
+          ]
+        },
+        {
+          "title": "Learn and improve",
+          "support": "Make the next decision better informed.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "01 Observe performance.",
+              "copy": "Review available performance signals from authorized channels.",
+              "copyId": "how-step-copy-2-0"
+            },
+            {
+              "num": "02",
+              "title": "02 Understand what happened.",
+              "copy": "Consider the results, context and uncertainties before drawing conclusions.",
+              "copyId": "how-step-copy-2-1"
+            },
+            {
+              "num": "03",
+              "title": "03 Shape the next move.",
+              "copy": "Use reviewed insights to guide the next marketing proposal.",
+              "copyId": "how-step-copy-2-2"
+            }
+          ]
+        }
+      ],
+      "sectionAnimations": 0,
+      "sectionSvgs": 0,
+      "buttons": {
+        "tabs": [
+          {
+            "role": "tab",
+            "controls": "how-scenario-panel-0",
+            "tabIndex": 0,
+            "describedby": "how-scenario-action-0",
+            "tag": "BUTTON",
+            "type": "button"
+          },
+          {
+            "role": "tab",
+            "controls": "how-scenario-panel-1",
+            "tabIndex": -1,
+            "describedby": "how-scenario-action-1",
+            "tag": "BUTTON",
+            "type": "button"
+          },
+          {
+            "role": "tab",
+            "controls": "how-scenario-panel-2",
+            "tabIndex": -1,
+            "describedby": "how-scenario-action-2",
+            "tag": "BUTTON",
+            "type": "button"
+          }
+        ],
+        "tablist": {
+          "role": "tablist",
+          "label": "Marketing journeys",
+          "orientation": "vertical"
+        },
+        "help": {
+          "id": "how-journey-help",
+          "hidden": false,
+          "describedby": "how-journey-help"
+        },
+        "status": {
+          "role": "status",
+          "live": "polite",
+          "atomic": "true"
+        },
+        "captions": [
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "ariaLabel": "01 Share your business context.",
+            "ariaDescribedby": "how-step-copy-0-0",
+            "ariaCurrent": "step",
+            "minHeight": "44px"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "ariaLabel": "02 Review your Brand DNA.",
+            "ariaDescribedby": "how-step-copy-0-1",
+            "ariaCurrent": null,
+            "minHeight": "44px"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "ariaLabel": "03 Approve your foundation.",
+            "ariaDescribedby": "how-step-copy-0-2",
+            "ariaCurrent": null,
+            "minHeight": "44px"
+          }
+        ]
+      },
+      "extras": {
+        "bodyBackground": "rgb(29, 29, 30)",
+        "activeNum": {
+          "background": "rgb(247, 183, 143)",
+          "color": "rgb(29, 29, 30)",
+          "border": "rgb(247, 183, 143)"
+        },
+        "inactiveDemoFilter": "saturate(0.68)",
+        "selectedTab": {
+          "background": "rgb(60, 48, 41)",
+          "border": "rgb(81, 73, 68)",
+          "text": "rgb(251, 245, 239)"
+        },
+        "inactiveTab": {
+          "background": "rgba(0, 0, 0, 0)",
+          "text": "rgb(251, 245, 239)",
+          "beforeOpacity": "0",
+          "beforeTransform": "matrix(0, 0, 0, 1, 0, 0)"
+        },
+        "aria": {
+          "tabs": [
+            {
+              "role": "tab",
+              "selected": "true",
+              "tabIndex": 0,
+              "controls": "how-scenario-panel-0",
+              "describedby": "how-scenario-action-0"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-1",
+              "describedby": "how-scenario-action-1"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-2",
+              "describedby": "how-scenario-action-2"
+            }
+          ],
+          "tablist": {
+            "role": "tablist",
+            "label": "Marketing journeys",
+            "orientation": "vertical",
+            "describedby": "how-journey-help"
+          },
+          "panels": [
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-0",
+              "hidden": false
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-1",
+              "hidden": true
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-2",
+              "hidden": true
+            }
+          ],
+          "captions": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "01 Share your business context.",
+              "ariaDescribedby": "how-step-copy-0-0",
+              "ariaCurrent": "step",
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "02 Review your Brand DNA.",
+              "ariaDescribedby": "how-step-copy-0-1",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "03 Approve your foundation.",
+              "ariaDescribedby": "how-step-copy-0-2",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            }
+          ],
+          "status": {
+            "role": "status",
+            "live": "polite",
+            "atomic": "true"
+          },
+          "help": {
+            "id": "how-journey-help",
+            "hidden": false
+          }
+        }
+      },
+      "contrast": {
+        "fillStops": [
+          [
+            98,
+            64,
+            49
+          ],
+          [
+            80,
+            54,
+            43
+          ]
+        ],
+        "inkColor": "rgb(251, 245, 239)",
+        "mutedColor": "rgb(209, 203, 198)",
+        "minInkOnFill": 8.45,
+        "minMutedOnFill": 5.69,
+        "inkOnCanvas": 15.57,
+        "mutedOnCanvas": 10.48,
+        "inkOnSelectedBg": 11.79,
+        "mutedOnSelectedBg": 7.94,
+        "activeChip": {
+          "background": "rgb(247, 183, 143)",
+          "color": "rgb(29, 29, 30)",
+          "border": "rgb(247, 183, 143)",
+          "contrast": 9.73
+        },
+        "fillSamples": [
+          {
+            "t": 0,
+            "bg": [
+              98,
+              64,
+              49
+            ],
+            "ink": 8.45,
+            "muted": 5.69
+          },
+          {
+            "t": 0.05,
+            "bg": [
+              97,
+              64,
+              49
+            ],
+            "ink": 8.49,
+            "muted": 5.72
+          },
+          {
+            "t": 0.1,
+            "bg": [
+              96,
+              63,
+              48
+            ],
+            "ink": 8.62,
+            "muted": 5.81
+          },
+          {
+            "t": 0.15,
+            "bg": [
+              95,
+              63,
+              48
+            ],
+            "ink": 8.66,
+            "muted": 5.83
+          },
+          {
+            "t": 0.2,
+            "bg": [
+              94,
+              62,
+              48
+            ],
+            "ink": 8.79,
+            "muted": 5.92
+          },
+          {
+            "t": 0.25,
+            "bg": [
+              94,
+              62,
+              48
+            ],
+            "ink": 8.79,
+            "muted": 5.92
+          },
+          {
+            "t": 0.3,
+            "bg": [
+              93,
+              61,
+              47
+            ],
+            "ink": 8.93,
+            "muted": 6.01
+          },
+          {
+            "t": 0.35,
+            "bg": [
+              92,
+              61,
+              47
+            ],
+            "ink": 8.97,
+            "muted": 6.04
+          },
+          {
+            "t": 0.4,
+            "bg": [
+              91,
+              60,
+              47
+            ],
+            "ink": 9.1,
+            "muted": 6.13
+          },
+          {
+            "t": 0.45,
+            "bg": [
+              90,
+              60,
+              46
+            ],
+            "ink": 9.15,
+            "muted": 6.16
+          },
+          {
+            "t": 0.5,
+            "bg": [
+              89,
+              59,
+              46
+            ],
+            "ink": 9.29,
+            "muted": 6.25
+          },
+          {
+            "t": 0.55,
+            "bg": [
+              88,
+              59,
+              46
+            ],
+            "ink": 9.33,
+            "muted": 6.28
+          },
+          {
+            "t": 0.6,
+            "bg": [
+              87,
+              58,
+              45
+            ],
+            "ink": 9.48,
+            "muted": 6.38
+          },
+          {
+            "t": 0.65,
+            "bg": [
+              86,
+              58,
+              45
+            ],
+            "ink": 9.52,
+            "muted": 6.41
+          },
+          {
+            "t": 0.7,
+            "bg": [
+              85,
+              57,
+              45
+            ],
+            "ink": 9.66,
+            "muted": 6.5
+          },
+          {
+            "t": 0.75,
+            "bg": [
+              85,
+              57,
+              45
+            ],
+            "ink": 9.66,
+            "muted": 6.5
+          },
+          {
+            "t": 0.8,
+            "bg": [
+              84,
+              56,
+              44
+            ],
+            "ink": 9.81,
+            "muted": 6.6
+          },
+          {
+            "t": 0.85,
+            "bg": [
+              83,
+              56,
+              44
+            ],
+            "ink": 9.85,
+            "muted": 6.63
+          },
+          {
+            "t": 0.9,
+            "bg": [
+              82,
+              55,
+              44
+            ],
+            "ink": 10,
+            "muted": 6.73
+          },
+          {
+            "t": 0.95,
+            "bg": [
+              81,
+              55,
+              43
+            ],
+            "ink": 10.05,
+            "muted": 6.77
+          },
+          {
+            "t": 1,
+            "bg": [
+              80,
+              54,
+              43
+            ],
+            "ink": 10.2,
+            "muted": 6.87
+          }
+        ]
+      }
+    },
+    "desktop-dark-errors": [],
+    "mobile-light": {
+      "viewport": {
+        "w": 390,
+        "h": 844,
+        "dpr": 1,
+        "scrollW": 390
+      },
+      "theme": "light",
+      "scenario": 0,
+      "mode": "expressive",
+      "state": "ready",
+      "tabs": [
+        {
+          "selected": "true",
+          "rect": {
+            "width": 350,
+            "height": 67.89,
+            "top": 149.86
+          },
+          "padding": "12px 14px",
+          "minHeight": "64px",
+          "borderRadius": "18px",
+          "backgroundColor": "rgb(237, 228, 219)",
+          "borderColor": "rgb(217, 210, 202)",
+          "transitionDuration": "0.38s, 0.38s",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(242, 200, 172), rgb(246, 216, 196))",
+            "opacity": "1",
+            "transform": "matrix(0, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          },
+          "strong": {
+            "tag": "STRONG",
+            "text": "Establish your brand",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "15px",
+            "fontWeight": "650",
+            "lineHeight": "19.5px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 162.86,
+              "bottom": 182.36,
+              "width": 320,
+              "height": 19.5
+            }
+          },
+          "small": {
+            "tag": "SMALL",
+            "text": "Give Lunes the context it needs.",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "17.4px",
+            "color": "rgb(85, 80, 76)",
+            "marginTop": "5px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 187.36,
+              "bottom": 204.75,
+              "width": 320,
+              "height": 17.39
+            }
+          },
+          "separateLines": true,
+          "lineGap": 5
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 350,
+            "height": 67.89,
+            "top": 223.75
+          },
+          "padding": "12px 14px",
+          "minHeight": "64px",
+          "borderRadius": "18px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "transitionDuration": "0.38s, 0.38s",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(242, 200, 172), rgb(246, 216, 196))",
+            "opacity": "0",
+            "transform": "matrix(0, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          },
+          "strong": {
+            "tag": "STRONG",
+            "text": "Run a campaign",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "15px",
+            "fontWeight": "650",
+            "lineHeight": "19.5px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 236.75,
+              "bottom": 256.25,
+              "width": 320,
+              "height": 19.5
+            }
+          },
+          "small": {
+            "tag": "SMALL",
+            "text": "Take an opportunity into action.",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "17.4px",
+            "color": "rgb(85, 80, 76)",
+            "marginTop": "5px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 261.25,
+              "bottom": 278.64,
+              "width": 320,
+              "height": 17.39
+            }
+          },
+          "separateLines": true,
+          "lineGap": 5
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 350,
+            "height": 67.89,
+            "top": 297.64
+          },
+          "padding": "12px 14px",
+          "minHeight": "64px",
+          "borderRadius": "18px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "transitionDuration": "0.38s, 0.38s",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(242, 200, 172), rgb(246, 216, 196))",
+            "opacity": "0",
+            "transform": "matrix(0, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          },
+          "strong": {
+            "tag": "STRONG",
+            "text": "Learn and improve",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "15px",
+            "fontWeight": "650",
+            "lineHeight": "19.5px",
+            "color": "rgb(34, 33, 32)",
+            "marginTop": "0px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 310.64,
+              "bottom": 330.14,
+              "width": 320,
+              "height": 19.5
+            }
+          },
+          "small": {
+            "tag": "SMALL",
+            "text": "Make the next decision better informed.",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "17.4px",
+            "color": "rgb(85, 80, 76)",
+            "marginTop": "5px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 335.14,
+              "bottom": 352.53,
+              "width": 320,
+              "height": 17.39
+            }
+          },
+          "separateLines": true,
+          "lineGap": 5
+        }
+      ],
+      "steps": [
+        {
+          "active": true,
+          "demo": {
+            "borderColor": "rgb(230, 106, 54)",
+            "boxShadow": "rgba(230, 106, 54, 0.1) 0px 8px 24px 0px, rgba(230, 106, 54, 0.125) 0px 0px 0px 1px inset",
+            "filter": "none",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgb(167, 72, 33)",
+            "color": "rgb(245, 242, 238)",
+            "borderColor": "rgb(167, 72, 33)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": "step",
+            "ariaLabel": "01 Share your business context.",
+            "ariaDescribedby": "how-step-copy-0-0",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        {
+          "active": false,
+          "demo": {
+            "borderColor": "rgb(217, 210, 202)",
+            "boxShadow": "none",
+            "filter": "saturate(0.68)",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(85, 80, 76)",
+            "borderColor": "rgb(217, 210, 202)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": null,
+            "ariaLabel": "02 Review your Brand DNA.",
+            "ariaDescribedby": "how-step-copy-0-1",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        {
+          "active": false,
+          "demo": {
+            "borderColor": "rgb(217, 210, 202)",
+            "boxShadow": "none",
+            "filter": "saturate(0.68)",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(85, 80, 76)",
+            "borderColor": "rgb(217, 210, 202)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": null,
+            "ariaLabel": "03 Approve your foundation.",
+            "ariaDescribedby": "how-step-copy-0-2",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        }
+      ],
+      "allCopy": [
+        {
+          "title": "Establish your brand",
+          "support": "Give Lunes the context it needs.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "01 Share your business context.",
+              "copy": "Describe your identity, audience, offers and voice.",
+              "copyId": "how-step-copy-0-0"
+            },
+            {
+              "num": "02",
+              "title": "02 Review your Brand DNA.",
+              "copy": "Refine the proposed brand foundation until it reflects your business.",
+              "copyId": "how-step-copy-0-1"
+            },
+            {
+              "num": "03",
+              "title": "03 Approve your foundation.",
+              "copy": "Confirm Brand DNA before operational marketing work begins.",
+              "copyId": "how-step-copy-0-2"
+            }
+          ]
+        },
+        {
+          "title": "Run a campaign",
+          "support": "Take an opportunity into action.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "01 Find a direction.",
+              "copy": "Explore authorized signals and choose an opportunity to pursue.",
+              "copyId": "how-step-copy-1-0"
+            },
+            {
+              "num": "02",
+              "title": "02 Plan and create.",
+              "copy": "Prepare a campaign proposal and brand-aware creative for review.",
+              "copyId": "how-step-copy-1-1"
+            },
+            {
+              "num": "03",
+              "title": "03 Review and approve.",
+              "copy": "Approve supported publication and any spend separately before execution.",
+              "copyId": "how-step-copy-1-2"
+            }
+          ]
+        },
+        {
+          "title": "Learn and improve",
+          "support": "Make the next decision better informed.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "01 Observe performance.",
+              "copy": "Review available performance signals from authorized channels.",
+              "copyId": "how-step-copy-2-0"
+            },
+            {
+              "num": "02",
+              "title": "02 Understand what happened.",
+              "copy": "Consider the results, context and uncertainties before drawing conclusions.",
+              "copyId": "how-step-copy-2-1"
+            },
+            {
+              "num": "03",
+              "title": "03 Shape the next move.",
+              "copy": "Use reviewed insights to guide the next marketing proposal.",
+              "copyId": "how-step-copy-2-2"
+            }
+          ]
+        }
+      ],
+      "sectionAnimations": 0,
+      "sectionSvgs": 0,
+      "buttons": {
+        "tabs": [
+          {
+            "role": "tab",
+            "controls": "how-scenario-panel-0",
+            "tabIndex": 0,
+            "describedby": "how-scenario-action-0",
+            "tag": "BUTTON",
+            "type": "button"
+          },
+          {
+            "role": "tab",
+            "controls": "how-scenario-panel-1",
+            "tabIndex": -1,
+            "describedby": "how-scenario-action-1",
+            "tag": "BUTTON",
+            "type": "button"
+          },
+          {
+            "role": "tab",
+            "controls": "how-scenario-panel-2",
+            "tabIndex": -1,
+            "describedby": "how-scenario-action-2",
+            "tag": "BUTTON",
+            "type": "button"
+          }
+        ],
+        "tablist": {
+          "role": "tablist",
+          "label": "Marketing journeys",
+          "orientation": "vertical"
+        },
+        "help": {
+          "id": "how-journey-help",
+          "hidden": false,
+          "describedby": "how-journey-help"
+        },
+        "status": {
+          "role": "status",
+          "live": "polite",
+          "atomic": "true"
+        },
+        "captions": [
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "ariaLabel": "01 Share your business context.",
+            "ariaDescribedby": "how-step-copy-0-0",
+            "ariaCurrent": "step",
+            "minHeight": "44px"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "ariaLabel": "02 Review your Brand DNA.",
+            "ariaDescribedby": "how-step-copy-0-1",
+            "ariaCurrent": null,
+            "minHeight": "44px"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "ariaLabel": "03 Approve your foundation.",
+            "ariaDescribedby": "how-step-copy-0-2",
+            "ariaCurrent": null,
+            "minHeight": "44px"
+          }
+        ]
+      },
+      "extras": {
+        "bodyBackground": "rgb(245, 242, 238)",
+        "activeNum": {
+          "background": "rgb(167, 72, 33)",
+          "color": "rgb(245, 242, 238)",
+          "border": "rgb(167, 72, 33)"
+        },
+        "inactiveDemoFilter": "saturate(0.68)",
+        "selectedTab": {
+          "background": "rgb(237, 228, 219)",
+          "border": "rgb(217, 210, 202)",
+          "text": "rgb(34, 33, 32)"
+        },
+        "inactiveTab": {
+          "background": "rgba(0, 0, 0, 0)",
+          "text": "rgb(34, 33, 32)",
+          "beforeOpacity": "0",
+          "beforeTransform": "matrix(0, 0, 0, 1, 0, 0)"
+        },
+        "aria": {
+          "tabs": [
+            {
+              "role": "tab",
+              "selected": "true",
+              "tabIndex": 0,
+              "controls": "how-scenario-panel-0",
+              "describedby": "how-scenario-action-0"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-1",
+              "describedby": "how-scenario-action-1"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-2",
+              "describedby": "how-scenario-action-2"
+            }
+          ],
+          "tablist": {
+            "role": "tablist",
+            "label": "Marketing journeys",
+            "orientation": "vertical",
+            "describedby": "how-journey-help"
+          },
+          "panels": [
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-0",
+              "hidden": false
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-1",
+              "hidden": true
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-2",
+              "hidden": true
+            }
+          ],
+          "captions": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "01 Share your business context.",
+              "ariaDescribedby": "how-step-copy-0-0",
+              "ariaCurrent": "step",
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "02 Review your Brand DNA.",
+              "ariaDescribedby": "how-step-copy-0-1",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "03 Approve your foundation.",
+              "ariaDescribedby": "how-step-copy-0-2",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            }
+          ],
+          "status": {
+            "role": "status",
+            "live": "polite",
+            "atomic": "true"
+          },
+          "help": {
+            "id": "how-journey-help",
+            "hidden": false
+          }
+        }
+      },
+      "contrast": {
+        "fillStops": [
+          [
+            242,
+            200,
+            172
+          ],
+          [
+            246,
+            216,
+            196
+          ]
+        ],
+        "inkColor": "rgb(34, 33, 32)",
+        "mutedColor": "rgb(85, 80, 76)",
+        "minInkOnFill": 10.44,
+        "minMutedOnFill": 5.17,
+        "inkOnCanvas": 14.4,
+        "mutedOnCanvas": 7.13,
+        "inkOnSelectedBg": 12.8,
+        "mutedOnSelectedBg": 6.34,
+        "activeChip": {
+          "background": "rgb(167, 72, 33)",
+          "color": "rgb(245, 242, 238)",
+          "border": "rgb(167, 72, 33)",
+          "contrast": 5.24
+        },
+        "fillSamples": [
+          {
+            "t": 0,
+            "bg": [
+              242,
+              200,
+              172
+            ],
+            "ink": 10.44,
+            "muted": 5.17
+          },
+          {
+            "t": 0.05,
+            "bg": [
+              242,
+              201,
+              173
+            ],
+            "ink": 10.51,
+            "muted": 5.21
+          },
+          {
+            "t": 0.1,
+            "bg": [
+              242,
+              202,
+              174
+            ],
+            "ink": 10.59,
+            "muted": 5.24
+          },
+          {
+            "t": 0.15,
+            "bg": [
+              243,
+              202,
+              176
+            ],
+            "ink": 10.63,
+            "muted": 5.26
+          },
+          {
+            "t": 0.2,
+            "bg": [
+              243,
+              203,
+              177
+            ],
+            "ink": 10.71,
+            "muted": 5.3
+          },
+          {
+            "t": 0.25,
+            "bg": [
+              243,
+              204,
+              178
+            ],
+            "ink": 10.79,
+            "muted": 5.34
+          },
+          {
+            "t": 0.3,
+            "bg": [
+              243,
+              205,
+              179
+            ],
+            "ink": 10.87,
+            "muted": 5.38
+          },
+          {
+            "t": 0.35,
+            "bg": [
+              243,
+              206,
+              180
+            ],
+            "ink": 10.94,
+            "muted": 5.42
+          },
+          {
+            "t": 0.4,
+            "bg": [
+              244,
+              206,
+              182
+            ],
+            "ink": 10.98,
+            "muted": 5.44
+          },
+          {
+            "t": 0.45,
+            "bg": [
+              244,
+              207,
+              183
+            ],
+            "ink": 11.07,
+            "muted": 5.48
+          },
+          {
+            "t": 0.5,
+            "bg": [
+              244,
+              208,
+              184
+            ],
+            "ink": 11.15,
+            "muted": 5.52
+          },
+          {
+            "t": 0.55,
+            "bg": [
+              244,
+              209,
+              185
+            ],
+            "ink": 11.23,
+            "muted": 5.56
+          },
+          {
+            "t": 0.6,
+            "bg": [
+              244,
+              210,
+              186
+            ],
+            "ink": 11.31,
+            "muted": 5.6
+          },
+          {
+            "t": 0.65,
+            "bg": [
+              245,
+              210,
+              188
+            ],
+            "ink": 11.35,
+            "muted": 5.62
+          },
+          {
+            "t": 0.7,
+            "bg": [
+              245,
+              211,
+              189
+            ],
+            "ink": 11.43,
+            "muted": 5.66
+          },
+          {
+            "t": 0.75,
+            "bg": [
+              245,
+              212,
+              190
+            ],
+            "ink": 11.52,
+            "muted": 5.7
+          },
+          {
+            "t": 0.8,
+            "bg": [
+              245,
+              213,
+              191
+            ],
+            "ink": 11.6,
+            "muted": 5.74
+          },
+          {
+            "t": 0.85,
+            "bg": [
+              245,
+              214,
+              192
+            ],
+            "ink": 11.68,
+            "muted": 5.79
+          },
+          {
+            "t": 0.9,
+            "bg": [
+              246,
+              214,
+              194
+            ],
+            "ink": 11.72,
+            "muted": 5.81
+          },
+          {
+            "t": 0.95,
+            "bg": [
+              246,
+              215,
+              195
+            ],
+            "ink": 11.81,
+            "muted": 5.85
+          },
+          {
+            "t": 1,
+            "bg": [
+              246,
+              216,
+              196
+            ],
+            "ink": 11.89,
+            "muted": 5.89
+          }
+        ]
+      }
+    },
+    "mobile-light-errors": [],
+    "mobile-dark": {
+      "viewport": {
+        "w": 390,
+        "h": 844,
+        "dpr": 1,
+        "scrollW": 390
+      },
+      "theme": "dark",
+      "scenario": 0,
+      "mode": "expressive",
+      "state": "ready",
+      "tabs": [
+        {
+          "selected": "true",
+          "rect": {
+            "width": 350,
+            "height": 67.89,
+            "top": 149.86
+          },
+          "padding": "12px 14px",
+          "minHeight": "64px",
+          "borderRadius": "18px",
+          "backgroundColor": "rgb(60, 48, 41)",
+          "borderColor": "rgb(81, 73, 68)",
+          "transitionDuration": "0.38s, 0.38s",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(98, 64, 49), rgb(80, 54, 43))",
+            "opacity": "1",
+            "transform": "matrix(0, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          },
+          "strong": {
+            "tag": "STRONG",
+            "text": "Establish your brand",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "15px",
+            "fontWeight": "650",
+            "lineHeight": "19.5px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 162.86,
+              "bottom": 182.36,
+              "width": 320,
+              "height": 19.5
+            }
+          },
+          "small": {
+            "tag": "SMALL",
+            "text": "Give Lunes the context it needs.",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "17.4px",
+            "color": "rgb(209, 203, 198)",
+            "marginTop": "5px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 187.36,
+              "bottom": 204.75,
+              "width": 320,
+              "height": 17.39
+            }
+          },
+          "separateLines": true,
+          "lineGap": 5
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 350,
+            "height": 67.89,
+            "top": 223.75
+          },
+          "padding": "12px 14px",
+          "minHeight": "64px",
+          "borderRadius": "18px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "transitionDuration": "0.38s, 0.38s",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(98, 64, 49), rgb(80, 54, 43))",
+            "opacity": "0",
+            "transform": "matrix(0, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          },
+          "strong": {
+            "tag": "STRONG",
+            "text": "Run a campaign",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "15px",
+            "fontWeight": "650",
+            "lineHeight": "19.5px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 236.75,
+              "bottom": 256.25,
+              "width": 320,
+              "height": 19.5
+            }
+          },
+          "small": {
+            "tag": "SMALL",
+            "text": "Take an opportunity into action.",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "17.4px",
+            "color": "rgb(209, 203, 198)",
+            "marginTop": "5px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 261.25,
+              "bottom": 278.64,
+              "width": 320,
+              "height": 17.39
+            }
+          },
+          "separateLines": true,
+          "lineGap": 5
+        },
+        {
+          "selected": "false",
+          "rect": {
+            "width": 350,
+            "height": 67.89,
+            "top": 297.64
+          },
+          "padding": "12px 14px",
+          "minHeight": "64px",
+          "borderRadius": "18px",
+          "backgroundColor": "rgba(0, 0, 0, 0)",
+          "borderColor": "rgba(0, 0, 0, 0)",
+          "transitionDuration": "0.38s, 0.38s",
+          "before": {
+            "backgroundImage": "linear-gradient(105deg, rgb(98, 64, 49), rgb(80, 54, 43))",
+            "opacity": "0",
+            "transform": "matrix(0, 0, 0, 1, 0, 0)",
+            "borderRadius": "18px",
+            "zIndex": "-1"
+          },
+          "strong": {
+            "tag": "STRONG",
+            "text": "Learn and improve",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "15px",
+            "fontWeight": "650",
+            "lineHeight": "19.5px",
+            "color": "rgb(251, 245, 239)",
+            "marginTop": "0px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 310.64,
+              "bottom": 330.14,
+              "width": 320,
+              "height": 19.5
+            }
+          },
+          "small": {
+            "tag": "SMALL",
+            "text": "Make the next decision better informed.",
+            "scopeAttrs": [
+              "data-astro-cid-wkshis2o"
+            ],
+            "display": "block",
+            "position": "relative",
+            "zIndex": "1",
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "17.4px",
+            "color": "rgb(209, 203, 198)",
+            "marginTop": "5px",
+            "whiteSpace": "normal",
+            "rect": {
+              "top": 335.14,
+              "bottom": 352.53,
+              "width": 320,
+              "height": 17.39
+            }
+          },
+          "separateLines": true,
+          "lineGap": 5
+        }
+      ],
+      "steps": [
+        {
+          "active": true,
+          "demo": {
+            "borderColor": "rgb(230, 106, 54)",
+            "boxShadow": "rgba(230, 106, 54, 0.1) 0px 8px 24px 0px, rgba(230, 106, 54, 0.125) 0px 0px 0px 1px inset",
+            "filter": "none",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgb(247, 183, 143)",
+            "color": "rgb(29, 29, 30)",
+            "borderColor": "rgb(247, 183, 143)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": "step",
+            "ariaLabel": "01 Share your business context.",
+            "ariaDescribedby": "how-step-copy-0-0",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        {
+          "active": false,
+          "demo": {
+            "borderColor": "rgb(81, 73, 68)",
+            "boxShadow": "none",
+            "filter": "saturate(0.68)",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(209, 203, 198)",
+            "borderColor": "rgb(81, 73, 68)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": null,
+            "ariaLabel": "02 Review your Brand DNA.",
+            "ariaDescribedby": "how-step-copy-0-1",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        },
+        {
+          "active": false,
+          "demo": {
+            "borderColor": "rgb(81, 73, 68)",
+            "boxShadow": "none",
+            "filter": "saturate(0.68)",
+            "animationName": "none",
+            "transitionDuration": "0.45s, 0.45s, 0.45s"
+          },
+          "num": {
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(209, 203, 198)",
+            "borderColor": "rgb(81, 73, 68)",
+            "animationName": "none"
+          },
+          "caption": {
+            "tag": "BUTTON",
+            "ariaCurrent": null,
+            "ariaLabel": "03 Approve your foundation.",
+            "ariaDescribedby": "how-step-copy-0-2",
+            "outlineWidth": "3px",
+            "minHeight": "44px"
+          }
+        }
+      ],
+      "allCopy": [
+        {
+          "title": "Establish your brand",
+          "support": "Give Lunes the context it needs.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "01 Share your business context.",
+              "copy": "Describe your identity, audience, offers and voice.",
+              "copyId": "how-step-copy-0-0"
+            },
+            {
+              "num": "02",
+              "title": "02 Review your Brand DNA.",
+              "copy": "Refine the proposed brand foundation until it reflects your business.",
+              "copyId": "how-step-copy-0-1"
+            },
+            {
+              "num": "03",
+              "title": "03 Approve your foundation.",
+              "copy": "Confirm Brand DNA before operational marketing work begins.",
+              "copyId": "how-step-copy-0-2"
+            }
+          ]
+        },
+        {
+          "title": "Run a campaign",
+          "support": "Take an opportunity into action.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "01 Find a direction.",
+              "copy": "Explore authorized signals and choose an opportunity to pursue.",
+              "copyId": "how-step-copy-1-0"
+            },
+            {
+              "num": "02",
+              "title": "02 Plan and create.",
+              "copy": "Prepare a campaign proposal and brand-aware creative for review.",
+              "copyId": "how-step-copy-1-1"
+            },
+            {
+              "num": "03",
+              "title": "03 Review and approve.",
+              "copy": "Approve supported publication and any spend separately before execution.",
+              "copyId": "how-step-copy-1-2"
+            }
+          ]
+        },
+        {
+          "title": "Learn and improve",
+          "support": "Make the next decision better informed.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "01 Observe performance.",
+              "copy": "Review available performance signals from authorized channels.",
+              "copyId": "how-step-copy-2-0"
+            },
+            {
+              "num": "02",
+              "title": "02 Understand what happened.",
+              "copy": "Consider the results, context and uncertainties before drawing conclusions.",
+              "copyId": "how-step-copy-2-1"
+            },
+            {
+              "num": "03",
+              "title": "03 Shape the next move.",
+              "copy": "Use reviewed insights to guide the next marketing proposal.",
+              "copyId": "how-step-copy-2-2"
+            }
+          ]
+        }
+      ],
+      "sectionAnimations": 0,
+      "sectionSvgs": 0,
+      "buttons": {
+        "tabs": [
+          {
+            "role": "tab",
+            "controls": "how-scenario-panel-0",
+            "tabIndex": 0,
+            "describedby": "how-scenario-action-0",
+            "tag": "BUTTON",
+            "type": "button"
+          },
+          {
+            "role": "tab",
+            "controls": "how-scenario-panel-1",
+            "tabIndex": -1,
+            "describedby": "how-scenario-action-1",
+            "tag": "BUTTON",
+            "type": "button"
+          },
+          {
+            "role": "tab",
+            "controls": "how-scenario-panel-2",
+            "tabIndex": -1,
+            "describedby": "how-scenario-action-2",
+            "tag": "BUTTON",
+            "type": "button"
+          }
+        ],
+        "tablist": {
+          "role": "tablist",
+          "label": "Marketing journeys",
+          "orientation": "vertical"
+        },
+        "help": {
+          "id": "how-journey-help",
+          "hidden": false,
+          "describedby": "how-journey-help"
+        },
+        "status": {
+          "role": "status",
+          "live": "polite",
+          "atomic": "true"
+        },
+        "captions": [
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "ariaLabel": "01 Share your business context.",
+            "ariaDescribedby": "how-step-copy-0-0",
+            "ariaCurrent": "step",
+            "minHeight": "44px"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "ariaLabel": "02 Review your Brand DNA.",
+            "ariaDescribedby": "how-step-copy-0-1",
+            "ariaCurrent": null,
+            "minHeight": "44px"
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "ariaLabel": "03 Approve your foundation.",
+            "ariaDescribedby": "how-step-copy-0-2",
+            "ariaCurrent": null,
+            "minHeight": "44px"
+          }
+        ]
+      },
+      "extras": {
+        "bodyBackground": "rgb(29, 29, 30)",
+        "activeNum": {
+          "background": "rgb(247, 183, 143)",
+          "color": "rgb(29, 29, 30)",
+          "border": "rgb(247, 183, 143)"
+        },
+        "inactiveDemoFilter": "saturate(0.68)",
+        "selectedTab": {
+          "background": "rgb(60, 48, 41)",
+          "border": "rgb(81, 73, 68)",
+          "text": "rgb(251, 245, 239)"
+        },
+        "inactiveTab": {
+          "background": "rgba(0, 0, 0, 0)",
+          "text": "rgb(251, 245, 239)",
+          "beforeOpacity": "0",
+          "beforeTransform": "matrix(0, 0, 0, 1, 0, 0)"
+        },
+        "aria": {
+          "tabs": [
+            {
+              "role": "tab",
+              "selected": "true",
+              "tabIndex": 0,
+              "controls": "how-scenario-panel-0",
+              "describedby": "how-scenario-action-0"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-1",
+              "describedby": "how-scenario-action-1"
+            },
+            {
+              "role": "tab",
+              "selected": "false",
+              "tabIndex": -1,
+              "controls": "how-scenario-panel-2",
+              "describedby": "how-scenario-action-2"
+            }
+          ],
+          "tablist": {
+            "role": "tablist",
+            "label": "Marketing journeys",
+            "orientation": "vertical",
+            "describedby": "how-journey-help"
+          },
+          "panels": [
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-0",
+              "hidden": false
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-1",
+              "hidden": true
+            },
+            {
+              "role": "tabpanel",
+              "labelledby": "how-scenario-tab-2",
+              "hidden": true
+            }
+          ],
+          "captions": [
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "01 Share your business context.",
+              "ariaDescribedby": "how-step-copy-0-0",
+              "ariaCurrent": "step",
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "02 Review your Brand DNA.",
+              "ariaDescribedby": "how-step-copy-0-1",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            },
+            {
+              "tag": "BUTTON",
+              "type": "button",
+              "ariaLabel": "03 Approve your foundation.",
+              "ariaDescribedby": "how-step-copy-0-2",
+              "ariaCurrent": null,
+              "minHeight": "44px"
+            }
+          ],
+          "status": {
+            "role": "status",
+            "live": "polite",
+            "atomic": "true"
+          },
+          "help": {
+            "id": "how-journey-help",
+            "hidden": false
+          }
+        }
+      },
+      "contrast": {
+        "fillStops": [
+          [
+            98,
+            64,
+            49
+          ],
+          [
+            80,
+            54,
+            43
+          ]
+        ],
+        "inkColor": "rgb(251, 245, 239)",
+        "mutedColor": "rgb(209, 203, 198)",
+        "minInkOnFill": 8.45,
+        "minMutedOnFill": 5.69,
+        "inkOnCanvas": 15.57,
+        "mutedOnCanvas": 10.48,
+        "inkOnSelectedBg": 11.79,
+        "mutedOnSelectedBg": 7.94,
+        "activeChip": {
+          "background": "rgb(247, 183, 143)",
+          "color": "rgb(29, 29, 30)",
+          "border": "rgb(247, 183, 143)",
+          "contrast": 9.73
+        },
+        "fillSamples": [
+          {
+            "t": 0,
+            "bg": [
+              98,
+              64,
+              49
+            ],
+            "ink": 8.45,
+            "muted": 5.69
+          },
+          {
+            "t": 0.05,
+            "bg": [
+              97,
+              64,
+              49
+            ],
+            "ink": 8.49,
+            "muted": 5.72
+          },
+          {
+            "t": 0.1,
+            "bg": [
+              96,
+              63,
+              48
+            ],
+            "ink": 8.62,
+            "muted": 5.81
+          },
+          {
+            "t": 0.15,
+            "bg": [
+              95,
+              63,
+              48
+            ],
+            "ink": 8.66,
+            "muted": 5.83
+          },
+          {
+            "t": 0.2,
+            "bg": [
+              94,
+              62,
+              48
+            ],
+            "ink": 8.79,
+            "muted": 5.92
+          },
+          {
+            "t": 0.25,
+            "bg": [
+              94,
+              62,
+              48
+            ],
+            "ink": 8.79,
+            "muted": 5.92
+          },
+          {
+            "t": 0.3,
+            "bg": [
+              93,
+              61,
+              47
+            ],
+            "ink": 8.93,
+            "muted": 6.01
+          },
+          {
+            "t": 0.35,
+            "bg": [
+              92,
+              61,
+              47
+            ],
+            "ink": 8.97,
+            "muted": 6.04
+          },
+          {
+            "t": 0.4,
+            "bg": [
+              91,
+              60,
+              47
+            ],
+            "ink": 9.1,
+            "muted": 6.13
+          },
+          {
+            "t": 0.45,
+            "bg": [
+              90,
+              60,
+              46
+            ],
+            "ink": 9.15,
+            "muted": 6.16
+          },
+          {
+            "t": 0.5,
+            "bg": [
+              89,
+              59,
+              46
+            ],
+            "ink": 9.29,
+            "muted": 6.25
+          },
+          {
+            "t": 0.55,
+            "bg": [
+              88,
+              59,
+              46
+            ],
+            "ink": 9.33,
+            "muted": 6.28
+          },
+          {
+            "t": 0.6,
+            "bg": [
+              87,
+              58,
+              45
+            ],
+            "ink": 9.48,
+            "muted": 6.38
+          },
+          {
+            "t": 0.65,
+            "bg": [
+              86,
+              58,
+              45
+            ],
+            "ink": 9.52,
+            "muted": 6.41
+          },
+          {
+            "t": 0.7,
+            "bg": [
+              85,
+              57,
+              45
+            ],
+            "ink": 9.66,
+            "muted": 6.5
+          },
+          {
+            "t": 0.75,
+            "bg": [
+              85,
+              57,
+              45
+            ],
+            "ink": 9.66,
+            "muted": 6.5
+          },
+          {
+            "t": 0.8,
+            "bg": [
+              84,
+              56,
+              44
+            ],
+            "ink": 9.81,
+            "muted": 6.6
+          },
+          {
+            "t": 0.85,
+            "bg": [
+              83,
+              56,
+              44
+            ],
+            "ink": 9.85,
+            "muted": 6.63
+          },
+          {
+            "t": 0.9,
+            "bg": [
+              82,
+              55,
+              44
+            ],
+            "ink": 10,
+            "muted": 6.73
+          },
+          {
+            "t": 0.95,
+            "bg": [
+              81,
+              55,
+              43
+            ],
+            "ink": 10.05,
+            "muted": 6.77
+          },
+          {
+            "t": 1,
+            "bg": [
+              80,
+              54,
+              43
+            ],
+            "ink": 10.2,
+            "muted": 6.87
+          }
+        ]
+      }
+    },
+    "mobile-dark-errors": []
+  },
+  "screenshots": [
+    "a-check-desktop-light.png",
+    "a-check-desktop-dark.png",
+    "a-check-mobile-light.png",
+    "a-check-mobile-dark.png"
+  ],
+  "errors": [],
+  "narrow319": {
+    "scrollW": 319,
+    "innerW": 319,
+    "bodyScrollW": 319,
+    "whiteSpace": [
+      {
+        "strong": "normal",
+        "small": "normal",
+        "overflowWrap": "anywhere"
+      },
+      {
+        "strong": "normal",
+        "small": "normal",
+        "overflowWrap": "anywhere"
+      },
+      {
+        "strong": "normal",
+        "small": "normal",
+        "overflowWrap": "anywhere"
+      }
+    ],
+    "tabs": [
+      {
+        "text": "Establish your brand | Give Lunes the context it needs.",
+        "w": 279,
+        "scrollW": 277,
+        "clientW": 277,
+        "strong": {
+          "text": "Establish your brand",
+          "h": 19.5,
+          "w": 249,
+          "lines": 1
+        },
+        "small": {
+          "h": 17.39,
+          "w": 249,
+          "lines": 1
+        },
+        "separate": true
+      },
+      {
+        "text": "Run a campaign | Take an opportunity into action.",
+        "w": 279,
+        "scrollW": 277,
+        "clientW": 277,
+        "strong": {
+          "text": "Run a campaign",
+          "h": 19.5,
+          "w": 249,
+          "lines": 1
+        },
+        "small": {
+          "h": 17.39,
+          "w": 249,
+          "lines": 1
+        },
+        "separate": true
+      },
+      {
+        "text": "Learn and improve | Make the next decision better informed.",
+        "w": 279,
+        "scrollW": 277,
+        "clientW": 277,
+        "strong": {
+          "text": "Learn and improve",
+          "h": 19.5,
+          "w": 249,
+          "lines": 1
+        },
+        "small": {
+          "h": 17.39,
+          "w": 249,
+          "lines": 1
+        },
+        "separate": true
+      }
+    ]
+  },
+  "focus": {
+    "focusTab": {
+      "activeId": "how-scenario-tab-1",
+      "focusVisible": true,
+      "outlineWidth": "2px",
+      "outlineStyle": "solid",
+      "outlineColor": "rgb(135, 61, 32)",
+      "outlineOffset": "3px"
+    },
+    "focusCaption": {
+      "tag": "BUTTON",
+      "focusVisible": true,
+      "outlineWidth": "2px",
+      "outlineStyle": "solid",
+      "outlineColor": "rgb(135, 61, 32)",
+      "outlineOffset": "4px"
+    },
+    "keyboard": {
+      "scenario": 1,
+      "activeId": "how-scenario-tab-1",
+      "tabIndex": [
+        -1,
+        0,
+        -1
+      ],
+      "selected": [
+        "false",
+        "true",
+        "false"
+      ],
+      "focusVisible": true
+    }
+  }
+}

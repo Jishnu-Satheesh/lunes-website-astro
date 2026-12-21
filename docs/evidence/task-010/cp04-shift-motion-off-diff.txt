@@ -1,0 +1,2 @@
+shift-light-motion-off: size=(1440, 900) bbox=None pixel_identical=True
+shift-dark-motion-off: size=(1440, 900) bbox=None pixel_identical=True

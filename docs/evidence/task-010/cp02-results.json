@@ -1,0 +1,1377 @@
+{
+  "generatedAt": "2026-12-21T06:08:09.920Z",
+  "checks": [
+    {
+      "name": "desktop_section_labelled",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "desktop_copy_exact",
+      "pass": true,
+      "detail": [
+        {
+          "cls": "feature-card feature-1",
+          "card": "0",
+          "title": "Brand context, carried forward.",
+          "desc": "Bring reviewed Brand DNA into the work, so decisions start from your business rather than a blank prompt.",
+          "num": "01",
+          "rect": {
+            "x": 180,
+            "y": 6913.75,
+            "w": 349.328125,
+            "h": 300.953125,
+            "bottom": 7214.703125
+          },
+          "visual": {
+            "x": 201,
+            "y": 6934.75,
+            "w": 307.328125,
+            "h": 126,
+            "minH": "278px"
+          },
+          "blankBg": "rgb(249, 246, 242)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "copyMinH": "104px",
+          "h3": {
+            "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+            "size": "17px",
+            "weight": "650",
+            "lh": "21.76px",
+            "ls": "-0.306px"
+          },
+          "p": {
+            "size": "14px",
+            "lh": "20.72px",
+            "color": "rgb(85, 80, 76)"
+          },
+          "bg": "color(srgb 0.992157 0.984314 0.972549 / 0.89)",
+          "bgImage": "none",
+          "borderColor": "color(srgb 0.85098 0.823529 0.792157 / 0.75)",
+          "radius": "22px",
+          "padding": "20px",
+          "minHeight": "278px",
+          "gridArea": "1 / 1"
+        },
+        {
+          "cls": "feature-card feature-2",
+          "card": "1",
+          "title": "Research with permission.",
+          "desc": "Explore relevant signals from authorized sources to give opportunities a clearer context.",
+          "num": "02",
+          "rect": {
+            "x": 180,
+            "y": 7230.703125,
+            "w": 349.328125,
+            "h": 300.953125,
+            "bottom": 7531.65625
+          },
+          "visual": {
+            "x": 201,
+            "y": 7251.703125,
+            "w": 307.328125,
+            "h": 136.953125,
+            "minH": "278px"
+          },
+          "blankBg": "rgb(249, 246, 242)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "copyMinH": "104px",
+          "h3": {
+            "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+            "size": "17px",
+            "weight": "650",
+            "lh": "21.76px",
+            "ls": "-0.306px"
+          },
+          "p": {
+            "size": "14px",
+            "lh": "20.72px",
+            "color": "rgb(85, 80, 76)"
+          },
+          "bg": "color(srgb 0.992157 0.984314 0.972549 / 0.89)",
+          "bgImage": "none",
+          "borderColor": "color(srgb 0.85098 0.823529 0.792157 / 0.75)",
+          "radius": "22px",
+          "padding": "20px",
+          "minHeight": "278px",
+          "gridArea": "2 / 1"
+        },
+        {
+          "cls": "feature-card feature-3",
+          "card": "2",
+          "title": "The final say is yours.",
+          "desc": "Review proposed work before it moves forward. Supported publication and spend require separate approvals.",
+          "num": "03",
+          "rect": {
+            "x": 545.328125,
+            "y": 6913.75,
+            "w": 349.328125,
+            "h": 617.90625,
+            "bottom": 7531.65625
+          },
+          "visual": {
+            "x": 566.328125,
+            "y": 6934.75,
+            "w": 307.328125,
+            "h": 430.859375,
+            "minH": "278px"
+          },
+          "blankBg": "rgb(249, 246, 242)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "copyMinH": "104px",
+          "h3": {
+            "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+            "size": "23px",
+            "weight": "650",
+            "lh": "29.44px",
+            "ls": "-0.69px"
+          },
+          "p": {
+            "size": "15px",
+            "lh": "22.2px",
+            "color": "rgb(85, 80, 76)"
+          },
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "linear-gradient(150deg, color(srgb 0.978039 0.920784 0.880784), rgb(253, 251, 248) 75%)",
+          "borderColor": "color(srgb 0.85098 0.823529 0.792157 / 0.75)",
+          "radius": "22px",
+          "padding": "20px",
+          "minHeight": "278px",
+          "gridArea": "1 / 2 / 3 / 3"
+        },
+        {
+          "cls": "feature-card feature-4",
+          "card": "3",
+          "title": "Creative that stays connected.",
+          "desc": "Prepare campaign assets in the context of your brand and the proposed marketing direction.",
+          "num": "04",
+          "rect": {
+            "x": 910.65625,
+            "y": 6913.75,
+            "w": 349.34375,
+            "h": 300.953125,
+            "bottom": 7214.703125
+          },
+          "visual": {
+            "x": 931.65625,
+            "y": 6934.75,
+            "w": 307.34375,
+            "h": 136.953125,
+            "minH": "278px"
+          },
+          "blankBg": "rgb(249, 246, 242)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "copyMinH": "104px",
+          "h3": {
+            "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+            "size": "17px",
+            "weight": "650",
+            "lh": "21.76px",
+            "ls": "-0.306px"
+          },
+          "p": {
+            "size": "14px",
+            "lh": "20.72px",
+            "color": "rgb(85, 80, 76)"
+          },
+          "bg": "color(srgb 0.992157 0.984314 0.972549 / 0.89)",
+          "bgImage": "none",
+          "borderColor": "color(srgb 0.85098 0.823529 0.792157 / 0.75)",
+          "radius": "22px",
+          "padding": "20px",
+          "minHeight": "278px",
+          "gridArea": "1 / 3"
+        },
+        {
+          "cls": "feature-card feature-5",
+          "card": "4",
+          "title": "Learning that carries forward.",
+          "desc": "Use reviewed insights and available performance signals to inform the next proposal.",
+          "num": "05",
+          "rect": {
+            "x": 910.65625,
+            "y": 7230.703125,
+            "w": 349.34375,
+            "h": 300.953125,
+            "bottom": 7531.65625
+          },
+          "visual": {
+            "x": 931.65625,
+            "y": 7251.703125,
+            "w": 307.34375,
+            "h": 126,
+            "minH": "278px"
+          },
+          "blankBg": "rgb(249, 246, 242)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "copyMinH": "104px",
+          "h3": {
+            "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+            "size": "17px",
+            "weight": "650",
+            "lh": "21.76px",
+            "ls": "-0.306px"
+          },
+          "p": {
+            "size": "14px",
+            "lh": "20.72px",
+            "color": "rgb(85, 80, 76)"
+          },
+          "bg": "color(srgb 0.992157 0.984314 0.972549 / 0.89)",
+          "bgImage": "none",
+          "borderColor": "color(srgb 0.85098 0.823529 0.792157 / 0.75)",
+          "radius": "22px",
+          "padding": "20px",
+          "minHeight": "278px",
+          "gridArea": "2 / 3"
+        }
+      ]
+    },
+    {
+      "name": "desktop_counts",
+      "pass": true,
+      "detail": {
+        "articles": 5,
+        "tilesPerCard": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "buttons": 0,
+        "totalTiles": 80
+      }
+    },
+    {
+      "name": "desktop_grid_positions",
+      "pass": true,
+      "detail": {
+        "xs": [
+          180,
+          180,
+          545,
+          911,
+          911
+        ],
+        "ys": [
+          6914,
+          7231,
+          6914,
+          6914,
+          7231
+        ],
+        "h": [
+          300.953125,
+          300.953125,
+          617.90625,
+          300.953125,
+          300.953125
+        ]
+      }
+    },
+    {
+      "name": "desktop_gap_16",
+      "pass": true,
+      "detail": "16px"
+    },
+    {
+      "name": "desktop_heading_style",
+      "pass": true,
+      "detail": {
+        "text": "Every detail. Working together.",
+        "spanColor": "rgb(85, 80, 76)",
+        "color": "rgb(34, 33, 32)",
+        "font": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+        "size": "59px",
+        "weight": "600",
+        "lh": "64.9px",
+        "ls": "-2.655px",
+        "align": "center",
+        "maxWidth": "920px"
+      }
+    },
+    {
+      "name": "desktop_kicker",
+      "pass": true,
+      "detail": {
+        "text": "Features",
+        "size": "14px",
+        "weight": "550",
+        "marginBottom": "18px"
+      }
+    },
+    {
+      "name": "desktop_intro",
+      "pass": true,
+      "detail": {
+        "text": "Brand context, relevant signals and human decisions stay connected from one move to the next.",
+        "size": "17px",
+        "lh": "27.2px",
+        "maxWidth": "580px",
+        "marginTop": "20px",
+        "color": "rgb(85, 80, 76)"
+      }
+    },
+    {
+      "name": "desktop_card_skin",
+      "pass": true,
+      "detail": [
+        {
+          "r": "22px",
+          "p": "20px",
+          "m": "278px",
+          "c": "104px",
+          "b": "rgb(249, 246, 242)",
+          "bb": "rgb(217, 210, 202)"
+        },
+        {
+          "r": "22px",
+          "p": "20px",
+          "m": "278px",
+          "c": "104px",
+          "b": "rgb(249, 246, 242)",
+          "bb": "rgb(217, 210, 202)"
+        },
+        {
+          "r": "22px",
+          "p": "20px",
+          "m": "278px",
+          "c": "104px",
+          "b": "rgb(249, 246, 242)",
+          "bb": "rgb(217, 210, 202)"
+        },
+        {
+          "r": "22px",
+          "p": "20px",
+          "m": "278px",
+          "c": "104px",
+          "b": "rgb(249, 246, 242)",
+          "bb": "rgb(217, 210, 202)"
+        },
+        {
+          "r": "22px",
+          "p": "20px",
+          "m": "278px",
+          "c": "104px",
+          "b": "rgb(249, 246, 242)",
+          "bb": "rgb(217, 210, 202)"
+        }
+      ]
+    },
+    {
+      "name": "desktop_card_typography",
+      "pass": true,
+      "detail": {
+        "h3": {
+          "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+          "size": "17px",
+          "weight": "650",
+          "lh": "21.76px",
+          "ls": "-0.306px"
+        },
+        "p": {
+          "size": "14px",
+          "lh": "20.72px",
+          "color": "rgb(85, 80, 76)"
+        },
+        "centralH3": {
+          "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+          "size": "23px",
+          "weight": "650",
+          "lh": "29.44px",
+          "ls": "-0.69px"
+        },
+        "centralP": {
+          "size": "15px",
+          "lh": "22.2px",
+          "color": "rgb(85, 80, 76)"
+        }
+      }
+    },
+    {
+      "name": "desktop_heading_to_bento",
+      "pass": true,
+      "detail": "106.56px"
+    },
+    {
+      "name": "desktop_anchor_card04",
+      "pass": true,
+      "detail": {
+        "x": 1142,
+        "y": 6819.84375,
+        "w": 96,
+        "h": 93.90625,
+        "rightGapToCard4": 22,
+        "bottomToBentoTop": 0,
+        "imgW": "137.062px",
+        "imgH": "137.062px",
+        "imgTop": "-21.4165px"
+      }
+    },
+    {
+      "name": "desktop_no_overflow",
+      "pass": true,
+      "detail": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 7785
+      }
+    },
+    {
+      "name": "dark_tokens",
+      "pass": true,
+      "detail": {
+        "card": "#292625",
+        "edge": "#514944",
+        "blank": "#242322",
+        "copper": "#5a392d",
+        "glow": "#e66a3626",
+        "stone": "#39332f"
+      }
+    },
+    {
+      "name": "dark_surfaces",
+      "pass": true,
+      "detail": {
+        "tokens": {
+          "card": "#292625",
+          "edge": "#514944",
+          "blank": "#242322",
+          "copper": "#5a392d",
+          "glow": "#e66a3626",
+          "stone": "#39332f"
+        },
+        "cardBg": "color(srgb 0.160784 0.14902 0.145098 / 0.89)",
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "headingColor": "rgb(251, 245, 239)",
+        "mutedColor": "rgb(209, 203, 198)",
+        "sectionBgColor": "rgb(29, 29, 30)"
+      }
+    },
+    {
+      "name": "tablet_columns_order",
+      "pass": true,
+      "detail": {
+        "cols": "341.172px 341.172px",
+        "gap": "14px",
+        "marginTop": "104px",
+        "cards": [
+          {
+            "x": 35.828125,
+            "y": 5595.78125,
+            "w": 341.171875,
+            "h": 300.953125,
+            "right": 377
+          },
+          {
+            "x": 391,
+            "y": 5595.78125,
+            "w": 341.171875,
+            "h": 300.953125,
+            "right": 732.171875
+          },
+          {
+            "x": 35.828125,
+            "y": 5910.734375,
+            "w": 696.34375,
+            "h": 384.859375,
+            "right": 732.171875
+          },
+          {
+            "x": 35.828125,
+            "y": 6309.59375,
+            "w": 341.171875,
+            "h": 300.953125,
+            "right": 377
+          },
+          {
+            "x": 391,
+            "y": 6309.59375,
+            "w": 341.171875,
+            "h": 300.953125,
+            "right": 732.171875
+          }
+        ],
+        "bento": {
+          "x": 35.828125,
+          "y": 5595.78125,
+          "w": 696.34375
+        },
+        "anchor": {
+          "x": 265,
+          "y": 5501.875,
+          "w": 96,
+          "h": 93.90625
+        },
+        "anchorRightToFirstCard": 16,
+        "centralVisualMinH": "220px",
+        "centralMinH": "340px",
+        "doc": {
+          "scrollWidth": 768,
+          "clientWidth": 768
+        }
+      }
+    },
+    {
+      "name": "tablet_central_sizes",
+      "pass": true,
+      "detail": {
+        "c": "340px",
+        "v": "220px"
+      }
+    },
+    {
+      "name": "tablet_anchor_first_card",
+      "pass": true,
+      "detail": {
+        "right": 16,
+        "anchor": {
+          "x": 265,
+          "y": 5501.875,
+          "w": 96,
+          "h": 93.90625
+        },
+        "bento": {
+          "x": 35.828125,
+          "y": 5595.78125,
+          "w": 696.34375
+        }
+      }
+    },
+    {
+      "name": "tablet_no_overflow",
+      "pass": true,
+      "detail": {
+        "scrollWidth": 768,
+        "clientWidth": 768
+      }
+    },
+    {
+      "name": "breakpoint_1001_3col_1000_2col",
+      "pass": true,
+      "detail": {
+        "at1001": {
+          "cols": "292.594px 292.609px 292.594px",
+          "marginTop": "90px",
+          "rows": "300.953px 300.953px"
+        },
+        "at1000": {
+          "cols": "447.453px 447.453px",
+          "marginTop": "104px",
+          "rows": "290px 384px 290px"
+        }
+      }
+    },
+    {
+      "name": "mobile_layout",
+      "pass": true,
+      "detail": {
+        "padding": "76px 20px 88px",
+        "scrollMargin": "110px",
+        "tokens": {
+          "size": "72px"
+        },
+        "align": "left",
+        "headingSize": "35.1px",
+        "introSize": "15px",
+        "introMarginTop": "17px",
+        "marginTop": "90px",
+        "gap": "14px",
+        "cols": "350px",
+        "cards": [
+          {
+            "x": 20,
+            "y": 6130.359375,
+            "w": 350,
+            "h": 341.703125,
+            "radius": "20px",
+            "padding": "16px",
+            "visualW": 316,
+            "visualH": 177.75,
+            "visualMinH": "0px",
+            "visualPadding": "10px",
+            "copyMinH": "0px",
+            "h3Size": "17px"
+          },
+          {
+            "x": 20,
+            "y": 6486.0625,
+            "w": 350,
+            "h": 320.984375,
+            "radius": "20px",
+            "padding": "16px",
+            "visualW": 316,
+            "visualH": 177.75,
+            "visualMinH": "0px",
+            "visualPadding": "10px",
+            "copyMinH": "0px",
+            "h3Size": "17px"
+          },
+          {
+            "x": 20,
+            "y": 6821.046875,
+            "w": 350,
+            "h": 410.484375,
+            "radius": "20px",
+            "padding": "16px",
+            "visualW": 316,
+            "visualH": 237,
+            "visualMinH": "0px",
+            "visualPadding": "12px",
+            "copyMinH": "0px",
+            "h3Size": "21px"
+          },
+          {
+            "x": 20,
+            "y": 7245.53125,
+            "w": 350,
+            "h": 320.984375,
+            "radius": "20px",
+            "padding": "16px",
+            "visualW": 316,
+            "visualH": 177.75,
+            "visualMinH": "0px",
+            "visualPadding": "10px",
+            "copyMinH": "0px",
+            "h3Size": "17px"
+          },
+          {
+            "x": 20,
+            "y": 7580.515625,
+            "w": 350,
+            "h": 320.984375,
+            "radius": "20px",
+            "padding": "16px",
+            "visualW": 316,
+            "visualH": 177.75,
+            "visualMinH": "0px",
+            "visualPadding": "10px",
+            "copyMinH": "0px",
+            "h3Size": "17px"
+          }
+        ],
+        "anchor": {
+          "x": 282,
+          "y": 6059.9375,
+          "w": 72,
+          "h": 70.421875
+        },
+        "anchorRightToFirstCard": 16,
+        "anchorBottomToFirstCardTop": 0,
+        "doc": {
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "bodyScrollWidth": 390
+        }
+      }
+    },
+    {
+      "name": "mobile_cards",
+      "pass": true,
+      "detail": [
+        {
+          "x": 20,
+          "y": 6130.359375,
+          "w": 350,
+          "h": 341.703125,
+          "radius": "20px",
+          "padding": "16px",
+          "visualW": 316,
+          "visualH": 177.75,
+          "visualMinH": "0px",
+          "visualPadding": "10px",
+          "copyMinH": "0px",
+          "h3Size": "17px"
+        },
+        {
+          "x": 20,
+          "y": 6486.0625,
+          "w": 350,
+          "h": 320.984375,
+          "radius": "20px",
+          "padding": "16px",
+          "visualW": 316,
+          "visualH": 177.75,
+          "visualMinH": "0px",
+          "visualPadding": "10px",
+          "copyMinH": "0px",
+          "h3Size": "17px"
+        },
+        {
+          "x": 20,
+          "y": 6821.046875,
+          "w": 350,
+          "h": 410.484375,
+          "radius": "20px",
+          "padding": "16px",
+          "visualW": 316,
+          "visualH": 237,
+          "visualMinH": "0px",
+          "visualPadding": "12px",
+          "copyMinH": "0px",
+          "h3Size": "21px"
+        },
+        {
+          "x": 20,
+          "y": 7245.53125,
+          "w": 350,
+          "h": 320.984375,
+          "radius": "20px",
+          "padding": "16px",
+          "visualW": 316,
+          "visualH": 177.75,
+          "visualMinH": "0px",
+          "visualPadding": "10px",
+          "copyMinH": "0px",
+          "h3Size": "17px"
+        },
+        {
+          "x": 20,
+          "y": 7580.515625,
+          "w": 350,
+          "h": 320.984375,
+          "radius": "20px",
+          "padding": "16px",
+          "visualW": 316,
+          "visualH": 177.75,
+          "visualMinH": "0px",
+          "visualPadding": "10px",
+          "copyMinH": "0px",
+          "h3Size": "17px"
+        }
+      ]
+    },
+    {
+      "name": "mobile_anchor_first_card",
+      "pass": true,
+      "detail": {
+        "x": 282,
+        "y": 6059.9375,
+        "w": 72,
+        "h": 70.421875
+      }
+    },
+    {
+      "name": "mobile_no_overflow",
+      "pass": true,
+      "detail": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "bodyScrollWidth": 390
+      }
+    },
+    {
+      "name": "nojs_content_readable",
+      "pass": true,
+      "detail": {
+        "heading": "Every detail. Working together.",
+        "cards": [
+          {
+            "title": "Brand context, carried forward.",
+            "desc": "Bring reviewed Brand DNA into the work, so decisions start from your business rather than a blank prompt.",
+            "rect": {
+              "w": 349.328125,
+              "h": 300.953125
+            }
+          },
+          {
+            "title": "Research with permission.",
+            "desc": "Explore relevant signals from authorized sources to give opportunities a clearer context.",
+            "rect": {
+              "w": 349.328125,
+              "h": 300.953125
+            }
+          },
+          {
+            "title": "The final say is yours.",
+            "desc": "Review proposed work before it moves forward. Supported publication and spend require separate approvals.",
+            "rect": {
+              "w": 349.328125,
+              "h": 617.90625
+            }
+          },
+          {
+            "title": "Creative that stays connected.",
+            "desc": "Prepare campaign assets in the context of your brand and the proposed marketing direction.",
+            "rect": {
+              "w": 349.34375,
+              "h": 300.953125
+            }
+          },
+          {
+            "title": "Learning that carries forward.",
+            "desc": "Use reviewed insights and available performance signals to inform the next proposal.",
+            "rect": {
+              "w": 349.34375,
+              "h": 300.953125
+            }
+          }
+        ],
+        "gridOpacity": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "anchorState": "static",
+        "anchorImgDisplay": "block"
+      }
+    }
+  ],
+  "details": {
+    "desktop": {
+      "section": {
+        "rect": {
+          "x": 0,
+          "y": 6484.9375,
+          "w": 1440,
+          "h": 1190.71875
+        },
+        "bg": "radial-gradient(at 76% 46%, rgba(247, 183, 143, 0.333), rgba(0, 0, 0, 0) 57%), radial-gradient(at 9% 34%, rgb(232, 225, 218), rgba(0, 0, 0, 0) 54%), none",
+        "bgColor": "rgb(245, 242, 238)",
+        "padding": "144px 64px",
+        "overflow": "clip",
+        "scrollMargin": "90px",
+        "tokens": {
+          "card": "#fdfbf8",
+          "edge": "#d9d2ca",
+          "blank": "#f9f6f2",
+          "copper": "#f1c5aa",
+          "glow": "#f7b78f55",
+          "stone": "#e8e1da"
+        }
+      },
+      "kicker": {
+        "text": "Features",
+        "size": "14px",
+        "weight": "550",
+        "marginBottom": "18px"
+      },
+      "heading": {
+        "text": "Every detail. Working together.",
+        "spanColor": "rgb(85, 80, 76)",
+        "color": "rgb(34, 33, 32)",
+        "font": "MuseoModerno, \"Display fallback\", Arial, sans-serif",
+        "size": "59px",
+        "weight": "600",
+        "lh": "64.9px",
+        "ls": "-2.655px",
+        "align": "center",
+        "maxWidth": "920px"
+      },
+      "intro": {
+        "text": "Brand context, relevant signals and human decisions stay connected from one move to the next.",
+        "size": "17px",
+        "lh": "27.2px",
+        "maxWidth": "580px",
+        "marginTop": "20px",
+        "color": "rgb(85, 80, 76)"
+      },
+      "bento": {
+        "rect": {
+          "x": 180,
+          "y": 6913.75,
+          "w": 1080,
+          "h": 617.90625
+        },
+        "cols": "349.328px 349.328px 349.344px",
+        "rows": "300.953px 300.953px",
+        "gap": "16px",
+        "marginTop": "106.56px"
+      },
+      "headingToBento": 106.546875,
+      "anchor": {
+        "x": 1142,
+        "y": 6819.84375,
+        "w": 96,
+        "h": 93.90625,
+        "rightGapToCard4": 22,
+        "bottomToBentoTop": 0,
+        "imgW": "137.062px",
+        "imgH": "137.062px",
+        "imgTop": "-21.4165px"
+      },
+      "cards": [
+        {
+          "cls": "feature-card feature-1",
+          "card": "0",
+          "title": "Brand context, carried forward.",
+          "desc": "Bring reviewed Brand DNA into the work, so decisions start from your business rather than a blank prompt.",
+          "num": "01",
+          "rect": {
+            "x": 180,
+            "y": 6913.75,
+            "w": 349.328125,
+            "h": 300.953125,
+            "bottom": 7214.703125
+          },
+          "visual": {
+            "x": 201,
+            "y": 6934.75,
+            "w": 307.328125,
+            "h": 126,
+            "minH": "278px"
+          },
+          "blankBg": "rgb(249, 246, 242)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "copyMinH": "104px",
+          "h3": {
+            "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+            "size": "17px",
+            "weight": "650",
+            "lh": "21.76px",
+            "ls": "-0.306px"
+          },
+          "p": {
+            "size": "14px",
+            "lh": "20.72px",
+            "color": "rgb(85, 80, 76)"
+          },
+          "bg": "color(srgb 0.992157 0.984314 0.972549 / 0.89)",
+          "bgImage": "none",
+          "borderColor": "color(srgb 0.85098 0.823529 0.792157 / 0.75)",
+          "radius": "22px",
+          "padding": "20px",
+          "minHeight": "278px",
+          "gridArea": "1 / 1"
+        },
+        {
+          "cls": "feature-card feature-2",
+          "card": "1",
+          "title": "Research with permission.",
+          "desc": "Explore relevant signals from authorized sources to give opportunities a clearer context.",
+          "num": "02",
+          "rect": {
+            "x": 180,
+            "y": 7230.703125,
+            "w": 349.328125,
+            "h": 300.953125,
+            "bottom": 7531.65625
+          },
+          "visual": {
+            "x": 201,
+            "y": 7251.703125,
+            "w": 307.328125,
+            "h": 136.953125,
+            "minH": "278px"
+          },
+          "blankBg": "rgb(249, 246, 242)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "copyMinH": "104px",
+          "h3": {
+            "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+            "size": "17px",
+            "weight": "650",
+            "lh": "21.76px",
+            "ls": "-0.306px"
+          },
+          "p": {
+            "size": "14px",
+            "lh": "20.72px",
+            "color": "rgb(85, 80, 76)"
+          },
+          "bg": "color(srgb 0.992157 0.984314 0.972549 / 0.89)",
+          "bgImage": "none",
+          "borderColor": "color(srgb 0.85098 0.823529 0.792157 / 0.75)",
+          "radius": "22px",
+          "padding": "20px",
+          "minHeight": "278px",
+          "gridArea": "2 / 1"
+        },
+        {
+          "cls": "feature-card feature-3",
+          "card": "2",
+          "title": "The final say is yours.",
+          "desc": "Review proposed work before it moves forward. Supported publication and spend require separate approvals.",
+          "num": "03",
+          "rect": {
+            "x": 545.328125,
+            "y": 6913.75,
+            "w": 349.328125,
+            "h": 617.90625,
+            "bottom": 7531.65625
+          },
+          "visual": {
+            "x": 566.328125,
+            "y": 6934.75,
+            "w": 307.328125,
+            "h": 430.859375,
+            "minH": "278px"
+          },
+          "blankBg": "rgb(249, 246, 242)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "copyMinH": "104px",
+          "h3": {
+            "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+            "size": "23px",
+            "weight": "650",
+            "lh": "29.44px",
+            "ls": "-0.69px"
+          },
+          "p": {
+            "size": "15px",
+            "lh": "22.2px",
+            "color": "rgb(85, 80, 76)"
+          },
+          "bg": "rgba(0, 0, 0, 0)",
+          "bgImage": "linear-gradient(150deg, color(srgb 0.978039 0.920784 0.880784), rgb(253, 251, 248) 75%)",
+          "borderColor": "color(srgb 0.85098 0.823529 0.792157 / 0.75)",
+          "radius": "22px",
+          "padding": "20px",
+          "minHeight": "278px",
+          "gridArea": "1 / 2 / 3 / 3"
+        },
+        {
+          "cls": "feature-card feature-4",
+          "card": "3",
+          "title": "Creative that stays connected.",
+          "desc": "Prepare campaign assets in the context of your brand and the proposed marketing direction.",
+          "num": "04",
+          "rect": {
+            "x": 910.65625,
+            "y": 6913.75,
+            "w": 349.34375,
+            "h": 300.953125,
+            "bottom": 7214.703125
+          },
+          "visual": {
+            "x": 931.65625,
+            "y": 6934.75,
+            "w": 307.34375,
+            "h": 136.953125,
+            "minH": "278px"
+          },
+          "blankBg": "rgb(249, 246, 242)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "copyMinH": "104px",
+          "h3": {
+            "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+            "size": "17px",
+            "weight": "650",
+            "lh": "21.76px",
+            "ls": "-0.306px"
+          },
+          "p": {
+            "size": "14px",
+            "lh": "20.72px",
+            "color": "rgb(85, 80, 76)"
+          },
+          "bg": "color(srgb 0.992157 0.984314 0.972549 / 0.89)",
+          "bgImage": "none",
+          "borderColor": "color(srgb 0.85098 0.823529 0.792157 / 0.75)",
+          "radius": "22px",
+          "padding": "20px",
+          "minHeight": "278px",
+          "gridArea": "1 / 3"
+        },
+        {
+          "cls": "feature-card feature-5",
+          "card": "4",
+          "title": "Learning that carries forward.",
+          "desc": "Use reviewed insights and available performance signals to inform the next proposal.",
+          "num": "05",
+          "rect": {
+            "x": 910.65625,
+            "y": 7230.703125,
+            "w": 349.34375,
+            "h": 300.953125,
+            "bottom": 7531.65625
+          },
+          "visual": {
+            "x": 931.65625,
+            "y": 7251.703125,
+            "w": 307.34375,
+            "h": 126,
+            "minH": "278px"
+          },
+          "blankBg": "rgb(249, 246, 242)",
+          "blankBorder": "rgb(217, 210, 202)",
+          "copyMinH": "104px",
+          "h3": {
+            "font": "\"TASA Orbiter\", \"UI fallback\", Arial, sans-serif",
+            "size": "17px",
+            "weight": "650",
+            "lh": "21.76px",
+            "ls": "-0.306px"
+          },
+          "p": {
+            "size": "14px",
+            "lh": "20.72px",
+            "color": "rgb(85, 80, 76)"
+          },
+          "bg": "color(srgb 0.992157 0.984314 0.972549 / 0.89)",
+          "bgImage": "none",
+          "borderColor": "color(srgb 0.85098 0.823529 0.792157 / 0.75)",
+          "radius": "22px",
+          "padding": "20px",
+          "minHeight": "278px",
+          "gridArea": "2 / 3"
+        }
+      ],
+      "counts": {
+        "articles": 5,
+        "tilesPerCard": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "buttons": 0,
+        "totalTiles": 80
+      },
+      "doc": {
+        "scrollWidth": 1440,
+        "clientWidth": 1440,
+        "scrollHeight": 7785
+      }
+    },
+    "dark": {
+      "tokens": {
+        "card": "#292625",
+        "edge": "#514944",
+        "blank": "#242322",
+        "copper": "#5a392d",
+        "glow": "#e66a3626",
+        "stone": "#39332f"
+      },
+      "cardBg": "color(srgb 0.160784 0.14902 0.145098 / 0.89)",
+      "blankBg": "rgb(36, 35, 34)",
+      "blankBorder": "rgb(81, 73, 68)",
+      "headingColor": "rgb(251, 245, 239)",
+      "mutedColor": "rgb(209, 203, 198)",
+      "sectionBgColor": "rgb(29, 29, 30)"
+    },
+    "tablet": {
+      "cols": "341.172px 341.172px",
+      "gap": "14px",
+      "marginTop": "104px",
+      "cards": [
+        {
+          "x": 35.828125,
+          "y": 5595.78125,
+          "w": 341.171875,
+          "h": 300.953125,
+          "right": 377
+        },
+        {
+          "x": 391,
+          "y": 5595.78125,
+          "w": 341.171875,
+          "h": 300.953125,
+          "right": 732.171875
+        },
+        {
+          "x": 35.828125,
+          "y": 5910.734375,
+          "w": 696.34375,
+          "h": 384.859375,
+          "right": 732.171875
+        },
+        {
+          "x": 35.828125,
+          "y": 6309.59375,
+          "w": 341.171875,
+          "h": 300.953125,
+          "right": 377
+        },
+        {
+          "x": 391,
+          "y": 6309.59375,
+          "w": 341.171875,
+          "h": 300.953125,
+          "right": 732.171875
+        }
+      ],
+      "bento": {
+        "x": 35.828125,
+        "y": 5595.78125,
+        "w": 696.34375
+      },
+      "anchor": {
+        "x": 265,
+        "y": 5501.875,
+        "w": 96,
+        "h": 93.90625
+      },
+      "anchorRightToFirstCard": 16,
+      "centralVisualMinH": "220px",
+      "centralMinH": "340px",
+      "doc": {
+        "scrollWidth": 768,
+        "clientWidth": 768
+      }
+    },
+    "breakpoint": {
+      "at1001": {
+        "cols": "292.594px 292.609px 292.594px",
+        "marginTop": "90px",
+        "rows": "300.953px 300.953px"
+      },
+      "at1000": {
+        "cols": "447.453px 447.453px",
+        "marginTop": "104px",
+        "rows": "290px 384px 290px"
+      }
+    },
+    "mobile": {
+      "padding": "76px 20px 88px",
+      "scrollMargin": "110px",
+      "tokens": {
+        "size": "72px"
+      },
+      "align": "left",
+      "headingSize": "35.1px",
+      "introSize": "15px",
+      "introMarginTop": "17px",
+      "marginTop": "90px",
+      "gap": "14px",
+      "cols": "350px",
+      "cards": [
+        {
+          "x": 20,
+          "y": 6130.359375,
+          "w": 350,
+          "h": 341.703125,
+          "radius": "20px",
+          "padding": "16px",
+          "visualW": 316,
+          "visualH": 177.75,
+          "visualMinH": "0px",
+          "visualPadding": "10px",
+          "copyMinH": "0px",
+          "h3Size": "17px"
+        },
+        {
+          "x": 20,
+          "y": 6486.0625,
+          "w": 350,
+          "h": 320.984375,
+          "radius": "20px",
+          "padding": "16px",
+          "visualW": 316,
+          "visualH": 177.75,
+          "visualMinH": "0px",
+          "visualPadding": "10px",
+          "copyMinH": "0px",
+          "h3Size": "17px"
+        },
+        {
+          "x": 20,
+          "y": 6821.046875,
+          "w": 350,
+          "h": 410.484375,
+          "radius": "20px",
+          "padding": "16px",
+          "visualW": 316,
+          "visualH": 237,
+          "visualMinH": "0px",
+          "visualPadding": "12px",
+          "copyMinH": "0px",
+          "h3Size": "21px"
+        },
+        {
+          "x": 20,
+          "y": 7245.53125,
+          "w": 350,
+          "h": 320.984375,
+          "radius": "20px",
+          "padding": "16px",
+          "visualW": 316,
+          "visualH": 177.75,
+          "visualMinH": "0px",
+          "visualPadding": "10px",
+          "copyMinH": "0px",
+          "h3Size": "17px"
+        },
+        {
+          "x": 20,
+          "y": 7580.515625,
+          "w": 350,
+          "h": 320.984375,
+          "radius": "20px",
+          "padding": "16px",
+          "visualW": 316,
+          "visualH": 177.75,
+          "visualMinH": "0px",
+          "visualPadding": "10px",
+          "copyMinH": "0px",
+          "h3Size": "17px"
+        }
+      ],
+      "anchor": {
+        "x": 282,
+        "y": 6059.9375,
+        "w": 72,
+        "h": 70.421875
+      },
+      "anchorRightToFirstCard": 16,
+      "anchorBottomToFirstCardTop": 0,
+      "doc": {
+        "scrollWidth": 390,
+        "clientWidth": 390,
+        "bodyScrollWidth": 390
+      }
+    },
+    "nojs": {
+      "heading": "Every detail. Working together.",
+      "cards": [
+        {
+          "title": "Brand context, carried forward.",
+          "desc": "Bring reviewed Brand DNA into the work, so decisions start from your business rather than a blank prompt.",
+          "rect": {
+            "w": 349.328125,
+            "h": 300.953125
+          }
+        },
+        {
+          "title": "Research with permission.",
+          "desc": "Explore relevant signals from authorized sources to give opportunities a clearer context.",
+          "rect": {
+            "w": 349.328125,
+            "h": 300.953125
+          }
+        },
+        {
+          "title": "The final say is yours.",
+          "desc": "Review proposed work before it moves forward. Supported publication and spend require separate approvals.",
+          "rect": {
+            "w": 349.328125,
+            "h": 617.90625
+          }
+        },
+        {
+          "title": "Creative that stays connected.",
+          "desc": "Prepare campaign assets in the context of your brand and the proposed marketing direction.",
+          "rect": {
+            "w": 349.34375,
+            "h": 300.953125
+          }
+        },
+        {
+          "title": "Learning that carries forward.",
+          "desc": "Use reviewed insights and available performance signals to inform the next proposal.",
+          "rect": {
+            "w": 349.34375,
+            "h": 300.953125
+          }
+        }
+      ],
+      "gridOpacity": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "anchorState": "static",
+      "anchorImgDisplay": "block"
+    }
+  },
+  "pass": true,
+  "passed": 25,
+  "failed": 0
+}

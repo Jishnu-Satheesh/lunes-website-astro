@@ -1,0 +1,522 @@
+---
+import { EMBER_TILE_STAGGER } from '../../lib/motion/ember-grid';
+
+const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
+const mascotFallback256 = `${mascotBase}/lunes-fallback-256.png`;
+const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
+
+const features = [
+  {
+    number: '01',
+    title: 'Brand context, carried forward.',
+    description:
+      'Bring reviewed Brand DNA into the work, so decisions start from your business rather than a blank prompt.',
+  },
+  {
+    number: '02',
+    title: 'Research with permission.',
+    description:
+      'Explore relevant signals from authorized sources to give opportunities a clearer context.',
+  },
+  {
+    number: '03',
+    title: 'The final say is yours.',
+    description:
+      'Review proposed work before it moves forward. Supported publication and spend require separate approvals.',
+  },
+  {
+    number: '04',
+    title: 'Creative that stays connected.',
+    description:
+      'Prepare campaign assets in the context of your brand and the proposed marketing direction.',
+  },
+  {
+    number: '05',
+    title: 'Learning that carries forward.',
+    description:
+      'Use reviewed insights and available performance signals to inform the next proposal.',
+  },
+] as const;
+---
+<section
+  class="feature-grid"
+  id="feature-grid"
+  data-feature-grid
+  aria-labelledby="feature-grid-title"
+>
+  <div class="feature-inner">
+    <header class="feature-heading">
+      <p class="feature-kicker">Features</p>
+      <h2 id="feature-grid-title">
+        <span>Every detail.</span>{' '}Working together.
+      </h2>
+      <p class="feature-intro">
+        Brand context, relevant signals and human decisions stay connected from one move to the next.
+      </p>
+    </header>
+
+    <div class="bento-wrap">
+      <div class="bento" data-ember-group>
+        {features.map((feature, index) => (
+          <article
+            class={`feature-card feature-${index + 1}`}
+            data-card={index}
+            data-ember-card
+            data-feature-grid-card
+            aria-labelledby={`feature-title-${index + 1}`}
+          >
+            <div class="card-grid" aria-hidden="true">
+              <div class="card-grid-tiles">
+                {EMBER_TILE_STAGGER.map(([delay, peak]) => (
+                  <i
+                    class="card-grid-tile"
+                    style={`--tile-delay:${delay};--tile-peak:${peak}`}
+                  ></i>
+                ))}
+              </div>
+            </div>
+            <!-- Reusable blank demonstration boundary until authentic UI is approved. -->
+            <div class="feature-visual" aria-hidden="true">
+              <div class="feature-blank"></div>
+            </div>
+            <div class="feature-copy">
+              <span class="feature-number" aria-hidden="true">{feature.number}</span>
+              <h3 id={`feature-title-${index + 1}`}>{feature.title}</h3>
+              <p>{feature.description}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+      <div
+        class="grid-anchor"
+        data-feature-grid-anchor
+        data-feature-grid-mascot-state="static"
+        aria-hidden="true"
+      >
+        <img
+          class="grid-anchor-static"
+          data-feature-grid-mascot-static
+          src={mascotFallback512}
+          srcset={`${mascotFallback256} 256w, ${mascotFallback512} 512w`}
+          sizes="(max-width: 640px) 103px, 137px"
+          width="512"
+          height="512"
+          alt=""
+          decoding="async"
+          draggable="false"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+<style lang="scss">
+  @use '../../styles/abstracts' as a;
+
+  .feature-grid {
+    --grid-card: #FDFBF8;
+    --grid-edge: #D9D2CA;
+    --grid-blank: #F9F6F2;
+    --grid-copper: #F1C5AA;
+    --grid-glow: #F7B78F55;
+    --grid-stone: #E8E1DA;
+    --grid-size: 96px;
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+    padding: clamp(90px, 10vw, 150px) var(--gutter) clamp(88px, 10vw, 144px);
+    scroll-margin-top: 90px;
+    background:
+      radial-gradient(ellipse at 76% 46%, var(--grid-glow), transparent 57%),
+      radial-gradient(ellipse at 9% 34%, var(--grid-stone), transparent 54%),
+      var(--canvas);
+  }
+
+  :global(html[data-theme='dark']) .feature-grid {
+    --grid-card: #292625;
+    --grid-edge: #514944;
+    --grid-blank: #242322;
+    --grid-copper: #5A392D;
+    --grid-glow: #E66A3626;
+    --grid-stone: #39332F;
+  }
+
+  .feature-inner {
+    max-width: 1080px;
+    margin: auto;
+  }
+
+  .feature-heading {
+    max-width: 920px;
+    margin: auto;
+    text-align: center;
+  }
+
+  .feature-kicker {
+    margin: 0 0 18px;
+    color: var(--muted);
+    font-family: var(--ui);
+    font-size: 14px;
+    font-weight: 550;
+    line-height: 1.5;
+  }
+
+  .feature-heading h2 {
+    margin: 0;
+    color: var(--ink);
+    font-family: var(--display);
+    font-size: clamp(36px, 4.1vw, 59px);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -.045em;
+
+    span {
+      color: var(--muted);
+    }
+  }
+
+  .feature-intro {
+    max-width: 580px;
+    margin: 20px auto 0;
+    color: var(--muted);
+    font-family: var(--ui);
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  .bento-wrap {
+    position: relative;
+    margin-top: clamp(90px, 7.4vw, 116px);
+  }
+
+  .bento {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(268px, auto));
+    gap: 16px;
+  }
+
+  .feature-card {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-width: 0;
+    min-height: 278px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    border: 1px solid color-mix(in srgb, var(--grid-edge) 75%, transparent);
+    border-radius: 22px;
+    background: color-mix(in srgb, var(--grid-card) 89%, transparent);
+    box-shadow: 0 14px 36px #34251b09;
+    transition: border-color 340ms, box-shadow 420ms;
+  }
+
+  .feature-1 { grid-area: 1 / 1; }
+  .feature-2 { grid-area: 2 / 1; }
+  .feature-3 {
+    grid-area: 1 / 2 / 3 / 3;
+    background: linear-gradient(
+      150deg,
+      color-mix(in srgb, var(--grid-copper) 30%, var(--grid-card)),
+      var(--grid-card) 75%
+    );
+  }
+  .feature-4 { grid-area: 1 / 3; }
+  .feature-5 { grid-area: 2 / 3; }
+
+  .feature-visual {
+    position: relative;
+    flex: 1;
+    min-height: 126px;
+    margin: 0 0 18px;
+    display: flex;
+    padding: 12px;
+    overflow: hidden;
+    border: 1px solid var(--grid-edge);
+    border-radius: 15px;
+    background: linear-gradient(
+      150deg,
+      color-mix(in srgb, var(--grid-copper) 65%, var(--grid-card)),
+      var(--grid-stone) 75%,
+      var(--grid-card)
+    );
+  }
+
+  .feature-2 .feature-visual,
+  .feature-5 .feature-visual {
+    background: linear-gradient(150deg, var(--grid-stone), var(--grid-card));
+  }
+
+  .feature-3 .feature-visual {
+    min-height: 370px;
+    padding: 18px;
+  }
+
+  .feature-blank {
+    flex: 1;
+    min-height: 0;
+    border: 1px solid var(--grid-edge);
+    border-radius: 10px;
+    background: var(--grid-blank);
+  }
+
+  .feature-copy {
+    position: relative;
+    z-index: 1;
+    min-height: 104px;
+  }
+
+  .feature-number {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--muted);
+    font-family: var(--ui);
+    font-size: 11px;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: .08em;
+  }
+
+  .feature-copy h3 {
+    margin: 0;
+    color: var(--ink);
+    font-family: var(--ui);
+    font-size: 17px;
+    font-weight: 650;
+    line-height: 1.28;
+    letter-spacing: -.018em;
+  }
+
+  .feature-copy p {
+    margin: 7px 0 0;
+    color: var(--muted);
+    font-family: var(--ui);
+    font-size: 14px;
+    line-height: 1.48;
+  }
+
+  .feature-3 .feature-copy h3 {
+    font-size: 23px;
+    letter-spacing: -.03em;
+  }
+
+  .feature-3 .feature-copy p {
+    font-size: 15px;
+  }
+
+  /* Concept 02 Ember Grid skin: card-covering 4×4 field, section-specific mask. */
+  .card-grid {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    overflow: hidden;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 420ms cubic-bezier(.22, .61, .36, 1);
+    mask-image: linear-gradient(to bottom, #000, #000b 65%, transparent);
+    -webkit-mask-image: linear-gradient(to bottom, #000, #000b 65%, transparent);
+    background: radial-gradient(ellipse at 8% 0%, #E66A3624, transparent 70%);
+  }
+
+  .card-grid-tiles {
+    position: absolute;
+    inset: 0;
+    @include a.ember-tile-field;
+  }
+
+  .card-grid-tile {
+    @include a.ember-tile;
+    border-right: 1px solid #E66A3623;
+    border-bottom: 1px solid #E66A3623;
+  }
+
+  @include a.ember-tile-keyframes;
+
+  @media (hover: hover) and (pointer: fine) {
+    .feature-grid.grid-motion .feature-card.ember-active {
+      border-color: #E66A3666;
+      box-shadow: 0 12px 32px #E66A361c;
+
+      .card-grid {
+        opacity: 1;
+      }
+
+      .card-grid-tile::before {
+        animation-play-state: running;
+      }
+    }
+  }
+
+  .bento:not(.ember-loop-on):not(.ember-hover-on) .card-grid {
+    transition: none;
+    opacity: 0;
+  }
+
+  :global(html[data-motion='quiet']) .card-grid,
+  :global(html[data-motion-paused='true']) .card-grid {
+    transition: none;
+    opacity: 0;
+  }
+
+  :global(html[data-motion='quiet']) .card-grid-tile::before,
+  :global(html[data-motion-paused='true']) .card-grid-tile::before {
+    animation-play-state: paused !important;
+  }
+
+  .grid-anchor {
+    position: absolute;
+    right: 22px;
+    bottom: 100%;
+    z-index: 2;
+    width: var(--grid-size);
+    height: calc(var(--grid-size) * 0.9782126885656006);
+    pointer-events: none;
+  }
+
+  .grid-anchor-static {
+    position: absolute;
+    top: calc(var(--grid-size) * -0.2230890427429213);
+    left: 50%;
+    display: block;
+    width: calc(var(--grid-size) * 1.4277698735546962);
+    height: calc(var(--grid-size) * 1.4277698735546962);
+    transform: translateX(-50%);
+    object-fit: contain;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
+  }
+
+  .grid-anchor[data-feature-grid-mascot-state='live'] .grid-anchor-static,
+  .grid-anchor[data-feature-grid-mascot-state='runtime-fallback'] .grid-anchor-static {
+    display: none;
+  }
+
+  :global(html[data-motion='off']) .card-grid {
+    display: none !important;
+  }
+
+  :global(html[data-motion='off']) .card-grid-tile::before {
+    animation: none !important;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .card-grid {
+      display: none !important;
+    }
+
+    .card-grid-tile::before {
+      animation: none !important;
+    }
+  }
+
+  @media (max-width: a.$tablet) {
+    .bento-wrap {
+      margin-top: 104px;
+    }
+
+    .bento {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-rows: auto;
+      gap: 14px;
+    }
+
+    .feature-card {
+      grid-area: auto;
+    }
+
+    .feature-3 {
+      grid-column: 1 / -1;
+      min-height: 340px;
+    }
+
+    .feature-3 .feature-visual {
+      min-height: 220px;
+    }
+
+    .grid-anchor {
+      right: calc((100% - 14px) / 2 + 14px + 16px);
+    }
+  }
+
+  @media (max-width: a.$mobile) {
+    .feature-grid {
+      --grid-size: 72px;
+      padding: 76px 20px 88px;
+      scroll-margin-top: 110px;
+    }
+
+    .feature-heading {
+      text-align: left;
+    }
+
+    .feature-heading h2 {
+      font-size: clamp(34px, 9vw, 44px);
+    }
+
+    .feature-intro {
+      margin: 17px 0 0;
+      font-size: 15px;
+    }
+
+    .bento-wrap {
+      margin-top: 90px;
+    }
+
+    .bento {
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .feature-card {
+      min-height: 0;
+      padding: 16px;
+      border-radius: 20px;
+    }
+
+    .feature-visual {
+      aspect-ratio: 16 / 9;
+      flex: none;
+      min-height: 0;
+      margin-bottom: 15px;
+      padding: 10px;
+    }
+
+    .feature-3 .feature-visual {
+      aspect-ratio: 4 / 3;
+      min-height: 0;
+      padding: 12px;
+    }
+
+    .feature-copy {
+      min-height: 0;
+    }
+
+    .feature-3 .feature-copy h3 {
+      font-size: 21px;
+    }
+
+    .grid-anchor {
+      right: 16px;
+    }
+  }
+</style>
+
+<script>
+  import { initEmberGrid } from '../../lib/motion/ember-grid';
+  import { initFeatureGridAdapter } from '../../lib/mascot/feature-grid-adapter';
+
+  const initFeatureGrid = (): void => {
+    const section = document.querySelector<HTMLElement>('[data-feature-grid]');
+    if (!section) return;
+    initEmberGrid(section, { motionClass: 'grid-motion' });
+    initFeatureGridAdapter(section);
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initFeatureGrid, { once: true });
+  } else {
+    initFeatureGrid();
+  }
+</script>

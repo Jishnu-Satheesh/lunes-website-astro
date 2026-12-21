@@ -30,6 +30,12 @@ import {
   type HowItWorksAdapter,
   type HowItWorksAdapterEvent,
 } from './how-it-works-adapter';
+import {
+  getFeatureGridAdapter,
+  type FeatureGridAdapter,
+  type FeatureGridAdapterEvent,
+  type FeatureGridGeometry,
+} from './feature-grid-adapter';
 
 /** Approved framing: neutral silhouette width / orthographic view width. */
 const NEUTRAL_VISIBLE_FRACTION = 1.99612 / 2.85;
@@ -91,6 +97,24 @@ const GUIDE_IDLE_POINTER_MS = 1800;
 const GUIDE_PROUD_MS = 1200;
 const GUIDE_DEPARTURE_EPSILON = 0.0001;
 
+const FEATURE_GRID_DEPARTURE_VIEWPORT_FRACTION = 0.25;
+const FEATURE_GRID_DEPARTURE_WINDOW_FACTOR = 0.28;
+const FEATURE_GRID_DEPARTURE_WINDOW_MIN = 150;
+const FEATURE_GRID_DEPARTURE_TRANSLATION_FACTOR = 1.12;
+const FEATURE_GRID_REVEAL_VIEWPORT_FRACTION = 0.94;
+const FEATURE_GRID_REVEAL_SPAN_FACTOR = 0.34;
+const FEATURE_GRID_REVEAL_SPAN_MIN = 150;
+const FEATURE_GRID_REVEAL_TRIGGER_Q = 0.995;
+const FEATURE_GRID_REVEAL_RESET_Q = 0.82;
+const FEATURE_GRID_HOP_PHASE_MS = 780;
+const FEATURE_GRID_ARRIVAL_WOBBLE_START = 580;
+const FEATURE_GRID_ARRIVAL_WOBBLE_END = 780;
+const FEATURE_GRID_ARRIVAL_LEAN_DEG = 2.3;
+const FEATURE_GRID_DEPARTURE_LEAN_DEG = 3;
+const FEATURE_GRID_REVEAL_LEAN_DEG = 3;
+const FEATURE_GRID_REACTION_LEAN_DEG = 3;
+const FEATURE_GRID_DEPARTURE_EPSILON = 0.0001;
+
 const OFFSCREEN_STAGE_X = -10000;
 
 const DEPARTURE_EPSILON = 0.002;
@@ -100,12 +124,13 @@ const DEPARTURE_LEFT_RAW = 0.72;
 
 type AnchorState = 'static' | 'loading' | 'live' | 'fallback' | 'runtime-fallback';
 type StartPhase = 'idle' | 'importing' | 'mounting' | 'blocked';
-type HopKind = 'hero' | 'arrival' | 'gallery' | 'card' | 'lens-arrival' | 'guide-arrival';
+type HopKind = 'hero' | 'arrival' | 'gallery' | 'card' | 'lens-arrival' | 'guide-arrival' | 'feature-grid-arrival';
 type JourneyPhase = 'hero' | 'departure' | 'hidden' | 'arrival' | 'arrival-hop' | 'learn'
   | 'learn-departure' | 'gallery-hidden' | 'gallery-reveal' | 'gallery-arrival' | 'gallery' | 'card-hop'
   | 'lens-departure' | 'lens-hidden' | 'lens-reveal' | 'lens-arrival' | 'lens-idle'
-  | 'guide-departure' | 'guide-hidden' | 'guide-reveal' | 'guide-arrival' | 'guide-idle';
-type JourneyZone = 'hero' | 'passage' | 'learn' | 'gallery' | 'lens' | 'guide';
+  | 'guide-departure' | 'guide-hidden' | 'guide-reveal' | 'guide-arrival' | 'guide-idle'
+  | 'feature-grid-departure' | 'feature-grid-hidden' | 'feature-grid-reveal' | 'feature-grid-arrival' | 'feature-grid-idle';
+type JourneyZone = 'hero' | 'passage' | 'learn' | 'gallery' | 'lens' | 'guide' | 'feature-grid';
 type ClipSide = '' | 'top' | 'bottom' | 'none';
 
 function isLensPhase(phase: JourneyPhase | string | null): boolean {
@@ -116,6 +141,12 @@ function isLensPhase(phase: JourneyPhase | string | null): boolean {
 function isGuidePhase(phase: JourneyPhase | string | null): boolean {
   return phase === 'guide-departure' || phase === 'guide-hidden' || phase === 'guide-reveal'
     || phase === 'guide-arrival' || phase === 'guide-idle';
+}
+
+function isFeatureGridPhase(phase: JourneyPhase | string | null): boolean {
+  return phase === 'feature-grid-departure' || phase === 'feature-grid-hidden'
+    || phase === 'feature-grid-reveal' || phase === 'feature-grid-arrival'
+    || phase === 'feature-grid-idle';
 }
 
 interface MascotGeometry {
@@ -151,6 +182,7 @@ interface JourneyLayout {
   arrivalSpan: number;
   maxScroll: number;
   lens: ProductTabsGeometry | null;
+  featureGrid: FeatureGridGeometry | null;
 }
 
 interface JourneyState {
@@ -170,6 +202,8 @@ interface JourneyState {
   lensDeparture: number;
   guideQ: number;
   guideDeparture: number;
+  featureGridQ: number;
+  featureGridDeparture: number;
 }
 
 export interface MascotJourneyController {
@@ -230,6 +264,8 @@ export function createMascotJourneyController(
   const lensShowcase = document.querySelector<HTMLElement>('[data-lens-showcase]');
   const lensAnchor = document.querySelector<HTMLElement>('[data-lens-anchor]');
   const guideSection = document.querySelector<HTMLElement>('[data-how-it-works]');
+  const featureGridSection = document.querySelector<HTMLElement>('[data-feature-grid]');
+  const featureGridAnchor = document.querySelector<HTMLElement>('[data-feature-grid-anchor]');
   const journeyLayer = document.querySelector<HTMLElement>('[data-mascot-journey]');
   const journeyStage =
     journeyLayer?.querySelector<HTMLElement>('[data-mascot-journey-stage]') ?? null;
@@ -386,6 +422,26 @@ export function createMascotJourneyController(
   let guideProudTimer = 0;
   let guideLastEventSequence = -1;
 
+  // Bento Explorer / Feature Grid state (sixth destination; same live runtime).
+  let boundFeatureGrid: FeatureGridAdapter | null = null;
+  let unsubscribeFeatureGrid: (() => void) | null = null;
+  let featureGridCorridorPrev = false;
+  let featureGridOwned = false;
+  let featureGridArmed = true;
+  let featureGridEpoch: number | null = null;
+  let featureGridEpochPassage = -1;
+  let featureGridPassage = 0;
+  let featureGridArrivalPending = false;
+  let featureGridArrivalStarted = false;
+  let featureGridArrivalSettled = false;
+  let featureGridArrivalSuppressed = false;
+  let featureGridArrivalHops = 0;
+  let featureGridArrivalSettles = 0;
+  let featureGridArrivalBlinks = 0;
+  let featureGridArrivalBlinkRequested = false;
+  let featureGridArrivalTimer = 0;
+  let featureGridLean = 0;
+
   // Host motion clock freezes for pause / hidden document so transient lens motion resumes cleanly.
   let motionClockFrozenAt: number | null = null;
   let motionClockPausedTotal = 0;
@@ -523,6 +579,36 @@ export function createMascotJourneyController(
     setGuideHopData('idle');
   };
 
+  const setFeatureGridHopData = (state: string): void => {
+    setData(journeyLayer, 'mascotJourneyFeatureGridHop', state);
+  };
+  const syncFeatureGridCounts = (): void => {
+    setData(journeyLayer, 'mascotJourneyFeatureGridHops', String(featureGridArrivalHops));
+    setData(journeyLayer, 'mascotJourneyFeatureGridSettles', String(featureGridArrivalSettles));
+    setData(journeyLayer, 'mascotJourneyFeatureGridBlinks', String(featureGridArrivalBlinks));
+  };
+  const resetFeatureGridTransient = (): void => {
+    featureGridLean = 0;
+    setData(journeyLayer, 'mascotJourneyFeatureGridPointer', 'neutral');
+    setData(journeyLayer, 'mascotJourneyFeatureGridCard', 'none');
+  };
+  const resetFeatureGridArrivalCycle = (arm: boolean): void => {
+    if (featureGridArrivalTimer) {
+      window.clearTimeout(featureGridArrivalTimer);
+      featureGridArrivalTimer = 0;
+    }
+    featureGridPassage += 1;
+    featureGridArmed = arm;
+    featureGridEpoch = null;
+    featureGridEpochPassage = -1;
+    featureGridArrivalPending = false;
+    featureGridArrivalStarted = false;
+    featureGridArrivalSettled = false;
+    featureGridArrivalSuppressed = false;
+    featureGridArrivalBlinkRequested = false;
+    setFeatureGridHopData('idle');
+  };
+
   const setData = (
     el: HTMLElement,
     key: string,
@@ -614,6 +700,13 @@ export function createMascotJourneyController(
       guide.setMascotState(state);
       if (state !== 'live') guide.setJourneyState(null, false);
     }
+    const featureGrid = getFeatureGridAdapter();
+    if (featureGrid) {
+      featureGrid.setMascotState(state);
+      if (state !== 'live') featureGrid.setJourneyState(null, false);
+    } else if (featureGridAnchor) {
+      setData(featureGridAnchor, 'featureGridMascotState', state);
+    }
     if (heroAnchor.dataset.heroMascotState !== state) {
       heroAnchor.dataset.heroMascotState = state;
     }
@@ -668,7 +761,9 @@ export function createMascotJourneyController(
       (!!lens && (inViewport(lens.section) || inViewport(lens.frame))) ||
       (!!lensShowcase && inViewport(lensShowcase)) ||
       (!!lensSection && inViewport(lensSection)) ||
-      (!!guideSection && inViewport(guideSection));
+      (!!guideSection && inViewport(guideSection)) ||
+      (!!featureGridSection && inViewport(featureGridSection)) ||
+      (!!featureGridAnchor && inViewport(featureGridAnchor));
   };
 
   const canActivateRuntime = (
@@ -757,6 +852,7 @@ export function createMascotJourneyController(
       Math.min(vh * ARRIVAL_SPAN_FACTOR, reachableArrival),
     );
     const lens = getProductTabsAdapter()?.getGeometry() ?? null;
+    const featureGrid = getFeatureGridAdapter()?.getGeometry() ?? null;
 
     geometry = {
       centerX: stageDocLeft + side / 2 - heroDocLeft,
@@ -792,6 +888,7 @@ export function createMascotJourneyController(
       arrivalSpan,
       maxScroll,
       lens,
+      featureGrid,
     };
 
     return journeyLayout;
@@ -861,6 +958,14 @@ export function createMascotJourneyController(
     resetGuideArrivalCycle(true);
     resetGuideTransient();
     syncGuideCounts();
+    featureGridCorridorPrev = false;
+    featureGridOwned = false;
+    featureGridArrivalHops = 0;
+    featureGridArrivalSettles = 0;
+    featureGridArrivalBlinks = 0;
+    resetFeatureGridArrivalCycle(true);
+    resetFeatureGridTransient();
+    syncFeatureGridCounts();
     journeyState = null;
     lastExpressionApplied = 'neutral';
     resetAttentionTracking();
@@ -904,6 +1009,14 @@ export function createMascotJourneyController(
     setData(journeyLayer, 'mascotJourneyGuideProud', 'idle');
     setData(journeyLayer, 'mascotJourneyGuideProudSeq', '0');
     setData(journeyLayer, 'mascotJourneyGuidePointer', 'neutral');
+    setData(journeyLayer, 'mascotJourneyFeatureGridDeparture', '0.0000');
+    setData(journeyLayer, 'mascotJourneyFeatureGridQ', '0.0000');
+    setData(journeyLayer, 'mascotJourneyFeatureGridHop', 'idle');
+    setData(journeyLayer, 'mascotJourneyFeatureGridHops', '0');
+    setData(journeyLayer, 'mascotJourneyFeatureGridSettles', '0');
+    setData(journeyLayer, 'mascotJourneyFeatureGridBlinks', '0');
+    setData(journeyLayer, 'mascotJourneyFeatureGridPointer', 'neutral');
+    setData(journeyLayer, 'mascotJourneyFeatureGridCard', 'none');
     setData(journeyLayer, 'mascotJourneyClip', '');
     setData(journeyLayer, 'mascotJourneyExpression', 'neutral');
     setData(journeyLayer, 'mascotJourneyAttention', 'neutral');
@@ -1033,12 +1146,22 @@ export function createMascotJourneyController(
     ) {
       return;
     }
-    if (!state.visible || snapshot.paused) return;
+    if (!state.visible || snapshot.paused) {
+      // Adapter attention is cleared while paused; mirror the neutral label
+      // without advancing the frozen runtime pose until resume.
+      if (snapshot.paused) {
+        setData(journeyLayer, 'mascotJourneyAttention', 'neutral');
+      }
+      return;
+    }
     const layout = journeyLayout;
     if (!layout) return;
 
     const guideAdapter = isGuidePhase(state.phase)
       ? boundHowItWorks ?? getHowItWorksAdapter()
+      : null;
+    const featureGridAdapter = isFeatureGridPhase(state.phase)
+      ? boundFeatureGrid ?? getFeatureGridAdapter()
       : null;
     const stageCenterX = state.stageDocLeft + state.side / 2 - window.scrollX;
     const stageCenterY = state.stageDocTop + state.side / 2 - window.scrollY;
@@ -1066,6 +1189,7 @@ export function createMascotJourneyController(
     let expression: ExpressionName = 'neutral';
     let attentionX: number | null = null;
     let attentionY = 0;
+    let attentionModeOverride: 'neutral' | 'host' | 'scripted' | null = null;
 
     if (state.phase === 'learn-departure') {
       expression = 'focused';
@@ -1224,6 +1348,32 @@ export function createMascotJourneyController(
         attentionX = target.x;
         attentionY = target.y;
       }
+    } else if (state.phase === 'feature-grid-departure') {
+      expression = 'focused';
+      attentionX = 0.2;
+      attentionY = -0.95;
+    } else if (state.phase === 'feature-grid-reveal') {
+      expression = state.featureGridQ < 0.46 ? 'discovery' : 'curious';
+      attentionX = state.featureGridQ < 0.5 ? -0.25 : 0.15;
+      attentionY = state.featureGridQ < 0.5 ? -0.5 : 0.1;
+    } else if (state.phase === 'feature-grid-arrival' || state.phase === 'feature-grid-idle') {
+      const attentionNow = featureGridAdapter?.getAttention() ?? null;
+      if (attentionNow) {
+        expression = 'curious';
+        const target = clampAttentionVector(
+          (attentionNow.docCenterX - window.scrollX - stageCenterX) / guideRadius,
+          -(attentionNow.docCenterY - window.scrollY - stageCenterY) / guideRadius,
+        );
+        attentionX = target.x;
+        attentionY = target.y;
+        attentionModeOverride = 'host';
+      } else if (state.phase === 'feature-grid-arrival') {
+        expression = 'curious';
+        attentionX = 0;
+        attentionY = -0.25;
+      } else {
+        expression = 'neutral';
+      }
     } else {
       expression = 'neutral';
     }
@@ -1266,7 +1416,8 @@ export function createMascotJourneyController(
         attentionX,
         attentionY,
         0,
-        attentionX === null ? 'neutral' : 'scripted',
+        attentionModeOverride ??
+          (attentionX === null ? 'neutral' : 'scripted'),
       );
     }
   };
@@ -1308,6 +1459,11 @@ export function createMascotJourneyController(
       guideArrivalHops += 1;
       syncGuideCounts();
       setGuideHopData('hopstart');
+    }
+    if (kind === 'feature-grid-arrival') {
+      featureGridArrivalHops += 1;
+      syncFeatureGridCounts();
+      setFeatureGridHopData('hopstart');
     }
     return ok;
   };
@@ -1390,6 +1546,48 @@ export function createMascotJourneyController(
     }
     guideArrivalBlinks += 1;
     syncGuideCounts();
+  };
+
+  const maybeRequestFeatureGridBlink = (instance: MascotRuntime): void => {
+    if (
+      featureGridArrivalBlinkRequested ||
+      !featureGridArrivalStarted ||
+      !featureGridArrivalSettled ||
+      featureGridArrivalSuppressed ||
+      !featureGridCorridorPrev ||
+      featureGridEpochPassage !== featureGridPassage
+    ) {
+      return;
+    }
+    if (
+      disposed ||
+      runtime !== instance ||
+      !liveReady ||
+      instance.getMode() !== 'live' ||
+      !instance.isReady() ||
+      instance.getStats().suspended
+    ) {
+      return;
+    }
+    const snapshot = coordinator.getSnapshot();
+    if (
+      snapshot.paused ||
+      instance.isPaused() ||
+      !snapshot.documentVisible ||
+      document.hidden ||
+      snapshot.motionMode !== 'expressive'
+    ) {
+      return;
+    }
+    featureGridArrivalBlinkRequested = true;
+    try {
+      instance.requestBlink('both');
+    } catch {
+      featureGridArrivalBlinkRequested = false;
+      return;
+    }
+    featureGridArrivalBlinks += 1;
+    syncFeatureGridCounts();
   };
 
   const maybeRequestArrivalBlink = (instance: MascotRuntime): void => {
@@ -1610,6 +1808,75 @@ export function createMascotJourneyController(
       journeyState === null &&
       guideQ >= GUIDE_REVEAL_TRIGGER_Q;
 
+    // Bento Explorer geometry (Concept 02): depart from the actual Workflow
+    // Guide anchor when the scenario-selector top approaches 25% of the
+    // viewport; reveal above the actual destination card (desktop Card 04,
+    // tablet/mobile first card) after a fully concealed passage. Reachable
+    // document scroll limits the reveal span rather than adding a spacer.
+    const featureGridAdapter = getFeatureGridAdapter();
+    const featureGridGeom = featureGridAdapter?.getGeometry() ?? layout.featureGrid;
+    const featureGridDepartureWindow = Math.max(
+      FEATURE_GRID_DEPARTURE_WINDOW_MIN,
+      layout.vh * FEATURE_GRID_DEPARTURE_WINDOW_FACTOR,
+    );
+    const featureGridDepartureRaw = featureGridGeom && guideGeom
+      ? clamp(
+          (
+            layout.vh * FEATURE_GRID_DEPARTURE_VIEWPORT_FRACTION -
+            (guideGeom.selectorDocTop - scrollY)
+          ) / featureGridDepartureWindow,
+          0,
+          1,
+        )
+      : 0;
+    const featureGridDeparture = smoothstepValue(featureGridDepartureRaw);
+    const featureGridDepartureEndDoc = guideGeom
+      ? guideGeom.selectorDocTop -
+        layout.vh * FEATURE_GRID_DEPARTURE_VIEWPORT_FRACTION +
+        featureGridDepartureWindow
+      : 0;
+    let featureGridRevealStart = 0;
+    let featureGridRevealSpan = 1;
+    if (featureGridGeom && guideGeom) {
+      const minimumStart =
+        featureGridDepartureEndDoc + Math.max(48, layout.vh * 0.06);
+      const referenceStart = Math.max(
+        featureGridGeom.destinationCardDocTop -
+          layout.vh * FEATURE_GRID_REVEAL_VIEWPORT_FRACTION,
+        minimumStart,
+      );
+      featureGridRevealStart = referenceStart;
+      if (featureGridRevealStart > layout.maxScroll - 1) {
+        featureGridRevealStart = Math.max(
+          0,
+          Math.min(referenceStart, layout.maxScroll - 1),
+        );
+      }
+      const desiredSpan = Math.max(
+        FEATURE_GRID_REVEAL_SPAN_MIN,
+        layout.vh * FEATURE_GRID_REVEAL_SPAN_FACTOR,
+      );
+      featureGridRevealSpan = Math.max(
+        1,
+        Math.min(desiredSpan, layout.maxScroll - featureGridRevealStart),
+      );
+    }
+    const featureGridQ = featureGridGeom && guideGeom
+      ? smoothstepValue(
+          (scrollY - featureGridRevealStart) / featureGridRevealSpan,
+        )
+      : 0;
+    const featureGridCorridor = !!(
+      featureGridAdapter &&
+      featureGridGeom &&
+      guideGeom &&
+      featureGridDepartureRaw > FEATURE_GRID_DEPARTURE_EPSILON
+    );
+    const featureGridInitial =
+      featureGridCorridor &&
+      journeyState === null &&
+      featureGridQ >= FEATURE_GRID_REVEAL_TRIGGER_Q;
+
     let side = layout.side;
     const heroAnchorLeft = layout.heroAnchorDocLeft;
     const heroAnchorTop = layout.heroAnchorDocTop;
@@ -1804,7 +2071,7 @@ export function createMascotJourneyController(
     // frame top; swap anchor/size only during the hidden passage, then reveal
     // 96px/72px behind the scenario-selector top edge. Reverse mirrors the
     // concealment without disturbing Liquid Selection or prior arrivals.
-    const guidePlaced = guideCorridor && !!guideGeom;
+    const guidePlaced = guideCorridor && !!guideGeom && !featureGridCorridor;
     if (guidePlaced && guideGeom) {
       clipTop = 0;
       clipBottom = 0;
@@ -1837,6 +2104,66 @@ export function createMascotJourneyController(
       } else {
         phaseNow = 'guide-hidden';
         side = guideSide > 0 ? guideSide : layout.side;
+        visible = false;
+        stageLeft = OFFSCREEN_STAGE_X - side;
+        stageTop = 0;
+        clipTop = side;
+        clipBottom = 0;
+        clipSide = 'none';
+      }
+    }
+
+    // Bento Explorer (sixth destination): depart from the actual Workflow
+    // Guide anchor, conceal geometrically behind the scenario-selector top,
+    // transfer while hidden, then reveal from above the actual destination
+    // card top (Card 04 desktop, first card tablet/mobile). The live framing
+    // keeps the approved 96px/72px visible silhouette width.
+    const featureGridPlaced = featureGridCorridor && !!featureGridGeom;
+    if (featureGridPlaced && featureGridGeom) {
+      clipTop = 0;
+      clipBottom = 0;
+      visible = true;
+      const gridSide =
+        featureGridGeom.anchorVisibleWidth > 0
+          ? featureGridGeom.anchorVisibleWidth / NEUTRAL_VISIBLE_FRACTION
+          : layout.side;
+      if (featureGridDepartureRaw < 1) {
+        phaseNow = 'feature-grid-departure';
+        side = guideSide > 0 ? guideSide : layout.side;
+        const guideBaseTop =
+          guideGeom!.anchorDocTop -
+          guideGeom!.anchorWidth * GUIDE_STAGE_TOP_FACTOR;
+        stageLeft =
+          guideGeom!.anchorDocLeft - (side - guideGeom!.anchorWidth) / 2;
+        stageTop =
+          guideBaseTop +
+          featureGridDeparture *
+            guideGeom!.anchorHeight *
+            FEATURE_GRID_DEPARTURE_TRANSLATION_FACTOR;
+        plane = guideGeom!.selectorDocTop;
+        clipSide = 'bottom';
+        clipBottom = clamp(stageTop + side - plane, 0, side);
+      } else if (featureGridQ > 0) {
+        phaseNow = 'feature-grid-reveal';
+        side = gridSide;
+        const gridBaseTop =
+          featureGridGeom.anchorDocTop -
+          featureGridGeom.anchorWidth * GUIDE_STAGE_TOP_FACTOR;
+        stageLeft =
+          featureGridGeom.anchorDocLeft -
+          (side - featureGridGeom.anchorWidth) / 2;
+        stageTop =
+          gridBaseTop +
+          (1 - featureGridQ) *
+            featureGridGeom.anchorHeight *
+            FEATURE_GRID_DEPARTURE_TRANSLATION_FACTOR;
+        plane = featureGridGeom.destinationCardDocTop;
+        clipSide = 'bottom';
+        clipBottom = clamp(stageTop + side - plane, 0, side);
+        if (clipBottom >= side - 0.1) visible = false;
+      } else {
+        phaseNow = 'feature-grid-hidden';
+        side = gridSide;
         visible = false;
         stageLeft = OFFSCREEN_STAGE_X - side;
         stageTop = 0;
@@ -1904,9 +2231,44 @@ export function createMascotJourneyController(
     }
     guideCorridorPrev = guideCorridor;
 
+    if (featureGridCorridor && !featureGridCorridorPrev) {
+      // Consume the Guide arrival and clear transient reactions on handoff
+      // without resetting How It Works scenario, step, playback intent or its
+      // corrected eligible-time clock.
+      resetGuideArrivalCycle(true);
+      resetGuideTransient();
+      if (
+        activeHopKind === 'guide-arrival' ||
+        (guideArrivalStarted && !guideArrivalSettled)
+      ) {
+        resetRuntimeNow = true;
+      }
+      guideArmed = false;
+      guideEpoch = clockNow - GUIDE_HOP_PHASE_MS;
+      guideArrivalPending = false;
+      guideArrivalStarted = true;
+      guideArrivalSettled = true;
+      guideArrivalSuppressed = true;
+      setGuideHopData('suppressed');
+      resetFeatureGridArrivalCycle(true);
+      resetFeatureGridTransient();
+      featureGridOwned = false;
+    } else if (!featureGridCorridor && featureGridCorridorPrev) {
+      if (
+        activeHopKind === 'feature-grid-arrival' ||
+        (featureGridArrivalStarted && !featureGridArrivalSettled)
+      ) {
+        resetRuntimeNow = true;
+      }
+      resetFeatureGridArrivalCycle(true);
+      resetFeatureGridTransient();
+      featureGridOwned = false;
+    }
+    featureGridCorridorPrev = featureGridCorridor;
+
     const expressive = runtimeLiveNow && snapshot.motionMode === 'expressive';
     const playing = expressive && !snapshot.paused && snapshot.documentVisible;
-    const lensActive = lensOwns && !guideCorridor;
+    const lensActive = lensOwns && !guideCorridor && !featureGridCorridor;
     if (lensOwns) {
       // The lens owns the stage now; keep the gallery's consumed entrance
       // state so reversing returns to the occupied card without replaying it.
@@ -2400,6 +2762,159 @@ export function createMascotJourneyController(
       }
     }
 
+    if (featureGridPlaced && featureGridGeom) {
+      if (featureGridDepartureRaw >= 1) featureGridOwned = true;
+      if (featureGridDepartureRaw < 1) {
+        if (
+          featureGridArrivalPending ||
+          (featureGridArrivalStarted && !featureGridArrivalSettled)
+        ) {
+          resetRuntimeNow = true;
+        }
+        if (
+          !featureGridArmed ||
+          featureGridEpoch !== null ||
+          featureGridArrivalPending ||
+          featureGridArrivalStarted ||
+          featureGridArrivalSettled ||
+          featureGridArrivalSuppressed
+        ) {
+          resetFeatureGridArrivalCycle(true);
+        }
+        resetFeatureGridTransient();
+      } else if (featureGridQ >= FEATURE_GRID_REVEAL_RESET_Q) {
+        if (featureGridQ >= FEATURE_GRID_REVEAL_TRIGGER_Q) {
+          if (featureGridInitial && featureGridArmed) {
+            // Direct/restored load resolves immediately without replay.
+            featureGridArmed = false;
+            featureGridOwned = true;
+            featureGridEpoch = clockNow - FEATURE_GRID_HOP_PHASE_MS;
+            featureGridEpochPassage = featureGridPassage;
+            featureGridArrivalPending = false;
+            featureGridArrivalStarted = true;
+            featureGridArrivalSettled = true;
+            featureGridArrivalSuppressed = true;
+            setFeatureGridHopData('suppressed');
+          } else if (featureGridArmed) {
+            if (
+              !snapshot.paused &&
+              snapshot.documentVisible &&
+              !document.hidden &&
+              snapshot.motionMode === 'quiet'
+            ) {
+              featureGridArmed = false;
+              featureGridOwned = true;
+              featureGridEpoch = clockNow;
+              featureGridEpochPassage = featureGridPassage;
+              featureGridArrivalPending = false;
+              featureGridArrivalStarted = true;
+              featureGridArrivalSettled = true;
+              featureGridArrivalSuppressed = true;
+              setFeatureGridHopData('suppressed');
+            } else if (
+              featureGridOwned &&
+              playing &&
+              runtimeLiveNow &&
+              !instance.getStats().suspended &&
+              !runtimeSuspendedNow
+            ) {
+              const started = requestHop(instance, 'feature-grid-arrival');
+              featureGridArmed = false;
+              featureGridEpoch = clockNow;
+              featureGridEpochPassage = featureGridPassage;
+              featureGridArrivalPending = !started;
+              featureGridArrivalStarted = started;
+              featureGridArrivalSettled = false;
+              featureGridArrivalSuppressed = false;
+              if (started) {
+                if (featureGridArrivalTimer) {
+                  window.clearTimeout(featureGridArrivalTimer);
+                }
+                const passage = featureGridPassage;
+                featureGridArrivalTimer = window.setTimeout(() => {
+                  featureGridArrivalTimer = 0;
+                  if (!disposed && passage === featureGridPassage) {
+                    scheduleJourney();
+                  }
+                }, FEATURE_GRID_HOP_PHASE_MS + 160);
+              }
+            }
+          } else if (
+            featureGridArrivalPending &&
+            featureGridOwned &&
+            playing &&
+            runtimeLiveNow &&
+            !instance.getStats().suspended &&
+            !runtimeSuspendedNow
+          ) {
+            if (requestHop(instance, 'feature-grid-arrival')) {
+              featureGridArrivalPending = false;
+              featureGridArrivalStarted = true;
+              featureGridEpoch = clockNow;
+              featureGridEpochPassage = featureGridPassage;
+              featureGridArrivalSettled = false;
+              featureGridArrivalSuppressed = false;
+              if (featureGridArrivalTimer) {
+                window.clearTimeout(featureGridArrivalTimer);
+              }
+              const passage = featureGridPassage;
+              featureGridArrivalTimer = window.setTimeout(() => {
+                featureGridArrivalTimer = 0;
+                if (!disposed && passage === featureGridPassage) {
+                  scheduleJourney();
+                }
+              }, FEATURE_GRID_HOP_PHASE_MS + 160);
+            }
+          }
+          phaseNow =
+            featureGridArrivalStarted &&
+            !featureGridArrivalSettled &&
+            featureGridEpoch !== null &&
+            featureGridEpochPassage === featureGridPassage
+              ? 'feature-grid-arrival'
+              : 'feature-grid-idle';
+        } else {
+          phaseNow = 'feature-grid-reveal';
+        }
+      } else {
+        // Reverse below the .82 reset threshold cancels any in-flight arrival
+        // and re-arms only for a genuine new passage; .995 is guarded by the
+        // passage epoch/ownership so tiny oscillations cannot repeat the hop.
+        if (
+          featureGridArrivalPending ||
+          (featureGridArrivalStarted && !featureGridArrivalSettled)
+        ) {
+          resetRuntimeNow = true;
+        }
+        if (
+          !featureGridArmed ||
+          featureGridEpoch !== null ||
+          featureGridArrivalPending ||
+          featureGridArrivalStarted ||
+          featureGridArrivalSettled ||
+          featureGridArrivalSuppressed
+        ) {
+          resetFeatureGridArrivalCycle(true);
+        }
+        resetFeatureGridTransient();
+        phaseNow = featureGridQ > 0 ? 'feature-grid-reveal' : 'feature-grid-hidden';
+      }
+      if (
+        phaseNow === 'feature-grid-arrival' &&
+        featureGridEpoch !== null &&
+        featureGridArrivalStarted &&
+        !featureGridArrivalSettled &&
+        featureGridEpochPassage === featureGridPassage &&
+        playing &&
+        runtimeLiveNow &&
+        !runtimeSuspendedNow &&
+        snapshot.documentVisible &&
+        !document.hidden
+      ) {
+        scheduleJourney();
+      }
+    }
+
     if (resetRuntimeNow) {
       resetRuntimeNow = false;
       if (runtime === instance && instance.getMode() === 'live') {
@@ -2485,18 +3000,95 @@ export function createMascotJourneyController(
         tilt = desired;
       }
     }
+    if (featureGridPlaced) {
+      if (phaseNow === 'feature-grid-departure' && expressive) {
+        tilt = FEATURE_GRID_DEPARTURE_LEAN_DEG * featureGridDeparture;
+      } else if (phaseNow === 'feature-grid-reveal' && expressive) {
+        tilt = -FEATURE_GRID_REVEAL_LEAN_DEG * (1 - featureGridQ);
+      } else if (
+        phaseNow === 'feature-grid-arrival' &&
+        expressive &&
+        featureGridEpoch !== null &&
+        featureGridEpochPassage === featureGridPassage
+      ) {
+        const gt = clockNow - featureGridEpoch;
+        if (
+          gt >= FEATURE_GRID_ARRIVAL_WOBBLE_START &&
+          gt < FEATURE_GRID_ARRIVAL_WOBBLE_END
+        ) {
+          const v =
+            (gt - FEATURE_GRID_ARRIVAL_WOBBLE_START) /
+            (FEATURE_GRID_ARRIVAL_WOBBLE_END - FEATURE_GRID_ARRIVAL_WOBBLE_START);
+          tilt =
+            FEATURE_GRID_ARRIVAL_LEAN_DEG * Math.sin(v * Math.PI * 2);
+        }
+      } else if (phaseNow === 'feature-grid-idle' && expressive) {
+        const attentionNow = featureGridAdapter?.getAttention() ?? null;
+        const desired = attentionNow
+          ? clamp(
+              attentionNow.leanDeg,
+              -FEATURE_GRID_REACTION_LEAN_DEG,
+              FEATURE_GRID_REACTION_LEAN_DEG,
+            )
+          : 0;
+        const diff = desired - featureGridLean;
+        if (Math.abs(diff) <= 0.01) featureGridLean = desired;
+        else featureGridLean += diff * 0.17;
+        tilt = featureGridLean;
+        if (
+          Math.abs(desired - featureGridLean) > 0.01 &&
+          playing &&
+          runtimeLiveNow &&
+          !runtimeSuspendedNow &&
+          snapshot.documentVisible &&
+          !document.hidden
+        ) {
+          scheduleJourney();
+        }
+      } else if (phaseNow === 'feature-grid-idle') {
+        featureGridLean = 0;
+      } else {
+        featureGridLean = 0;
+      }
+      const attentionNow = featureGridAdapter?.getAttention() ?? null;
+      const pointerRelevant =
+        (phaseNow === 'feature-grid-idle' || phaseNow === 'feature-grid-arrival') &&
+        !!attentionNow;
+      setData(
+        journeyLayer,
+        'mascotJourneyFeatureGridPointer',
+        pointerRelevant ? 'tracking' : 'neutral',
+      );
+      setData(
+        journeyLayer,
+        'mascotJourneyFeatureGridCard',
+        pointerRelevant ? String(attentionNow!.index) : 'none',
+      );
+    }
     const guideSizing =
       guidePlaced &&
       (phaseNow === 'guide-hidden' ||
         phaseNow === 'guide-reveal' ||
         phaseNow === 'guide-arrival' ||
         phaseNow === 'guide-idle');
+    const featureGridSizing =
+      featureGridPlaced &&
+      (phaseNow === 'feature-grid-hidden' ||
+        phaseNow === 'feature-grid-reveal' ||
+        phaseNow === 'feature-grid-arrival' ||
+        phaseNow === 'feature-grid-idle');
+    const featureGridDepartureSizing =
+      featureGridPlaced && phaseNow === 'feature-grid-departure';
     syncRuntimeVisibleWidth(
-      guideSizing
-        ? (guideGeom?.guideVisibleWidth ?? layout.heroWidth)
-        : lensOwns && lensGeom
-          ? lensGeom.anchorWidth
-          : layout.heroWidth,
+      featureGridSizing
+        ? (featureGridGeom?.anchorVisibleWidth ?? layout.heroWidth)
+        : featureGridDepartureSizing
+          ? (guideGeom?.guideVisibleWidth ?? layout.heroWidth)
+          : guideSizing
+            ? (guideGeom?.guideVisibleWidth ?? layout.heroWidth)
+            : lensOwns && lensGeom
+              ? lensGeom.anchorWidth
+              : layout.heroWidth,
     );
     if (phaseNow !== 'gallery' || !playing) {
       clearGalleryTimer();
@@ -2514,43 +3106,55 @@ export function createMascotJourneyController(
     gallery?.setJourneyState(phaseNow, runtimeLiveNow);
     lensAdapter?.setJourneyState(phaseNow, runtimeLiveNow);
     guideAdapter?.setJourneyState(phaseNow, runtimeLiveNow);
+    featureGridAdapter?.setJourneyState(phaseNow, runtimeLiveNow);
     // Keep the stage geometrically clipped to the occluding edge and hidden
     // during the offscreen suspended passage.
     const showStage =
       visible &&
       phaseNow !== 'hidden' &&
       phaseNow !== 'lens-hidden' &&
-      phaseNow !== 'guide-hidden';
+      phaseNow !== 'guide-hidden' &&
+      phaseNow !== 'feature-grid-hidden';
     journeyStage.style.clipPath = `inset(${roundPx(clipTop)}px 0px ${roundPx(clipBottom)}px 0px)`;
     journeyStage.style.visibility = showStage ? 'visible' : 'hidden';
 
     const lensPhase = isLensPhase(phaseNow);
     const guidePhase = isGuidePhase(phaseNow);
-    const zone: JourneyZone = guidePhase
-      ? 'guide'
-      : lensPhase
-        ? 'lens'
-        : phaseNow === 'hero' || phaseNow === 'departure'
-          ? 'hero'
-          : phaseNow === 'hidden' || phaseNow === 'gallery-hidden'
-            ? 'passage'
-            : onward && phaseNow !== 'learn-departure' ? 'gallery' : 'learn';
+    const featureGridPhase = isFeatureGridPhase(phaseNow);
+    const zone: JourneyZone = featureGridPhase
+      ? 'feature-grid'
+      : guidePhase
+        ? 'guide'
+        : lensPhase
+          ? 'lens'
+          : phaseNow === 'hero' || phaseNow === 'departure'
+            ? 'hero'
+            : phaseNow === 'hidden' || phaseNow === 'gallery-hidden'
+              ? 'passage'
+              : onward && phaseNow !== 'learn-departure' ? 'gallery' : 'learn';
     const reveal =
-      phaseNow === 'hidden' || phaseNow === 'lens-hidden' || phaseNow === 'guide-hidden'
+      phaseNow === 'hidden' ||
+      phaseNow === 'lens-hidden' ||
+      phaseNow === 'guide-hidden' ||
+      phaseNow === 'feature-grid-hidden'
         ? 0
-        : guidePhase
-          ? phaseNow === 'guide-departure'
-            ? guideDeparture
-            : guideQ
-          : lensPhase
-            ? phaseNow === 'lens-departure'
-              ? lensDeparture
-              : lensQ
-            : raw < 1
-              ? plane === null
-                ? 1
-                : 1 - clamp(clipBottom / side, 0, 1)
-              : q;
+        : featureGridPhase
+          ? phaseNow === 'feature-grid-departure'
+            ? featureGridDeparture
+            : featureGridQ
+          : guidePhase
+            ? phaseNow === 'guide-departure'
+              ? guideDeparture
+              : guideQ
+            : lensPhase
+              ? phaseNow === 'lens-departure'
+                ? lensDeparture
+                : lensQ
+              : raw < 1
+                ? plane === null
+                  ? 1
+                  : 1 - clamp(clipBottom / side, 0, 1)
+                : q;
 
     setData(journeyLayer, 'mascotJourneyPhase', phaseNow);
     setData(journeyLayer, 'mascotJourneyZone', zone);
@@ -2571,6 +3175,8 @@ export function createMascotJourneyController(
     setData(journeyLayer, 'mascotJourneyLensQ', lensQ.toFixed(4));
     setData(journeyLayer, 'mascotJourneyGuideDeparture', guideDeparture.toFixed(4));
     setData(journeyLayer, 'mascotJourneyGuideQ', guideQ.toFixed(4));
+    setData(journeyLayer, 'mascotJourneyFeatureGridDeparture', featureGridDeparture.toFixed(4));
+    setData(journeyLayer, 'mascotJourneyFeatureGridQ', featureGridQ.toFixed(4));
 
     const nextState: JourneyState = {
       phase: phaseNow,
@@ -2589,6 +3195,8 @@ export function createMascotJourneyController(
       lensDeparture,
       guideQ,
       guideDeparture,
+      featureGridQ,
+      featureGridDeparture,
     };
     journeyState = nextState;
 
@@ -2742,6 +3350,24 @@ export function createMascotJourneyController(
       guideArrivalSuppressed = true;
       setGuideHopData('suppressed');
     }
+    const featureGridConsumed =
+      featureGridEpoch !== null ||
+      featureGridArrivalStarted ||
+      featureGridArrivalPending ||
+      featureGridArrivalSuppressed ||
+      !featureGridArmed;
+    resetFeatureGridArrivalCycle(!featureGridConsumed);
+    resetFeatureGridTransient();
+    if (featureGridConsumed) {
+      featureGridArmed = false;
+      featureGridEpoch = performance.now() - FEATURE_GRID_HOP_PHASE_MS;
+      featureGridEpochPassage = featureGridPassage;
+      featureGridArrivalPending = false;
+      featureGridArrivalStarted = true;
+      featureGridArrivalSettled = true;
+      featureGridArrivalSuppressed = true;
+      setFeatureGridHopData('suppressed');
+    }
     resetAttentionTracking();
     lastExpressionApplied = 'neutral';
     setData(journeyLayer, 'mascotJourneyExpression', 'neutral');
@@ -2856,24 +3482,28 @@ export function createMascotJourneyController(
         if (activeHopKind === 'arrival') setArrivalHopState('hopstart');
         if (activeHopKind === 'lens-arrival') setLensHopData('hopstart');
         if (activeHopKind === 'guide-arrival') setGuideHopData('hopstart');
+        if (activeHopKind === 'feature-grid-arrival') setFeatureGridHopData('hopstart');
         break;
       }
       case 'takeoff': {
         if (activeHopKind === 'arrival') setArrivalHopState('takeoff');
         if (activeHopKind === 'lens-arrival') setLensHopData('takeoff');
         if (activeHopKind === 'guide-arrival') setGuideHopData('takeoff');
+        if (activeHopKind === 'feature-grid-arrival') setFeatureGridHopData('takeoff');
         break;
       }
       case 'apex': {
         if (activeHopKind === 'arrival') setArrivalHopState('apex');
         if (activeHopKind === 'lens-arrival') setLensHopData('apex');
         if (activeHopKind === 'guide-arrival') setGuideHopData('apex');
+        if (activeHopKind === 'feature-grid-arrival') setFeatureGridHopData('apex');
         break;
       }
       case 'landing': {
         if (activeHopKind === 'arrival') setArrivalHopState('landing');
         if (activeHopKind === 'lens-arrival') setLensHopData('landing');
         if (activeHopKind === 'guide-arrival') setGuideHopData('landing');
+        if (activeHopKind === 'feature-grid-arrival') setFeatureGridHopData('landing');
         handleLanding(instance, eventGeneration);
         break;
       }
@@ -2906,6 +3536,21 @@ export function createMascotJourneyController(
             maybeRequestGuideBlink(instance);
           }
           scheduleJourney();
+        } else if (kind === 'feature-grid-arrival') {
+          if (
+            featureGridCorridorPrev &&
+            featureGridEpochPassage === featureGridPassage
+          ) {
+            featureGridArrivalPending = false;
+            if (!featureGridArrivalSettled) {
+              featureGridArrivalSettled = true;
+              featureGridArrivalSettles += 1;
+              syncFeatureGridCounts();
+              setFeatureGridHopData('settled');
+              maybeRequestFeatureGridBlink(instance);
+            }
+            scheduleJourney();
+          }
         } else if (kind === 'gallery' || kind === 'card') {
           instance.requestBlink('both');
           if (kind === 'gallery') {
@@ -2961,8 +3606,43 @@ export function createMascotJourneyController(
               startVh * GUIDE_REVEAL_VIEWPORT_FRACTION
             ? startGuideGeom.guideVisibleWidth
             : 0;
+        const startFeatureGeom =
+          getFeatureGridAdapter()?.getGeometry() ?? layout.featureGrid;
+        let featureStartWidth = 0;
+        if (startFeatureGeom && startGuideGeom) {
+          const featureDepartSpan = Math.max(
+            FEATURE_GRID_DEPARTURE_WINDOW_MIN,
+            startVh * FEATURE_GRID_DEPARTURE_WINDOW_FACTOR,
+          );
+          const featureDepartRaw = clamp(
+            (
+              startVh * FEATURE_GRID_DEPARTURE_VIEWPORT_FRACTION -
+              (startGuideGeom.selectorDocTop - startScroll)
+            ) / featureDepartSpan,
+            0,
+            1,
+          );
+          if (featureDepartRaw >= 1) {
+            const featureDepartEnd =
+              startGuideGeom.selectorDocTop -
+              startVh * FEATURE_GRID_DEPARTURE_VIEWPORT_FRACTION +
+              featureDepartSpan;
+            const featureRevealStart = Math.max(
+              startFeatureGeom.destinationCardDocTop -
+                startVh * FEATURE_GRID_REVEAL_VIEWPORT_FRACTION,
+              featureDepartEnd + Math.max(48, startVh * 0.06),
+            );
+            if (startScroll > featureRevealStart) {
+              featureStartWidth = startFeatureGeom.anchorVisibleWidth;
+            }
+          }
+        }
         const visibleWidth =
-          guideStartWidth > 0 ? guideStartWidth : heroGeo.visibleWidth;
+          featureStartWidth > 0
+            ? featureStartWidth
+            : guideStartWidth > 0
+              ? guideStartWidth
+              : heroGeo.visibleWidth;
         let instance: MascotRuntime;
         try {
           instance = new mod.MascotRuntime({
@@ -3016,6 +3696,14 @@ export function createMascotJourneyController(
         resetGuideArrivalCycle(true);
         resetGuideTransient();
         syncGuideCounts();
+        featureGridCorridorPrev = false;
+        featureGridOwned = false;
+        featureGridArrivalHops = 0;
+        featureGridArrivalSettles = 0;
+        featureGridArrivalBlinks = 0;
+        resetFeatureGridArrivalCycle(true);
+        resetFeatureGridTransient();
+        syncFeatureGridCounts();
         setData(journeyLayer, 'mascotJourneyClip', '');
         setData(journeyLayer, 'mascotJourneyExpression', 'neutral');
         setData(journeyLayer, 'mascotJourneyAttention', 'neutral');
@@ -3176,6 +3864,7 @@ export function createMascotJourneyController(
           maybeRequestArrivalBlink(runtime);
           maybeRequestLensBlink(runtime);
           maybeRequestGuideBlink(runtime);
+          maybeRequestFeatureGridBlink(runtime);
         }
         if (
           pausedChanged ||
@@ -3186,7 +3875,8 @@ export function createMascotJourneyController(
           lensTabReaction ||
           guideArrivalPending ||
           guideScenarioReaction ||
-          guideProudUntil > 0
+          guideProudUntil > 0 ||
+          featureGridArrivalPending
         ) {
           scheduleJourney();
         }
@@ -3216,8 +3906,19 @@ export function createMascotJourneyController(
     requestHop(instance, 'hero');
   };
 
+  // Layout changes can deliver a ResizeObserver/layout update before the
+  // window resize listeners registered by section adapters have run. Clear
+  // their cached document geometry here so a transient mix of stale desktop
+  // coordinates and the newly clamped scroll position cannot be mistaken for
+  // a genuine reverse through the Feature Grid passage.
+  const invalidateResponsiveAdapters = (): void => {
+    getHowItWorksAdapter()?.invalidateGeometry();
+    getFeatureGridAdapter()?.invalidateGeometry();
+  };
+
   const onWindowResize = (): void => {
     if (disposed) return;
+    invalidateResponsiveAdapters();
     geometryDirty = true;
     syncDevicePixelRatio();
     scheduleJourney();
@@ -3225,6 +3926,7 @@ export function createMascotJourneyController(
 
   const onBreakpointChange = (): void => {
     if (disposed) return;
+    invalidateResponsiveAdapters();
     geometryDirty = true;
     scheduleJourney();
   };
@@ -3392,6 +4094,7 @@ export function createMascotJourneyController(
   ): void => {
     if (disposed) return;
     if (event.type === 'geometry') {
+      invalidateResponsiveAdapters();
       geometryDirty = true;
       scheduleJourney();
       return;
@@ -3482,6 +4185,24 @@ export function createMascotJourneyController(
       ? { x: event.clientX, y: event.clientY } : null;
     scheduleJourney();
   };
+  const onFeatureGridEvent = (
+    adapter: FeatureGridAdapter,
+    event: FeatureGridAdapterEvent,
+  ): void => {
+    if (disposed || adapter !== boundFeatureGrid) return;
+    if (event.type === 'geometry') {
+      invalidateResponsiveAdapters();
+      geometryDirty = true;
+      scheduleJourney();
+    } else if (event.type === 'attention') {
+      if (
+        journeyState?.phase === 'feature-grid-idle' ||
+        journeyState?.phase === 'feature-grid-arrival'
+      ) {
+        scheduleJourney();
+      }
+    }
+  };
   let unsubscribeGallery: (() => void) | undefined;
   const bindGallery = (): void => {
     unsubscribeGallery?.();
@@ -3535,6 +4256,21 @@ export function createMascotJourneyController(
   };
   bindHowItWorks();
   window.addEventListener('lunes:how-it-works-ready', bindHowItWorks);
+  const bindFeatureGrid = (): void => {
+    const adapter = getFeatureGridAdapter();
+    if (!adapter || adapter === boundFeatureGrid) return;
+    unsubscribeFeatureGrid?.();
+    boundFeatureGrid = adapter;
+    adapter.setMascotState(currentAnchorState);
+    if (journeyState) adapter.setJourneyState(journeyState.phase, liveReady);
+    unsubscribeFeatureGrid = adapter.subscribe((event) => {
+      onFeatureGridEvent(adapter, event);
+    });
+    geometryDirty = true;
+    scheduleJourney();
+  };
+  bindFeatureGrid();
+  window.addEventListener('lunes:feature-grid-ready', bindFeatureGrid);
   for (const type of pointerEvents) galleryHost?.addEventListener(type, onGalleryPointer, { passive: true });
   for (const type of pointerEvents) shift.addEventListener(type, onShiftPointer, { passive: true });
   for (const type of pointerEvents) lensSection?.addEventListener(type, onLensPointer, { passive: true });
@@ -3547,6 +4283,7 @@ export function createMascotJourneyController(
   if (typeof ResizeObserver !== 'undefined') {
     layoutObserver = new ResizeObserver(() => {
       if (disposed) return;
+      invalidateResponsiveAdapters();
       geometryDirty = true;
       scheduleJourney();
     });
@@ -3554,6 +4291,8 @@ export function createMascotJourneyController(
     layoutObserver.observe(heroPreview);
     layoutObserver.observe(shift);
     layoutObserver.observe(learnCard);
+    if (featureGridSection) layoutObserver.observe(featureGridSection);
+    if (featureGridAnchor) layoutObserver.observe(featureGridAnchor);
     if (document.body) layoutObserver.observe(document.body);
   }
 
@@ -3583,9 +4322,13 @@ export function createMascotJourneyController(
       unsubscribeHowItWorks?.();
       unsubscribeHowItWorks = null;
       boundHowItWorks = null;
+      unsubscribeFeatureGrid?.();
+      unsubscribeFeatureGrid = null;
+      boundFeatureGrid = null;
       window.removeEventListener('lunes:gallery-ready', bindGallery);
       window.removeEventListener('lunes:product-tabs-ready', bindProductTabs);
       window.removeEventListener('lunes:how-it-works-ready', bindHowItWorks);
+      window.removeEventListener('lunes:feature-grid-ready', bindFeatureGrid);
       if (lensReactionTimer) {
         window.clearTimeout(lensReactionTimer);
         lensReactionTimer = 0;
@@ -3613,6 +4356,10 @@ export function createMascotJourneyController(
       if (guidePointerTimer) {
         window.clearTimeout(guidePointerTimer);
         guidePointerTimer = 0;
+      }
+      if (featureGridArrivalTimer) {
+        window.clearTimeout(featureGridArrivalTimer);
+        featureGridArrivalTimer = 0;
       }
       for (const type of pointerEvents) galleryHost?.removeEventListener(type, onGalleryPointer);
       for (const type of pointerEvents) shift.removeEventListener(type, onShiftPointer);

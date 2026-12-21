@@ -1,0 +1,21 @@
+Task 010 shutdown verification
+Generated: 2026-12-21T08:33:34Z
+
+Stopped task-owned processes:
+- Astro dev server 127.0.0.1:4321 (pid 5000) via `pnpm astro dev stop`
+- Production preview 127.0.0.1:4173 (pid 26930)
+- Baseline HEAD preview 127.0.0.1:4174 (pid 37983, /tmp/opencode/baseline-010)
+- Task-owned headless Chrome CDP port 9333 (already closed after final evidence run)
+
+Port status after shutdown:
+- 4321: closed
+- 4173: closed
+- 4174: closed
+- 9333: closed
+
+No Git writes were performed. User's unrelated regular Chrome process was not touched.
+Local review requires starting a preview explicitly:
+  pnpm build && pnpm preview --host 127.0.0.1 --port 4173
+  URL: http://127.0.0.1:4173/
+
+A short post-task hover-override verification preview was also stopped after `cp07-hover-override.log` (port 4173 closed).

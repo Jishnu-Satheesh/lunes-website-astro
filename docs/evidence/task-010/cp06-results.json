@@ -1,0 +1,243 @@
+{
+  "url": "http://127.0.0.1:4321/",
+  "timestamp": "2026-12-21T07:03:07.032Z",
+  "passed": 47,
+  "total": 47,
+  "results": [
+    {
+      "name": "desktop_live_single_runtime",
+      "pass": true,
+      "detail": "{\"state\":\"live\",\"phase\":\"hero\",\"zone\":\"hero\",\"visible\":\"true\",\"dep\":\"0.0000\",\"q\":\"0.0000\",\"hop\":\"idle\",\"hops\":\"0\",\"settles\":\"0\",\"blinks\":\"0\",\"attention\":\"neutral\",\"expr\":\"neutral\",\"pointer\":\"neutral\",\"pointerCard\":\"none\",\"stageW\":157.046875,\"stageLeft\":1176.47705078125,\"stageTop\":609.1409912109375,\"stageClip\":\"inset(0px)\",\"stageVisibility\":\"visible\",\"anchor\":{\"left\":1142,\"top\":7829.59375,\"right\":1238,\"width\":96,\"height\":93.90625},\"fgMotion\":true,\"fgLoop\":false,\"fgActive\":[],\"fgGridOpacity\":\"0\",\"fgGridDisplay\":\"block\",\"fgStaticDisplay\":\"none\",\"fgAttention\":\"none\",\"fgReady\":\"true\",\"shiftMotion\":true,\"shiftLoop\":false,\"shiftActive\":[],\"shiftGridOpacity\":\"0\",\"shiftGridDisplay\":\"block\",\"rootMotion\":\"\",\"rootPaused\":\"\",\"rootTheme\":\"light\",\"rtTheme\":\"light\",\"rtPaused\":\"false\",\"rtSuspended\":\"false\",\"rtMode\":\"live\",\"rtWidth\":157.05,\"canvasCount\":1,\"runtimeRoots\":1,\"runtimeChildren\":1,\"staticVisible\":0,\"scrollY\":0,\"scrollWidth\":1440,\"innerWidth\":1440,\"innerHeight\":900,\"howScenario\":\"0\",\"howStep\":\"0\",\"howIntent\":\"false\",\"howUserPaused\":\"false\"}"
+    },
+    {
+      "name": "a11y_semantics_decorative_hidden_no_focusables_audio",
+      "pass": true,
+      "detail": "{\"sectionLabelled\":true,\"articleCount\":5,\"articleLabels\":[\"Brand context, carried forward.\",\"Research with permission.\",\"The final say is yours.\",\"Creative that stays connected.\",\"Learning that carries forward.\"],\"articleNoInteractive\":true,\"decorativeHidden\":true,\"anchorHidden\":true,\"layerHidden\":true,\"pointerNone\":true,\"shiftLabelled\":true,\"focusables\":0,\"audioVideo\":0,\"initialScrollY\":0,\"initialActive\":true}"
+    },
+    {
+      "name": "no_forced_scroll_focus_or_overflow_on_load",
+      "pass": true,
+      "detail": "{\"scrollY\":0,\"active\":true,\"scrollWidth\":1440,\"innerWidth\":1440}"
+    },
+    {
+      "name": "ax_tree_exposes_feature_headings_and_titles",
+      "pass": true,
+      "detail": "{\"featureHeading\":{\"role\":\"heading\",\"name\":\"Every detail. Working together.\",\"ignored\":false},\"matchedTitles\":[\"Brand context, carried forward.\",\"Research with permission.\",\"The final say is yours.\",\"Creative that stays connected.\",\"Learning that carries forward.\"],\"headingCount\":22}"
+    },
+    {
+      "name": "contrast_light_theme_text_tokens",
+      "pass": true,
+      "detail": "{\"theme\":\"light\",\"card\":\"#fdfbf8\",\"ink\":\"#222120\",\"muted\":\"#55504C\",\"inkCard\":15.56,\"mutedCard\":7.71,\"shiftText\":11.36,\"shiftMuted\":8.34}"
+    },
+    {
+      "name": "keyboard_theme_toggle_light_dark_contrast",
+      "pass": true,
+      "detail": "{\"kbTheme\":{\"hidden\":false,\"active\":true,\"theme\":\"light\",\"scrollY\":0},\"darkAfterKey\":{\"theme\":\"dark\",\"active\":true,\"aria\":\"true\",\"scrollY\":0},\"contrastDark\":{\"theme\":\"dark\",\"card\":\"#292625\",\"ink\":\"#FBF5EF\",\"muted\":\"#D1CBC6\",\"inkCard\":13.88,\"mutedCard\":9.35,\"shiftText\":11.36,\"shiftMuted\":8.34}}"
+    },
+    {
+      "name": "keyboard_theme_toggle_back_to_light",
+      "pass": true,
+      "detail": "{\"theme\":\"light\",\"active\":true}"
+    },
+    {
+      "name": "keyboard_shared_pause_button_toggles_without_scroll",
+      "pass": true,
+      "detail": "{\"kbPause\":{\"hidden\":false,\"disabled\":false,\"active\":true,\"scrollY\":0},\"pausedKey\":{\"paused\":\"true\",\"aria\":\"true\",\"scrollY\":0,\"active\":true},\"resumedKey\":{\"paused\":\"\",\"aria\":\"false\",\"scrollY\":0}}"
+    },
+    {
+      "name": "offscreen_reentry_shift_retains_index",
+      "pass": true,
+      "detail": "{\"before\":[0],\"off\":{\"active\":[],\"loop\":false},\"back\":{\"active\":[0],\"loop\":true}}"
+    },
+    {
+      "name": "offscreen_reentry_feature_grid_retains_index_and_new_passage_hops",
+      "pass": true,
+      "detail": "{\"arrived\":true,\"before\":{\"active\":[0],\"hops\":\"1\"},\"off\":{\"active\":[],\"loop\":false},\"back\":{\"active\":[0],\"loop\":true,\"hops\":\"2\",\"settles\":\"2\",\"hop\":\"settled\",\"phase\":\"feature-grid-idle\"}}"
+    },
+    {
+      "name": "pause_during_dwell_stops_both_loops_and_resumes_retained",
+      "pass": true,
+      "detail": "{\"dwellActive\":0,\"paused\":{\"active\":[],\"loop\":false,\"opacity\":\"0\",\"paused\":\"true\"},\"later\":[],\"resumed\":{\"active\":[0],\"loop\":true,\"paused\":\"\"}}"
+    },
+    {
+      "name": "pause_during_fade_stops_timer_and_resumes_old_index",
+      "pass": true,
+      "detail": "{\"fadeWait\":{\"prev\":0,\"elapsed\":3170,\"inFade\":true},\"paused\":{\"active\":[],\"loop\":false,\"paused\":\"true\"},\"later\":[],\"resumed\":{\"active\":[0],\"loop\":true}}"
+    },
+    {
+      "name": "pause_during_flight_freezes_hop_and_finishes_once",
+      "pass": true,
+      "detail": "{\"flightPhase\":{\"phase\":\"feature-grid-arrival\",\"hop\":\"hopstart\",\"hops\":\"3\",\"settles\":\"2\",\"blinks\":\"2\"},\"paused\":{\"hop\":\"hopstart\",\"hops\":\"3\",\"settles\":\"2\",\"blinks\":\"2\",\"paused\":\"true\"},\"later\":{\"hop\":\"hopstart\",\"hops\":\"3\",\"settles\":\"2\",\"blinks\":\"2\"},\"resumed\":{\"phase\":\"feature-grid-idle\",\"hop\":\"settled\",\"hops\":\"3\",\"settles\":\"3\",\"blinks\":\"3\"}}"
+    },
+    {
+      "name": "pointer_enter_exit_during_dwell_and_arrival_clean",
+      "pass": true,
+      "detail": "{\"hover0\":{\"pointer\":\"tracking\",\"card\":\"0\"},\"hoverPaused\":{\"att\":\"neutral\",\"ptr\":\"neutral\"},\"hover3\":{\"pointer\":\"tracking\",\"card\":\"3\"},\"hoverOut\":{\"att\":\"neutral\",\"ptr\":\"neutral\"},\"hopsBeforePtrFlight\":3,\"ptrFlightEnd\":{\"phase\":\"feature-grid-idle\",\"hop\":\"settled\",\"hops\":\"4\",\"pointer\":\"neutral\",\"attention\":\"neutral\"}}"
+    },
+    {
+      "name": "quiet_suppresses_hop_without_replay_then_expressive_hops",
+      "pass": true,
+      "detail": "{\"preQuiet\":{\"hops\":\"4\",\"settles\":\"4\"},\"quietArrived\":{\"motion\":\"quiet\",\"phase\":\"feature-grid-idle\",\"hop\":\"suppressed\",\"hops\":\"4\",\"settles\":\"4\"},\"quietExit\":{\"hop\":\"suppressed\",\"hops\":\"4\"},\"expressiveAgain\":{\"phase\":\"feature-grid-idle\",\"hop\":\"settled\",\"hops\":\"5\",\"settles\":\"5\"}}"
+    },
+    {
+      "name": "hidden_document_stops_loops_and_resumes_without_extra_hop",
+      "pass": true,
+      "detail": "{\"pre\":[0],\"hidden\":{\"active\":[],\"loop\":false},\"later\":[],\"visible\":{\"active\":[0],\"loop\":true,\"hops\":\"5\",\"canvas\":1}}"
+    },
+    {
+      "name": "quiet_mid_loop_stops_and_resumes_retained",
+      "pass": true,
+      "detail": "{\"midActive\":0,\"quiet\":{\"active\":[],\"loop\":false,\"opacity\":\"0\"},\"later\":[],\"back\":{\"active\":[0],\"loop\":true}}"
+    },
+    {
+      "name": "off_mid_loop_tears_down_static_and_restores_single_runtime",
+      "pass": true,
+      "detail": "{\"off\":{\"state\":\"static\",\"active\":[],\"loop\":false,\"display\":\"none\",\"canvas\":0,\"staticVisible\":6},\"later\":\"static\",\"back\":{\"state\":\"live\",\"canvas\":1,\"roots\":1,\"loop\":true,\"active\":[0],\"display\":\"block\"}}"
+    },
+    {
+      "name": "reduced_motion_mid_loop_hides_grid_static_and_restores",
+      "pass": true,
+      "detail": "{\"reduced\":{\"state\":\"static\",\"active\":[],\"loop\":false,\"display\":\"none\",\"canvas\":0,\"static\":\"block\"},\"back\":{\"state\":\"live\",\"canvas\":1,\"loop\":true,\"active\":[0],\"static\":\"none\"}}"
+    },
+    {
+      "name": "quiet_mid_loop_shift_stops_and_resumes_retained",
+      "pass": true,
+      "detail": "{\"shiftActiveNow\":0,\"quiet\":{\"active\":[],\"loop\":false,\"opacity\":\"0\"},\"back\":{\"active\":[0],\"loop\":true}}"
+    },
+    {
+      "name": "skipped_section_direct_jump_triggers_one_arrival",
+      "pass": true,
+      "detail": "{\"before\":{\"hops\":\"0\",\"settles\":\"0\"},\"after\":{\"phase\":\"feature-grid-idle\",\"hop\":\"settled\",\"hops\":\"1\",\"settles\":\"1\"}}"
+    },
+    {
+      "name": "threshold_oscillation_no_replay_and_genuine_rearm_one_hop",
+      "pass": true,
+      "detail": "{\"hopsBeforeOsc\":\"1\",\"afterOsc\":{\"hops\":\"1\",\"q\":\"1.0000\",\"phase\":\"feature-grid-idle\"},\"afterRearm\":{\"hops\":\"2\",\"settles\":\"2\",\"hop\":\"settled\"}}"
+    },
+    {
+      "name": "rapid_scroll_single_runtime_coherent_no_overflow",
+      "pass": true,
+      "detail": "{\"rapidOk\":true,\"phase\":\"feature-grid-idle\",\"hop\":\"settled\",\"hops\":\"5\",\"settles\":\"3\",\"blinks\":\"3\",\"canvas\":1,\"roots\":1,\"staticVisible\":0,\"scrollWidth\":1440,\"innerWidth\":1440}"
+    },
+    {
+      "name": "restored_scroll_reload_resolves_idle_without_replay",
+      "pass": true,
+      "detail": "{\"scrollY\":7404,\"phase\":\"feature-grid-idle\",\"hop\":\"suppressed\",\"hops\":\"0\",\"settles\":\"0\",\"blinks\":\"0\",\"stageLeft\":1121.467041015625,\"anchor\":{\"left\":1142,\"top\":7829.59375,\"right\":1238,\"width\":96,\"height\":93.90625},\"stageW\":137.0625,\"geomTrigger\":7403.5}"
+    },
+    {
+      "name": "desktop_lifecycle_no_console_or_runtime_errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "resize_theme_session_live",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "theme_switch_dark_light_preserves_runtime_loop_and_index",
+      "pass": true,
+      "detail": "{\"dark\":{\"theme\":\"dark\",\"rt\":\"dark\",\"active\":[0],\"stageW\":137.0625,\"hops\":\"1\"},\"light\":{\"theme\":\"light\",\"rt\":\"light\",\"active\":[0],\"stageW\":137.0625,\"hops\":\"1\"}}"
+    },
+    {
+      "name": "resize_while_clipped_recalculates_reveal_geometry",
+      "pass": true,
+      "detail": "{\"beforeLeft\":1121.467041015625,\"afterLeft\":1201.467041015625,\"expectedLeft\":1201.46875,\"phase\":\"feature-grid-reveal\",\"stageW\":137.0625}"
+    },
+    {
+      "name": "resize_while_airborne_lands_at_recalculated_card04",
+      "pass": true,
+      "detail": "{\"hopsBeforeAir\":\"1\",\"phase\":\"feature-grid-idle\",\"hops\":\"2\",\"settles\":\"2\",\"ground\":7923.498856700565,\"destTop\":7923.5,\"left\":1121.467041015625,\"expectedLeft\":1121.46875}"
+    },
+    {
+      "name": "breakpoint_swap_tablet_first_card_anchor_no_duplicate",
+      "pass": true,
+      "detail": "{\"phase\":\"feature-grid-idle\",\"hops\":\"2\",\"anchorW\":96,\"stageW\":137.06248474121094,\"ground\":6699.780093862074,\"firstTop\":6699.78125}"
+    },
+    {
+      "name": "breakpoint_swap_mobile_72px_anchor_16px_offset",
+      "pass": true,
+      "detail": "{\"phase\":\"feature-grid-idle\",\"hops\":\"2\",\"settles\":\"2\",\"anchorW\":72,\"stageW\":102.796875,\"ground\":7712.366574166049,\"firstTop\":7712.359375,\"rightGap\":16}"
+    },
+    {
+      "name": "breakpoint_swap_back_desktop_card04_22px_offset",
+      "pass": true,
+      "detail": "{\"phase\":\"feature-grid-idle\",\"hops\":\"2\",\"anchorW\":96,\"stageW\":137.06256103515625,\"ground\":7035.873908054526,\"destTop\":7035.875,\"rightGap\":22}"
+    },
+    {
+      "name": "context_loss_fallback_and_restore_single_canvas",
+      "pass": true,
+      "detail": "{\"before\":{\"state\":\"live\",\"left\":1121.467041015625},\"lost\":{\"state\":\"runtime-fallback\",\"phase\":\"feature-grid-idle\",\"left\":1121.467041015625,\"fallbackInfo\":{\"hidden\":false,\"mode\":\"fallback\",\"context\":\"lost\",\"staticVisible\":0}},\"restored\":{\"state\":\"live\",\"phase\":\"feature-grid-idle\",\"canvas\":1,\"roots\":1,\"left\":1121.467041015625},\"hover\":{\"pointer\":\"tracking\",\"card\":\"0\"}}"
+    },
+    {
+      "name": "theme_resize_fallback_no_console_or_runtime_errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "pause_during_loading_defers_start_until_resume",
+      "pass": true,
+      "detail": "{\"loadingOk\":true,\"pausedRequests\":1,\"loading\":{\"state\":\"loading\",\"canvas\":0},\"paused\":{\"paused\":\"true\",\"state\":\"static\",\"canvas\":0},\"afterRelease\":{\"paused\":\"true\",\"state\":\"static\",\"canvas\":0},\"liveOk\":true,\"resumed\":{\"state\":\"live\",\"canvas\":1,\"roots\":1},\"afterArrival\":{\"phase\":\"feature-grid-idle\",\"hop\":\"settled\",\"hops\":\"1\"}}"
+    },
+    {
+      "name": "loading_pause_no_console_or_runtime_errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "remount_session_live",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "feature_grid_adapter_dispose_reinit_remounts_cleanly",
+      "pass": true,
+      "detail": "{\"adapterUrl\":\"http://127.0.0.1:4321/src/lib/mascot/feature-grid-adapter.ts\",\"adapterInfo\":{\"before\":{\"ready\":\"true\",\"keys\":[\"disposeFeatureGridAdapter\",\"getFeatureGridAdapter\",\"initFeatureGridAdapter\",\"registerFeatureGridAdapter\"]},\"disposed\":{\"ready\":\"\",\"attention\":\"\",\"journey\":\"\",\"canvas\":1,\"state\":\"live\"},\"reinit\":{\"ready\":\"true\",\"attention\":\"none\",\"canvas\":1,\"roots\":1}},\"afterAdapterArrival\":true,\"hover\":{\"pointer\":\"tracking\",\"card\":\"0\",\"canvas\":1}}"
+    },
+    {
+      "name": "hero_motion_dispose_remount_single_runtime_and_feature_grid",
+      "pass": true,
+      "detail": "{\"heroUrl\":\"http://127.0.0.1:4321/src/lib/motion/hero-motion.ts?t=1797836161315\",\"heroModule\":{\"keys\":[\"disposeHeroMotion\",\"getHeroMotion\",\"initHeroMotion\"],\"types\":{\"disposeHeroMotion\":\"function\",\"getHeroMotion\":\"function\",\"initHeroMotion\":\"function\"}},\"disposed\":{\"state\":\"static\",\"canvas\":0,\"runtimeChildren\":0,\"pausedAttr\":\"\",\"heroState\":\"disposed\"},\"remountStart\":{\"called\":true,\"hasController\":true},\"remountLive\":true,\"remounted\":{\"state\":\"live\",\"canvas\":1,\"roots\":1},\"remountEnd\":{\"phase\":\"feature-grid-idle\",\"hop\":\"settled\",\"hops\":\"1\",\"settles\":\"1\",\"canvas\":1},\"hover\":{\"pointer\":\"tracking\",\"card\":\"3\"}}"
+    },
+    {
+      "name": "remount_dispose_no_console_or_runtime_errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "nojs_feature_grid_and_shift_readable_no_overflow",
+      "pass": true,
+      "detail": "{\"nojsDesktop\":{\"canvas\":0,\"cards\":5,\"titles\":[\"Brand context, carried forward.\",\"Research with permission.\",\"The final say is yours.\",\"Creative that stays connected.\",\"Learning that carries forward.\"],\"h2Text\":\"Every detail. Working together.\",\"h2Visible\":true,\"copyVisible\":true,\"anchorStaticDisplay\":\"block\",\"journeyState\":\"static\",\"gridOpacity\":\"0\",\"shiftText\":\"The shiftRunning a business is already a full-time job.Marketing shouldn’t be an\",\"scrollWidth\":1440,\"innerWidth\":1440},\"nojsMobile\":{\"cards\":5,\"scrollWidth\":390,\"innerWidth\":390,\"singleColumn\":true,\"cardFits\":true,\"copyVisible\":true,\"anchorStaticDisplay\":\"block\",\"h2Visible\":true,\"rects\":[{\"left\":20,\"right\":370,\"width\":350},{\"left\":20,\"right\":370,\"width\":350},{\"left\":20,\"right\":370,\"width\":350},{\"left\":20,\"right\":370,\"width\":350},{\"left\":20,\"right\":370,\"width\":350}]}}"
+    },
+    {
+      "name": "zoom_200_and_400_reflow_no_horizontal_overflow",
+      "pass": true,
+      "detail": "{\"zoom720\":{\"vw\":720,\"scrollWidth\":720,\"cols\":2,\"copyFits\":true,\"headingVisible\":true,\"cards\":5,\"anchorW\":96},\"zoom320\":{\"vw\":320,\"scrollWidth\":320,\"singleColumn\":true,\"copyFits\":true,\"cards\":5,\"cardFits\":true,\"anchorW\":72,\"live\":\"live\"}}"
+    },
+    {
+      "name": "zoom_reflow_no_console_errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "reduced_motion_initial_static_and_precedence_then_live",
+      "pass": true,
+      "detail": "{\"initial\":{\"state\":\"static\",\"canvas\":0,\"active\":[],\"loop\":false,\"display\":\"none\",\"static\":\"block\"},\"precedence\":{\"state\":\"static\",\"canvas\":0,\"active\":[]},\"after\":{\"state\":\"live\",\"canvas\":1,\"loop\":true,\"active\":[0],\"static\":\"none\"}}"
+    },
+    {
+      "name": "reduced_initial_no_console_errors",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "coarse_mobile_both_loops_suppressed_touch_no_attention",
+      "pass": true,
+      "detail": "{\"coarseMq\":{\"fine\":false,\"hover\":false},\"fg\":{\"phase\":\"feature-grid-idle\",\"loop\":false,\"active\":[],\"opacity\":\"0\",\"pointer\":\"neutral\",\"attention\":\"none\",\"canvas\":1,\"scrollWidth\":390},\"shift\":{\"loop\":false,\"active\":[],\"opacity\":\"0\"}}"
+    },
+    {
+      "name": "coarse_mobile_no_console_errors",
+      "pass": true,
+      "detail": "[]"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+PASS quiet_no_unsolicited_arrival_or_reactions
+PASS quiet_explicit_play_and_pointer_attention
+PASS off_static_no_live_runtime_or_assets
+PASS reduced_static_no_live_runtime_or_assets
+PASS no_js_static_content_readable_no_overflow
+PASS webgl2_unavailable_static_fallback_walkthrough_works
+PASS import_failure_static_fallback_walkthrough_works
+PASS asset_failure_static_fallback_walkthrough_works
+PASS shared_pause_during_loading_no_live_assets
+SUMMARY 9 checks, failed: [] fatal: none

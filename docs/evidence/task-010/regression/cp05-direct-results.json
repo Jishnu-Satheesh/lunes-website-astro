@@ -1,0 +1,25 @@
+{
+  "direct": {
+    "scrollY": 6282,
+    "phase": "guide-reveal",
+    "gq": 0.5801,
+    "gd": "1.0000",
+    "hop": "idle",
+    "hops": 0,
+    "settles": 0,
+    "blinks": 0,
+    "expr": "curious",
+    "route": "guide-reveal",
+    "autoplay": "played",
+    "guideVisible": "true",
+    "rtBuf": "140x140",
+    "rootW": 137.07,
+    "stageW": 137.066,
+    "ground": 703.109,
+    "selectorTop": 638.656,
+    "clipBottom": 86.196,
+    "dist": 0,
+    "canvases": 1
+  },
+  "errs2": []
+}

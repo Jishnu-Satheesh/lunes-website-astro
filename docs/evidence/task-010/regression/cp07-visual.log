@@ -1,0 +1,9 @@
+PASS visual_desktop_journeys_selected
+PASS visual_desktop_fill_and_static_states
+PASS visual_desktop_partial_and_completed
+PASS visual_mobile_arrived_journeys_and_fill
+PASS visual_reduced_1440
+PASS visual_reduced_390
+PASS visual_nojs_1440
+PASS visual_nojs_390
+SUMMARY 8 checks, failed: [] shots: 28 fatal: none

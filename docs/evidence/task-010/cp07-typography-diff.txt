@@ -1,0 +1,4 @@
+Compared docs/evidence/task-010/typography-after-010-results.json against approved Task 009A final docs/evidence/task-009a/typography-after-results.json.
+Viewport captures (desktop/mobile light/dark) differences: [('desktop-light', 'sectionRect'), ('desktop-light', 'tabs'), ('desktop-dark', 'sectionRect'), ('desktop-dark', 'tabs')]
+Narrow 319 differences: none
+Note: Task 009A typography-before-results.json is pre-Task-009A-fix and is not the baseline.

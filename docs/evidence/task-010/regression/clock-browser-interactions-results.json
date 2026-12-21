@@ -1,0 +1,606 @@
+{
+  "generatedAt": "2026-12-21T07:38:43.746Z",
+  "checks": {
+    "desktop_pause_resume_retains_position_no_drift": {
+      "pass": true,
+      "detail": {
+        "before": {
+          "progress": 0.05248,
+          "state": "playing",
+          "y": 6438
+        },
+        "pausedA": {
+          "progress": 0.05713,
+          "state": "paused",
+          "playing": "false",
+          "userPaused": "true",
+          "y": 6438
+        },
+        "pausedB": {
+          "progress": 0.05713,
+          "state": "paused",
+          "y": 6438
+        },
+        "resumed": {
+          "progress": 0.10863,
+          "state": "playing",
+          "playing": "true",
+          "y": 6438
+        },
+        "pauseDrift": 0,
+        "resumeAdvanceMs": 649
+      }
+    },
+    "desktop_pause_during_delayed_frame": {
+      "pass": true,
+      "detail": {
+        "before": {
+          "progress": 0.10863,
+          "state": "playing"
+        },
+        "paused": {
+          "progress": 0.12977,
+          "state": "paused",
+          "playing": "false",
+          "seq": 4
+        },
+        "later": {
+          "progress": 0.12977,
+          "state": "paused"
+        },
+        "advanceMs": 266,
+        "driftAfter": 0
+      }
+    },
+    "desktop_hidden_document_freeze_no_catchup": {
+      "pass": true,
+      "detail": {
+        "pre": {
+          "progress": 0.15007,
+          "state": "playing"
+        },
+        "hiddenA": {
+          "progress": 0.15435,
+          "state": "suspended",
+          "suspended": "true",
+          "docVisible": "false"
+        },
+        "hiddenB": {
+          "progress": 0.15435,
+          "state": "suspended"
+        },
+        "afterHidden": {
+          "progress": 0.21179,
+          "state": "playing",
+          "playing": "true",
+          "docVisible": "true"
+        },
+        "hiddenDrift": 0,
+        "returnElapsedMs": 724
+      }
+    },
+    "desktop_offscreen_suspension_no_catchup_no_forced_scroll": {
+      "pass": true,
+      "detail": {
+        "pre": {
+          "progress": 0.23563,
+          "state": "playing",
+          "y": 6438
+        },
+        "away": {
+          "y": 200,
+          "progress": 0.23958,
+          "state": "suspended",
+          "suspended": "true",
+          "playing": "false"
+        },
+        "awayLater": {
+          "y": 200,
+          "progress": 0.23958,
+          "state": "suspended"
+        },
+        "back": {
+          "y": 6438,
+          "progress": 0.29563,
+          "state": "playing",
+          "playing": "true",
+          "targetY": 6438
+        },
+        "drift": 0,
+        "returnElapsedMs": 706
+      }
+    },
+    "desktop_manual_step_selection_resets": {
+      "pass": true,
+      "detail": {
+        "step2Start": {
+          "step": 2,
+          "progress": 0.67753,
+          "state": "playing",
+          "captions": [
+            null,
+            null,
+            "step"
+          ],
+          "active": [
+            "false",
+            "false",
+            "true"
+          ]
+        },
+        "step2Later": {
+          "step": 2,
+          "progress": 0.71716
+        },
+        "step1Start": {
+          "step": 1,
+          "progress": 0.33902,
+          "state": "playing",
+          "captions": [
+            null,
+            "step",
+            null
+          ],
+          "active": [
+            "false",
+            "true",
+            "false"
+          ]
+        },
+        "step1Later": {
+          "step": 1,
+          "progress": 0.37085
+        }
+      }
+    },
+    "desktop_rapid_scenario_step_selection": {
+      "pass": true,
+      "detail": {
+        "seq": [
+          {
+            "i": 0,
+            "scenario": 0,
+            "step": 0,
+            "state": "playing"
+          },
+          {
+            "i": 2,
+            "scenario": 2,
+            "step": 0,
+            "state": "playing"
+          },
+          {
+            "i": 1,
+            "scenario": 1,
+            "step": 0,
+            "state": "playing"
+          },
+          {
+            "i": 0,
+            "scenario": 0,
+            "step": 0,
+            "state": "playing"
+          },
+          {
+            "i": 2,
+            "scenario": 2,
+            "step": 0,
+            "state": "playing"
+          }
+        ],
+        "snapshot": {
+          "scenario": 2,
+          "step": 1,
+          "state": "playing",
+          "playing": "true",
+          "selected": [
+            "false",
+            "false",
+            "true"
+          ],
+          "progress": 0.34178,
+          "currentCaptions": [
+            null,
+            "step",
+            null
+          ],
+          "seq": 12
+        }
+      }
+    },
+    "desktop_reduced_motion_change_during_playback": {
+      "pass": true,
+      "detail": {
+        "pre": {
+          "step": 1,
+          "progress": 0.35763,
+          "state": "playing"
+        },
+        "reducedA": {
+          "step": 1,
+          "progress": 0.33333,
+          "state": "static",
+          "playing": "false",
+          "mode": "reduced",
+          "transitions": {
+            "scenario": "0s",
+            "demo": "0s"
+          }
+        },
+        "reducedB": {
+          "progress": 0.33333,
+          "state": "static"
+        },
+        "staticSelect": {
+          "step": 0,
+          "progress": 0,
+          "state": "static",
+          "playing": "false"
+        },
+        "staticSelectLater": {
+          "progress": 0,
+          "state": "static"
+        },
+        "afterRelease": {
+          "progress": 0,
+          "state": "ready",
+          "playing": "false",
+          "mode": "expressive"
+        }
+      }
+    },
+    "mobile_next_step_visibility_suspension_zero_unseen_time": {
+      "pass": true,
+      "detail": {
+        "setup": {
+          "doc0": 6086.53125,
+          "doc1": 6461.71875,
+          "stepHeight": 349.1875,
+          "y": 5636.53125,
+          "maxScroll": 8836,
+          "vh": 844
+        },
+        "position": {
+          "y": 5637,
+          "r0": {
+            "top": 449.5,
+            "bottom": 798.7
+          },
+          "r1": {
+            "top": 824.7,
+            "bottom": 1195.6
+          },
+          "vh": 844,
+          "header": 68,
+          "scrollW": 390
+        },
+        "step0Visible": true,
+        "step1Hidden": true,
+        "boundary": {
+          "y": 5637,
+          "step": 1,
+          "state": "suspended",
+          "suspended": "true",
+          "playing": "false",
+          "progress": 0.33333,
+          "activeVisible": "false",
+          "seq": 1,
+          "status": "Establish your brand selected. Playback is waiting for step 02 to come into view."
+        },
+        "boundaryLater": {
+          "y": 5637,
+          "step": 1,
+          "progress": 0.33333,
+          "state": "suspended"
+        },
+        "resumed": {
+          "y": 6162,
+          "step": 1,
+          "state": "playing",
+          "playing": "true",
+          "progress": 0.39155,
+          "activeVisible": "true",
+          "scrollW": 390
+        },
+        "boundaryToLaterDrift": 0
+      }
+    },
+    "clock_browser_interactions_no_errors": {
+      "pass": true,
+      "detail": {
+        "errors": []
+      }
+    }
+  },
+  "environment": {
+    "desktop": {
+      "frameTop": 5449.46875,
+      "selectorTop": 6920.65625,
+      "vh": 900,
+      "maxScroll": 7894,
+      "re": 6434.65625
+    }
+  },
+  "errors": [],
+  "pauseResume": {
+    "before": {
+      "progress": 0.05248,
+      "state": "playing",
+      "y": 6438
+    },
+    "pausedA": {
+      "progress": 0.05713,
+      "state": "paused",
+      "playing": "false",
+      "userPaused": "true",
+      "y": 6438
+    },
+    "pausedB": {
+      "progress": 0.05713,
+      "state": "paused",
+      "y": 6438
+    },
+    "resumed": {
+      "progress": 0.10863,
+      "state": "playing",
+      "playing": "true",
+      "y": 6438
+    },
+    "pauseDrift": 0,
+    "resumeAdvanceMs": 649
+  },
+  "delayedPause": {
+    "before": {
+      "progress": 0.10863,
+      "state": "playing"
+    },
+    "paused": {
+      "progress": 0.12977,
+      "state": "paused",
+      "playing": "false",
+      "seq": 4
+    },
+    "later": {
+      "progress": 0.12977,
+      "state": "paused"
+    },
+    "advanceMs": 266,
+    "driftAfter": 0
+  },
+  "hidden": {
+    "pre": {
+      "progress": 0.15007,
+      "state": "playing"
+    },
+    "hiddenA": {
+      "progress": 0.15435,
+      "state": "suspended",
+      "suspended": "true",
+      "docVisible": "false"
+    },
+    "hiddenB": {
+      "progress": 0.15435,
+      "state": "suspended"
+    },
+    "afterHidden": {
+      "progress": 0.21179,
+      "state": "playing",
+      "playing": "true",
+      "docVisible": "true"
+    },
+    "hiddenDrift": 0,
+    "returnElapsedMs": 724
+  },
+  "offscreen": {
+    "pre": {
+      "progress": 0.23563,
+      "state": "playing",
+      "y": 6438
+    },
+    "away": {
+      "y": 200,
+      "progress": 0.23958,
+      "state": "suspended",
+      "suspended": "true",
+      "playing": "false"
+    },
+    "awayLater": {
+      "y": 200,
+      "progress": 0.23958,
+      "state": "suspended"
+    },
+    "back": {
+      "y": 6438,
+      "progress": 0.29563,
+      "state": "playing",
+      "playing": "true",
+      "targetY": 6438
+    },
+    "drift": 0,
+    "returnElapsedMs": 706
+  },
+  "manualStep": {
+    "step2Start": {
+      "step": 2,
+      "progress": 0.67753,
+      "state": "playing",
+      "captions": [
+        null,
+        null,
+        "step"
+      ],
+      "active": [
+        "false",
+        "false",
+        "true"
+      ]
+    },
+    "step2Later": {
+      "step": 2,
+      "progress": 0.71716
+    },
+    "step1Start": {
+      "step": 1,
+      "progress": 0.33902,
+      "state": "playing",
+      "captions": [
+        null,
+        "step",
+        null
+      ],
+      "active": [
+        "false",
+        "true",
+        "false"
+      ]
+    },
+    "step1Later": {
+      "step": 1,
+      "progress": 0.37085
+    }
+  },
+  "rapid": {
+    "seq": [
+      {
+        "i": 0,
+        "scenario": 0,
+        "step": 0,
+        "state": "playing"
+      },
+      {
+        "i": 2,
+        "scenario": 2,
+        "step": 0,
+        "state": "playing"
+      },
+      {
+        "i": 1,
+        "scenario": 1,
+        "step": 0,
+        "state": "playing"
+      },
+      {
+        "i": 0,
+        "scenario": 0,
+        "step": 0,
+        "state": "playing"
+      },
+      {
+        "i": 2,
+        "scenario": 2,
+        "step": 0,
+        "state": "playing"
+      }
+    ],
+    "snapshot": {
+      "scenario": 2,
+      "step": 1,
+      "state": "playing",
+      "playing": "true",
+      "selected": [
+        "false",
+        "false",
+        "true"
+      ],
+      "progress": 0.34178,
+      "currentCaptions": [
+        null,
+        "step",
+        null
+      ],
+      "seq": 12
+    }
+  },
+  "reduced": {
+    "pre": {
+      "step": 1,
+      "progress": 0.35763,
+      "state": "playing"
+    },
+    "reducedA": {
+      "step": 1,
+      "progress": 0.33333,
+      "state": "static",
+      "playing": "false",
+      "mode": "reduced",
+      "transitions": {
+        "scenario": "0s",
+        "demo": "0s"
+      }
+    },
+    "reducedB": {
+      "progress": 0.33333,
+      "state": "static"
+    },
+    "staticSelect": {
+      "step": 0,
+      "progress": 0,
+      "state": "static",
+      "playing": "false"
+    },
+    "staticSelectLater": {
+      "progress": 0,
+      "state": "static"
+    },
+    "afterRelease": {
+      "progress": 0,
+      "state": "ready",
+      "playing": "false",
+      "mode": "expressive"
+    }
+  },
+  "desktopErrors": [],
+  "mobile": {
+    "setup": {
+      "doc0": 6086.53125,
+      "doc1": 6461.71875,
+      "stepHeight": 349.1875,
+      "y": 5636.53125,
+      "maxScroll": 8836,
+      "vh": 844
+    },
+    "position": {
+      "y": 5637,
+      "r0": {
+        "top": 449.5,
+        "bottom": 798.7
+      },
+      "r1": {
+        "top": 824.7,
+        "bottom": 1195.6
+      },
+      "vh": 844,
+      "header": 68,
+      "scrollW": 390
+    },
+    "step0Visible": true,
+    "step1Hidden": true,
+    "boundary": {
+      "y": 5637,
+      "step": 1,
+      "state": "suspended",
+      "suspended": "true",
+      "playing": "false",
+      "progress": 0.33333,
+      "activeVisible": "false",
+      "seq": 1,
+      "status": "Establish your brand selected. Playback is waiting for step 02 to come into view."
+    },
+    "boundaryLater": {
+      "y": 5637,
+      "step": 1,
+      "progress": 0.33333,
+      "state": "suspended"
+    },
+    "resumed": {
+      "y": 6162,
+      "step": 1,
+      "state": "playing",
+      "playing": "true",
+      "progress": 0.39155,
+      "activeVisible": "true",
+      "scrollW": 390
+    },
+    "boundaryToLaterDrift": 0
+  }
+}

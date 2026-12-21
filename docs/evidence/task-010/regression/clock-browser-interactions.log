@@ -1,0 +1,10 @@
+PASS desktop_pause_resume_retains_position_no_drift
+PASS desktop_pause_during_delayed_frame
+PASS desktop_hidden_document_freeze_no_catchup
+PASS desktop_offscreen_suspension_no_catchup_no_forced_scroll
+PASS desktop_manual_step_selection_resets
+PASS desktop_rapid_scenario_step_selection
+PASS desktop_reduced_motion_change_during_playback
+PASS mobile_next_step_visibility_suspension_zero_unseen_time
+PASS clock_browser_interactions_no_errors
+SUMMARY 9 checks, failed: [] fatal: none

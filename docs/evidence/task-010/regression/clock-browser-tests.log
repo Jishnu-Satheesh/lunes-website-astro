@@ -1,0 +1,9 @@
+PASS browser_fps_60
+PASS browser_fps_30
+PASS browser_fps_15
+PASS browser_fps_10
+PASS browser_fps_5
+PASS browser_fps_4
+PASS browser_long_stall_multiple_boundaries
+PASS browser_clock_no_errors
+SUMMARY 8 checks, failed: [] fatal: none

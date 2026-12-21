@@ -1,0 +1,54 @@
+Concept 04 vs Concept 05 (data: URLs stripped)
+similarity ratio: 0.966
+
+=== replace ===
+OLD: 4
+NEW: 5
+
+=== replace ===
+OLD: :hover
+NEW: .ember-active
+
+=== replace ===
+OLD: :hover
+NEW: .ember-active
+
+=== replace ===
+OLD: :hover
+NEW: .ember-active
+
+=== insert ===
+OLD: 
+NEW: 
+.cards:not(.ember-loop-on) .card-grid{transition:none;opacity:0}
+
+
+=== replace ===
+OLD: 4
+NEW: 5
+
+=== insert ===
+OLD: 
+NEW: 
+<script>
+// Sequential Ember Grid: the existing tile choreography, one card at a time.
+(()=>{
+ const group=document.querySelector(".cards"), owner=document.querySelector("#story");
+ const cards=[...group.querySelectorAll("li")];
+ const fine=matchMedia('(hover:hover) and (pointer:fine)'), reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ const dwell=3600, fade=420;
+ let index=0,timer=0,visible=false,running=false;
+ const eligible=()=>visible&&owner.classList.contains("motion-on")&&fine.matches&&!reduced.matches&&!document.hidden;
+ function stop(){clearTimeout(timer);timer=0;running=false;group.classList.remove('ember-loop-on');cards.forEach(c=>c.classList.remove('ember-active'));}
+ function activate(){if(!eligible()){stop();return;}cards[index].classList.add('ember-active');timer=setTimeout(()=>{
+   cards[index].classList.remove('ember-active');
+   // Complete the original exit fade before the next card starts.
+   timer=setTimeout(()=>{index=(index+1)%cards.length;activate();},fade);
+ },dwell);}
+ function sync(){if(!eligible()){if(running)stop();return;}if(running)return;running=true;group.classList.add('ember-loop-on');activate();}
+ new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;sync();},{threshold:0}).observe(group);
+ new MutationObserver(sync).observe(owner,{attributes:true,attributeFilter:['class']});
+ fine.addEventListener('change',sync);reduced.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);
+})();
+</script>
+

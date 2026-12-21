@@ -1,0 +1,1522 @@
+{
+  "generatedAt": "2026-12-21T07:42:28.383Z",
+  "checks": [
+    {
+      "name": "initial_both_groups_offscreen_static_expressive_owner",
+      "pass": true,
+      "detail": {
+        "fine": true,
+        "reduce": false,
+        "fgOwner": "feature-grid grid-motion",
+        "fgLoop": "bento",
+        "fgActive": 0,
+        "shiftOwner": "shift motion-on",
+        "shiftLoop": "shift-cards",
+        "shiftActive": 0,
+        "runningEmber": 0,
+        "fgGroups": 1,
+        "shiftGroups": 1,
+        "fgCards": 5,
+        "shiftCards": 4,
+        "fgTiles": [
+          16,
+          16,
+          16,
+          16,
+          16
+        ],
+        "shiftTiles": [
+          16,
+          16,
+          16,
+          16
+        ]
+      }
+    },
+    {
+      "name": "shift_loop_started_active_0",
+      "pass": true,
+      "detail": {
+        "owner": "shift motion-on",
+        "activeIdx": 0,
+        "activeCount": 1,
+        "tiles": 16,
+        "delays": [
+          "-0.9s",
+          "-2.7s",
+          "-1.4s",
+          "-3.1s",
+          "-2.5s",
+          "-0.3s",
+          "-1.15s",
+          "-2.1s",
+          "-0.6s",
+          "-2.9s",
+          "-1.9s",
+          "-0.1s",
+          "-2.2s",
+          "-0.8s",
+          "-3.3s",
+          "-1.65s"
+        ],
+        "peaks": [
+          "0.18",
+          "0.1",
+          "0.13",
+          "0.08",
+          "0.1",
+          "0.14",
+          "0.19",
+          "0.12",
+          "0.08",
+          "0.15",
+          "0.1",
+          "0.07",
+          "0.11",
+          "0.07",
+          "0.09",
+          "0.06"
+        ],
+        "animName": "ember-grid-tile",
+        "animDuration": "3.6s",
+        "animTiming": "ease-in-out",
+        "animIteration": "infinite",
+        "play": "running",
+        "primaryBg": "rgb(230, 106, 54)",
+        "thirdBg": "rgb(247, 183, 143)",
+        "tileBorder": "rgba(247, 183, 143, 0.075)",
+        "gridOpacity": "1",
+        "gridMask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 23%, rgba(0, 0, 0, 0.733) 46%, rgba(0, 0, 0, 0) 88%)",
+        "gridBg": "radial-gradient(at 8% 0px, rgba(230, 106, 54, 0.09), rgba(0, 0, 0, 0) 70%)",
+        "gridTransition": "opacity 0.42s cubic-bezier(0.22, 0.61, 0.36, 1)",
+        "gridTilesPosition": "absolute",
+        "gridTilesTop": "-19.4375px",
+        "gridHeight": "162px",
+        "gridTilesAspect": "1 / 1",
+        "gridTilesCols": "74px 74px 74px 74px",
+        "gridTilesRows": "74px 74px 74px 74px",
+        "cardBorder": "rgba(247, 183, 143, 0.314)",
+        "cardShadow": "rgba(0, 0, 0, 0.208) 0px 9px 24px 0px, rgba(247, 183, 143, 0.05) 0px 1px 0px 0px inset",
+        "inactiveOpacity": "0",
+        "running": 16,
+        "ariaHidden": "true",
+        "cardTag": "LI",
+        "cardTabIndex": -1,
+        "buttonsInside": 0,
+        "text": "UnderstandStart with your Brand DNA."
+      }
+    },
+    {
+      "name": "shift_tile_stagger_verbatim_16",
+      "pass": true,
+      "detail": {
+        "delays": [
+          "-0.9s",
+          "-2.7s",
+          "-1.4s",
+          "-3.1s",
+          "-2.5s",
+          "-0.3s",
+          "-1.15s",
+          "-2.1s",
+          "-0.6s",
+          "-2.9s",
+          "-1.9s",
+          "-0.1s",
+          "-2.2s",
+          "-0.8s",
+          "-3.3s",
+          "-1.65s"
+        ],
+        "peaks": [
+          "0.18",
+          "0.1",
+          "0.13",
+          "0.08",
+          "0.1",
+          "0.14",
+          "0.19",
+          "0.12",
+          "0.08",
+          "0.15",
+          "0.1",
+          "0.07",
+          "0.11",
+          "0.07",
+          "0.09",
+          "0.06"
+        ],
+        "anim": "ember-grid-tile",
+        "dur": "3.6s"
+      }
+    },
+    {
+      "name": "shift_skin_primary_third_and_existing_mask",
+      "pass": true,
+      "detail": {
+        "owner": "shift motion-on",
+        "activeIdx": 0,
+        "activeCount": 1,
+        "tiles": 16,
+        "delays": [
+          "-0.9s",
+          "-2.7s",
+          "-1.4s",
+          "-3.1s",
+          "-2.5s",
+          "-0.3s",
+          "-1.15s",
+          "-2.1s",
+          "-0.6s",
+          "-2.9s",
+          "-1.9s",
+          "-0.1s",
+          "-2.2s",
+          "-0.8s",
+          "-3.3s",
+          "-1.65s"
+        ],
+        "peaks": [
+          "0.18",
+          "0.1",
+          "0.13",
+          "0.08",
+          "0.1",
+          "0.14",
+          "0.19",
+          "0.12",
+          "0.08",
+          "0.15",
+          "0.1",
+          "0.07",
+          "0.11",
+          "0.07",
+          "0.09",
+          "0.06"
+        ],
+        "animName": "ember-grid-tile",
+        "animDuration": "3.6s",
+        "animTiming": "ease-in-out",
+        "animIteration": "infinite",
+        "play": "running",
+        "primaryBg": "rgb(230, 106, 54)",
+        "thirdBg": "rgb(247, 183, 143)",
+        "tileBorder": "rgba(247, 183, 143, 0.075)",
+        "gridOpacity": "1",
+        "gridMask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 23%, rgba(0, 0, 0, 0.733) 46%, rgba(0, 0, 0, 0) 88%)",
+        "gridBg": "radial-gradient(at 8% 0px, rgba(230, 106, 54, 0.09), rgba(0, 0, 0, 0) 70%)",
+        "gridTransition": "opacity 0.42s cubic-bezier(0.22, 0.61, 0.36, 1)",
+        "gridTilesPosition": "absolute",
+        "gridTilesTop": "-19.4375px",
+        "gridHeight": "162px",
+        "gridTilesAspect": "1 / 1",
+        "gridTilesCols": "74px 74px 74px 74px",
+        "gridTilesRows": "74px 74px 74px 74px",
+        "cardBorder": "rgba(247, 183, 143, 0.314)",
+        "cardShadow": "rgba(0, 0, 0, 0.208) 0px 9px 24px 0px, rgba(247, 183, 143, 0.05) 0px 1px 0px 0px inset",
+        "inactiveOpacity": "0",
+        "running": 16,
+        "ariaHidden": "true",
+        "cardTag": "LI",
+        "cardTabIndex": -1,
+        "buttonsInside": 0,
+        "text": "UnderstandStart with your Brand DNA."
+      }
+    },
+    {
+      "name": "shift_active_border_shadow_concept05",
+      "pass": true,
+      "detail": {
+        "border": "rgba(247, 183, 143, 0.314)",
+        "shadow": "rgba(0, 0, 0, 0.208) 0px 9px 24px 0px, rgba(247, 183, 143, 0.05) 0px 1px 0px 0px inset"
+      }
+    },
+    {
+      "name": "shift_card_semantics_unchanged",
+      "pass": true,
+      "detail": {
+        "owner": "shift motion-on",
+        "activeIdx": 0,
+        "activeCount": 1,
+        "tiles": 16,
+        "delays": [
+          "-0.9s",
+          "-2.7s",
+          "-1.4s",
+          "-3.1s",
+          "-2.5s",
+          "-0.3s",
+          "-1.15s",
+          "-2.1s",
+          "-0.6s",
+          "-2.9s",
+          "-1.9s",
+          "-0.1s",
+          "-2.2s",
+          "-0.8s",
+          "-3.3s",
+          "-1.65s"
+        ],
+        "peaks": [
+          "0.18",
+          "0.1",
+          "0.13",
+          "0.08",
+          "0.1",
+          "0.14",
+          "0.19",
+          "0.12",
+          "0.08",
+          "0.15",
+          "0.1",
+          "0.07",
+          "0.11",
+          "0.07",
+          "0.09",
+          "0.06"
+        ],
+        "animName": "ember-grid-tile",
+        "animDuration": "3.6s",
+        "animTiming": "ease-in-out",
+        "animIteration": "infinite",
+        "play": "running",
+        "primaryBg": "rgb(230, 106, 54)",
+        "thirdBg": "rgb(247, 183, 143)",
+        "tileBorder": "rgba(247, 183, 143, 0.075)",
+        "gridOpacity": "1",
+        "gridMask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 23%, rgba(0, 0, 0, 0.733) 46%, rgba(0, 0, 0, 0) 88%)",
+        "gridBg": "radial-gradient(at 8% 0px, rgba(230, 106, 54, 0.09), rgba(0, 0, 0, 0) 70%)",
+        "gridTransition": "opacity 0.42s cubic-bezier(0.22, 0.61, 0.36, 1)",
+        "gridTilesPosition": "absolute",
+        "gridTilesTop": "-19.4375px",
+        "gridHeight": "162px",
+        "gridTilesAspect": "1 / 1",
+        "gridTilesCols": "74px 74px 74px 74px",
+        "gridTilesRows": "74px 74px 74px 74px",
+        "cardBorder": "rgba(247, 183, 143, 0.314)",
+        "cardShadow": "rgba(0, 0, 0, 0.208) 0px 9px 24px 0px, rgba(247, 183, 143, 0.05) 0px 1px 0px 0px inset",
+        "inactiveOpacity": "0",
+        "running": 16,
+        "ariaHidden": "true",
+        "cardTag": "LI",
+        "cardTabIndex": -1,
+        "buttonsInside": 0,
+        "text": "UnderstandStart with your Brand DNA."
+      }
+    },
+    {
+      "name": "shift_hover_inactive_no_second_active",
+      "pass": true,
+      "detail": {
+        "hoveredMatches": true,
+        "active": [
+          0
+        ],
+        "hoveredBorder": "rgba(255, 255, 255, 0.13)",
+        "hoveredOpacity": "0",
+        "hoveredTilePlay": "paused",
+        "running": 16
+      }
+    },
+    {
+      "name": "shift_real_handoff_dwell_fade_no_overlap",
+      "pass": true,
+      "detail": {
+        "shiftDwell": 3602.2999999998137,
+        "shiftFade": 418.3999999994412,
+        "shiftFadeStart": {
+          "t": 5184.700000000186,
+          "reason": "class",
+          "active": [],
+          "runningTiles": 0,
+          "loop": true,
+          "opacities": [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "shiftNext": {
+          "t": 5603.0999999996275,
+          "reason": "class,class,class,class",
+          "active": [
+            1
+          ],
+          "runningTiles": 16,
+          "loop": true,
+          "opacities": [
+            "0.00259423",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "shiftPrevOpacityAtNext": 0.00259423
+      }
+    },
+    {
+      "name": "feature_grid_loop_started_active_0",
+      "pass": true,
+      "detail": {
+        "owner": "feature-grid grid-motion",
+        "loop": "bento ember-loop-on",
+        "activeIdx": 0,
+        "activeCount": 1,
+        "tiles": 16,
+        "delays": [
+          "-0.9s",
+          "-2.7s",
+          "-1.4s",
+          "-3.1s",
+          "-2.5s",
+          "-0.3s",
+          "-1.15s",
+          "-2.1s",
+          "-0.6s",
+          "-2.9s",
+          "-1.9s",
+          "-0.1s",
+          "-2.2s",
+          "-0.8s",
+          "-3.3s",
+          "-1.65s"
+        ],
+        "peaks": [
+          "0.18",
+          "0.1",
+          "0.13",
+          "0.08",
+          "0.1",
+          "0.14",
+          "0.19",
+          "0.12",
+          "0.08",
+          "0.15",
+          "0.1",
+          "0.07",
+          "0.11",
+          "0.07",
+          "0.09",
+          "0.06"
+        ],
+        "animName": "ember-grid-tile",
+        "animDuration": "3.6s",
+        "animTiming": "ease-in-out",
+        "animIteration": "infinite",
+        "play": "running",
+        "primaryBg": "rgb(230, 106, 54)",
+        "thirdBg": "rgb(247, 183, 143)",
+        "tileBorderRight": "rgba(230, 106, 54, 0.137)",
+        "tileBorderBottom": "rgba(230, 106, 54, 0.137)",
+        "gridOpacity": "1",
+        "gridMask": "linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0.733) 65%, rgba(0, 0, 0, 0))",
+        "gridBg": "radial-gradient(at 8% 0px, rgba(230, 106, 54, 0.14), rgba(0, 0, 0, 0) 70%)",
+        "gridTransition": "opacity 0.42s cubic-bezier(0.22, 0.61, 0.36, 1)",
+        "gridPosition": "absolute",
+        "gridInset": "0px,0px,0px,0px",
+        "gridZIndex": "-1",
+        "gridRadius": "22px",
+        "gridPointerEvents": "none",
+        "gridTilesCols": "86.8281px 86.8281px 86.8281px 86.8438px",
+        "gridTilesRows": "74.7344px 74.7344px 74.7344px 74.75px",
+        "cardRadius": "22px",
+        "cardBorder": "rgba(230, 106, 54, 0.4)",
+        "cardShadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px",
+        "inactiveOpacity": "0",
+        "inactiveTilePlay": "paused",
+        "running": 16,
+        "ariaHidden": "true",
+        "cardTag": "ARTICLE",
+        "cardTabIndex": -1,
+        "buttonsInside": 0,
+        "cardCount": 5,
+        "tokens": {
+          "card": "#fdfbf8",
+          "edge": "#d9d2ca",
+          "blank": "#f9f6f2",
+          "copper": "#f1c5aa",
+          "glow": "#f7b78f55",
+          "stone": "#e8e1da"
+        },
+        "order": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05"
+        ]
+      }
+    },
+    {
+      "name": "feature_grid_tile_stagger_verbatim_16",
+      "pass": true,
+      "detail": {
+        "delays": [
+          "-0.9s",
+          "-2.7s",
+          "-1.4s",
+          "-3.1s",
+          "-2.5s",
+          "-0.3s",
+          "-1.15s",
+          "-2.1s",
+          "-0.6s",
+          "-2.9s",
+          "-1.9s",
+          "-0.1s",
+          "-2.2s",
+          "-0.8s",
+          "-3.3s",
+          "-1.65s"
+        ],
+        "peaks": [
+          "0.18",
+          "0.1",
+          "0.13",
+          "0.08",
+          "0.1",
+          "0.14",
+          "0.19",
+          "0.12",
+          "0.08",
+          "0.15",
+          "0.1",
+          "0.07",
+          "0.11",
+          "0.07",
+          "0.09",
+          "0.06"
+        ],
+        "anim": "ember-grid-tile"
+      }
+    },
+    {
+      "name": "feature_grid_skin_concept02",
+      "pass": true,
+      "detail": {
+        "owner": "feature-grid grid-motion",
+        "loop": "bento ember-loop-on",
+        "activeIdx": 0,
+        "activeCount": 1,
+        "tiles": 16,
+        "delays": [
+          "-0.9s",
+          "-2.7s",
+          "-1.4s",
+          "-3.1s",
+          "-2.5s",
+          "-0.3s",
+          "-1.15s",
+          "-2.1s",
+          "-0.6s",
+          "-2.9s",
+          "-1.9s",
+          "-0.1s",
+          "-2.2s",
+          "-0.8s",
+          "-3.3s",
+          "-1.65s"
+        ],
+        "peaks": [
+          "0.18",
+          "0.1",
+          "0.13",
+          "0.08",
+          "0.1",
+          "0.14",
+          "0.19",
+          "0.12",
+          "0.08",
+          "0.15",
+          "0.1",
+          "0.07",
+          "0.11",
+          "0.07",
+          "0.09",
+          "0.06"
+        ],
+        "animName": "ember-grid-tile",
+        "animDuration": "3.6s",
+        "animTiming": "ease-in-out",
+        "animIteration": "infinite",
+        "play": "running",
+        "primaryBg": "rgb(230, 106, 54)",
+        "thirdBg": "rgb(247, 183, 143)",
+        "tileBorderRight": "rgba(230, 106, 54, 0.137)",
+        "tileBorderBottom": "rgba(230, 106, 54, 0.137)",
+        "gridOpacity": "1",
+        "gridMask": "linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0.733) 65%, rgba(0, 0, 0, 0))",
+        "gridBg": "radial-gradient(at 8% 0px, rgba(230, 106, 54, 0.14), rgba(0, 0, 0, 0) 70%)",
+        "gridTransition": "opacity 0.42s cubic-bezier(0.22, 0.61, 0.36, 1)",
+        "gridPosition": "absolute",
+        "gridInset": "0px,0px,0px,0px",
+        "gridZIndex": "-1",
+        "gridRadius": "22px",
+        "gridPointerEvents": "none",
+        "gridTilesCols": "86.8281px 86.8281px 86.8281px 86.8438px",
+        "gridTilesRows": "74.7344px 74.7344px 74.7344px 74.75px",
+        "cardRadius": "22px",
+        "cardBorder": "rgba(230, 106, 54, 0.4)",
+        "cardShadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px",
+        "inactiveOpacity": "0",
+        "inactiveTilePlay": "paused",
+        "running": 16,
+        "ariaHidden": "true",
+        "cardTag": "ARTICLE",
+        "cardTabIndex": -1,
+        "buttonsInside": 0,
+        "cardCount": 5,
+        "tokens": {
+          "card": "#fdfbf8",
+          "edge": "#d9d2ca",
+          "blank": "#f9f6f2",
+          "copper": "#f1c5aa",
+          "glow": "#f7b78f55",
+          "stone": "#e8e1da"
+        },
+        "order": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05"
+        ]
+      }
+    },
+    {
+      "name": "feature_grid_active_border_shadow_concept02",
+      "pass": true,
+      "detail": {
+        "border": "rgba(230, 106, 54, 0.4)",
+        "shadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px"
+      }
+    },
+    {
+      "name": "feature_grid_tokens_order_semantics",
+      "pass": true,
+      "detail": {
+        "owner": "feature-grid grid-motion",
+        "loop": "bento ember-loop-on",
+        "activeIdx": 0,
+        "activeCount": 1,
+        "tiles": 16,
+        "delays": [
+          "-0.9s",
+          "-2.7s",
+          "-1.4s",
+          "-3.1s",
+          "-2.5s",
+          "-0.3s",
+          "-1.15s",
+          "-2.1s",
+          "-0.6s",
+          "-2.9s",
+          "-1.9s",
+          "-0.1s",
+          "-2.2s",
+          "-0.8s",
+          "-3.3s",
+          "-1.65s"
+        ],
+        "peaks": [
+          "0.18",
+          "0.1",
+          "0.13",
+          "0.08",
+          "0.1",
+          "0.14",
+          "0.19",
+          "0.12",
+          "0.08",
+          "0.15",
+          "0.1",
+          "0.07",
+          "0.11",
+          "0.07",
+          "0.09",
+          "0.06"
+        ],
+        "animName": "ember-grid-tile",
+        "animDuration": "3.6s",
+        "animTiming": "ease-in-out",
+        "animIteration": "infinite",
+        "play": "running",
+        "primaryBg": "rgb(230, 106, 54)",
+        "thirdBg": "rgb(247, 183, 143)",
+        "tileBorderRight": "rgba(230, 106, 54, 0.137)",
+        "tileBorderBottom": "rgba(230, 106, 54, 0.137)",
+        "gridOpacity": "1",
+        "gridMask": "linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0.733) 65%, rgba(0, 0, 0, 0))",
+        "gridBg": "radial-gradient(at 8% 0px, rgba(230, 106, 54, 0.14), rgba(0, 0, 0, 0) 70%)",
+        "gridTransition": "opacity 0.42s cubic-bezier(0.22, 0.61, 0.36, 1)",
+        "gridPosition": "absolute",
+        "gridInset": "0px,0px,0px,0px",
+        "gridZIndex": "-1",
+        "gridRadius": "22px",
+        "gridPointerEvents": "none",
+        "gridTilesCols": "86.8281px 86.8281px 86.8281px 86.8438px",
+        "gridTilesRows": "74.7344px 74.7344px 74.7344px 74.75px",
+        "cardRadius": "22px",
+        "cardBorder": "rgba(230, 106, 54, 0.4)",
+        "cardShadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px",
+        "inactiveOpacity": "0",
+        "inactiveTilePlay": "paused",
+        "running": 16,
+        "ariaHidden": "true",
+        "cardTag": "ARTICLE",
+        "cardTabIndex": -1,
+        "buttonsInside": 0,
+        "cardCount": 5,
+        "tokens": {
+          "card": "#fdfbf8",
+          "edge": "#d9d2ca",
+          "blank": "#f9f6f2",
+          "copper": "#f1c5aa",
+          "glow": "#f7b78f55",
+          "stone": "#e8e1da"
+        },
+        "order": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05"
+        ]
+      }
+    },
+    {
+      "name": "feature_grid_hover_inactive_no_second_active",
+      "pass": true,
+      "detail": {
+        "hoveredMatches": true,
+        "active": [
+          0
+        ],
+        "hoveredBorder": "color(srgb 0.85098 0.823529 0.792157 / 0.75)",
+        "hoveredOpacity": "0",
+        "hoveredTilePlay": "paused",
+        "running": 16
+      }
+    },
+    {
+      "name": "feature_grid_real_handoff_dwell_fade_no_overlap",
+      "pass": true,
+      "detail": {
+        "fgDwell": 3599.2999999998137,
+        "fgFade": 419.79999999981374,
+        "fgFadeStart": {
+          "t": 9326.700000000186,
+          "reason": "class",
+          "active": [],
+          "runningTiles": 0,
+          "loop": true,
+          "opacities": [
+            "1",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "fgNext": {
+          "t": 9746.5,
+          "reason": "class,class,class,class,class",
+          "active": [
+            1
+          ],
+          "runningTiles": 16,
+          "loop": true,
+          "opacities": [
+            "0.00564734",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        },
+        "fgPrevOpacityAtNext": 0.00564734
+      }
+    },
+    {
+      "name": "theme_dark_preserves_sequence_no_duplicate",
+      "pass": true,
+      "detail": {
+        "themeBefore": {
+          "activeIdx": 1,
+          "running": 16
+        },
+        "themeAfter": {
+          "activeIdx": 1,
+          "activeCount": 1,
+          "loop": true,
+          "owner": "feature-grid grid-motion",
+          "tokens": {
+            "card": "#292625",
+            "edge": "#514944",
+            "blank": "#242322",
+            "copper": "#5a392d",
+            "glow": "#e66a3626",
+            "stone": "#39332f"
+          },
+          "blankBg": "rgb(36, 35, 34)",
+          "blankBorder": "rgb(81, 73, 68)",
+          "running": 16
+        }
+      }
+    },
+    {
+      "name": "shared_keyboard_pause_stops_both_sequences_immediately",
+      "pass": true,
+      "detail": {
+        "toggleReady": true,
+        "paused": {
+          "rootPaused": "true",
+          "btnPressed": "true",
+          "btnText": "Resume motion",
+          "fgOwner": "feature-grid",
+          "fgLoop": false,
+          "fgActive": 0,
+          "fgGridOpacity": "0",
+          "fgTilePlay": "paused",
+          "shiftOwner": "shift",
+          "shiftLoop": false,
+          "shiftActive": 0,
+          "running": 0
+        }
+      }
+    },
+    {
+      "name": "shared_keyboard_resume_retains_feature_grid_index",
+      "pass": true,
+      "detail": {
+        "pausedStill": {
+          "active": 0,
+          "running": 0,
+          "paused": "true"
+        },
+        "resumed": {
+          "rootPaused": null,
+          "btnPressed": "false",
+          "btnText": "Pause motion",
+          "fgOwner": "feature-grid grid-motion",
+          "fgLoop": true,
+          "activeIdx": 1,
+          "activeCount": 1,
+          "running": 16
+        },
+        "prePauseIndex": 1
+      }
+    },
+    {
+      "name": "mode_off_stops_and_resumes_retained_index",
+      "pass": true,
+      "detail": {
+        "state": {
+          "fgOwner": "feature-grid",
+          "fgLoop": false,
+          "fgActive": 0,
+          "fgGridOpacity": "0",
+          "fgGridDisplay": "none",
+          "fgGridTransition": "0s",
+          "fgTileName": "none",
+          "fgTilePlay": "running",
+          "shiftOwner": "shift",
+          "shiftLoop": false,
+          "shiftActive": 0,
+          "running": 0
+        },
+        "after": {
+          "fgOwner": "feature-grid grid-motion",
+          "fgLoop": true,
+          "activeIdx": 1,
+          "activeCount": 1,
+          "running": 16
+        },
+        "currentFgIndex": 1
+      }
+    },
+    {
+      "name": "mode_off_css_grid_none_animation_none",
+      "pass": true,
+      "detail": {
+        "fgOwner": "feature-grid",
+        "fgLoop": false,
+        "fgActive": 0,
+        "fgGridOpacity": "0",
+        "fgGridDisplay": "none",
+        "fgGridTransition": "0s",
+        "fgTileName": "none",
+        "fgTilePlay": "running",
+        "shiftOwner": "shift",
+        "shiftLoop": false,
+        "shiftActive": 0,
+        "running": 0
+      }
+    },
+    {
+      "name": "mode_quiet_stops_and_resumes_retained_index",
+      "pass": true,
+      "detail": {
+        "state": {
+          "fgOwner": "feature-grid",
+          "fgLoop": false,
+          "fgActive": 0,
+          "fgGridOpacity": "0",
+          "fgGridDisplay": "block",
+          "fgGridTransition": "0s",
+          "fgTileName": "ember-grid-tile",
+          "fgTilePlay": "paused",
+          "shiftOwner": "shift",
+          "shiftLoop": false,
+          "shiftActive": 0,
+          "running": 0
+        },
+        "after": {
+          "fgOwner": "feature-grid grid-motion",
+          "fgLoop": true,
+          "activeIdx": 1,
+          "activeCount": 1,
+          "running": 16
+        },
+        "currentFgIndex": 1
+      }
+    },
+    {
+      "name": "mode_quiet_hides_unsolicited_decoration_immediately",
+      "pass": true,
+      "detail": {
+        "fgOwner": "feature-grid",
+        "fgLoop": false,
+        "fgActive": 0,
+        "fgGridOpacity": "0",
+        "fgGridDisplay": "block",
+        "fgGridTransition": "0s",
+        "fgTileName": "ember-grid-tile",
+        "fgTilePlay": "paused",
+        "shiftOwner": "shift",
+        "shiftLoop": false,
+        "shiftActive": 0,
+        "running": 0
+      }
+    },
+    {
+      "name": "mode_paused_attr_stops_and_resumes_retained_index",
+      "pass": true,
+      "detail": {
+        "state": {
+          "fgOwner": "feature-grid",
+          "fgLoop": false,
+          "fgActive": 0,
+          "fgGridOpacity": "0",
+          "fgGridDisplay": "block",
+          "fgGridTransition": "0s",
+          "fgTileName": "ember-grid-tile",
+          "fgTilePlay": "paused",
+          "shiftOwner": "shift",
+          "shiftLoop": false,
+          "shiftActive": 0,
+          "running": 0
+        },
+        "after": {
+          "fgOwner": "feature-grid grid-motion",
+          "fgLoop": true,
+          "activeIdx": 1,
+          "activeCount": 1,
+          "running": 16
+        },
+        "currentFgIndex": 1
+      }
+    },
+    {
+      "name": "mode_paused_attr_hides_immediately",
+      "pass": true,
+      "detail": {
+        "fgOwner": "feature-grid",
+        "fgLoop": false,
+        "fgActive": 0,
+        "fgGridOpacity": "0",
+        "fgGridDisplay": "block",
+        "fgGridTransition": "0s",
+        "fgTileName": "ember-grid-tile",
+        "fgTilePlay": "paused",
+        "shiftOwner": "shift",
+        "shiftLoop": false,
+        "shiftActive": 0,
+        "running": 0
+      }
+    },
+    {
+      "name": "mode_reduced_static_and_release_resumes_retained",
+      "pass": true,
+      "detail": {
+        "reducedState": {
+          "fgOwner": "feature-grid",
+          "fgLoop": false,
+          "fgActive": 0,
+          "display": "none",
+          "tileName": "none",
+          "running": 0
+        },
+        "reducedAfter": {
+          "loop": true,
+          "activeIdx": 1,
+          "activeCount": 1,
+          "running": 16
+        },
+        "currentFgIndex": 1
+      }
+    },
+    {
+      "name": "mode_hidden_document_stops_and_resumes_retained",
+      "pass": true,
+      "detail": {
+        "hiddenState": {
+          "fgOwner": "feature-grid",
+          "fgLoop": false,
+          "fgActive": 0,
+          "shiftOwner": "shift",
+          "shiftLoop": false,
+          "shiftActive": 0,
+          "running": 0
+        },
+        "hiddenAfter": {
+          "loop": true,
+          "activeIdx": 1,
+          "activeCount": 1,
+          "running": 16
+        },
+        "currentFgIndex": 1
+      }
+    },
+    {
+      "name": "offscreen_both_groups_stop_no_running_tiles",
+      "pass": true,
+      "detail": {
+        "fgOwner": "feature-grid grid-motion",
+        "fgLoop": false,
+        "fgActive": 0,
+        "shiftOwner": "shift motion-on",
+        "shiftLoop": false,
+        "shiftActive": 0,
+        "running": 0,
+        "anyEmberPlay": 0
+      }
+    },
+    {
+      "name": "offscreen_retained_shift_reentry_restarts_index",
+      "pass": true,
+      "detail": {
+        "offscreenIdle": {
+          "running": 0,
+          "active": 0
+        },
+        "shiftReentry": true,
+        "shiftAfterReentry": {
+          "activeIdx": 1,
+          "activeCount": 1,
+          "running": 16
+        },
+        "shiftRetainedIndex": 1
+      }
+    },
+    {
+      "name": "narrow_fine_pointer_desktop_animates",
+      "pass": true,
+      "detail": {
+        "fine": true,
+        "loop": true,
+        "active": 1,
+        "running": 16
+      }
+    },
+    {
+      "name": "no_console_or_runtime_errors_fine_run",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "coarse_desktop_static_both_groups_no_tiles_no_timers_advance",
+      "pass": true,
+      "detail": {
+        "coarseShift": {
+          "fine": false,
+          "coarse": true,
+          "owner": "shift motion-on",
+          "loop": false,
+          "active": 0,
+          "running": 0,
+          "anyPlaying": 0,
+          "gridOpacity": "0"
+        },
+        "coarseFg": {
+          "owner": "feature-grid grid-motion",
+          "loop": false,
+          "active": 0,
+          "running": 0,
+          "anyPlaying": 0,
+          "gridOpacity": "0"
+        },
+        "coarseStill": {
+          "active": 0,
+          "running": 0
+        }
+      }
+    }
+  ],
+  "details": {
+    "initial": {
+      "fine": true,
+      "reduce": false,
+      "fgOwner": "feature-grid grid-motion",
+      "fgLoop": "bento",
+      "fgActive": 0,
+      "shiftOwner": "shift motion-on",
+      "shiftLoop": "shift-cards",
+      "shiftActive": 0,
+      "runningEmber": 0,
+      "fgGroups": 1,
+      "shiftGroups": 1,
+      "fgCards": 5,
+      "shiftCards": 4,
+      "fgTiles": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "shiftTiles": [
+        16,
+        16,
+        16,
+        16
+      ]
+    },
+    "shiftSkin": {
+      "owner": "shift motion-on",
+      "activeIdx": 0,
+      "activeCount": 1,
+      "tiles": 16,
+      "delays": [
+        "-0.9s",
+        "-2.7s",
+        "-1.4s",
+        "-3.1s",
+        "-2.5s",
+        "-0.3s",
+        "-1.15s",
+        "-2.1s",
+        "-0.6s",
+        "-2.9s",
+        "-1.9s",
+        "-0.1s",
+        "-2.2s",
+        "-0.8s",
+        "-3.3s",
+        "-1.65s"
+      ],
+      "peaks": [
+        "0.18",
+        "0.1",
+        "0.13",
+        "0.08",
+        "0.1",
+        "0.14",
+        "0.19",
+        "0.12",
+        "0.08",
+        "0.15",
+        "0.1",
+        "0.07",
+        "0.11",
+        "0.07",
+        "0.09",
+        "0.06"
+      ],
+      "animName": "ember-grid-tile",
+      "animDuration": "3.6s",
+      "animTiming": "ease-in-out",
+      "animIteration": "infinite",
+      "play": "running",
+      "primaryBg": "rgb(230, 106, 54)",
+      "thirdBg": "rgb(247, 183, 143)",
+      "tileBorder": "rgba(247, 183, 143, 0.075)",
+      "gridOpacity": "1",
+      "gridMask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 23%, rgba(0, 0, 0, 0.733) 46%, rgba(0, 0, 0, 0) 88%)",
+      "gridBg": "radial-gradient(at 8% 0px, rgba(230, 106, 54, 0.09), rgba(0, 0, 0, 0) 70%)",
+      "gridTransition": "opacity 0.42s cubic-bezier(0.22, 0.61, 0.36, 1)",
+      "gridTilesPosition": "absolute",
+      "gridTilesTop": "-19.4375px",
+      "gridHeight": "162px",
+      "gridTilesAspect": "1 / 1",
+      "gridTilesCols": "74px 74px 74px 74px",
+      "gridTilesRows": "74px 74px 74px 74px",
+      "cardBorder": "rgba(247, 183, 143, 0.314)",
+      "cardShadow": "rgba(0, 0, 0, 0.208) 0px 9px 24px 0px, rgba(247, 183, 143, 0.05) 0px 1px 0px 0px inset",
+      "inactiveOpacity": "0",
+      "running": 16,
+      "ariaHidden": "true",
+      "cardTag": "LI",
+      "cardTabIndex": -1,
+      "buttonsInside": 0,
+      "text": "UnderstandStart with your Brand DNA."
+    },
+    "shiftHover": {
+      "hoveredMatches": true,
+      "active": [
+        0
+      ],
+      "hoveredBorder": "rgba(255, 255, 255, 0.13)",
+      "hoveredOpacity": "0",
+      "hoveredTilePlay": "paused",
+      "running": 16
+    },
+    "shiftLog": [
+      {
+        "t": 1539,
+        "reason": "init",
+        "active": [],
+        "runningTiles": 0,
+        "loop": false,
+        "opacities": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "t": 1582.4000000003725,
+        "reason": "class,class,class,class,class",
+        "active": [
+          0
+        ],
+        "runningTiles": 16,
+        "loop": true,
+        "opacities": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "t": 5184.700000000186,
+        "reason": "class",
+        "active": [],
+        "runningTiles": 0,
+        "loop": true,
+        "opacities": [
+          "1",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "t": 5603.0999999996275,
+        "reason": "class,class,class,class",
+        "active": [
+          1
+        ],
+        "runningTiles": 16,
+        "loop": true,
+        "opacities": [
+          "0.00259423",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "fgSkin": {
+      "owner": "feature-grid grid-motion",
+      "loop": "bento ember-loop-on",
+      "activeIdx": 0,
+      "activeCount": 1,
+      "tiles": 16,
+      "delays": [
+        "-0.9s",
+        "-2.7s",
+        "-1.4s",
+        "-3.1s",
+        "-2.5s",
+        "-0.3s",
+        "-1.15s",
+        "-2.1s",
+        "-0.6s",
+        "-2.9s",
+        "-1.9s",
+        "-0.1s",
+        "-2.2s",
+        "-0.8s",
+        "-3.3s",
+        "-1.65s"
+      ],
+      "peaks": [
+        "0.18",
+        "0.1",
+        "0.13",
+        "0.08",
+        "0.1",
+        "0.14",
+        "0.19",
+        "0.12",
+        "0.08",
+        "0.15",
+        "0.1",
+        "0.07",
+        "0.11",
+        "0.07",
+        "0.09",
+        "0.06"
+      ],
+      "animName": "ember-grid-tile",
+      "animDuration": "3.6s",
+      "animTiming": "ease-in-out",
+      "animIteration": "infinite",
+      "play": "running",
+      "primaryBg": "rgb(230, 106, 54)",
+      "thirdBg": "rgb(247, 183, 143)",
+      "tileBorderRight": "rgba(230, 106, 54, 0.137)",
+      "tileBorderBottom": "rgba(230, 106, 54, 0.137)",
+      "gridOpacity": "1",
+      "gridMask": "linear-gradient(rgb(0, 0, 0), rgba(0, 0, 0, 0.733) 65%, rgba(0, 0, 0, 0))",
+      "gridBg": "radial-gradient(at 8% 0px, rgba(230, 106, 54, 0.14), rgba(0, 0, 0, 0) 70%)",
+      "gridTransition": "opacity 0.42s cubic-bezier(0.22, 0.61, 0.36, 1)",
+      "gridPosition": "absolute",
+      "gridInset": "0px,0px,0px,0px",
+      "gridZIndex": "-1",
+      "gridRadius": "22px",
+      "gridPointerEvents": "none",
+      "gridTilesCols": "86.8281px 86.8281px 86.8281px 86.8438px",
+      "gridTilesRows": "74.7344px 74.7344px 74.7344px 74.75px",
+      "cardRadius": "22px",
+      "cardBorder": "rgba(230, 106, 54, 0.4)",
+      "cardShadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px",
+      "inactiveOpacity": "0",
+      "inactiveTilePlay": "paused",
+      "running": 16,
+      "ariaHidden": "true",
+      "cardTag": "ARTICLE",
+      "cardTabIndex": -1,
+      "buttonsInside": 0,
+      "cardCount": 5,
+      "tokens": {
+        "card": "#fdfbf8",
+        "edge": "#d9d2ca",
+        "blank": "#f9f6f2",
+        "copper": "#f1c5aa",
+        "glow": "#f7b78f55",
+        "stone": "#e8e1da"
+      },
+      "order": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05"
+      ]
+    },
+    "fgHover": {
+      "hoveredMatches": true,
+      "active": [
+        0
+      ],
+      "hoveredBorder": "color(srgb 0.85098 0.823529 0.792157 / 0.75)",
+      "hoveredOpacity": "0",
+      "hoveredTilePlay": "paused",
+      "running": 16
+    },
+    "fgLog": [
+      {
+        "t": 5652.9000000003725,
+        "reason": "init",
+        "active": [],
+        "runningTiles": 0,
+        "loop": false,
+        "opacities": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "t": 5727.4000000003725,
+        "reason": "class,class,class,class,class,class",
+        "active": [
+          0
+        ],
+        "runningTiles": 16,
+        "loop": true,
+        "opacities": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "t": 9326.700000000186,
+        "reason": "class",
+        "active": [],
+        "runningTiles": 0,
+        "loop": true,
+        "opacities": [
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      },
+      {
+        "t": 9746.5,
+        "reason": "class,class,class,class,class",
+        "active": [
+          1
+        ],
+        "runningTiles": 16,
+        "loop": true,
+        "opacities": [
+          "0.00564734",
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    ],
+    "theme": {
+      "themeBefore": {
+        "activeIdx": 1,
+        "running": 16
+      },
+      "themeAfter": {
+        "activeIdx": 1,
+        "activeCount": 1,
+        "loop": true,
+        "owner": "feature-grid grid-motion",
+        "tokens": {
+          "card": "#292625",
+          "edge": "#514944",
+          "blank": "#242322",
+          "copper": "#5a392d",
+          "glow": "#e66a3626",
+          "stone": "#39332f"
+        },
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "running": 16
+      }
+    },
+    "paused": {
+      "rootPaused": "true",
+      "btnPressed": "true",
+      "btnText": "Resume motion",
+      "fgOwner": "feature-grid",
+      "fgLoop": false,
+      "fgActive": 0,
+      "fgGridOpacity": "0",
+      "fgTilePlay": "paused",
+      "shiftOwner": "shift",
+      "shiftLoop": false,
+      "shiftActive": 0,
+      "running": 0
+    },
+    "resumed": {
+      "rootPaused": null,
+      "btnPressed": "false",
+      "btnText": "Pause motion",
+      "fgOwner": "feature-grid grid-motion",
+      "fgLoop": true,
+      "activeIdx": 1,
+      "activeCount": 1,
+      "running": 16
+    },
+    "reduced": {
+      "reducedState": {
+        "fgOwner": "feature-grid",
+        "fgLoop": false,
+        "fgActive": 0,
+        "display": "none",
+        "tileName": "none",
+        "running": 0
+      },
+      "reducedAfter": {
+        "loop": true,
+        "activeIdx": 1,
+        "activeCount": 1,
+        "running": 16
+      }
+    },
+    "hidden": {
+      "hiddenState": {
+        "fgOwner": "feature-grid",
+        "fgLoop": false,
+        "fgActive": 0,
+        "shiftOwner": "shift",
+        "shiftLoop": false,
+        "shiftActive": 0,
+        "running": 0
+      },
+      "hiddenAfter": {
+        "loop": true,
+        "activeIdx": 1,
+        "activeCount": 1,
+        "running": 16
+      }
+    },
+    "offscreen": {
+      "fgOwner": "feature-grid grid-motion",
+      "fgLoop": false,
+      "fgActive": 0,
+      "shiftOwner": "shift motion-on",
+      "shiftLoop": false,
+      "shiftActive": 0,
+      "running": 0,
+      "anyEmberPlay": 0
+    },
+    "narrowFine": {
+      "narrowFine": true,
+      "narrowFineState": {
+        "fine": true,
+        "loop": true,
+        "active": 1,
+        "running": 16
+      }
+    },
+    "errors": [],
+    "coarse": {
+      "coarseShift": {
+        "fine": false,
+        "coarse": true,
+        "owner": "shift motion-on",
+        "loop": false,
+        "active": 0,
+        "running": 0,
+        "anyPlaying": 0,
+        "gridOpacity": "0"
+      },
+      "coarseFg": {
+        "owner": "feature-grid grid-motion",
+        "loop": false,
+        "active": 0,
+        "running": 0,
+        "anyPlaying": 0,
+        "gridOpacity": "0"
+      },
+      "coarseStill": {
+        "active": 0,
+        "running": 0
+      }
+    }
+  },
+  "passed": 31,
+  "failed": 0,
+  "pass": true
+}

@@ -1,0 +1,3 @@
+PASS payload_cold_single_core_requests
+PASS payload_resource_timing_recorded
+SUMMARY 2 checks, failed: [] fatal: none

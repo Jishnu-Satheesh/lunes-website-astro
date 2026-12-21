@@ -1,0 +1,12 @@
+Expected changed tracked files:
+  M src/components/sections/TheShift.astro — opt-in Shift Ember Grid group and shared controller
+  M src/components/ui/CapabilityCard.astro — shared EMBER_TILE_STAGGER/SCSS skin + activation-only ember-active state
+  M src/lib/motion/ember-grid.ts — shared Sequential Ember Grid controller and lifecycle
+  M src/styles/abstracts/_index.scss — forward shared Ember Grid SCSS primitive
+  M src/pages/index.astro — compose FeatureGrid after HowItWorks before MascotJourney
+  M src/lib/mascot/mascot-journey-controller.ts — sixth destination phases, clipping, hop, pointer lean, resize invalidation
+Expected new production files:
+  A src/components/sections/FeatureGrid.astro — approved Concept 02 Ember Bento section and adapter init
+  A src/lib/mascot/feature-grid-adapter.ts — narrow Feature Grid geometry/pointer-attention host bridge
+  A src/styles/abstracts/_ember-grid.scss — shared tile field/stagger/keyframes primitive
+All other baseline files unchanged (verified against baseline-source-public.sha256).

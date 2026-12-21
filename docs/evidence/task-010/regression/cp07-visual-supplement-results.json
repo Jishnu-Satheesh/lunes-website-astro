@@ -1,0 +1,132 @@
+{
+  "checks": {
+    "visual_desktop_dark_fill_static_partials": {
+      "pass": true,
+      "detail": {
+        "darkMid": {
+          "y": 6438,
+          "theme": "dark",
+          "phase": "guide-idle",
+          "gd": 1,
+          "gq": 1,
+          "hop": "settled",
+          "howState": "playing",
+          "howScenario": 1,
+          "howStep": 0,
+          "howPlaying": "true",
+          "completed": "false",
+          "progress": 0.14533,
+          "selected": [
+            "false",
+            "true",
+            "false"
+          ],
+          "canvases": 1,
+          "buffer": "137x137",
+          "stageW": 137.07,
+          "ground": 482.66,
+          "selTop": 482.66,
+          "scrollW": 1440
+        },
+        "darkStatic": {
+          "y": 6438,
+          "theme": "dark",
+          "phase": "guide-idle",
+          "gd": 1,
+          "gq": 1,
+          "hop": "settled",
+          "howState": "paused",
+          "howScenario": 1,
+          "howStep": 1,
+          "howPlaying": "false",
+          "completed": "false",
+          "progress": 0.34843,
+          "selected": [
+            "false",
+            "true",
+            "false"
+          ],
+          "canvases": 1,
+          "buffer": "137x137",
+          "stageW": 137.07,
+          "ground": 482.66,
+          "selTop": 482.66,
+          "scrollW": 1440
+        },
+        "darkDep": {
+          "phase": "guide-departure",
+          "gd": 0.4972,
+          "stageW": 157.05
+        },
+        "darkRev": {
+          "phase": "guide-reveal",
+          "gq": 0.5758,
+          "stageW": 137.07
+        }
+      }
+    },
+    "visual_mobile_complete_light_and_dark": {
+      "pass": true,
+      "detail": {
+        "mCompleteLight": {
+          "y": 6733,
+          "theme": "light",
+          "phase": "feature-grid-hidden",
+          "gd": 1,
+          "gq": 1,
+          "hop": "suppressed",
+          "howState": "complete",
+          "howScenario": 0,
+          "howStep": 2,
+          "howPlaying": "false",
+          "completed": "true",
+          "progress": 1,
+          "selected": [
+            "true",
+            "false",
+            "false"
+          ],
+          "canvases": 1,
+          "buffer": "103x103",
+          "stageW": 102.8,
+          "ground": -6646.51,
+          "selTop": -890.14,
+          "scrollW": 390
+        },
+        "mCompleteDark": {
+          "y": 6733,
+          "theme": "dark",
+          "phase": "feature-grid-hidden",
+          "gd": 1,
+          "gq": 1,
+          "hop": "suppressed",
+          "howState": "complete",
+          "howScenario": 0,
+          "howStep": 2,
+          "howPlaying": "false",
+          "completed": "true",
+          "progress": 1,
+          "selected": [
+            "true",
+            "false",
+            "false"
+          ],
+          "canvases": 1,
+          "buffer": "103x103",
+          "stageW": 102.8,
+          "ground": -6646.51,
+          "selTop": -890.14,
+          "scrollW": 390
+        }
+      }
+    }
+  },
+  "shots": [
+    "cp07-desktop-dark-midfill.png",
+    "cp07-desktop-dark-static-step.png",
+    "cp07-desktop-dark-partial-departure.png",
+    "cp07-desktop-dark-partial-reveal.png",
+    "cp07-mobile-light-complete.png",
+    "cp07-mobile-dark-complete.png"
+  ]
+}

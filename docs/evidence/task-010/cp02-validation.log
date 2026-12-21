@@ -1,0 +1,27 @@
+PASS desktop_section_labelled
+PASS desktop_copy_exact
+PASS desktop_counts
+PASS desktop_grid_positions
+PASS desktop_gap_16
+PASS desktop_heading_style
+PASS desktop_kicker
+PASS desktop_intro
+PASS desktop_card_skin
+PASS desktop_card_typography
+PASS desktop_heading_to_bento
+PASS desktop_anchor_card04
+PASS desktop_no_overflow
+PASS dark_tokens
+PASS dark_surfaces
+PASS tablet_columns_order
+PASS tablet_central_sizes
+PASS tablet_anchor_first_card
+PASS tablet_no_overflow
+PASS breakpoint_1001_3col_1000_2col
+PASS mobile_layout
+PASS mobile_cards
+PASS mobile_anchor_first_card
+PASS mobile_no_overflow
+PASS nojs_content_readable
+
+CP02: 25/25 passed

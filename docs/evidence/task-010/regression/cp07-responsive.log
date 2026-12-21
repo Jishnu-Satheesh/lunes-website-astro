@@ -1,0 +1,14 @@
+PASS responsive_319_coarse
+PASS responsive_390_coarse
+PASS responsive_640_coarse
+FAIL responsive_768_fine {"copyOk":true,"layoutOk":true,"guideOk":false,"headerOk":true,"bufSide":143,"baseBuf":137,"visibleButtons":6,"row":{"w":768,"h":900,"scrollW":768,"phase":"guide-idle","guideW":96,"stageW":137.066,"stageTop":367.912,"ground":483.234,"selectorTop":483.234,"headerBottom":74,"rootW":137.07,"rtBuf":"143x143","anchorH":93.906,"autoplay":"skipped","howState":"ready","selectorCols":"226.781px 226.781px 226.781px","workflowCols":"696.344px","demoRatio":0.952,"progress":0}}
+PASS responsive_1000_fine
+PASS responsive_1001_fine
+PASS responsive_1440_fine
+PASS responsive_1920_fine
+PASS responsive_short-desktop
+PASS responsive_landscape
+PASS responsive_dpr2
+PASS responsive_coarse-desktop
+PASS no_page_errors
+SUMMARY 13 checks, failed: [ 'responsive_768_fine' ] fatal: none

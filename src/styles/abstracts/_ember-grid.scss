@@ -1,0 +1,41 @@
+// Shared Ember Grid tile choreography.
+// Used by The Shift (Concept 04/05) and Feature Grid (Concept 02) with
+// section-specific skins for surface geometry, mask and divider colors.
+
+@mixin ember-tile-field {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-rows: repeat(4, minmax(0, 1fr));
+}
+
+@mixin ember-tile {
+  position: relative;
+  display: block;
+  min-width: 0;
+  min-height: 0;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: #E66A36;
+    opacity: 0;
+    animation: ember-grid-tile 3.6s ease-in-out infinite;
+    animation-delay: var(--tile-delay, 0s);
+    animation-play-state: paused;
+  }
+
+  &:nth-child(3n)::before {
+    background: #F7B78F;
+  }
+}
+
+@mixin ember-tile-keyframes {
+  @keyframes ember-grid-tile {
+    0%, 100% { opacity: 0; }
+    13% { opacity: .02; }
+    32% { opacity: var(--tile-peak, .12); }
+    48% { opacity: calc(var(--tile-peak, .12) * .48); }
+    67% { opacity: 0; }
+  }
+}

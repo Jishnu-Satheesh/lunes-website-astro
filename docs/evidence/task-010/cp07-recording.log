@@ -1,0 +1,4 @@
+PASS desktop_bento_explorer_recording
+PASS shift_complete_loop_recording
+PASS mobile_arrival_and_static_coarse_treatment_recording
+SUMMARY 3 checks, failed: [] fatal: none

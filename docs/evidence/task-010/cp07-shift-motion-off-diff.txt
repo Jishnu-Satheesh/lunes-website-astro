@@ -1,0 +1,2 @@
+shift-light-motion-off production preview: size=(1440, 900) baseline=(1440, 900) bbox=None pixel_identical=True
+shift-dark-motion-off production preview: size=(1440, 900) baseline=(1440, 900) bbox=None pixel_identical=True

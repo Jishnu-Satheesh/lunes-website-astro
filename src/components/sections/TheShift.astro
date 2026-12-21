@@ -19,7 +19,7 @@ const cards = [
     </h2>
     <div class="shift-sequence" data-shift-sequence>
       <p class="shift-sequence-label">A connected marketing loop</p>
-      <ul class="shift-cards" data-shift-cards>
+      <ul class="shift-cards" data-shift-cards data-ember-group>
         {cards.map((card) => (
           <CapabilityCard title={card.title} description={card.description} mascot={card.mascot} />
         ))}
@@ -211,7 +211,7 @@ const cards = [
     const statement = document.querySelector<HTMLElement>('[data-shift-statement]');
     if (!section || !statement) return;
     initShiftIllumination(statement);
-    initEmberGrid(section);
+    initEmberGrid(section, { motionClass: 'motion-on' });
   };
 
   if (document.readyState === 'loading') {

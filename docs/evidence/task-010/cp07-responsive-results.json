@@ -1,0 +1,1783 @@
+{
+  "generatedAt": "2026-12-21T07:52:17.322Z",
+  "checks": {
+    "responsive_319_copy_semantics_blank": {
+      "pass": true,
+      "detail": {
+        "numbers": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05"
+        ],
+        "titles": [
+          "Brand context, carried forward.",
+          "Research with permission.",
+          "The final say is yours.",
+          "Creative that stays connected.",
+          "Learning that carries forward."
+        ],
+        "interactive": 0,
+        "cards": 5
+      }
+    },
+    "responsive_319_layout_mobile1": {
+      "pass": true,
+      "detail": {
+        "layoutDetail": {
+          "cols": "279px",
+          "gap": "14px",
+          "padding": "76px 20px 88px",
+          "ratios": [
+            1.7778,
+            1.7778,
+            1.3333,
+            1.7778,
+            1.7778
+          ]
+        },
+        "docW": 319,
+        "bodyW": 319,
+        "marginTop": "90px",
+        "expectedMargin": 90
+      }
+    },
+    "responsive_319_mascot_anchor_ground_clearance": {
+      "pass": true,
+      "detail": {
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "destIndex": 0,
+        "anchorW": 72,
+        "stageW": 102.796875,
+        "ground": 7519.413449166049,
+        "destTop": 7519.40625,
+        "anchorRightGap": 16,
+        "stageY": 7432.921875,
+        "anchorY": 7448.984375,
+        "introBottom": 7429.40625,
+        "overlaps": [
+          0,
+          0,
+          0
+        ],
+        "roots": 1,
+        "canvases": 1
+      }
+    },
+    "responsive_319_ember_eligibility": {
+      "pass": true,
+      "detail": {
+        "coarse": true,
+        "fine": false,
+        "loop": false,
+        "activeCount": 0,
+        "runningTiles": 0,
+        "ownerMotion": true
+      }
+    },
+    "responsive_319_themes_tokens_overflow": {
+      "pass": true,
+      "detail": {
+        "light": {
+          "card": "#FDFBF8",
+          "edge": "#D9D2CA",
+          "blank": "#F9F6F2",
+          "copper": "#F1C5AA",
+          "glow": "#F7B78F55",
+          "stone": "#E8E1DA"
+        },
+        "dark": {
+          "card": "#292625",
+          "edge": "#514944",
+          "blank": "#242322",
+          "copper": "#5A392D",
+          "glow": "#E66A3626",
+          "stone": "#39332F"
+        },
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "docW": 319
+      }
+    },
+    "responsive_390_copy_semantics_blank": {
+      "pass": true,
+      "detail": {
+        "numbers": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05"
+        ],
+        "titles": [
+          "Brand context, carried forward.",
+          "Research with permission.",
+          "The final say is yours.",
+          "Creative that stays connected.",
+          "Learning that carries forward."
+        ],
+        "interactive": 0,
+        "cards": 5
+      }
+    },
+    "responsive_390_layout_mobile1": {
+      "pass": true,
+      "detail": {
+        "layoutDetail": {
+          "cols": "350px",
+          "gap": "14px",
+          "padding": "76px 20px 88px",
+          "ratios": [
+            1.7778,
+            1.7778,
+            1.3333,
+            1.7778,
+            1.7778
+          ]
+        },
+        "docW": 390,
+        "bodyW": 390,
+        "marginTop": "90px",
+        "expectedMargin": 90
+      }
+    },
+    "responsive_390_mascot_anchor_ground_clearance": {
+      "pass": true,
+      "detail": {
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "destIndex": 0,
+        "anchorW": 72,
+        "stageW": 102.796875,
+        "ground": 7712.350460884799,
+        "destTop": 7712.34375,
+        "anchorRightGap": 16,
+        "stageY": 7625.85888671875,
+        "anchorY": 7641.921875,
+        "introBottom": 7622.34375,
+        "overlaps": [
+          0,
+          0,
+          0
+        ],
+        "roots": 1,
+        "canvases": 1
+      }
+    },
+    "responsive_390_ember_eligibility": {
+      "pass": true,
+      "detail": {
+        "coarse": true,
+        "fine": false,
+        "loop": false,
+        "activeCount": 0,
+        "runningTiles": 0,
+        "ownerMotion": true
+      }
+    },
+    "responsive_390_themes_tokens_overflow": {
+      "pass": true,
+      "detail": {
+        "light": {
+          "card": "#FDFBF8",
+          "edge": "#D9D2CA",
+          "blank": "#F9F6F2",
+          "copper": "#F1C5AA",
+          "glow": "#F7B78F55",
+          "stone": "#E8E1DA"
+        },
+        "dark": {
+          "card": "#292625",
+          "edge": "#514944",
+          "blank": "#242322",
+          "copper": "#5A392D",
+          "glow": "#E66A3626",
+          "stone": "#39332F"
+        },
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "docW": 390
+      }
+    },
+    "responsive_390-fine_copy_semantics_blank": {
+      "pass": true,
+      "detail": {
+        "numbers": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05"
+        ],
+        "titles": [
+          "Brand context, carried forward.",
+          "Research with permission.",
+          "The final say is yours.",
+          "Creative that stays connected.",
+          "Learning that carries forward."
+        ],
+        "interactive": 0,
+        "cards": 5
+      }
+    },
+    "responsive_390-fine_layout_mobile1": {
+      "pass": true,
+      "detail": {
+        "layoutDetail": {
+          "cols": "350px",
+          "gap": "14px",
+          "padding": "76px 20px 88px",
+          "ratios": [
+            1.7778,
+            1.7778,
+            1.3333,
+            1.7778,
+            1.7778
+          ]
+        },
+        "docW": 390,
+        "bodyW": 390,
+        "marginTop": "90px",
+        "expectedMargin": 90
+      }
+    },
+    "responsive_390-fine_mascot_anchor_ground_clearance": {
+      "pass": true,
+      "detail": {
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "destIndex": 0,
+        "anchorW": 72,
+        "stageW": 102.796875,
+        "ground": 7712.350460884799,
+        "destTop": 7712.34375,
+        "anchorRightGap": 16,
+        "stageY": 7625.85888671875,
+        "anchorY": 7641.921875,
+        "introBottom": 7622.34375,
+        "overlaps": [
+          0,
+          0,
+          0
+        ],
+        "roots": 1,
+        "canvases": 1
+      }
+    },
+    "responsive_390-fine_ember_eligibility": {
+      "pass": true,
+      "detail": {
+        "coarse": false,
+        "fine": true,
+        "loop": true,
+        "activeCount": 1,
+        "runningTiles": 16,
+        "ownerMotion": true
+      }
+    },
+    "responsive_390-fine_themes_tokens_overflow": {
+      "pass": true,
+      "detail": {
+        "light": {
+          "card": "#FDFBF8",
+          "edge": "#D9D2CA",
+          "blank": "#F9F6F2",
+          "copper": "#F1C5AA",
+          "glow": "#F7B78F55",
+          "stone": "#E8E1DA"
+        },
+        "dark": {
+          "card": "#292625",
+          "edge": "#514944",
+          "blank": "#242322",
+          "copper": "#5A392D",
+          "glow": "#E66A3626",
+          "stone": "#39332F"
+        },
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "docW": 390
+      }
+    },
+    "responsive_640_copy_semantics_blank": {
+      "pass": true,
+      "detail": {
+        "numbers": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05"
+        ],
+        "titles": [
+          "Brand context, carried forward.",
+          "Research with permission.",
+          "The final say is yours.",
+          "Creative that stays connected.",
+          "Learning that carries forward."
+        ],
+        "interactive": 0,
+        "cards": 5
+      }
+    },
+    "responsive_640_layout_mobile1": {
+      "pass": true,
+      "detail": {
+        "layoutDetail": {
+          "cols": "600px",
+          "gap": "14px",
+          "padding": "76px 20px 88px",
+          "ratios": [
+            1.7778,
+            1.7778,
+            1.3333,
+            1.7778,
+            1.7778
+          ]
+        },
+        "docW": 640,
+        "bodyW": 640,
+        "marginTop": "90px",
+        "expectedMargin": 90
+      }
+    },
+    "responsive_640_mascot_anchor_ground_clearance": {
+      "pass": true,
+      "detail": {
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "destIndex": 0,
+        "anchorW": 72,
+        "stageW": 102.796875,
+        "ground": 8527.555050728548,
+        "destTop": 8527.546875,
+        "anchorRightGap": 16,
+        "stageY": 8441.0634765625,
+        "anchorY": 8457.125,
+        "introBottom": 8437.546875,
+        "overlaps": [
+          0,
+          0,
+          0
+        ],
+        "roots": 1,
+        "canvases": 1
+      }
+    },
+    "responsive_640_ember_eligibility": {
+      "pass": true,
+      "detail": {
+        "coarse": true,
+        "fine": false,
+        "loop": false,
+        "activeCount": 0,
+        "runningTiles": 0,
+        "ownerMotion": true
+      }
+    },
+    "responsive_640_themes_tokens_overflow": {
+      "pass": true,
+      "detail": {
+        "light": {
+          "card": "#FDFBF8",
+          "edge": "#D9D2CA",
+          "blank": "#F9F6F2",
+          "copper": "#F1C5AA",
+          "glow": "#F7B78F55",
+          "stone": "#E8E1DA"
+        },
+        "dark": {
+          "card": "#292625",
+          "edge": "#514944",
+          "blank": "#242322",
+          "copper": "#5A392D",
+          "glow": "#E66A3626",
+          "stone": "#39332F"
+        },
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "docW": 640
+      }
+    },
+    "responsive_768_copy_semantics_blank": {
+      "pass": true,
+      "detail": {
+        "numbers": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05"
+        ],
+        "titles": [
+          "Brand context, carried forward.",
+          "Research with permission.",
+          "The final say is yours.",
+          "Creative that stays connected.",
+          "Learning that carries forward."
+        ],
+        "interactive": 0,
+        "cards": 5
+      }
+    },
+    "responsive_768_layout_tablet2": {
+      "pass": true,
+      "detail": {
+        "layoutDetail": {
+          "cols": "341.172px 341.172px",
+          "gap": "14px",
+          "card2MinH": "340px",
+          "visualMinH": "220px"
+        },
+        "docW": 768,
+        "bodyW": 768,
+        "marginTop": "104px",
+        "expectedMargin": 104
+      }
+    },
+    "responsive_768_mascot_anchor_ground_clearance": {
+      "pass": true,
+      "detail": {
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "destIndex": 0,
+        "anchorW": 96,
+        "stageW": 137.06248474121094,
+        "ground": 6699.780106700565,
+        "destTop": 6699.78125,
+        "anchorRightGap": 16,
+        "stageY": 6584.4580078125,
+        "anchorY": 6605.875,
+        "introBottom": 6595.78125,
+        "overlaps": [
+          0,
+          0,
+          0
+        ],
+        "roots": 1,
+        "canvases": 1
+      }
+    },
+    "responsive_768_ember_eligibility": {
+      "pass": true,
+      "detail": {
+        "coarse": false,
+        "fine": true,
+        "loop": true,
+        "activeCount": 1,
+        "runningTiles": 16,
+        "ownerMotion": true
+      }
+    },
+    "responsive_768_themes_tokens_overflow": {
+      "pass": true,
+      "detail": {
+        "light": {
+          "card": "#FDFBF8",
+          "edge": "#D9D2CA",
+          "blank": "#F9F6F2",
+          "copper": "#F1C5AA",
+          "glow": "#F7B78F55",
+          "stone": "#E8E1DA"
+        },
+        "dark": {
+          "card": "#292625",
+          "edge": "#514944",
+          "blank": "#242322",
+          "copper": "#5A392D",
+          "glow": "#E66A3626",
+          "stone": "#39332F"
+        },
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "docW": 768
+      }
+    },
+    "responsive_1000_copy_semantics_blank": {
+      "pass": true,
+      "detail": {
+        "numbers": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05"
+        ],
+        "titles": [
+          "Brand context, carried forward.",
+          "Research with permission.",
+          "The final say is yours.",
+          "Creative that stays connected.",
+          "Learning that carries forward."
+        ],
+        "interactive": 0,
+        "cards": 5
+      }
+    },
+    "responsive_1000_layout_tablet2": {
+      "pass": true,
+      "detail": {
+        "layoutDetail": {
+          "cols": "447.453px 447.453px",
+          "gap": "14px",
+          "card2MinH": "340px",
+          "visualMinH": "220px"
+        },
+        "docW": 1000,
+        "bodyW": 1000,
+        "marginTop": "104px",
+        "expectedMargin": 104
+      }
+    },
+    "responsive_1000_mascot_anchor_ground_clearance": {
+      "pass": true,
+      "detail": {
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "destIndex": 0,
+        "anchorW": 96,
+        "stageW": 137.0625,
+        "ground": 7015.389969981815,
+        "destTop": 7015.390625,
+        "anchorRightGap": 16,
+        "stageY": 6900.06787109375,
+        "anchorY": 6921.484375,
+        "introBottom": 6911.390625,
+        "overlaps": [
+          0,
+          0,
+          0
+        ],
+        "roots": 1,
+        "canvases": 1
+      }
+    },
+    "responsive_1000_ember_eligibility": {
+      "pass": true,
+      "detail": {
+        "coarse": false,
+        "fine": true,
+        "loop": true,
+        "activeCount": 1,
+        "runningTiles": 16,
+        "ownerMotion": true
+      }
+    },
+    "responsive_1000_themes_tokens_overflow": {
+      "pass": true,
+      "detail": {
+        "light": {
+          "card": "#FDFBF8",
+          "edge": "#D9D2CA",
+          "blank": "#F9F6F2",
+          "copper": "#F1C5AA",
+          "glow": "#F7B78F55",
+          "stone": "#E8E1DA"
+        },
+        "dark": {
+          "card": "#292625",
+          "edge": "#514944",
+          "blank": "#242322",
+          "copper": "#5A392D",
+          "glow": "#E66A3626",
+          "stone": "#39332F"
+        },
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "docW": 1000
+      }
+    },
+    "responsive_1001_copy_semantics_blank": {
+      "pass": true,
+      "detail": {
+        "numbers": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05"
+        ],
+        "titles": [
+          "Brand context, carried forward.",
+          "Research with permission.",
+          "The final say is yours.",
+          "Creative that stays connected.",
+          "Learning that carries forward."
+        ],
+        "interactive": 0,
+        "cards": 5
+      }
+    },
+    "responsive_1001_layout_desktop3": {
+      "pass": true,
+      "detail": {
+        "layoutDetail": {
+          "cols": "292.594px 292.609px 292.594px",
+          "gap": "16px",
+          "cardH": [
+            300.95,
+            300.95,
+            617.91,
+            300.95,
+            300.95
+          ]
+        },
+        "docW": 1001,
+        "bodyW": 1001,
+        "marginTop": "90px",
+        "expectedMargin": 90
+      }
+    },
+    "responsive_1001_mascot_anchor_ground_clearance": {
+      "pass": true,
+      "detail": {
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "destIndex": 3,
+        "anchorW": 96,
+        "stageW": 137.0625,
+        "ground": 6542.437333263065,
+        "destTop": 6542.4375,
+        "anchorRightGap": 21.98,
+        "stageY": 6427.115234375,
+        "anchorY": 6448.53125,
+        "introBottom": 6452.4375,
+        "overlaps": [
+          0,
+          0,
+          0
+        ],
+        "roots": 1,
+        "canvases": 1
+      }
+    },
+    "responsive_1001_ember_eligibility": {
+      "pass": true,
+      "detail": {
+        "coarse": false,
+        "fine": true,
+        "loop": true,
+        "activeCount": 1,
+        "runningTiles": 16,
+        "ownerMotion": true
+      }
+    },
+    "responsive_1001_themes_tokens_overflow": {
+      "pass": true,
+      "detail": {
+        "light": {
+          "card": "#FDFBF8",
+          "edge": "#D9D2CA",
+          "blank": "#F9F6F2",
+          "copper": "#F1C5AA",
+          "glow": "#F7B78F55",
+          "stone": "#E8E1DA"
+        },
+        "dark": {
+          "card": "#292625",
+          "edge": "#514944",
+          "blank": "#242322",
+          "copper": "#5A392D",
+          "glow": "#E66A3626",
+          "stone": "#39332F"
+        },
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "docW": 1001
+      }
+    },
+    "responsive_1440_copy_semantics_blank": {
+      "pass": true,
+      "detail": {
+        "numbers": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05"
+        ],
+        "titles": [
+          "Brand context, carried forward.",
+          "Research with permission.",
+          "The final say is yours.",
+          "Creative that stays connected.",
+          "Learning that carries forward."
+        ],
+        "interactive": 0,
+        "cards": 5
+      }
+    },
+    "responsive_1440_layout_desktop3": {
+      "pass": true,
+      "detail": {
+        "layoutDetail": {
+          "cols": "349.328px 349.328px 349.344px",
+          "gap": "16px",
+          "cardH": [
+            300.95,
+            300.95,
+            617.91,
+            300.95,
+            300.95
+          ]
+        },
+        "docW": 1440,
+        "bodyW": 1440,
+        "marginTop": "106.56px",
+        "expectedMargin": 106.55999999999999
+      }
+    },
+    "responsive_1440_mascot_anchor_ground_clearance": {
+      "pass": true,
+      "detail": {
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "destIndex": 3,
+        "anchorW": 96,
+        "stageW": 137.0625,
+        "ground": 7923.468094981815,
+        "destTop": 7923.46875,
+        "anchorRightGap": 22,
+        "stageY": 7808.14599609375,
+        "anchorY": 7829.5625,
+        "introBottom": 7816.921875,
+        "overlaps": [
+          0,
+          0,
+          0
+        ],
+        "roots": 1,
+        "canvases": 1
+      }
+    },
+    "responsive_1440_ember_eligibility": {
+      "pass": true,
+      "detail": {
+        "coarse": false,
+        "fine": true,
+        "loop": true,
+        "activeCount": 1,
+        "runningTiles": 16,
+        "ownerMotion": true
+      }
+    },
+    "responsive_1440_themes_tokens_overflow": {
+      "pass": true,
+      "detail": {
+        "light": {
+          "card": "#FDFBF8",
+          "edge": "#D9D2CA",
+          "blank": "#F9F6F2",
+          "copper": "#F1C5AA",
+          "glow": "#F7B78F55",
+          "stone": "#E8E1DA"
+        },
+        "dark": {
+          "card": "#292625",
+          "edge": "#514944",
+          "blank": "#242322",
+          "copper": "#5A392D",
+          "glow": "#E66A3626",
+          "stone": "#39332F"
+        },
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "docW": 1440
+      }
+    },
+    "responsive_1920_copy_semantics_blank": {
+      "pass": true,
+      "detail": {
+        "numbers": [
+          "01",
+          "02",
+          "03",
+          "04",
+          "05"
+        ],
+        "titles": [
+          "Brand context, carried forward.",
+          "Research with permission.",
+          "The final say is yours.",
+          "Creative that stays connected.",
+          "Learning that carries forward."
+        ],
+        "interactive": 0,
+        "cards": 5
+      }
+    },
+    "responsive_1920_layout_desktop3": {
+      "pass": true,
+      "detail": {
+        "layoutDetail": {
+          "cols": "349.328px 349.328px 349.344px",
+          "gap": "16px",
+          "cardH": [
+            300.95,
+            300.95,
+            617.91,
+            300.95,
+            300.95
+          ]
+        },
+        "docW": 1920,
+        "bodyW": 1920,
+        "marginTop": "116px",
+        "expectedMargin": 116
+      }
+    },
+    "responsive_1920_mascot_anchor_ground_clearance": {
+      "pass": true,
+      "detail": {
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "destIndex": 3,
+        "anchorW": 96,
+        "stageW": 137.0625,
+        "ground": 7994.780106700565,
+        "destTop": 7994.78125,
+        "anchorRightGap": 22,
+        "stageY": 7879.4580078125,
+        "anchorY": 7900.875,
+        "introBottom": 7878.78125,
+        "overlaps": [
+          0,
+          0,
+          0
+        ],
+        "roots": 1,
+        "canvases": 1
+      }
+    },
+    "responsive_1920_ember_eligibility": {
+      "pass": true,
+      "detail": {
+        "coarse": false,
+        "fine": true,
+        "loop": true,
+        "activeCount": 1,
+        "runningTiles": 16,
+        "ownerMotion": true
+      }
+    },
+    "responsive_1920_themes_tokens_overflow": {
+      "pass": true,
+      "detail": {
+        "light": {
+          "card": "#FDFBF8",
+          "edge": "#D9D2CA",
+          "blank": "#F9F6F2",
+          "copper": "#F1C5AA",
+          "glow": "#F7B78F55",
+          "stone": "#E8E1DA"
+        },
+        "dark": {
+          "card": "#292625",
+          "edge": "#514944",
+          "blank": "#242322",
+          "copper": "#5A392D",
+          "glow": "#E66A3626",
+          "stone": "#39332F"
+        },
+        "blankBg": "rgb(36, 35, 34)",
+        "blankBorder": "rgb(81, 73, 68)",
+        "docW": 1920
+      }
+    },
+    "special_short-desktop": {
+      "pass": true,
+      "detail": {
+        "spWait": 931,
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "loop": true,
+        "active": 1,
+        "fine": true,
+        "ground": 6913.718094981815,
+        "destTop": 6913.71875,
+        "docW": 1440,
+        "bodyW": 1440,
+        "vw": 1440,
+        "roots": 1,
+        "canvases": 1,
+        "rtBuf": {
+          "buf": "137x137",
+          "rectW": 137.06,
+          "rectH": 137.06,
+          "canvasW": 137,
+          "canvasH": 137,
+          "dpr": 1
+        }
+      }
+    },
+    "special_landscape": {
+      "pass": true,
+      "detail": {
+        "spWait": 903,
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "loop": false,
+        "active": 0,
+        "fine": false,
+        "ground": 5749.514969981815,
+        "destTop": 5749.515625,
+        "docW": 844,
+        "bodyW": 844,
+        "vw": 844,
+        "roots": 1,
+        "canvases": 1,
+        "rtBuf": {
+          "buf": "137x137",
+          "rectW": 137.06,
+          "rectH": 137.06,
+          "canvasW": 137,
+          "canvasH": 137,
+          "dpr": 1
+        }
+      }
+    },
+    "special_dpr2": {
+      "pass": true,
+      "detail": {
+        "spWait": 716,
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "loop": true,
+        "active": 1,
+        "fine": true,
+        "ground": 7923.468094981815,
+        "destTop": 7923.46875,
+        "docW": 1440,
+        "bodyW": 1440,
+        "vw": 1440,
+        "roots": 1,
+        "canvases": 1,
+        "rtBuf": {
+          "buf": "274x274",
+          "rectW": 137.06,
+          "rectH": 137.06,
+          "canvasW": 274,
+          "canvasH": 274,
+          "dpr": 2
+        }
+      }
+    },
+    "special_coarse-desktop": {
+      "pass": true,
+      "detail": {
+        "spWait": 811,
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "loop": false,
+        "active": 0,
+        "fine": false,
+        "ground": 7923.468094981815,
+        "destTop": 7923.46875,
+        "docW": 1440,
+        "bodyW": 1440,
+        "vw": 1440,
+        "roots": 1,
+        "canvases": 1,
+        "rtBuf": {
+          "buf": "137x137",
+          "rectW": 137.06,
+          "rectH": 137.06,
+          "canvasW": 137,
+          "canvasH": 137,
+          "dpr": 1
+        }
+      }
+    },
+    "resize_1001_1000_1001_no_overlap_anchor_recalc_single_runtime": {
+      "pass": true,
+      "detail": {
+        "r1001a": {
+          "vw": 1001,
+          "scrollW": 1001,
+          "cols": 3,
+          "overlaps": 0,
+          "phase": "feature-grid-idle",
+          "hop": "settled",
+          "hops": 1,
+          "anchorW": 96,
+          "stageW": 137.06,
+          "groundGap": 0,
+          "canvases": 1,
+          "roots": 1,
+          "activeCount": 1
+        },
+        "r1000pre": {
+          "vw": 1000,
+          "scrollW": 1000,
+          "cols": 2,
+          "overlaps": 0,
+          "phase": "feature-grid-hidden",
+          "hop": "idle",
+          "hops": 1,
+          "anchorW": 96,
+          "stageW": 137.06,
+          "groundGap": -6900.07,
+          "canvases": 1,
+          "roots": 1,
+          "activeCount": 0
+        },
+        "r1000": {
+          "vw": 1000,
+          "scrollW": 1000,
+          "cols": 2,
+          "overlaps": 0,
+          "phase": "feature-grid-idle",
+          "hop": "settled",
+          "hops": 2,
+          "anchorW": 96,
+          "stageW": 137.06,
+          "groundGap": 0,
+          "canvases": 1,
+          "roots": 1,
+          "activeCount": 1
+        },
+        "r1001pre": {
+          "vw": 1001,
+          "scrollW": 1001,
+          "cols": 3,
+          "overlaps": 0,
+          "phase": "feature-grid-idle",
+          "hop": "settled",
+          "hops": 2,
+          "anchorW": 96,
+          "stageW": 137.06,
+          "groundGap": 0,
+          "canvases": 1,
+          "roots": 1,
+          "activeCount": 1
+        },
+        "r1001b": {
+          "vw": 1001,
+          "scrollW": 1001,
+          "cols": 3,
+          "overlaps": 0,
+          "phase": "feature-grid-idle",
+          "hop": "settled",
+          "hops": 2,
+          "anchorW": 96,
+          "stageW": 137.06,
+          "groundGap": 0,
+          "canvases": 1,
+          "roots": 1,
+          "activeCount": 1
+        }
+      }
+    },
+    "partial_departure_geometric_clip_and_reveal": {
+      "pass": true,
+      "detail": {
+        "departState": {
+          "phase": "feature-grid-departure",
+          "q": 0.5732,
+          "clip": "82.034",
+          "guidePhase": "live",
+          "stage": {
+            "x": 254.6699981689453,
+            "y": 31.6240234375,
+            "width": 137.06248474121094,
+            "height": 137.0625,
+            "top": 31.6240234375,
+            "right": 391.73248291015625,
+            "bottom": 168.6865234375,
+            "left": 254.6699981689453
+          }
+        },
+        "revealState": {
+          "phase": "feature-grid-reveal",
+          "q": 0.4244,
+          "clip": "82.279",
+          "visibility": "visible",
+          "clipPath": "inset(0px 0px 82.279px)"
+        }
+      }
+    },
+    "feature_grid_all_five_active_states_captured": {
+      "pass": true,
+      "detail": [
+        {
+          "idx": 1,
+          "border": "rgba(230, 106, 54, 0.4)",
+          "shadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px",
+          "gridOpacity": 1,
+          "running": 16
+        },
+        {
+          "idx": 2,
+          "border": "rgba(230, 106, 54, 0.4)",
+          "shadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px",
+          "gridOpacity": 1,
+          "running": 16
+        },
+        {
+          "idx": 3,
+          "border": "rgba(230, 106, 54, 0.4)",
+          "shadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px",
+          "gridOpacity": 1,
+          "running": 16
+        },
+        {
+          "idx": 4,
+          "border": "rgba(230, 106, 54, 0.4)",
+          "shadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px",
+          "gridOpacity": 1,
+          "running": 16
+        },
+        {
+          "idx": 0,
+          "border": "rgba(230, 106, 54, 0.4)",
+          "shadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px",
+          "gridOpacity": 1,
+          "running": 16
+        }
+      ]
+    },
+    "shift_loop_active_screenshot_state": {
+      "pass": true,
+      "detail": {
+        "idx": 0,
+        "border": "rgba(247, 186, 147, 0.298)",
+        "shadow": "rgba(0, 0, 0, 0.17) 0px 7.35958px 19.6256px 0px, rgba(247, 183, 143, 0.043) 0px 0.817731px 0px 0px inset",
+        "running": 16,
+        "activeCount": 1
+      }
+    },
+    "nojs_feature_grid_desktop_readable_static": {
+      "pass": true,
+      "detail": {
+        "nojs": {
+          "cards": 5,
+          "titles": [
+            "Brand context, carried forward.",
+            "Research with permission.",
+            "The final say is yours.",
+            "Creative that stays connected.",
+            "Learning that carries forward."
+          ],
+          "heading": "Every detail. Working together.",
+          "headingVisible": true,
+          "cardRects": [
+            {
+              "w": 349.328125,
+              "h": 300.953125
+            },
+            {
+              "w": 349.328125,
+              "h": 300.953125
+            },
+            {
+              "w": 349.328125,
+              "h": 617.90625
+            },
+            {
+              "w": 349.34375,
+              "h": 300.953125
+            },
+            {
+              "w": 349.34375,
+              "h": 300.953125
+            }
+          ],
+          "gridOpacity": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "anchorImg": "block",
+          "canvases": 0,
+          "scrollW": 1440,
+          "vw": 1440
+        },
+        "errors": []
+      }
+    },
+    "reduced_feature_grid_desktop_static_readable": {
+      "pass": true,
+      "detail": {
+        "reduced": {
+          "state": "static",
+          "phase": "hero",
+          "canvases": 0,
+          "loop": false,
+          "active": 0,
+          "gridDisplay": [
+            "none",
+            "none",
+            "none",
+            "none",
+            "none"
+          ],
+          "tileName": "none",
+          "anchorImg": "block",
+          "cards": 5,
+          "scrollW": 1440,
+          "vw": 1440
+        },
+        "errors": []
+      }
+    },
+    "nojs_feature_grid_mobile_readable_static": {
+      "pass": true,
+      "detail": {
+        "nojs": {
+          "cards": 5,
+          "titles": [
+            "Brand context, carried forward.",
+            "Research with permission.",
+            "The final say is yours.",
+            "Creative that stays connected.",
+            "Learning that carries forward."
+          ],
+          "heading": "Every detail. Working together.",
+          "headingVisible": true,
+          "cardRects": [
+            {
+              "w": 350,
+              "h": 341.703125
+            },
+            {
+              "w": 350,
+              "h": 320.984375
+            },
+            {
+              "w": 350,
+              "h": 410.484375
+            },
+            {
+              "w": 350,
+              "h": 320.984375
+            },
+            {
+              "w": 350,
+              "h": 320.984375
+            }
+          ],
+          "gridOpacity": [
+            "0",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          "anchorImg": "block",
+          "canvases": 0,
+          "scrollW": 390,
+          "vw": 390
+        },
+        "errors": []
+      }
+    },
+    "reduced_feature_grid_mobile_static_readable": {
+      "pass": true,
+      "detail": {
+        "reduced": {
+          "state": "static",
+          "phase": "hero",
+          "canvases": 0,
+          "loop": false,
+          "active": 0,
+          "gridDisplay": [
+            "none",
+            "none",
+            "none",
+            "none",
+            "none"
+          ],
+          "tileName": "none",
+          "anchorImg": "block",
+          "cards": 5,
+          "scrollW": 390,
+          "vw": 390
+        },
+        "errors": []
+      }
+    },
+    "responsive_zero_console_or_runtime_errors": {
+      "pass": true,
+      "detail": []
+    }
+  },
+  "rows": [
+    {
+      "tag": "319",
+      "w": 319,
+      "h": 844,
+      "coarse": true,
+      "liveWait": 3,
+      "light": {
+        "copyOk": true,
+        "noOverflow": true,
+        "marginOk": true,
+        "layoutOk": true,
+        "anchorOk": true,
+        "loopOk": true,
+        "lightThemeOk": true,
+        "docW": 319,
+        "scrollY": 7033,
+        "activeIdx": -1,
+        "anchorW": 72,
+        "stageW": 102.796875,
+        "dest": 0,
+        "anchorRightGap": 16,
+        "marginTop": "90px",
+        "layoutDetail": {
+          "cols": "279px",
+          "gap": "14px",
+          "padding": "76px 20px 88px",
+          "ratios": [
+            1.7778,
+            1.7778,
+            1.3333,
+            1.7778,
+            1.7778
+          ]
+        }
+      },
+      "dark": {
+        "darkTokensOk": true,
+        "darkOverflowOk": true,
+        "docW": 319
+      }
+    },
+    {
+      "tag": "390",
+      "w": 390,
+      "h": 844,
+      "coarse": true,
+      "liveWait": 5,
+      "light": {
+        "copyOk": true,
+        "noOverflow": true,
+        "marginOk": true,
+        "layoutOk": true,
+        "anchorOk": true,
+        "loopOk": true,
+        "lightThemeOk": true,
+        "docW": 390,
+        "scrollY": 7226,
+        "activeIdx": -1,
+        "anchorW": 72,
+        "stageW": 102.796875,
+        "dest": 0,
+        "anchorRightGap": 16,
+        "marginTop": "90px",
+        "layoutDetail": {
+          "cols": "350px",
+          "gap": "14px",
+          "padding": "76px 20px 88px",
+          "ratios": [
+            1.7778,
+            1.7778,
+            1.3333,
+            1.7778,
+            1.7778
+          ]
+        }
+      },
+      "dark": {
+        "darkTokensOk": true,
+        "darkOverflowOk": true,
+        "docW": 390
+      }
+    },
+    {
+      "tag": "390-fine",
+      "w": 390,
+      "h": 844,
+      "coarse": false,
+      "liveWait": 4,
+      "light": {
+        "copyOk": true,
+        "noOverflow": true,
+        "marginOk": true,
+        "layoutOk": true,
+        "anchorOk": true,
+        "loopOk": true,
+        "lightThemeOk": true,
+        "docW": 390,
+        "scrollY": 7226,
+        "activeIdx": 0,
+        "anchorW": 72,
+        "stageW": 102.796875,
+        "dest": 0,
+        "anchorRightGap": 16,
+        "marginTop": "90px",
+        "layoutDetail": {
+          "cols": "350px",
+          "gap": "14px",
+          "padding": "76px 20px 88px",
+          "ratios": [
+            1.7778,
+            1.7778,
+            1.3333,
+            1.7778,
+            1.7778
+          ]
+        }
+      },
+      "dark": {
+        "darkTokensOk": true,
+        "darkOverflowOk": true,
+        "docW": 390
+      }
+    },
+    {
+      "tag": "640",
+      "w": 640,
+      "h": 844,
+      "coarse": true,
+      "liveWait": 14,
+      "light": {
+        "copyOk": true,
+        "noOverflow": true,
+        "marginOk": true,
+        "layoutOk": true,
+        "anchorOk": true,
+        "loopOk": true,
+        "lightThemeOk": true,
+        "docW": 640,
+        "scrollY": 8041,
+        "activeIdx": -1,
+        "anchorW": 72,
+        "stageW": 102.796875,
+        "dest": 0,
+        "anchorRightGap": 16,
+        "marginTop": "90px",
+        "layoutDetail": {
+          "cols": "600px",
+          "gap": "14px",
+          "padding": "76px 20px 88px",
+          "ratios": [
+            1.7778,
+            1.7778,
+            1.3333,
+            1.7778,
+            1.7778
+          ]
+        }
+      },
+      "dark": {
+        "darkTokensOk": true,
+        "darkOverflowOk": true,
+        "docW": 640
+      }
+    },
+    {
+      "tag": "768",
+      "w": 768,
+      "h": 900,
+      "coarse": false,
+      "liveWait": 5,
+      "light": {
+        "copyOk": true,
+        "noOverflow": true,
+        "marginOk": true,
+        "layoutOk": true,
+        "anchorOk": true,
+        "loopOk": true,
+        "lightThemeOk": true,
+        "docW": 768,
+        "scrollY": 6180,
+        "activeIdx": 0,
+        "anchorW": 96,
+        "stageW": 137.06248474121094,
+        "dest": 0,
+        "anchorRightGap": 16,
+        "marginTop": "104px",
+        "layoutDetail": {
+          "cols": "341.172px 341.172px",
+          "gap": "14px",
+          "card2MinH": "340px",
+          "visualMinH": "220px"
+        }
+      },
+      "dark": {
+        "darkTokensOk": true,
+        "darkOverflowOk": true,
+        "docW": 768
+      }
+    },
+    {
+      "tag": "1000",
+      "w": 1000,
+      "h": 900,
+      "coarse": false,
+      "liveWait": 2,
+      "light": {
+        "copyOk": true,
+        "noOverflow": true,
+        "marginOk": true,
+        "layoutOk": true,
+        "anchorOk": true,
+        "loopOk": true,
+        "lightThemeOk": true,
+        "docW": 1000,
+        "scrollY": 6495,
+        "activeIdx": 0,
+        "anchorW": 96,
+        "stageW": 137.0625,
+        "dest": 0,
+        "anchorRightGap": 16,
+        "marginTop": "104px",
+        "layoutDetail": {
+          "cols": "447.453px 447.453px",
+          "gap": "14px",
+          "card2MinH": "340px",
+          "visualMinH": "220px"
+        }
+      },
+      "dark": {
+        "darkTokensOk": true,
+        "darkOverflowOk": true,
+        "docW": 1000
+      }
+    },
+    {
+      "tag": "1001",
+      "w": 1001,
+      "h": 900,
+      "coarse": false,
+      "liveWait": 60,
+      "light": {
+        "copyOk": true,
+        "noOverflow": true,
+        "marginOk": true,
+        "layoutOk": true,
+        "anchorOk": true,
+        "loopOk": true,
+        "lightThemeOk": true,
+        "docW": 1001,
+        "scrollY": 6071,
+        "activeIdx": 0,
+        "anchorW": 96,
+        "stageW": 137.0625,
+        "dest": 3,
+        "anchorRightGap": 21.98,
+        "marginTop": "90px",
+        "layoutDetail": {
+          "cols": "292.594px 292.609px 292.594px",
+          "gap": "16px",
+          "cardH": [
+            300.95,
+            300.95,
+            617.91,
+            300.95,
+            300.95
+          ]
+        }
+      },
+      "dark": {
+        "darkTokensOk": true,
+        "darkOverflowOk": true,
+        "docW": 1001
+      }
+    },
+    {
+      "tag": "1440",
+      "w": 1440,
+      "h": 900,
+      "coarse": false,
+      "liveWait": 8,
+      "light": {
+        "copyOk": true,
+        "noOverflow": true,
+        "marginOk": true,
+        "layoutOk": true,
+        "anchorOk": true,
+        "loopOk": true,
+        "lightThemeOk": true,
+        "docW": 1440,
+        "scrollY": 7403,
+        "activeIdx": 0,
+        "anchorW": 96,
+        "stageW": 137.0625,
+        "dest": 3,
+        "anchorRightGap": 22,
+        "marginTop": "106.56px",
+        "layoutDetail": {
+          "cols": "349.328px 349.328px 349.344px",
+          "gap": "16px",
+          "cardH": [
+            300.95,
+            300.95,
+            617.91,
+            300.95,
+            300.95
+          ]
+        }
+      },
+      "dark": {
+        "darkTokensOk": true,
+        "darkOverflowOk": true,
+        "docW": 1440
+      }
+    },
+    {
+      "tag": "1920",
+      "w": 1920,
+      "h": 900,
+      "coarse": false,
+      "liveWait": 1,
+      "light": {
+        "copyOk": true,
+        "noOverflow": true,
+        "marginOk": true,
+        "layoutOk": true,
+        "anchorOk": true,
+        "loopOk": true,
+        "lightThemeOk": true,
+        "docW": 1920,
+        "scrollY": 7475,
+        "activeIdx": 0,
+        "anchorW": 96,
+        "stageW": 137.0625,
+        "dest": 3,
+        "anchorRightGap": 22,
+        "marginTop": "116px",
+        "layoutDetail": {
+          "cols": "349.328px 349.328px 349.344px",
+          "gap": "16px",
+          "cardH": [
+            300.95,
+            300.95,
+            617.91,
+            300.95,
+            300.95
+          ]
+        }
+      },
+      "dark": {
+        "darkTokensOk": true,
+        "darkOverflowOk": true,
+        "docW": 1920
+      }
+    }
+  ],
+  "details": {
+    "resize": {
+      "r1001a": {
+        "vw": 1001,
+        "scrollW": 1001,
+        "cols": 3,
+        "overlaps": 0,
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "hops": 1,
+        "anchorW": 96,
+        "stageW": 137.06,
+        "groundGap": 0,
+        "canvases": 1,
+        "roots": 1,
+        "activeCount": 1
+      },
+      "r1000pre": {
+        "vw": 1000,
+        "scrollW": 1000,
+        "cols": 2,
+        "overlaps": 0,
+        "phase": "feature-grid-hidden",
+        "hop": "idle",
+        "hops": 1,
+        "anchorW": 96,
+        "stageW": 137.06,
+        "groundGap": -6900.07,
+        "canvases": 1,
+        "roots": 1,
+        "activeCount": 0
+      },
+      "r1000": {
+        "vw": 1000,
+        "scrollW": 1000,
+        "cols": 2,
+        "overlaps": 0,
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "hops": 2,
+        "anchorW": 96,
+        "stageW": 137.06,
+        "groundGap": 0,
+        "canvases": 1,
+        "roots": 1,
+        "activeCount": 1
+      },
+      "r1001pre": {
+        "vw": 1001,
+        "scrollW": 1001,
+        "cols": 3,
+        "overlaps": 0,
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "hops": 2,
+        "anchorW": 96,
+        "stageW": 137.06,
+        "groundGap": 0,
+        "canvases": 1,
+        "roots": 1,
+        "activeCount": 1
+      },
+      "r1001b": {
+        "vw": 1001,
+        "scrollW": 1001,
+        "cols": 3,
+        "overlaps": 0,
+        "phase": "feature-grid-idle",
+        "hop": "settled",
+        "hops": 2,
+        "anchorW": 96,
+        "stageW": 137.06,
+        "groundGap": 0,
+        "canvases": 1,
+        "roots": 1,
+        "activeCount": 1
+      }
+    },
+    "cycleShots": [
+      {
+        "idx": 1,
+        "border": "rgba(230, 106, 54, 0.4)",
+        "shadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px",
+        "gridOpacity": 1,
+        "running": 16
+      },
+      {
+        "idx": 2,
+        "border": "rgba(230, 106, 54, 0.4)",
+        "shadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px",
+        "gridOpacity": 1,
+        "running": 16
+      },
+      {
+        "idx": 3,
+        "border": "rgba(230, 106, 54, 0.4)",
+        "shadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px",
+        "gridOpacity": 1,
+        "running": 16
+      },
+      {
+        "idx": 4,
+        "border": "rgba(230, 106, 54, 0.4)",
+        "shadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px",
+        "gridOpacity": 1,
+        "running": 16
+      },
+      {
+        "idx": 0,
+        "border": "rgba(230, 106, 54, 0.4)",
+        "shadow": "rgba(230, 106, 54, 0.11) 0px 12px 32px 0px",
+        "gridOpacity": 1,
+        "running": 16
+      }
+    ]
+  },
+  "passed": 58,
+  "failed": 0,
+  "pass": true
+}

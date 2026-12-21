@@ -1,4 +1,6 @@
 ---
+import { EMBER_TILE_STAGGER } from '../../lib/motion/ember-grid';
+
 interface Props {
   title: string;
   description: string;
@@ -9,31 +11,11 @@ const { title, description, mascot = false } = Astro.props;
 const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
 const mascotFallback256 = `${mascotBase}/lunes-fallback-256.png`;
 const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
-
-/** Concept 04 Ember Grid: 16 staggered CSS-only tiles (delay, peak). */
-const tiles = [
-  ['-0.9s', '0.18'],
-  ['-2.7s', '0.1'],
-  ['-1.4s', '0.13'],
-  ['-3.1s', '0.08'],
-  ['-2.5s', '0.1'],
-  ['-0.3s', '0.14'],
-  ['-1.15s', '0.19'],
-  ['-2.1s', '0.12'],
-  ['-0.6s', '0.08'],
-  ['-2.9s', '0.15'],
-  ['-1.9s', '0.1'],
-  ['-0.1s', '0.07'],
-  ['-2.2s', '0.11'],
-  ['-0.8s', '0.07'],
-  ['-3.3s', '0.09'],
-  ['-1.65s', '0.06'],
-] as const;
 ---
-<li class="capability-card" data-shift-card data-learn-card={mascot ? '' : undefined}>
+<li class="capability-card" data-shift-card data-ember-card data-learn-card={mascot ? '' : undefined}>
   <div class="card-grid" data-card-grid aria-hidden="true">
     <div class="card-grid-tiles">
-      {tiles.map(([delay, peak]) => (
+      {EMBER_TILE_STAGGER.map(([delay, peak]) => (
         <i class="card-grid-tile" style={`--tile-delay:${delay};--tile-peak:${peak}`}></i>
       ))}
     </div>
@@ -126,45 +108,19 @@ const tiles = [
     right: 0;
     top: -12%;
     aspect-ratio: 1;
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    grid-template-rows: repeat(4, minmax(0, 1fr));
+    @include a.ember-tile-field;
   }
 
   .card-grid-tile {
-    position: relative;
-    display: block;
-    min-width: 0;
-    min-height: 0;
+    @include a.ember-tile;
     border-right: 1px solid #F7B78F13;
     border-bottom: 1px solid #F7B78F13;
-
-    &::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: #E66A36;
-      opacity: 0;
-      animation: ember-grid-tile 3.6s ease-in-out infinite;
-      animation-delay: var(--tile-delay, 0s);
-      animation-play-state: paused;
-    }
-
-    &:nth-child(3n)::before {
-      background: #F7B78F;
-    }
   }
 
-  @keyframes ember-grid-tile {
-    0%, 100% { opacity: 0; }
-    13% { opacity: .02; }
-    32% { opacity: var(--tile-peak, .12); }
-    48% { opacity: calc(var(--tile-peak, .12) * .48); }
-    67% { opacity: 0; }
-  }
+  @include a.ember-tile-keyframes;
 
-  @media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-    :global(html:not([data-motion='off'])) .capability-card[data-card-grid-active='true']:hover {
+  @media (hover: hover) and (pointer: fine) {
+    :global(.shift.motion-on) .capability-card.ember-active {
       border-color: #F7B78F50;
       box-shadow: 0 9px 24px #00000035, inset 0 1px 0 #F7B78F0d;
 
@@ -176,6 +132,22 @@ const tiles = [
         animation-play-state: running;
       }
     }
+  }
+
+  :global(.shift-cards:not(.ember-loop-on):not(.ember-hover-on)) .card-grid {
+    transition: none;
+    opacity: 0;
+  }
+
+  :global(html[data-motion='quiet']) .card-grid,
+  :global(html[data-motion-paused='true']) .card-grid {
+    transition: none;
+    opacity: 0;
+  }
+
+  :global(html[data-motion='quiet']) .card-grid-tile::before,
+  :global(html[data-motion-paused='true']) .card-grid-tile::before {
+    animation-play-state: paused !important;
   }
 
   :global(html[data-motion='off']) .card-grid {

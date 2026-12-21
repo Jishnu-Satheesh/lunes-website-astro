@@ -1,0 +1,10 @@
+FAIL resize_while_clipped_no_duplicate_or_errors {"partial":{"phase":"guide-reveal","gq":0.3501,"clip":137.07},"resized":{"phase":"feature-grid-reveal","gq":1,"stageW":137.07,"canvases":1,"scrollW":900},"errs":[]}
+FAIL resize_while_airborne_resolves_once {"flight":{"p":"guide-arrival","h":"hopstart","hops":1,"settles":0},"mid":{"phase":"feature-grid-reveal","hop":"suppressed","canvases":1},"after":{"phase":"feature-grid-reveal","hop":"suppressed","hops":1,"settles":0,"canvases":1,"scrollW":1200}}
+PASS resize_while_playing_preserves_selection_no_duplicate
+PASS dynamic_quiet_off_then_live_recovery
+PASS dynamic_reduced_static_and_release_no_autoplay
+PASS no_page_errors
+SUMMARY 6 checks, failed: [
+  'resize_while_clipped_no_duplicate_or_errors',
+  'resize_while_airborne_resolves_once'
+] fatal: none

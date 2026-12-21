@@ -1,0 +1,523 @@
+{
+  "generatedAt": "2026-12-21T06:08:10.166Z",
+  "checks": [
+    {
+      "name": "constants_dwell_fade_cycle",
+      "pass": true,
+      "detail": {
+        "dwell": 3600,
+        "fade": 420,
+        "tiles": 16
+      }
+    },
+    {
+      "name": "fresh_group_starts_card_0",
+      "pass": true,
+      "detail": {
+        "owner": "grid-motion",
+        "group": "ember-loop-on",
+        "active": [
+          0
+        ],
+        "pending": 1
+      }
+    },
+    {
+      "name": "dwell_3599_still_active",
+      "pass": true,
+      "detail": [
+        0
+      ]
+    },
+    {
+      "name": "dwell_3600_exit_fade_started",
+      "pass": true,
+      "detail": {
+        "active": [],
+        "pending": 1
+      }
+    },
+    {
+      "name": "fade_419_no_next_card",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "fade_420_next_card_1",
+      "pass": true,
+      "detail": [
+        1
+      ]
+    },
+    {
+      "name": "feature_grid_cycle_20100ms_dom_order_wrap",
+      "pass": true,
+      "detail": {
+        "activations": [
+          {
+            "t": 0,
+            "active": [
+              0
+            ]
+          },
+          {
+            "t": 4020,
+            "active": [
+              1
+            ]
+          },
+          {
+            "t": 8040,
+            "active": [
+              2
+            ]
+          },
+          {
+            "t": 12060,
+            "active": [
+              3
+            ]
+          },
+          {
+            "t": 16080,
+            "active": [
+              4
+            ]
+          },
+          {
+            "t": 20100,
+            "active": [
+              0
+            ]
+          }
+        ],
+        "expectedTimes": [
+          0,
+          4020,
+          8040,
+          12060,
+          16080,
+          20100
+        ]
+      }
+    },
+    {
+      "name": "only_one_active_and_no_overlap_full_loop",
+      "pass": true,
+      "detail": {
+        "activations": [
+          {
+            "t": 0,
+            "active": [
+              0
+            ]
+          },
+          {
+            "t": 4020,
+            "active": [
+              1
+            ]
+          },
+          {
+            "t": 8040,
+            "active": [
+              2
+            ]
+          },
+          {
+            "t": 12060,
+            "active": [
+              3
+            ]
+          },
+          {
+            "t": 16080,
+            "active": [
+              4
+            ]
+          },
+          {
+            "t": 20100,
+            "active": [
+              0
+            ]
+          }
+        ],
+        "boundaries": [
+          {
+            "t": 3600,
+            "active": [],
+            "pending": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "delayed_timers_do_not_burst",
+      "pass": true,
+      "detail": {
+        "active": [
+          1
+        ],
+        "pending": 1
+      }
+    },
+    {
+      "name": "shift_cycle_16080ms_order_wrap",
+      "pass": true,
+      "detail": {
+        "times": [
+          0,
+          4020,
+          8040,
+          12060,
+          16080
+        ],
+        "active": [
+          0
+        ],
+        "owner": "motion-on"
+      }
+    },
+    {
+      "name": "offscreen_stop_clears_timer_and_classes",
+      "pass": true,
+      "detail": {
+        "active": [],
+        "loop": "",
+        "pending": 0,
+        "owner": "grid-motion"
+      }
+    },
+    {
+      "name": "offscreen_no_advance_or_timer",
+      "pass": true,
+      "detail": {
+        "pending": 0
+      }
+    },
+    {
+      "name": "reentry_restarts_retained_card_2",
+      "pass": true,
+      "detail": {
+        "active": [
+          2
+        ],
+        "pending": 1
+      }
+    },
+    {
+      "name": "reentry_dwell_restarted_full",
+      "pass": true,
+      "detail": [
+        2
+      ]
+    },
+    {
+      "name": "reentry_dwell_end_fade",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "fade_suspend_clears",
+      "pass": true,
+      "detail": {
+        "pending": 0
+      }
+    },
+    {
+      "name": "fade_suspend_reentry_restarts_retained_index_2",
+      "pass": true,
+      "detail": {
+        "active": [
+          2
+        ],
+        "pending": 1
+      }
+    },
+    {
+      "name": "after_reentry_advances_to_3",
+      "pass": true,
+      "detail": [
+        3
+      ]
+    },
+    {
+      "name": "refresh_no_duplicate_timers",
+      "pass": true,
+      "detail": {
+        "pending": 1,
+        "before": 3,
+        "after": 3
+      }
+    },
+    {
+      "name": "owner_class_external_removal_stops",
+      "pass": true,
+      "detail": {
+        "active": [],
+        "loop": "",
+        "pending": 0,
+        "owner": ""
+      }
+    },
+    {
+      "name": "owner_class_gate_no_advance",
+      "pass": true,
+      "detail": {
+        "pending": 0
+      }
+    },
+    {
+      "name": "owner_class_restored_restarts_retained_index_1",
+      "pass": true,
+      "detail": {
+        "active": [
+          1
+        ],
+        "pending": 1
+      }
+    },
+    {
+      "name": "theme_switch_preserves_loop_timer_index",
+      "pass": true,
+      "detail": {
+        "pending": 1,
+        "idBeforeTheme": 4,
+        "idAfter": 4,
+        "active": [
+          1
+        ]
+      }
+    },
+    {
+      "name": "mode_off_disable_and_resume_retained",
+      "pass": true,
+      "detail": {
+        "stopped": true,
+        "stayedIdle": true,
+        "resumed": true,
+        "fullDwell": true,
+        "active": [
+          2
+        ],
+        "pending": 1
+      }
+    },
+    {
+      "name": "mode_quiet_disable_and_resume_retained",
+      "pass": true,
+      "detail": {
+        "stopped": true,
+        "stayedIdle": true,
+        "resumed": true,
+        "fullDwell": true,
+        "active": [
+          2
+        ],
+        "pending": 1
+      }
+    },
+    {
+      "name": "mode_paused_disable_and_resume_retained",
+      "pass": true,
+      "detail": {
+        "stopped": true,
+        "stayedIdle": true,
+        "resumed": true,
+        "fullDwell": true,
+        "active": [
+          2
+        ],
+        "pending": 1
+      }
+    },
+    {
+      "name": "mode_reduced_disable_and_resume_retained",
+      "pass": true,
+      "detail": {
+        "stopped": true,
+        "stayedIdle": true,
+        "resumed": true,
+        "fullDwell": true,
+        "active": [
+          2
+        ],
+        "pending": 1
+      }
+    },
+    {
+      "name": "mode_hidden_disable_and_resume_retained",
+      "pass": true,
+      "detail": {
+        "stopped": true,
+        "stayedIdle": true,
+        "resumed": true,
+        "fullDwell": true,
+        "active": [
+          2
+        ],
+        "pending": 1
+      }
+    },
+    {
+      "name": "mode_coarse_disable_and_resume_retained",
+      "pass": true,
+      "detail": {
+        "stopped": true,
+        "stayedIdle": true,
+        "resumed": true,
+        "fullDwell": true,
+        "active": [
+          2
+        ],
+        "pending": 1
+      }
+    },
+    {
+      "name": "reduced_precedence_initial_no_loop",
+      "pass": true,
+      "detail": {
+        "active": [],
+        "owner": "",
+        "pending": 0
+      }
+    },
+    {
+      "name": "reduced_release_starts_fresh_card_0",
+      "pass": true,
+      "detail": {
+        "active": [
+          0
+        ],
+        "pending": 1
+      }
+    },
+    {
+      "name": "initial_off_no_loop_no_timer",
+      "pass": true,
+      "detail": {
+        "active": [],
+        "pending": 0,
+        "owner": ""
+      }
+    },
+    {
+      "name": "initial_quiet_no_loop_no_timer",
+      "pass": true,
+      "detail": {
+        "active": [],
+        "pending": 0,
+        "owner": ""
+      }
+    },
+    {
+      "name": "initial_paused_no_loop_no_timer",
+      "pass": true,
+      "detail": {
+        "active": [],
+        "pending": 0,
+        "owner": ""
+      }
+    },
+    {
+      "name": "initial_hidden_no_loop_no_timer",
+      "pass": true,
+      "detail": {
+        "active": [],
+        "pending": 0,
+        "owner": ""
+      }
+    },
+    {
+      "name": "initial_coarse_no_loop_no_timer",
+      "pass": true,
+      "detail": {
+        "active": [],
+        "pending": 0,
+        "owner": "grid-motion"
+      }
+    },
+    {
+      "name": "dispose_clears_classes_timers_observers_listeners",
+      "pass": true,
+      "detail": {
+        "active": [],
+        "group": "",
+        "owner": "",
+        "pending": 0,
+        "ios": [
+          true
+        ],
+        "visListeners": 0,
+        "fineListeners": 0,
+        "reducedListeners": 0
+      }
+    },
+    {
+      "name": "dispose_stale_callbacks_and_observers_ignored",
+      "pass": true,
+      "detail": {
+        "active": [],
+        "pending": 0,
+        "owner": ""
+      }
+    },
+    {
+      "name": "remount_starts_fresh_card_0",
+      "pass": true,
+      "detail": {
+        "active": [
+          0
+        ],
+        "pending": 1
+      }
+    },
+    {
+      "name": "groups_isolated_initial",
+      "pass": true,
+      "detail": {
+        "a": [
+          0
+        ],
+        "b": [],
+        "aLoop": true,
+        "bLoop": false,
+        "pending": 1
+      }
+    },
+    {
+      "name": "groups_isolated_switch_visibility",
+      "pass": true,
+      "detail": {
+        "a": [],
+        "b": [
+          0
+        ],
+        "pending": 1
+      }
+    },
+    {
+      "name": "groups_isolated_retained_indexes",
+      "pass": true,
+      "detail": {
+        "a": [
+          2
+        ],
+        "b": [],
+        "pending": 1
+      }
+    },
+    {
+      "name": "empty_cards_safe_noop",
+      "pass": true,
+      "detail": {
+        "owner": "",
+        "pending": 0
+      }
+    }
+  ],
+  "passed": 43,
+  "failed": 0,
+  "pass": true
+}

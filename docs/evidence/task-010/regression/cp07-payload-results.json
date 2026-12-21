@@ -1,0 +1,526 @@
+{
+  "checks": {
+    "payload_cold_single_core_requests": {
+      "pass": true,
+      "detail": {
+        "external": [],
+        "core": [
+          {
+            "match": "runtime.DsngYzVk.js",
+            "count": 1,
+            "status": 200,
+            "encodedDataLength": 168649
+          },
+          {
+            "match": "lunes-mascot-v1.glb",
+            "count": 1,
+            "status": 200,
+            "encodedDataLength": 1343999
+          },
+          {
+            "match": "lunes-clips-v1.json",
+            "count": 1,
+            "status": 200,
+            "encodedDataLength": 99876
+          },
+          {
+            "match": "lunes-rig-v1.json",
+            "count": 1,
+            "status": 200,
+            "encodedDataLength": 2379
+          }
+        ],
+        "totalNetworkBytes": 1781325
+      }
+    },
+    "payload_resource_timing_recorded": {
+      "pass": true,
+      "detail": {
+        "nav": {
+          "transferSize": 7343,
+          "encodedBodySize": 7043,
+          "decodedBodySize": 51376,
+          "duration": 410
+        },
+        "subresources": 18,
+        "guideAssets": [
+          {
+            "name": "lunes-fallback-256.png",
+            "initiator": "img",
+            "transferSize": 35071,
+            "encodedBodySize": 34771,
+            "decodedBodySize": 34771,
+            "duration": 45,
+            "startTime": 26
+          },
+          {
+            "name": "runtime.DsngYzVk.js",
+            "initiator": "script",
+            "transferSize": 168452,
+            "encodedBodySize": 168152,
+            "decodedBodySize": 668735,
+            "duration": 55,
+            "startTime": 357
+          },
+          {
+            "name": "lunes-rig-v1.json",
+            "initiator": "fetch",
+            "transferSize": 2360,
+            "encodedBodySize": 2060,
+            "decodedBodySize": 5838,
+            "duration": 6,
+            "startTime": 554
+          },
+          {
+            "name": "lunes-clips-v1.json",
+            "initiator": "fetch",
+            "transferSize": 99778,
+            "encodedBodySize": 99478,
+            "decodedBodySize": 629759,
+            "duration": 36,
+            "startTime": 573
+          },
+          {
+            "name": "lunes-mascot-v1.glb",
+            "initiator": "fetch",
+            "transferSize": 1344020,
+            "encodedBodySize": 1343720,
+            "decodedBodySize": 1343720,
+            "duration": 23,
+            "startTime": 622
+          }
+        ],
+        "totals": {
+          "transferSize": 1780512,
+          "encodedBodySize": 1774812,
+          "decodedBodySize": 2999801
+        }
+      }
+    }
+  },
+  "network": [
+    {
+      "url": "http://127.0.0.1:4173/",
+      "method": "GET",
+      "type": "Document",
+      "status": 200,
+      "mime": "text/html",
+      "encodedHeaders": 263,
+      "encodedDataLength": 7324
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.CBT7Bj89.js",
+      "method": "GET",
+      "type": "Script",
+      "status": 200,
+      "mime": "text/javascript",
+      "encodedHeaders": 321,
+      "encodedDataLength": 467
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/HowItWorks.astro_astro_type_script_index_0_lang.C6ejDcjK.js",
+      "method": "GET",
+      "type": "Script",
+      "status": 200,
+      "mime": "text/javascript",
+      "encodedHeaders": 354,
+      "encodedDataLength": 7290
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/index.7-ZSUe7D.css",
+      "method": "GET",
+      "type": "Stylesheet",
+      "status": 200,
+      "mime": "text/css",
+      "encodedHeaders": 295,
+      "encodedDataLength": 12061
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/FeatureGrid.astro_astro_type_script_index_0_lang.CeYacxs6.js",
+      "method": "GET",
+      "type": "Script",
+      "status": 200,
+      "mime": "text/javascript",
+      "encodedHeaders": 321,
+      "encodedDataLength": 622
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/TheShift.astro_astro_type_script_index_0_lang.BLN8bXqM.js",
+      "method": "GET",
+      "type": "Script",
+      "status": 200,
+      "mime": "text/javascript",
+      "encodedHeaders": 353,
+      "encodedDataLength": 1264
+    },
+    {
+      "url": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+      "method": "GET",
+      "type": "Image",
+      "status": 200,
+      "mime": "image/png",
+      "encodedHeaders": 267,
+      "encodedDataLength": 35038
+    },
+    {
+      "url": "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+      "method": "GET",
+      "type": "Font",
+      "status": 200,
+      "mime": "font/woff2",
+      "encodedHeaders": 320,
+      "encodedDataLength": 31644
+    },
+    {
+      "url": "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+      "method": "GET",
+      "type": "Font",
+      "status": 200,
+      "mime": "font/woff2",
+      "encodedHeaders": 320,
+      "encodedDataLength": 31020
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.BoY6tsdF.js",
+      "method": "GET",
+      "type": "Script",
+      "status": 200,
+      "mime": "text/javascript",
+      "encodedHeaders": 354,
+      "encodedDataLength": 5739
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/ProductTabs.astro_astro_type_script_index_0_lang.Bybpzr82.js",
+      "method": "GET",
+      "type": "Script",
+      "status": 200,
+      "mime": "text/javascript",
+      "encodedHeaders": 353,
+      "encodedDataLength": 3462
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/hero-motion.B-uMMFgs.js",
+      "method": "GET",
+      "type": "Script",
+      "status": 200,
+      "mime": "text/javascript",
+      "encodedHeaders": 354,
+      "encodedDataLength": 25325
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/ember-grid.CfnNRSIb.js",
+      "method": "GET",
+      "type": "Script",
+      "status": 200,
+      "mime": "text/javascript",
+      "encodedHeaders": 353,
+      "encodedDataLength": 1652
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/feature-grid-adapter.CgKwsTwa.js",
+      "method": "GET",
+      "type": "Script",
+      "status": 200,
+      "mime": "text/javascript",
+      "encodedHeaders": 353,
+      "encodedDataLength": 2593
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+      "method": "GET",
+      "type": "Script",
+      "status": 200,
+      "mime": "text/javascript",
+      "encodedHeaders": 355,
+      "encodedDataLength": 168649
+    },
+    {
+      "url": "http://127.0.0.1:4173/favicon.ico",
+      "method": "GET",
+      "type": "Other",
+      "status": 200,
+      "mime": "image/x-icon",
+      "encodedHeaders": 266,
+      "encodedDataLength": 921
+    },
+    {
+      "url": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+      "method": "GET",
+      "type": "Fetch",
+      "status": 200,
+      "mime": "application/json",
+      "encodedHeaders": 302,
+      "encodedDataLength": 2379
+    },
+    {
+      "url": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+      "method": "GET",
+      "type": "Fetch",
+      "status": 200,
+      "mime": "application/json",
+      "encodedHeaders": 304,
+      "encodedDataLength": 99876
+    },
+    {
+      "url": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+      "method": "GET",
+      "type": "Fetch",
+      "status": 200,
+      "mime": "model/gltf-binary",
+      "encodedHeaders": 279,
+      "encodedDataLength": 1343999
+    }
+  ],
+  "metrics": {
+    "nav": {
+      "transferSize": 7343,
+      "encodedBodySize": 7043,
+      "decodedBodySize": 51376,
+      "duration": 410
+    },
+    "resources": [
+      {
+        "name": "index.7-ZSUe7D.css",
+        "initiator": "link",
+        "transferSize": 12048,
+        "encodedBodySize": 11748,
+        "decodedBodySize": 65208,
+        "duration": 39,
+        "startTime": 25
+      },
+      {
+        "name": "lunes-fallback-256.png",
+        "initiator": "img",
+        "transferSize": 35071,
+        "encodedBodySize": 34771,
+        "decodedBodySize": 34771,
+        "duration": 45,
+        "startTime": 26
+      },
+      {
+        "name": "Hero.astro_astro_type_script_index_0_lang.CBT7Bj89.js",
+        "initiator": "script",
+        "transferSize": 446,
+        "encodedBodySize": 146,
+        "decodedBodySize": 146,
+        "duration": 19,
+        "startTime": 26
+      },
+      {
+        "name": "TheShift.astro_astro_type_script_index_0_lang.BLN8bXqM.js",
+        "initiator": "script",
+        "transferSize": 1194,
+        "encodedBodySize": 894,
+        "decodedBodySize": 1748,
+        "duration": 39,
+        "startTime": 27
+      },
+      {
+        "name": "FeatureCarousel.astro_astro_type_script_index_0_lang.BoY6tsdF.js",
+        "initiator": "script",
+        "transferSize": 5667,
+        "encodedBodySize": 5367,
+        "decodedBodySize": 13395,
+        "duration": 41,
+        "startTime": 27
+      },
+      {
+        "name": "ProductTabs.astro_astro_type_script_index_0_lang.Bybpzr82.js",
+        "initiator": "script",
+        "transferSize": 3392,
+        "encodedBodySize": 3092,
+        "decodedBodySize": 8628,
+        "duration": 41,
+        "startTime": 27
+      },
+      {
+        "name": "HowItWorks.astro_astro_type_script_index_0_lang.C6ejDcjK.js",
+        "initiator": "script",
+        "transferSize": 7218,
+        "encodedBodySize": 6918,
+        "decodedBodySize": 21788,
+        "duration": 29,
+        "startTime": 27
+      },
+      {
+        "name": "FeatureGrid.astro_astro_type_script_index_0_lang.CeYacxs6.js",
+        "initiator": "script",
+        "transferSize": 601,
+        "encodedBodySize": 301,
+        "decodedBodySize": 301,
+        "duration": 35,
+        "startTime": 28
+      },
+      {
+        "name": "hero-motion.B-uMMFgs.js",
+        "initiator": "script",
+        "transferSize": 25238,
+        "encodedBodySize": 24938,
+        "decodedBodySize": 82294,
+        "duration": 19,
+        "startTime": 59
+      },
+      {
+        "name": "tasaorbiter-latin.woff2",
+        "initiator": "css",
+        "transferSize": 31624,
+        "encodedBodySize": 31324,
+        "decodedBodySize": 31324,
+        "duration": 7,
+        "startTime": 90
+      },
+      {
+        "name": "museomoderno-latin.woff2",
+        "initiator": "css",
+        "transferSize": 31000,
+        "encodedBodySize": 30700,
+        "decodedBodySize": 30700,
+        "duration": 7,
+        "startTime": 90
+      },
+      {
+        "name": "ember-grid.CfnNRSIb.js",
+        "initiator": "script",
+        "transferSize": 1582,
+        "encodedBodySize": 1282,
+        "decodedBodySize": 3122,
+        "duration": 9,
+        "startTime": 232
+      },
+      {
+        "name": "feature-grid-adapter.CgKwsTwa.js",
+        "initiator": "script",
+        "transferSize": 2523,
+        "encodedBodySize": 2223,
+        "decodedBodySize": 6293,
+        "duration": 10,
+        "startTime": 232
+      },
+      {
+        "name": "runtime.DsngYzVk.js",
+        "initiator": "script",
+        "transferSize": 168452,
+        "encodedBodySize": 168152,
+        "decodedBodySize": 668735,
+        "duration": 55,
+        "startTime": 357
+      },
+      {
+        "name": "favicon.ico",
+        "initiator": "other",
+        "transferSize": 955,
+        "encodedBodySize": 655,
+        "decodedBodySize": 655,
+        "duration": 5,
+        "startTime": 437
+      },
+      {
+        "name": "lunes-rig-v1.json",
+        "initiator": "fetch",
+        "transferSize": 2360,
+        "encodedBodySize": 2060,
+        "decodedBodySize": 5838,
+        "duration": 6,
+        "startTime": 554
+      },
+      {
+        "name": "lunes-clips-v1.json",
+        "initiator": "fetch",
+        "transferSize": 99778,
+        "encodedBodySize": 99478,
+        "decodedBodySize": 629759,
+        "duration": 36,
+        "startTime": 573
+      },
+      {
+        "name": "lunes-mascot-v1.glb",
+        "initiator": "fetch",
+        "transferSize": 1344020,
+        "encodedBodySize": 1343720,
+        "decodedBodySize": 1343720,
+        "duration": 23,
+        "startTime": 622
+      }
+    ],
+    "subresources": 18,
+    "totals": {
+      "transferSize": 1780512,
+      "encodedBodySize": 1774812,
+      "decodedBodySize": 2999801
+    },
+    "canvases": 1,
+    "guideAssets": [
+      {
+        "name": "lunes-fallback-256.png",
+        "initiator": "img",
+        "transferSize": 35071,
+        "encodedBodySize": 34771,
+        "decodedBodySize": 34771,
+        "duration": 45,
+        "startTime": 26
+      },
+      {
+        "name": "runtime.DsngYzVk.js",
+        "initiator": "script",
+        "transferSize": 168452,
+        "encodedBodySize": 168152,
+        "decodedBodySize": 668735,
+        "duration": 55,
+        "startTime": 357
+      },
+      {
+        "name": "lunes-rig-v1.json",
+        "initiator": "fetch",
+        "transferSize": 2360,
+        "encodedBodySize": 2060,
+        "decodedBodySize": 5838,
+        "duration": 6,
+        "startTime": 554
+      },
+      {
+        "name": "lunes-clips-v1.json",
+        "initiator": "fetch",
+        "transferSize": 99778,
+        "encodedBodySize": 99478,
+        "decodedBodySize": 629759,
+        "duration": 36,
+        "startTime": 573
+      },
+      {
+        "name": "lunes-mascot-v1.glb",
+        "initiator": "fetch",
+        "transferSize": 1344020,
+        "encodedBodySize": 1343720,
+        "decodedBodySize": 1343720,
+        "duration": 23,
+        "startTime": 622
+      }
+    ]
+  },
+  "coreRequests": [
+    {
+      "match": "runtime.DsngYzVk.js",
+      "count": 1,
+      "status": 200,
+      "encodedDataLength": 168649
+    },
+    {
+      "match": "lunes-mascot-v1.glb",
+      "count": 1,
+      "status": 200,
+      "encodedDataLength": 1343999
+    },
+    {
+      "match": "lunes-clips-v1.json",
+      "count": 1,
+      "status": 200,
+      "encodedDataLength": 99876
+    },
+    {
+      "match": "lunes-rig-v1.json",
+      "count": 1,
+      "status": 200,
+      "encodedDataLength": 2379
+    }
+  ]
+}

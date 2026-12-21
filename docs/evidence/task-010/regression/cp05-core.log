@@ -1,0 +1,26 @@
+PASS one_runtime_canvas_initial
+PASS hero_landing_disturbance_035
+PASS product_tab_selected_before_guide
+PASS one_runtime_canvas_arrived
+PASS guide_departure_exists_hidden_transfer
+PASS guide_hidden_offscreen_suspended_and_resized
+PASS guide_departure_frame_edge_clip
+PASS one_arrival_hop_settled_blink
+PASS guide_never_pulses_hero
+PASS guide_ground_aligned_to_selector_top
+PASS guide_right_aligned_anchor
+PASS guide_live_size_96_137
+PASS no_horizontal_overflow
+PASS manual_step_focus_tilt_no_hop
+PASS manual_step_gaze_targets_change
+PASS guide_pointer_attention_direct
+PASS guide_pointer_returns_to_step
+PASS reverse_restores_lens_without_hop_replay
+PASS reverse_no_disturbance
+PASS genuine_reentry_rearms_once
+PASS threshold_oscillation_no_replay
+errors [] dist [ { x: 1255, y: 741.2616183223823, strength: 0.35, source: 'mascot' } ]
+PASS direct_hash_entry_resolves_immediately
+direct {"scrollY":6282,"phase":"guide-reveal","gq":0.5801,"gd":"1.0000","hop":"idle","hops":0,"settles":0,"blinks":0,"expr":"curious","route":"guide-reveal","autoplay":"played","guideVisible":"true","rtBuf":"140x140","rootW":137.07,"stageW":137.066,"ground":703.109,"selectorTop":638.656,"clipBottom":86.196,"dist":0,"canvases":1}
+PASS restored_scroll_suppressed_no_replay
+restored {"scrollY":6438,"phase":"guide-idle","gq":1,"gd":"1.0000","hop":"suppressed","hops":0,"settles":0,"blinks":0,"expr":"curious","route":"guide-idle","guideVisible":"true","rtBuf":"140x140","rootW":137.07,"stageW":137.066,"ground":482.655,"selectorTop":482.656,"dist":0,"canvases":1}

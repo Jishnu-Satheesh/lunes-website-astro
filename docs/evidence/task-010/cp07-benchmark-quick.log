@@ -1,0 +1,32 @@
+PASS hardware_webgl_renderer_verified
+PASS payload_and_core_assets_single_cold_load
+PASS perf_desktop_shift_active
+  desktop_shift_active: 58.3fps p95=16.8ms max=33.4ms long=0 tiles=16 state=learn-departure/live
+PASS perf_desktop_feature_grid_active
+  desktop_feature_grid_active: 59.7fps p95=16.7ms max=33.3ms long=0 tiles=16 state=feature-grid-idle/live
+PASS perf_desktop_pointer_reaction
+  desktop_pointer_reaction: 60fps p95=16.7ms max=16.8ms long=0 tiles=16 state=feature-grid-idle/live
+PASS perf_desktop_guide_grid_reverse
+  desktop_guide_grid_reverse: 59.2fps p95=16.7ms max=50ms long=0 tiles=0 state=guide-idle/live
+PASS perf_desktop_paused
+  desktop_paused: 60fps p95=16.7ms max=16.8ms long=0 tiles=0 state=feature-grid-idle/live
+PASS perf_desktop_offscreen
+  desktop_offscreen: 58.3fps p95=16.8ms max=33.4ms long=0 tiles=0 state=hero/live
+PASS perf_desktop_hidden
+  desktop_hidden: 60fps p95=16.7ms max=16.8ms long=0 tiles=0 state=feature-grid-idle/live
+PASS perf_desktop_gallery
+  desktop_gallery: 59.6fps p95=16.7ms max=33.4ms long=0 tiles=0 state=gallery/live
+PASS perf_desktop_product_tabs
+  desktop_product_tabs: 60fps p95=16.8ms max=16.8ms long=0 tiles=0 state=lens-reveal/live
+PASS perf_desktop_walkthrough
+  desktop_walkthrough: 58.8fps p95=16.7ms max=33.4ms long=0 tiles=0 state=feature-grid-departure/live
+PASS perf_mobile_feature_grid
+  mobile_feature_grid: 59.2fps p95=16.8ms max=33.3ms long=0 tiles=0 state=feature-grid-idle/live
+PASS perf_desktop_feature_grid_active_repeat
+  desktop_feature_grid_active_repeat: 54.7fps p95=33.3ms max=50ms long=0 tiles=16 state=feature-grid-idle/live
+PASS network_loopback_no_failures_no_external
+PASS no_browser_or_page_errors
+PASS layout_shift_sources_recorded
+PASS hardware_performance_sustained_30fps
+FAIL principal_active_samples_near_60fps [{"name":"desktop_shift_active","meanFps":58.3,"medianMs":16.7,"p95Ms":16.8,"maxMs":33.4,"longTasksCount":0,"longTasksTotalMs":0,"sustained30":true,"near60":true},{"name":"desktop_feature_grid_active","meanFps":59.7,"medianMs":16.7,"p95Ms":16.7,"maxMs":33.3,"longTasksCount":0,"longTasksTotalMs":0,"sustained30":true,"near60":true},{"name":"desktop_pointer_reaction","meanFps":60,"medianMs":16.7,"p95Ms":16.7,"maxMs":16.8,"longTasksCount":0,"longTasksTotalMs":0,"sustained30":true,"near60":true},{"name":"desktop_feature_grid_active_repeat","meanFps":54.7,"medianMs":16.7,"p95Ms":33.3,"maxMs":50,"longTasksCount":0,"longTasksTotalMs":0,"sustained30":true,"near60":false}]
+SUMMARY 19 checks, failed: [ 'principal_active_samples_near_60fps' ] fatal: none

@@ -1,0 +1,363 @@
+{
+  "generatedAt": "2026-12-21T08:33:44.210Z",
+  "checks": {
+    "baseline_files_present_and_only_expected_changed": {
+      "pass": true,
+      "detail": {
+        "missing": [],
+        "changed": [
+          {
+            "file": "src/components/sections/TheShift.astro",
+            "expected": "opt-in Shift Ember Grid group and shared controller"
+          },
+          {
+            "file": "src/components/ui/CapabilityCard.astro",
+            "expected": "shared EMBER_TILE_STAGGER/SCSS skin + activation-only ember-active state"
+          },
+          {
+            "file": "src/lib/mascot/mascot-journey-controller.ts",
+            "expected": "sixth destination phases, clipping, hop, pointer lean, resize invalidation"
+          },
+          {
+            "file": "src/lib/motion/ember-grid.ts",
+            "expected": "shared Sequential Ember Grid controller and lifecycle"
+          },
+          {
+            "file": "src/pages/index.astro",
+            "expected": "compose FeatureGrid after HowItWorks before MascotJourney"
+          },
+          {
+            "file": "src/styles/abstracts/_index.scss",
+            "expected": "forward shared Ember Grid SCSS primitive"
+          }
+        ],
+        "changedUnexpected": [],
+        "expectedChangedUnchanged": []
+      }
+    },
+    "new_production_files_exact_scope": {
+      "pass": true,
+      "detail": {
+        "newFiles": [
+          "src/components/sections/FeatureGrid.astro",
+          "src/lib/mascot/feature-grid-adapter.ts",
+          "src/styles/abstracts/_ember-grid.scss"
+        ],
+        "hashes": {
+          "src/components/sections/FeatureGrid.astro": "c7a81fb1588d74b6b53890c679bc3ddcea1143ec4dc19fc316955fd7496cda63",
+          "src/lib/mascot/feature-grid-adapter.ts": "abd6f0911eacb60cb95934faad6f38564f1c0011e7f2a976aff5a533d922b56f",
+          "src/styles/abstracts/_ember-grid.scss": "fb423bd5cbbf9893ac7177ecf3400d77cc3c6d56159ee4c6cfe2f3ed2cea2ecd"
+        }
+      }
+    },
+    "git_scope_tracked_only_expected": {
+      "pass": true,
+      "detail": {
+        "trackedModified": [
+          "src/components/sections/TheShift.astro",
+          "src/components/ui/CapabilityCard.astro",
+          "src/lib/mascot/mascot-journey-controller.ts",
+          "src/lib/motion/ember-grid.ts",
+          "src/pages/index.astro",
+          "src/styles/abstracts/_index.scss"
+        ],
+        "expectedTracked": [
+          "src/components/sections/TheShift.astro",
+          "src/components/ui/CapabilityCard.astro",
+          "src/lib/motion/ember-grid.ts",
+          "src/styles/abstracts/_index.scss",
+          "src/pages/index.astro",
+          "src/lib/mascot/mascot-journey-controller.ts"
+        ]
+      }
+    },
+    "dependency_manifest_and_lockfile_unchanged": {
+      "pass": true,
+      "detail": {
+        "package.json": "7235d27c580e56aec7d849c2a9b7998805ea813d8b52733b59e04bfd95b223b5",
+        "pnpm-lock.yaml": "d82a79b34132f92f249fc8b760e4b37e318e50a87089413e4c146ef78bc13ce2"
+      }
+    },
+    "protected_prior_sections_and_runtime_unchanged": {
+      "pass": true,
+      "detail": {
+        "checked": 17,
+        "changed": []
+      }
+    },
+    "canonical_mascot_assets_and_runtime_unchanged": {
+      "pass": true,
+      "detail": {
+        "checked": 15,
+        "changed": []
+      }
+    },
+    "reference_hashes_and_privacy": {
+      "pass": true,
+      "detail": {
+        "refOk": true,
+        "leakedRefs": [],
+        "refMarkersInDist": false
+      }
+    },
+    "dist_built_without_private_references": {
+      "pass": true,
+      "detail": {
+        "distFileCount": 26,
+        "distTotalBytes": 3180361,
+        "js": {
+          "count": 10,
+          "bytes": 806450,
+          "files": [
+            {
+              "file": "dist/_astro/runtime.DsngYzVk.js",
+              "bytes": 668735
+            },
+            {
+              "file": "dist/_astro/hero-motion.B-uMMFgs.js",
+              "bytes": 82294
+            },
+            {
+              "file": "dist/_astro/HowItWorks.astro_astro_type_script_index_0_lang.C6ejDcjK.js",
+              "bytes": 21788
+            },
+            {
+              "file": "dist/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.BoY6tsdF.js",
+              "bytes": 13395
+            },
+            {
+              "file": "dist/_astro/ProductTabs.astro_astro_type_script_index_0_lang.Bybpzr82.js",
+              "bytes": 8628
+            },
+            {
+              "file": "dist/_astro/feature-grid-adapter.CgKwsTwa.js",
+              "bytes": 6293
+            },
+            {
+              "file": "dist/_astro/ember-grid.CfnNRSIb.js",
+              "bytes": 3122
+            },
+            {
+              "file": "dist/_astro/TheShift.astro_astro_type_script_index_0_lang.BLN8bXqM.js",
+              "bytes": 1748
+            }
+          ]
+        },
+        "css": {
+          "count": 1,
+          "bytes": 65208,
+          "files": [
+            {
+              "file": "dist/_astro/index.7-ZSUe7D.css",
+              "bytes": 65208
+            }
+          ]
+        },
+        "assets": {
+          "count": 12,
+          "bytes": 2248505
+        },
+        "largest": [
+          {
+            "file": "dist/mascot/lunes-mascot-v1.glb",
+            "bytes": 1343720
+          },
+          {
+            "file": "dist/_astro/runtime.DsngYzVk.js",
+            "bytes": 668735
+          },
+          {
+            "file": "dist/mascot/lunes-clips-v1.json",
+            "bytes": 629759
+          },
+          {
+            "file": "dist/mascot/lunes-fallback-512.png",
+            "bytes": 124141
+          },
+          {
+            "file": "dist/_astro/hero-motion.B-uMMFgs.js",
+            "bytes": 82294
+          },
+          {
+            "file": "dist/_astro/index.7-ZSUe7D.css",
+            "bytes": 65208
+          },
+          {
+            "file": "dist/index.html",
+            "bytes": 51376
+          },
+          {
+            "file": "dist/mascot/lunes-fallback-256.png",
+            "bytes": 34771
+          },
+          {
+            "file": "dist/fonts/tasaorbiter-latin.woff2",
+            "bytes": 31324
+          },
+          {
+            "file": "dist/fonts/museomoderno-latin.woff2",
+            "bytes": 30700
+          }
+        ]
+      }
+    }
+  },
+  "details": {
+    "payload": {
+      "distFileCount": 26,
+      "distTotalBytes": 3180361,
+      "js": {
+        "count": 10,
+        "bytes": 806450,
+        "files": [
+          {
+            "file": "dist/_astro/runtime.DsngYzVk.js",
+            "bytes": 668735
+          },
+          {
+            "file": "dist/_astro/hero-motion.B-uMMFgs.js",
+            "bytes": 82294
+          },
+          {
+            "file": "dist/_astro/HowItWorks.astro_astro_type_script_index_0_lang.C6ejDcjK.js",
+            "bytes": 21788
+          },
+          {
+            "file": "dist/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.BoY6tsdF.js",
+            "bytes": 13395
+          },
+          {
+            "file": "dist/_astro/ProductTabs.astro_astro_type_script_index_0_lang.Bybpzr82.js",
+            "bytes": 8628
+          },
+          {
+            "file": "dist/_astro/feature-grid-adapter.CgKwsTwa.js",
+            "bytes": 6293
+          },
+          {
+            "file": "dist/_astro/ember-grid.CfnNRSIb.js",
+            "bytes": 3122
+          },
+          {
+            "file": "dist/_astro/TheShift.astro_astro_type_script_index_0_lang.BLN8bXqM.js",
+            "bytes": 1748
+          }
+        ]
+      },
+      "css": {
+        "count": 1,
+        "bytes": 65208,
+        "files": [
+          {
+            "file": "dist/_astro/index.7-ZSUe7D.css",
+            "bytes": 65208
+          }
+        ]
+      },
+      "assets": {
+        "count": 12,
+        "bytes": 2248505
+      },
+      "largest": [
+        {
+          "file": "dist/mascot/lunes-mascot-v1.glb",
+          "bytes": 1343720
+        },
+        {
+          "file": "dist/_astro/runtime.DsngYzVk.js",
+          "bytes": 668735
+        },
+        {
+          "file": "dist/mascot/lunes-clips-v1.json",
+          "bytes": 629759
+        },
+        {
+          "file": "dist/mascot/lunes-fallback-512.png",
+          "bytes": 124141
+        },
+        {
+          "file": "dist/_astro/hero-motion.B-uMMFgs.js",
+          "bytes": 82294
+        },
+        {
+          "file": "dist/_astro/index.7-ZSUe7D.css",
+          "bytes": 65208
+        },
+        {
+          "file": "dist/index.html",
+          "bytes": 51376
+        },
+        {
+          "file": "dist/mascot/lunes-fallback-256.png",
+          "bytes": 34771
+        },
+        {
+          "file": "dist/fonts/tasaorbiter-latin.woff2",
+          "bytes": 31324
+        },
+        {
+          "file": "dist/fonts/museomoderno-latin.woff2",
+          "bytes": 30700
+        }
+      ]
+    },
+    "changed": [
+      {
+        "file": "src/components/sections/TheShift.astro",
+        "expected": "opt-in Shift Ember Grid group and shared controller"
+      },
+      {
+        "file": "src/components/ui/CapabilityCard.astro",
+        "expected": "shared EMBER_TILE_STAGGER/SCSS skin + activation-only ember-active state"
+      },
+      {
+        "file": "src/lib/mascot/mascot-journey-controller.ts",
+        "expected": "sixth destination phases, clipping, hop, pointer lean, resize invalidation"
+      },
+      {
+        "file": "src/lib/motion/ember-grid.ts",
+        "expected": "shared Sequential Ember Grid controller and lifecycle"
+      },
+      {
+        "file": "src/pages/index.astro",
+        "expected": "compose FeatureGrid after HowItWorks before MascotJourney"
+      },
+      {
+        "file": "src/styles/abstracts/_index.scss",
+        "expected": "forward shared Ember Grid SCSS primitive"
+      }
+    ],
+    "newFiles": {
+      "src/components/sections/FeatureGrid.astro": "c7a81fb1588d74b6b53890c679bc3ddcea1143ec4dc19fc316955fd7496cda63",
+      "src/lib/mascot/feature-grid-adapter.ts": "abd6f0911eacb60cb95934faad6f38564f1c0011e7f2a976aff5a533d922b56f",
+      "src/styles/abstracts/_ember-grid.scss": "fb423bd5cbbf9893ac7177ecf3400d77cc3c6d56159ee4c6cfe2f3ed2cea2ecd"
+    },
+    "gitStatus": [
+      "M src/components/sections/TheShift.astro",
+      " M src/components/ui/CapabilityCard.astro",
+      " M src/lib/mascot/mascot-journey-controller.ts",
+      " M src/lib/motion/ember-grid.ts",
+      " M src/pages/index.astro",
+      " M src/styles/abstracts/_index.scss",
+      "?? docs/evidence/task-010/",
+      "?? docs/task-010/",
+      "?? lunes-task-010-deepseek.md",
+      "?? references/feature-grid-concept-02-dark.png",
+      "?? references/feature-grid-concept-02-desktop.png",
+      "?? references/lunes-feature-grid-concept-02.html",
+      "?? references/lunes-shift-concept-05.html",
+      "?? references/shift-concept-05-desktop.png",
+      "?? src/components/sections/FeatureGrid.astro",
+      "?? src/lib/mascot/feature-grid-adapter.ts",
+      "?? src/styles/abstracts/_ember-grid.scss"
+    ],
+    "references": {
+      "references/lunes-feature-grid-concept-02.html": "70ce9165f4a5c53e2367ea1daedbcba53f3a17c1c9df8c26cf1ad7c918df9ac9",
+      "references/lunes-shift-concept-05.html": "2f58e21023885e265bc305f3ff7e2b706901d6c3fa6228992d631a3fbca3f80e"
+    },
+    "finalManifestCount": 74
+  },
+  "passed": 8,
+  "failed": 0,
+  "pass": true
+}

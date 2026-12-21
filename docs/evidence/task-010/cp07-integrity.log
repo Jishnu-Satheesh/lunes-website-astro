@@ -1,0 +1,10 @@
+PASS baseline_files_present_and_only_expected_changed
+PASS new_production_files_exact_scope
+PASS git_scope_tracked_only_expected
+PASS dependency_manifest_and_lockfile_unchanged
+PASS protected_prior_sections_and_runtime_unchanged
+PASS canonical_mascot_assets_and_runtime_unchanged
+PASS reference_hashes_and_privacy
+PASS dist_built_without_private_references
+
+CP07 integrity: 8/8 passed

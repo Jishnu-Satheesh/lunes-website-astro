@@ -1,0 +1,23 @@
+{
+  "restored": {
+    "scrollY": 6438,
+    "phase": "guide-idle",
+    "gq": 1,
+    "gd": "1.0000",
+    "hop": "suppressed",
+    "hops": 0,
+    "settles": 0,
+    "blinks": 0,
+    "expr": "curious",
+    "route": "guide-idle",
+    "guideVisible": "true",
+    "rtBuf": "140x140",
+    "rootW": 137.07,
+    "stageW": 137.066,
+    "ground": 482.655,
+    "selectorTop": 482.656,
+    "dist": 0,
+    "canvases": 1
+  },
+  "errs3": []
+}
