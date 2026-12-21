@@ -1,0 +1,11 @@
+{
+  "twoNoindex": true,
+  "oneH1": true,
+  "ctaNativeHref": true,
+  "ctaOnlyOneLink": true,
+  "pricingHasNoCta": true,
+  "noReferenceLeak": true,
+  "svgOriginalPaths": true,
+  "headingText": "Make your next move.",
+  "noTestInstrumentation": true
+}

@@ -1,0 +1,84 @@
+PASS {
+  navigation: [
+    {
+      method: 'mouse',
+      href: '/pricing',
+      destination: '/pricing',
+      back: '/#next-move'
+    },
+    {
+      method: 'enter',
+      href: '/pricing',
+      destination: '/pricing',
+      back: '/#next-move'
+    },
+    {
+      method: 'touch',
+      href: '/pricing',
+      destination: '/pricing',
+      back: '/#next-move'
+    },
+    {
+      method: 'nojs',
+      href: '/pricing',
+      destination: '/pricing',
+      back: '/#next-move'
+    }
+  ],
+  errors: [],
+  visible: {
+    hidden: false,
+    active: 'true',
+    paused: 'false',
+    theme: 'light',
+    phase: 'cta-idle',
+    runtimes: 1,
+    canvases: 1
+  },
+  hidden: {
+    hidden: true,
+    active: 'false',
+    paused: 'false',
+    theme: 'light',
+    phase: 'cta-idle',
+    runtimes: 1,
+    canvases: 1
+  },
+  resumed: {
+    hidden: false,
+    active: 'true',
+    paused: 'false',
+    theme: 'light',
+    phase: 'cta-idle',
+    runtimes: 1,
+    canvases: 1
+  },
+  remount: {
+    hidden: false,
+    active: 'true',
+    paused: 'false',
+    theme: 'light',
+    phase: 'cta-idle',
+    runtimes: 1,
+    canvases: 1
+  },
+  preferences: {
+    hidden: false,
+    active: 'false',
+    paused: 'true',
+    theme: 'dark',
+    phase: 'cta-idle',
+    runtimes: 1,
+    canvases: 1
+  },
+  pricing: { theme: 'dark', paused: 'true', questions: 7, open: 1, canvas: 0 },
+  homePersisted: {
+    hidden: false,
+    active: 'false',
+    paused: 'true',
+    theme: 'dark',
+    phase: 'hero',
+    runtimes: 0,
+    canvases: 0
+  }
+}

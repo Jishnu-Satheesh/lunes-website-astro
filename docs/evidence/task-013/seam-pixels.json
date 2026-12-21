@@ -1,0 +1,130 @@
+[
+  {
+    "w": 319,
+    "theme": "light",
+    "panelBottom": 637.890625,
+    "lastRowY": 637,
+    "maxLastRowChannelDifferenceToCanvas": 1,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 319,
+    "theme": "dark",
+    "panelBottom": 637.890625,
+    "lastRowY": 637,
+    "maxLastRowChannelDifferenceToCanvas": 1,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 360,
+    "theme": "light",
+    "panelBottom": 637.6875,
+    "lastRowY": 637,
+    "maxLastRowChannelDifferenceToCanvas": 1,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 360,
+    "theme": "dark",
+    "panelBottom": 637.6875,
+    "lastRowY": 637,
+    "maxLastRowChannelDifferenceToCanvas": 1,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 390,
+    "theme": "light",
+    "panelBottom": 648.296875,
+    "lastRowY": 648,
+    "maxLastRowChannelDifferenceToCanvas": 0,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 390,
+    "theme": "dark",
+    "panelBottom": 648.296875,
+    "lastRowY": 648,
+    "maxLastRowChannelDifferenceToCanvas": 0,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 820,
+    "theme": "light",
+    "panelBottom": 647.65625,
+    "lastRowY": 647,
+    "maxLastRowChannelDifferenceToCanvas": 1,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 820,
+    "theme": "dark",
+    "panelBottom": 647.65625,
+    "lastRowY": 647,
+    "maxLastRowChannelDifferenceToCanvas": 1,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 821,
+    "theme": "light",
+    "panelBottom": 626.40625,
+    "lastRowY": 626,
+    "maxLastRowChannelDifferenceToCanvas": 0,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 821,
+    "theme": "dark",
+    "panelBottom": 626.40625,
+    "lastRowY": 626,
+    "maxLastRowChannelDifferenceToCanvas": 0,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 1000,
+    "theme": "light",
+    "panelBottom": 634.390625,
+    "lastRowY": 634,
+    "maxLastRowChannelDifferenceToCanvas": 0,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 1000,
+    "theme": "dark",
+    "panelBottom": 634.390625,
+    "lastRowY": 634,
+    "maxLastRowChannelDifferenceToCanvas": 0,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 1001,
+    "theme": "light",
+    "panelBottom": 633.640625,
+    "lastRowY": 633,
+    "maxLastRowChannelDifferenceToCanvas": 1,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 1001,
+    "theme": "dark",
+    "panelBottom": 633.640625,
+    "lastRowY": 633,
+    "maxLastRowChannelDifferenceToCanvas": 1,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 1440,
+    "theme": "light",
+    "panelBottom": 685.375,
+    "lastRowY": 685,
+    "maxLastRowChannelDifferenceToCanvas": 0,
+    "belowMatchesCanvas": true
+  },
+  {
+    "w": 1440,
+    "theme": "dark",
+    "panelBottom": 685.375,
+    "lastRowY": 685,
+    "maxLastRowChannelDifferenceToCanvas": 0,
+    "belowMatchesCanvas": true
+  }
+]

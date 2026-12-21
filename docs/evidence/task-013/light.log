@@ -1,0 +1,33 @@
+{
+  active: 'true',
+  pointer: '0.000',
+  x: '75.00%',
+  y: '48.00%',
+  frames: { all: 13, light: 0 },
+  animation: { duration: 16000, current: 1516.5390000043794, state: 'running' }
+} {
+  active: 'true',
+  pointer: '0.000',
+  x: '75.00%',
+  y: '48.00%',
+  frames: { all: 13, light: 0 },
+  animation: { duration: 16000, current: 5033.12500000438, state: 'running' }
+}
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(+out.converged.pointer>.847)
+
+    at file:///home/matrix/Documents/lunes-website/docs/evidence/task-013/light.mjs:8:252 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.13.0

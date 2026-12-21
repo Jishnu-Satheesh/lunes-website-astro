@@ -1,0 +1,14 @@
+?? docs/evidence/task-013/
+?? lunes-task-013-deepseek.md
+?? references/copper-eclipse-grain.png
+?? references/final-cta-concept-02-1440-dark.png
+?? references/final-cta-concept-02-1440-light.png
+?? references/final-cta-concept-02-390-dark.png
+?? references/final-cta-concept-02-390-light.png
+?? references/final-cta-concept-02-fusion-dark.png
+?? references/final-cta-concept-02-fusion-light.png
+?? references/lunes-final-cta-concept-02.html
+449b8148d6d4f20387fd5e13ffb9ac20f73a94e1
+main
+v26.13.0
+12.18.0

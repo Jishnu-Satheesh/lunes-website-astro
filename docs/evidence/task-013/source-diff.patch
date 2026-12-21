@@ -1,0 +1,687 @@
+diff --git a/src/lib/mascot/mascot-journey-controller.ts b/src/lib/mascot/mascot-journey-controller.ts
+index 9f1377a..e7af028 100644
+--- a/src/lib/mascot/mascot-journey-controller.ts
++++ b/src/lib/mascot/mascot-journey-controller.ts
+@@ -23,6 +23,7 @@
+ import type { MotionCoordinator } from '../motion/motion-coordinator';
+ import type { MotionSnapshot } from '../motion/types';
+ import type { ExpressionName, MascotEvent, MascotRuntime } from './runtime/index';
++import { getFinalCtaAdapter, type FinalCtaAdapter } from './final-cta-adapter';
+ import { getFaqAdapter, type FaqAdapter } from './faq-adapter';
+ import { getGalleryAdapter } from './gallery-adapter';
+ import { getProductTabsAdapter, type ProductTabsAdapter, type ProductTabsGeometry } from './product-tabs-adapter';
+@@ -125,14 +126,14 @@ const DEPARTURE_LEFT_RAW = 0.72;
+ 
+ type AnchorState = 'static' | 'loading' | 'live' | 'fallback' | 'runtime-fallback';
+ type StartPhase = 'idle' | 'importing' | 'mounting' | 'blocked';
+-type HopKind = 'hero' | 'arrival' | 'gallery' | 'card' | 'lens-arrival' | 'guide-arrival' | 'feature-grid-arrival' | 'faq-arrival';
++type HopKind = 'hero' | 'arrival' | 'gallery' | 'card' | 'lens-arrival' | 'guide-arrival' | 'feature-grid-arrival' | 'faq-arrival' | 'cta-arrival';
+ type JourneyPhase = 'hero' | 'departure' | 'hidden' | 'arrival' | 'arrival-hop' | 'learn'
+   | 'learn-departure' | 'gallery-hidden' | 'gallery-reveal' | 'gallery-arrival' | 'gallery' | 'card-hop'
+   | 'lens-departure' | 'lens-hidden' | 'lens-reveal' | 'lens-arrival' | 'lens-idle'
+   | 'guide-departure' | 'guide-hidden' | 'guide-reveal' | 'guide-arrival' | 'guide-idle'
+   | 'feature-grid-departure' | 'feature-grid-hidden' | 'feature-grid-reveal' | 'feature-grid-arrival' | 'feature-grid-idle'
+-  | 'faq-departure' | 'faq-hidden' | 'faq-reveal' | 'faq-arrival' | 'faq-idle' | 'footer';
+-type JourneyZone = 'hero' | 'passage' | 'learn' | 'gallery' | 'lens' | 'guide' | 'feature-grid' | 'faq' | 'footer';
++  | 'faq-departure' | 'faq-hidden' | 'faq-reveal' | 'faq-arrival' | 'faq-idle' | 'cta-departure' | 'cta-hidden' | 'cta-reveal' | 'cta-arrival' | 'cta-idle' | 'cta-exit' | 'footer';
++type JourneyZone = 'hero' | 'passage' | 'learn' | 'gallery' | 'lens' | 'guide' | 'feature-grid' | 'faq' | 'cta' | 'footer';
+ type ClipSide = '' | 'top' | 'bottom' | 'none';
+ 
+ function isLensPhase(phase: JourneyPhase | string | null): boolean {
+@@ -452,6 +453,10 @@ export function createMascotJourneyController(
+   let faqArmed = false;
+   let faqHopSettled = true;
+   let faqHops = 0;
++  let boundFinalCta: FinalCtaAdapter | null = null;
++  let unsubscribeFinalCta: (() => void) | undefined;
++  let ctaPreviousQ: number | null = null, ctaPreviousScroll: number | null = null;
++  let ctaArmed = false, ctaHopSettled = true, ctaHops = 0;
+ 
+ 
+   // Host motion clock freezes for pause / hidden document so transient lens motion resumes cleanly.
+@@ -713,6 +718,7 @@ export function createMascotJourneyController(
+       if (state !== 'live') guide.setJourneyState(null, false);
+     }
+     getFaqAdapter()?.setMascotState(state);
++    getFinalCtaAdapter()?.setMascotState(state);
+     const featureGrid = getFeatureGridAdapter();
+     if (featureGrid) {
+       featureGrid.setMascotState(state);
+@@ -778,6 +784,7 @@ export function createMascotJourneyController(
+       (!!featureGridSection && inViewport(featureGridSection)) ||
+       (!!featureGridAnchor && inViewport(featureGridAnchor)) ||
+       (!!faqSection && inViewport(faqSection)) ||
++      (!!getFinalCtaAdapter() && inViewport(getFinalCtaAdapter()!.section)) ||
+       (!!footerLandscape && inViewport(footerLandscape));
+   };
+ 
+@@ -954,6 +961,8 @@ export function createMascotJourneyController(
+     }
+     resetArrivalCycleState();
+     getFaqAdapter()?.clearAttention();
++    getFinalCtaAdapter()?.clearAttention();
++    ctaPreviousQ = null; ctaPreviousScroll = null; ctaArmed = false; ctaHopSettled = true; ctaHops = 0;
+     faqPreviousQ = null; faqPreviousScroll = null; faqArmed = false; faqHopSettled = true; faqHops = 0;
+     learnPointer = null;
+     arrivalHops = 0;
+@@ -1391,8 +1400,8 @@ export function createMascotJourneyController(
+       } else {
+         expression = 'neutral';
+       }
+-    } else if (state.phase === 'faq-idle') {
+-      const target = getFaqAdapter()?.getAttention();
++    } else if (state.phase === 'faq-idle' || state.phase === 'cta-idle') {
++      const target = state.phase === 'cta-idle' ? getFinalCtaAdapter()?.getAttention() : getFaqAdapter()?.getAttention();
+       expression = target ? 'curious' : 'neutral';
+       if (target && snapshot.motionMode === 'expressive') {
+         const vector = clampAttentionVector(
+@@ -1493,6 +1502,10 @@ export function createMascotJourneyController(
+       syncFeatureGridCounts();
+       setFeatureGridHopData('hopstart');
+     }
++    if (kind === 'cta-arrival') {
++      ctaHops += 1;
++      setData(journeyLayer, 'mascotJourneyCtaHops', String(ctaHops));
++    }
+     if (kind === 'faq-arrival') {
+       faqHops += 1;
+       setData(journeyLayer, 'mascotJourneyFaqHops', String(faqHops));
+@@ -1706,6 +1719,30 @@ export function createMascotJourneyController(
+     const layout = journeyLayout;
+     const instance = runtime;
+     if (!layout) return;
++    const ctaAdapter = getFinalCtaAdapter();
++    const ctaGeom = ctaAdapter?.getGeometry();
++    const ctaFaq = getFaqAdapter()?.getGeometry();
++    const gridForCta = getFeatureGridAdapter()?.getGeometry();
++    const ctaScroll = window.scrollY || 0;
++    const faqDepartureEndForCta = gridForCta
++      ? gridForCta.destinationCardDocTop - layout.vh * .54 + Math.max(130, layout.vh * .26) : Infinity;
++    const faqRevealEndForCta = ctaFaq ? Math.max(ctaFaq.sectionTop - layout.vh * .86, faqDepartureEndForCta + 24) + Math.max(125, layout.vh * .53, ctaFaq.ledgeY - layout.vh * .91 - Math.max(ctaFaq.sectionTop - layout.vh * .86, faqDepartureEndForCta + 24)) : Infinity;
++    const ctaDepartureStart = ctaFaq ? Math.max(ctaFaq.anchorTop - layout.vh * .25, faqRevealEndForCta + 24) : Infinity;
++    const ctaDepartureSpan = Math.max(130, layout.vh * .25);
++    const ctaDepartureRaw = clamp((ctaScroll-ctaDepartureStart)/ctaDepartureSpan,0,1);
++    const ctaRevealStart = ctaGeom ? Math.max(ctaGeom.floorY-layout.vh*.90,ctaDepartureStart+ctaDepartureSpan+24) : Infinity;
++    const ctaRevealSpan = Math.max(125,layout.vh*.22);
++    const ctaQ = smoothstepValue((ctaScroll-ctaRevealStart)/ctaRevealSpan);
++    // Reserve a complete concealment before the existing footer handoff even
++    // when a tall viewport reaches the document end earlier than the lab does.
++    const ctaExitEnd = ctaGeom ? Math.min(layout.maxScroll, ctaGeom.floorY-layout.vh*.25+Math.max(130,layout.vh*.22)) : Infinity;
++    const ctaExitSpan = Math.max(1,Math.min(Math.max(130,layout.vh*.22),ctaExitEnd-(ctaRevealStart+ctaRevealSpan+24)));
++    const ctaExitStart = ctaExitEnd-ctaExitSpan;
++    const ctaExit = smoothstepValue((ctaScroll-ctaExitStart)/ctaExitSpan);
++    const ctaPlaced = !!ctaGeom && !!ctaFaq && ctaDepartureRaw > .0001;
++    const ctaFooterEligible = !ctaGeom || ctaExit >= .9999;
++    setData(journeyLayer, 'mascotFooterEligible', String(ctaFooterEligible));
++    ctaAdapter?.setFooterOwner(ctaFooterEligible);
+     if (!instance) {
+       maybeStart(coordinator.getSnapshot());
+       return;
+@@ -1924,7 +1961,7 @@ export function createMascotJourneyController(
+       ? Math.max(125, layout.vh * .53, faqGeom.ledgeY - layout.vh * .91 - faqRevealStart) : 1;
+     const faqQ = smoothstepValue((scrollY - faqRevealStart) / faqRevealSpan);
+     const faqPlaced = !!faqGeom && !!featureGridGeom && faqDepartureRaw > .0001;
+-    const footerOwns = !!faqGeom && faqPlaced && faqGeom.footerTop < scrollY + layout.vh && faqGeom.footerBottom > scrollY;
++    const footerOwns = ctaFooterEligible && !!faqGeom && faqPlaced && faqGeom.footerTop < scrollY + layout.vh && faqGeom.footerBottom > scrollY;
+ 
+     let side = layout.side;
+     const heroAnchorLeft = layout.heroAnchorDocLeft;
+@@ -2248,6 +2285,29 @@ export function createMascotJourneyController(
+       if (clipBottom >= side - .1) visible = false;
+     }
+ 
++    if (ctaPlaced && ctaGeom && faqGeom) {
++      clipTop=0; clipBottom=0; visible=true; clipSide='bottom';
++      side=ctaGeom.visibleWidth/NEUTRAL_VISIBLE_FRACTION;
++      stageLeft=ctaGeom.centerX-side/2;
++      stageTop=ctaGeom.floorY-side*GROUND_FRACTION_FROM_TOP;
++      plane=ctaGeom.floorY;
++      if (footerOwns) { phaseNow='footer'; visible=false; }
++      else if (ctaDepartureRaw < 1) {
++        phaseNow='cta-departure'; side=faqGeom.side;
++        stageLeft=faqGeom.anchorLeft;
++        stageTop=faqGeom.ledgeY-side*GROUND_FRACTION_FROM_TOP+smoothstepValue(ctaDepartureRaw)*side*1.12;
++        plane=faqGeom.ledgeY;
++      } else if (ctaQ > 0 && ctaExit < .9999) {
++        phaseNow=ctaExit>0?'cta-exit':'cta-reveal';
++        stageTop+=(ctaQ>=.995?0:1-ctaQ)*side+ctaExit*side*1.12;
++      } else {
++        phaseNow='cta-hidden'; visible=false;
++        stageLeft=OFFSCREEN_STAGE_X-side;stageTop=0;plane=null;
++      }
++      clipBottom=plane===null?side:clamp(stageTop+side-plane,0,side);
++      if(clipBottom>=side-.1)visible=false;
++    }
++
+     // Move/place the stage before any runtime reset or arrival hop trigger so
+     // offscreen passage placement and Learn relocation are already coherent.
+     if (!onward || lensOwns) applyStagePlacement(stageLeft, stageTop, side);
+@@ -2990,7 +3050,7 @@ export function createMascotJourneyController(
+       }
+     }
+ 
+-    if (faqPlaced && faqGeom) {
++    if (faqPlaced && faqGeom && !ctaPlaced) {
+       if (activeHopKind && activeHopKind !== 'faq-arrival') resetRuntimeNow = true;
+       if (featureGridArrivalPending || (featureGridArrivalStarted && !featureGridArrivalSettled)) {
+         // FAQ takes ownership of the outgoing grid presentation. Consume its
+@@ -3039,6 +3099,39 @@ export function createMascotJourneyController(
+     setData(journeyLayer, 'mascotJourneyFaqDeparture', faqDeparture.toFixed(4));
+     setData(journeyLayer, 'mascotJourneyFaqHops', String(faqHops));
+ 
++    if (ctaPlaced && ctaGeom) {
++      if (activeHopKind && activeHopKind !== 'cta-arrival') resetRuntimeNow=true;
++      // FAQ's outgoing arrival is consumed by its existing cancellation branch.
++      const forward=ctaPreviousScroll!==null && scrollY>ctaPreviousScroll && scrollY-ctaPreviousScroll<layout.vh*1.2;
++      if(ctaPreviousQ===null)ctaArmed=ctaQ<.995;
++      if(ctaQ<.78){ctaArmed=true;ctaHopSettled=true;if(activeHopKind==='cta-arrival')resetRuntimeNow=true;}
++      if(ctaExit>0 || footerOwns){
++        ctaArmed=false;ctaHopSettled=true;ctaAdapter?.clearAttention();
++        if(activeHopKind==='cta-arrival')resetRuntimeNow=true;
++      } else if(ctaDepartureRaw>=1 && ctaQ>=.995){
++        if(ctaArmed){
++          ctaArmed=false;
++          if(forward && ctaPreviousQ!==null && ctaPreviousQ<.995 && expressive && playing && runtimeLiveNow && !runtimeSuspendedNow && visible && snapshot.documentVisible && !document.hidden){
++            if(resetRuntimeNow){resetLiveRuntimeState(instance);resetRuntimeNow=false;}
++            ctaHopSettled=!requestHop(instance,'cta-arrival');
++          }else ctaHopSettled=true;
++        }
++        phaseNow=activeHopKind==='cta-arrival'&&!ctaHopSettled?'cta-arrival':'cta-idle';
++      }
++      if(phaseNow==='cta-idle' && expressive && playing && visible){
++        const target=ctaAdapter?.getAttention();
++        if(target){tilt=Math.sign(target.x-(stageLeft+side/2))*3*Math.sin(Math.PI*clamp((now-target.startedAt)/650,0,1));scheduleJourney();}
++      }else ctaAdapter?.clearAttention();
++    }else{
++      if(activeHopKind==='cta-arrival')resetRuntimeNow=true;
++      ctaArmed=true;ctaHopSettled=true;ctaAdapter?.clearAttention();
++    }
++    ctaPreviousQ=ctaQ;ctaPreviousScroll=scrollY;
++    setData(journeyLayer,'mascotJourneyCtaQ',ctaQ.toFixed(4));
++    setData(journeyLayer,'mascotJourneyCtaDeparture',ctaDepartureRaw.toFixed(4));
++    setData(journeyLayer,'mascotJourneyCtaExit',ctaExit.toFixed(4));
++    setData(journeyLayer,'mascotJourneyCtaHops',String(ctaHops));
++
+     if (resetRuntimeNow) {
+       resetRuntimeNow = false;
+       if (runtime === instance && instance.getMode() === 'live') {
+@@ -3204,7 +3297,9 @@ export function createMascotJourneyController(
+     const featureGridDepartureSizing =
+       featureGridPlaced && phaseNow === 'feature-grid-departure';
+     syncRuntimeVisibleWidth(
+-      faqPlaced && faqGeom
++      ctaPlaced && ctaGeom
++        ? (phaseNow === 'cta-departure' ? faqGeom!.visibleWidth : ctaGeom.visibleWidth)
++        : faqPlaced && faqGeom
+         ? (phaseNow === 'faq-departure' ? featureGridGeom!.anchorVisibleWidth : faqGeom.visibleWidth)
+         : featureGridSizing
+         ? (featureGridGeom?.anchorVisibleWidth ?? layout.heroWidth)
+@@ -3234,6 +3329,7 @@ export function createMascotJourneyController(
+     guideAdapter?.setJourneyState(phaseNow, runtimeLiveNow);
+     featureGridAdapter?.setJourneyState(phaseNow, runtimeLiveNow);
+     faqAdapter?.setJourneyState(phaseNow, runtimeLiveNow);
++    ctaAdapter?.setJourneyState(phaseNow, runtimeLiveNow);
+     // Keep the stage geometrically clipped to the occluding edge and hidden
+     // during the offscreen suspended passage.
+     const showStage =
+@@ -3241,14 +3337,14 @@ export function createMascotJourneyController(
+       phaseNow !== 'hidden' &&
+       phaseNow !== 'lens-hidden' &&
+       phaseNow !== 'guide-hidden' &&
+-      phaseNow !== 'feature-grid-hidden' && phaseNow !== 'faq-hidden' && phaseNow !== 'footer';
++      phaseNow !== 'feature-grid-hidden' && phaseNow !== 'faq-hidden' && phaseNow !== 'cta-hidden' && phaseNow !== 'footer';
+     journeyStage.style.clipPath = `inset(${roundPx(clipTop)}px 0px ${roundPx(clipBottom)}px 0px)`;
+     journeyStage.style.visibility = showStage ? 'visible' : 'hidden';
+ 
+     const lensPhase = isLensPhase(phaseNow);
+     const guidePhase = isGuidePhase(phaseNow);
+     const featureGridPhase = isFeatureGridPhase(phaseNow);
+-    const zone: JourneyZone = phaseNow === 'footer' ? 'footer' : faqPlaced ? 'faq' : featureGridPhase
++    const zone: JourneyZone = phaseNow === 'footer' ? 'footer' : ctaPlaced ? 'cta' : faqPlaced ? 'faq' : featureGridPhase
+       ? 'feature-grid'
+       : guidePhase
+         ? 'guide'
+@@ -3259,7 +3355,7 @@ export function createMascotJourneyController(
+             : phaseNow === 'hidden' || phaseNow === 'gallery-hidden'
+               ? 'passage'
+               : onward && phaseNow !== 'learn-departure' ? 'gallery' : 'learn';
+-    const reveal =
++    const reveal = ctaPlaced ? (phaseNow === 'cta-departure' ? 1-smoothstepValue(ctaDepartureRaw) : ctaQ*(1-ctaExit)) :
+       phaseNow === 'hidden' ||
+       phaseNow === 'lens-hidden' ||
+       phaseNow === 'guide-hidden' ||
+@@ -3611,6 +3707,7 @@ export function createMascotJourneyController(
+         if (activeHopKind === 'guide-arrival') setGuideHopData('hopstart');
+         if (activeHopKind === 'feature-grid-arrival') setFeatureGridHopData('hopstart');
+         if (activeHopKind === 'faq-arrival') setData(journeyLayer, 'mascotJourneyFaqHop', 'hopstart');
++        if (activeHopKind === 'cta-arrival') setData(journeyLayer, 'mascotJourneyCtaHop', 'hopstart');
+         break;
+       }
+       case 'takeoff': {
+@@ -3619,6 +3716,7 @@ export function createMascotJourneyController(
+         if (activeHopKind === 'guide-arrival') setGuideHopData('takeoff');
+         if (activeHopKind === 'feature-grid-arrival') setFeatureGridHopData('takeoff');
+         if (activeHopKind === 'faq-arrival') setData(journeyLayer, 'mascotJourneyFaqHop', 'takeoff');
++        if (activeHopKind === 'cta-arrival') setData(journeyLayer, 'mascotJourneyCtaHop', 'takeoff');
+         break;
+       }
+       case 'apex': {
+@@ -3627,6 +3725,7 @@ export function createMascotJourneyController(
+         if (activeHopKind === 'guide-arrival') setGuideHopData('apex');
+         if (activeHopKind === 'feature-grid-arrival') setFeatureGridHopData('apex');
+         if (activeHopKind === 'faq-arrival') setData(journeyLayer, 'mascotJourneyFaqHop', 'apex');
++        if (activeHopKind === 'cta-arrival') setData(journeyLayer, 'mascotJourneyCtaHop', 'apex');
+         break;
+       }
+       case 'landing': {
+@@ -3635,6 +3734,7 @@ export function createMascotJourneyController(
+         if (activeHopKind === 'guide-arrival') setGuideHopData('landing');
+         if (activeHopKind === 'feature-grid-arrival') setFeatureGridHopData('landing');
+         if (activeHopKind === 'faq-arrival') setData(journeyLayer, 'mascotJourneyFaqHop', 'landing');
++        if (activeHopKind === 'cta-arrival') setData(journeyLayer, 'mascotJourneyCtaHop', 'landing');
+         handleLanding(instance, eventGeneration);
+         break;
+       }
+@@ -3682,6 +3782,10 @@ export function createMascotJourneyController(
+             }
+             scheduleJourney();
+           }
++        } else if (kind === 'cta-arrival') {
++          ctaHopSettled=true;
++          setData(journeyLayer,'mascotJourneyCtaHop','settled');
++          scheduleJourney();
+         } else if (kind === 'faq-arrival') {
+           faqHopSettled = true;
+           setData(journeyLayer, 'mascotJourneyFaqHop', 'settled');
+@@ -4050,6 +4154,7 @@ export function createMascotJourneyController(
+     getHowItWorksAdapter()?.invalidateGeometry();
+     getFeatureGridAdapter()?.invalidateGeometry();
+     getFaqAdapter()?.invalidateGeometry();
++    getFinalCtaAdapter()?.invalidateGeometry();
+   };
+ 
+   const onWindowResize = (): void => {
+@@ -4057,6 +4162,8 @@ export function createMascotJourneyController(
+     invalidateResponsiveAdapters();
+     geometryDirty = true;
+     syncDevicePixelRatio();
++    if (activeHopKind === 'cta-arrival' && runtime) { resetLiveRuntimeState(runtime); ctaHopSettled = true; ctaArmed = false; }
++    getFinalCtaAdapter()?.clearAttention();
+     if (activeHopKind === 'faq-arrival' && runtime) { resetLiveRuntimeState(runtime); faqHopSettled = true; faqArmed = false; }
+     getFaqAdapter()?.clearAttention();
+     scheduleJourney();
+@@ -4070,7 +4177,7 @@ export function createMascotJourneyController(
+   };
+ 
+   const onWindowScroll = (): void => {
+-    if (disposed || !isLiveMotionMode(coordinator.getSnapshot())) return;
++    if (disposed || (!isLiveMotionMode(coordinator.getSnapshot()) && !getFinalCtaAdapter())) return;
+     scheduleJourney();
+   };
+ 
+@@ -4416,13 +4523,27 @@ export function createMascotJourneyController(
+     adapter.setMascotState(currentAnchorState);
+     unsubscribeFaq = adapter.subscribe(type => {
+       if (disposed) return;
+-      if (type === 'geometry') geometryDirty = true;
++      if (type === 'geometry') { geometryDirty = true; getFinalCtaAdapter()?.invalidateGeometry(); }
+       scheduleJourney();
+     });
+     geometryDirty = true; scheduleJourney();
+   };
+   bindFaq();
+   window.addEventListener('lunes:faq-ready', bindFaq);
++  const bindFinalCta = (): void => {
++    const adapter=getFinalCtaAdapter();
++    if(!adapter || adapter===boundFinalCta)return;
++    unsubscribeFinalCta?.();boundFinalCta=adapter;
++    adapter.setMascotState(currentAnchorState);
++    unsubscribeFinalCta=adapter.subscribe(type=>{
++      if(disposed)return;
++      if(type==='geometry')geometryDirty=true;
++      scheduleJourney();
++    });
++    geometryDirty=true;scheduleJourney();
++  };
++  bindFinalCta();
++  window.addEventListener('lunes:final-cta-ready',bindFinalCta);
+   for (const type of pointerEvents) galleryHost?.addEventListener(type, onGalleryPointer, { passive: true });
+   for (const type of pointerEvents) shift.addEventListener(type, onShiftPointer, { passive: true });
+   for (const type of pointerEvents) lensSection?.addEventListener(type, onLensPointer, { passive: true });
+@@ -4469,6 +4590,10 @@ export function createMascotJourneyController(
+     dispose(): void {
+       if (disposed) return;
+       disposed = true;
++      unsubscribeFinalCta?.(); boundFinalCta=null;
++      window.removeEventListener('lunes:final-cta-ready',bindFinalCta);
++      getFinalCtaAdapter()?.clearAttention();
++      delete journeyLayer.dataset.mascotFooterEligible;
+       unsubscribeFaq?.(); boundFaq = null;
+       window.removeEventListener('lunes:faq-ready', bindFaq);
+       getFaqAdapter()?.clearAttention();
+diff --git a/src/lib/motion/homepage-footer-rider.ts b/src/lib/motion/homepage-footer-rider.ts
+index 536c4a0..dbfab89 100644
+--- a/src/lib/motion/homepage-footer-rider.ts
++++ b/src/lib/motion/homepage-footer-rider.ts
+@@ -4,6 +4,7 @@ export function initHomepageFooterRider(): void {
+   const rider = document.querySelector<HTMLElement>('[data-landscape-rider]');
+   const landscape = document.querySelector<HTMLElement>('[data-landscape]');
+   if (!origin || !rider || !landscape) return;
++  const journey = origin.closest<HTMLElement>('[data-mascot-journey]');
+   let inView = false;
+   let syncing = false;
+   const sync = () => {
+@@ -11,17 +12,27 @@ export function initHomepageFooterRider(): void {
+     syncing = true;
+     try {
+       const root = rider.querySelector<HTMLElement>('.lunes-runtime') ?? origin.querySelector<HTMLElement>('.lunes-runtime');
++      // Task 013: one journey arbiter. A visible CTA must finish concealing
++      // before this original intersection/live bridge may take the same root.
++      const eligible = journey?.dataset.mascotFooterEligible !== 'false';
++      const owns = inView && eligible;
++      rider.hidden = !eligible;
++      const visible = String(owns);
++      if (rider.dataset.visible !== visible) rider.dataset.visible = visible;
++      const presentation = String(eligible);
++      if (rider.dataset.presentation !== presentation) rider.dataset.presentation = presentation;
+       const live = !!root && root.dataset.mode === 'live' && document.documentElement.dataset.motion !== 'off';
+-      if (root && inView && live && root.parentElement !== rider) rider.append(root);
+-      else if (root && (!inView || !live) && root.parentElement !== origin) origin.append(root);
+-      rider.dataset.live = String(inView && live && root?.parentElement === rider);
++      if (root && owns && live && root.parentElement !== rider) rider.append(root);
++      else if (root && (!owns || !live) && root.parentElement !== origin) origin.append(root);
++      rider.dataset.live = String(owns && live && root?.parentElement === rider);
+     } finally { syncing = false; }
+   };
+   const io = new IntersectionObserver(entries => { inView = !!entries[0]?.isIntersecting; sync(); });
+   io.observe(landscape);
+   const mo = new MutationObserver(sync);
+   mo.observe(origin, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-mode'] });
+-  mo.observe(rider, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-mode'] });
++  mo.observe(rider, { childList: true, subtree: true, attributes: true, attributeFilter: ['data-mode', 'data-visible'] });
++  if (journey) mo.observe(journey, { attributes: true, attributeFilter: ['data-mascot-footer-eligible'] });
+   window.addEventListener('scroll', sync, { passive: true });
+   window.addEventListener('pageshow', sync);
+   sync();
+diff --git a/src/pages/index.astro b/src/pages/index.astro
+index 3cc8795..9be7f62 100644
+--- a/src/pages/index.astro
++++ b/src/pages/index.astro
+@@ -9,6 +9,7 @@ import ProductTabs from '../components/sections/ProductTabs.astro';
+ import HowItWorks from '../components/sections/HowItWorks.astro';
+ import FeatureGrid from '../components/sections/FeatureGrid.astro';
+ import HomepageFaq from '../components/sections/HomepageFaq.astro';
++import FinalCta from '../components/sections/FinalCta.astro';
+ import MascotJourney from '../components/mascot/MascotJourney.astro';
+ ---
+ <BaseLayout title="Lunes — Make them look." noindex>
+@@ -20,6 +21,7 @@ import MascotJourney from '../components/mascot/MascotJourney.astro';
+   <HowItWorks />
+   <FeatureGrid />
+   <HomepageFaq />
++  <FinalCta />
+   <MascotJourney />
+   <SiteFooter slot="footer" />
+ </BaseLayout>
+diff --git a/src/components/sections/FinalCta.astro b/src/components/sections/FinalCta.astro
+new file mode 100644
+index 0000000..7828c68
+--- /dev/null
++++ b/src/components/sections/FinalCta.astro
+@@ -0,0 +1,98 @@
++---
++import grain from '../../assets/copper-eclipse-grain.png';
++const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
++---
++<section id="next-move" class="final-cta" data-final-cta aria-labelledby="next-move-title" style={{'--eclipse-grain': `url(${grain.src})`}}>
++  <div class="cta-inner">
++    <div class="eclipse-panel" data-eclipse-panel>
++      <div class="eclipse-material" aria-hidden="true">
++<svg class="eclipse-folds" viewBox="0 0 1120 510" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
++<defs>
++<linearGradient id="lunes-cta-ce-left" x1="0" y1="0" x2=".86" y2="1"><stop stop-color="#5e352a"/><stop offset=".19" stop-color="#35231f"/><stop offset=".45" stop-color="#221c1c"/><stop offset=".67" stop-color="#794331"/><stop offset=".85" stop-color="#cf7950"/><stop offset="1" stop-color="#f7b78f"/></linearGradient>
++<linearGradient id="lunes-cta-ce-left-inner" x1="0" y1="0" x2="1" y2=".64"><stop stop-color="#e69a6d"/><stop offset=".12" stop-color="#5f3529"/><stop offset=".48" stop-color="#2c201d"/><stop offset=".81" stop-color="#9a5236"/><stop offset="1" stop-color="#edb08b"/></linearGradient>
++<linearGradient id="lunes-cta-ce-right" x1=".88" y1="0" x2=".2" y2="1"><stop stop-color="#704332"/><stop offset=".21" stop-color="#2e211f"/><stop offset=".45" stop-color="#2f2220"/><stop offset=".66" stop-color="#a65b3c"/><stop offset=".79" stop-color="#f2ac80"/><stop offset="1" stop-color="#724333"/></linearGradient>
++<linearGradient id="lunes-cta-ce-right-inner" x1="1" y1="0" x2="0" y2=".8"><stop stop-color="#c57b54"/><stop offset=".12" stop-color="#4e2b24"/><stop offset=".48" stop-color="#201b1b"/><stop offset=".8" stop-color="#b16a46"/><stop offset="1" stop-color="#ffc198"/></linearGradient>
++<linearGradient id="lunes-cta-ce-seam" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#f7b78f" stop-opacity=".05"/><stop offset=".45" stop-color="#f7b78f" stop-opacity=".20"/><stop offset=".78" stop-color="#ffd6b7" stop-opacity=".73"/><stop offset="1" stop-color="#e66a36" stop-opacity=".14"/></linearGradient>
++<radialGradient id="lunes-cta-ce-hot" cx=".86" cy=".77" r=".44"><stop stop-color="#f7b78f" stop-opacity=".38"/><stop offset=".46" stop-color="#e66a36" stop-opacity=".10"/><stop offset="1" stop-color="#e66a36" stop-opacity="0"/></radialGradient>
++<linearGradient id="lunes-cta-ce-floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4b3027" stop-opacity="0"/><stop offset=".43" stop-color="#9b5d43" stop-opacity=".6"/><stop offset="1" stop-color="#e8aa85"/></linearGradient>
++</defs>
++<!-- Original asymmetric, folded copper surfaces, with quiet central negative space. -->
++<path d="M0 0 H127 C107 78 100 150 146 219 C193 290 291 353 403 403 C269 390 165 354 94 285 C40 234 12 155 0 101Z" fill="url(#lunes-cta-ce-left)"/>
++<path d="M0 0 H45 C33 102 53 193 114 268 C184 354 318 399 470 447 L217 510 H0Z" fill="url(#lunes-cta-ce-left-inner)" opacity=".92"/>
++<path d="M126 0 C106 77 99 150 146 219 C193 290 291 353 403 403" stroke="url(#lunes-cta-ce-seam)" stroke-width="1.2" fill="none"/>
++<path d="M45 0 C33 102 53 193 114 268 C184 354 318 399 470 447" stroke="url(#lunes-cta-ce-seam)" stroke-width="1.6" fill="none"/>
++<path d="M1120 0 H1017 C1044 65 1026 149 979 214 C923 290 830 335 728 393 C853 374 957 338 1020 276 C1081 215 1112 153 1120 105Z" fill="url(#lunes-cta-ce-right)"/>
++<path d="M1120 0 H1084 C1086 106 1050 197 990 260 C926 328 841 368 732 414 L916 510 H1120Z" fill="url(#lunes-cta-ce-right-inner)"/>
++<path d="M1017 0 C1044 65 1026 149 979 214 C923 290 830 335 728 393" stroke="url(#lunes-cta-ce-seam)" stroke-width="1.2" fill="none"/>
++<path d="M1084 0 C1086 106 1050 197 990 260 C926 328 841 368 732 414" stroke="url(#lunes-cta-ce-seam)" stroke-width="1.7" fill="none"/>
++<path d="M0 392 C242 421 348 469 558 446 C788 420 935 348 1120 367 V510 H0Z" fill="url(#lunes-cta-ce-floor)"/>
++<rect width="1120" height="510" fill="url(#lunes-cta-ce-hot)"/>
++</svg>
++        <div class="eclipse-grain"></div>
++        <div class="eclipse-breath"></div>
++        <div class="eclipse-pointer"></div>
++      </div>
++      <div class="eclipse-content">
++        <p class="cta-kicker">Your next step</p>
++        <h2 id="next-move-title"><span class="cta-line">Make your </span><span class="cta-line">next move<span>.</span></span></h2>
++        <p class="cta-support">Bring your brand, marketing direction and creative work into one connected process.</p>
++        <a class="cta-primary" data-cta-primary href="/pricing">Explore plans<span class="cta-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10" /></svg></span></a>
++      </div>
++      <div class="eclipse-host-anchor" data-cta-anchor data-cta-mascot-state="static" aria-hidden="true"><img src={`${mascotBase}/lunes-fallback-512.png`} srcset={`${mascotBase}/lunes-fallback-256.png 256w, ${mascotBase}/lunes-fallback-512.png 512w`} sizes="(max-width: 820px) 103px, 137px" width="512" height="512" alt="" decoding="async" draggable="false" /></div>
++      <div class="eclipse-host-rim" aria-hidden="true"></div>
++    </div>
++  </div>
++</section>
++<style>
++/* Concept 02: Copper Eclipse — all material and fusion styles are CTA-local. */
++.final-cta{position:relative;isolation:isolate;padding:clamp(30px,4vw,58px) clamp(20px,5vw,100px) 0;background:var(--canvas);scroll-margin-top:84px}
++.cta-inner{max-width:1120px;margin:auto;position:relative}
++.eclipse-panel{position:relative;isolation:isolate;min-height:510px;border-radius:28px 28px 0 0;overflow:hidden;--host-size:96px;--host-x:87%;--host-floor:73%;--pointer-x:75%;--pointer-y:48%;--pointer-opacity:0}
++.eclipse-material{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;border-radius:inherit;background:radial-gradient(ellipse at 48% 10%,#312722 0%,#201c1b 35%,#171617 76%);mask-image:linear-gradient(to bottom,#000 0%,#000 68%,rgba(0,0,0,.86) 76%,rgba(0,0,0,.35) 90%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 68%,rgba(0,0,0,.86) 76%,rgba(0,0,0,.35) 90%,transparent 100%)}
++:global(html[data-theme=dark]) .eclipse-material{background:radial-gradient(ellipse at 48% 10%,#2d221e 0%,#191718 40%,#121213 80%)}
++.eclipse-material:before{content:'';position:absolute;inset:0;border:1px solid #f7b78f24;border-radius:inherit;z-index:2;pointer-events:none}
++.eclipse-folds{width:100%;height:100%;position:absolute;inset:0;display:block}
++.eclipse-grain{position:absolute;inset:0;opacity:.38;background-image:var(--eclipse-grain);pointer-events:none;mix-blend-mode:soft-light}
++.eclipse-breath{position:absolute;inset:-12%;background:radial-gradient(ellipse at 77% 82%,#e66a3640 0%,#f7b78f0c 31%,transparent 57%),radial-gradient(ellipse at 14% 40%,#f7b78f14,transparent 44%);opacity:.64;mix-blend-mode:screen;animation:eclipse-breathe 16s ease-in-out infinite;animation-play-state:paused;pointer-events:none}
++.eclipse-panel[data-light-active=true] .eclipse-breath{animation-play-state:running}
++@keyframes eclipse-breathe{0%,100%{opacity:.45;transform:translate3d(-3%,0,0)}50%{opacity:.95;transform:translate3d(3%,-1%,0)}}
++.eclipse-pointer{position:absolute;inset:0;background:radial-gradient(ellipse 29% 50% at var(--pointer-x) var(--pointer-y),#f7b78f28,transparent 90%);opacity:var(--pointer-opacity);mix-blend-mode:screen;pointer-events:none}
++.eclipse-content{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding:60px 24px 148px;max-width:710px;margin:0 auto;color:#f5f2ee}
++.cta-kicker{font-size:12px;font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:#f7b78f;margin:0 0 18px}
++.eclipse-content h2{font:600 clamp(44px,5vw,68px)/1.04 var(--display);letter-spacing:-.052em;color:#f5f2ee;margin:0;max-width:690px;text-wrap:balance}
++.eclipse-content h2 span{color:#e66a36}.cta-support{font-size:clamp(15px,1.35vw,18px);line-height:1.55;color:#d9cdc5;max-width:500px;margin:20px auto 0;text-wrap:pretty}
++.cta-primary{text-decoration:none;position:relative;z-index:2;display:inline-flex;align-items:center;justify-content:center;gap:18px;min-height:54px;padding:7px 8px 7px 23px;margin-top:28px;border-radius:999px;background:linear-gradient(155deg,#f7b78f,#e66a36);color:#241a17;border:1px solid #f7b78f70;box-shadow:0 5px 24px #e66a3635,inset 0 1px 0 #fff4;font-size:15px;font-weight:650;transition:transform .32s var(--ease),box-shadow .32s var(--ease)}
++.cta-arrow{display:grid;place-items:center;width:36px;height:36px;flex:none;border-radius:50%;background:#f5f2eedb;color:#292625;transition:transform .32s var(--ease)}.cta-primary:hover,.cta-primary:focus-visible{transform:translateY(-2px);box-shadow:0 9px 30px #e66a3655,inset 0 1px 0 #fff4}.cta-primary:hover .cta-arrow,.cta-primary:focus-visible .cta-arrow{transform:rotate(8deg)}.cta-primary:focus-visible{outline-color:#f7b78f}
++.eclipse-host-anchor{position:absolute;left:var(--host-x);top:var(--host-floor);width:var(--host-size);height:var(--host-size);transform:translate(-50%,-100%);z-index:1;pointer-events:none;isolation:isolate}.eclipse-host-anchor:after{content:'';position:absolute;left:-8%;right:-8%;bottom:-4px;height:12px;border-radius:50%;background:radial-gradient(ellipse,#120c09a0,transparent 72%);z-index:-1}.eclipse-host-anchor .mascot-host{width:100%;height:100%;transform-origin:50% 95%;filter:drop-shadow(0 2px 4px #120b08a0)}.eclipse-host-anchor .cta-static-mascot{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:bottom}
++.eclipse-host-rim{position:absolute;left:calc(var(--host-x) - var(--host-size)*.62);top:calc(var(--host-floor) - 2px);width:calc(var(--host-size)*1.24);height:12px;background:radial-gradient(ellipse at 50% 0,#f7b78f50,transparent 70%);z-index:2;pointer-events:none;opacity:.65}
++@media(max-width:1000px){.eclipse-panel{--host-x:86%;--host-floor:74%}.eclipse-content{max-width:650px}}
++@media(max-width:820px){.final-cta{padding:24px 20px 0}.eclipse-panel{min-height:540px;--host-size:72px;--host-x:76%;--host-floor:77%;border-radius:24px 24px 0 0}.eclipse-content{padding:54px 23px 174px}.eclipse-content h2{font-size:clamp(37px,7.8vw,55px)}.cta-support{margin-top:18px;max-width:390px}.eclipse-material{mask-image:linear-gradient(to bottom,#000 0%,#000 72%,rgba(0,0,0,.84) 79%,rgba(0,0,0,.32) 92%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 72%,rgba(0,0,0,.84) 79%,rgba(0,0,0,.32) 92%,transparent 100%)}.eclipse-folds{width:140%;left:-20%}.cta-primary{margin-top:24px}}
++@media(max-width:360px){.final-cta{padding-inline:16px}.eclipse-content{padding-inline:17px}.eclipse-content h2{font-size:36px}.eclipse-panel{min-height:530px}}
++:global(html[data-motion-paused=true]) .eclipse-breath{animation-play-state:paused!important}:global(html[data-motion-paused=true]) .cta-primary,:global(html[data-motion-paused=true]) .cta-arrow{transition:none!important;transform:none!important}@media(prefers-reduced-motion:reduce){.eclipse-breath{animation:none}.eclipse-pointer{display:none}.cta-primary,.cta-arrow{transition:none!important;transform:none!important}}
++
++
++.eclipse-content h2 .cta-line{display:block;color:inherit}.cta-primary:focus-visible{outline:2px solid #f7b78f;outline-offset:4px}.cta-arrow svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
++.eclipse-host-anchor img{position:absolute;width:142.776987%;max-width:none;height:auto;left:50%;bottom:-22.64678%;transform:translateX(-50%);filter:drop-shadow(0 2px 4px #120b08a0)}
++.eclipse-host-anchor[data-cta-footer-owner=true] img{visibility:hidden}
++.eclipse-host-anchor:is([data-cta-mascot-state=live],[data-cta-mascot-state=runtime-fallback]) img{visibility:hidden}
++:global(html:is([data-motion=quiet],[data-motion=off])) .cta-primary,:global(html:is([data-motion=quiet],[data-motion=off])) .cta-arrow{transition:none;transform:none}
++@supports not (mask-image:linear-gradient(#000,transparent)){.eclipse-material:after{content:'';position:absolute;inset:68% 0 0;background:linear-gradient(transparent,var(--canvas));z-index:3}}
++
++</style>
++
++<script>
++  import { initFinalCtaAdapter } from '../../lib/mascot/final-cta-adapter';
++  import { initCopperEclipse } from '../../lib/motion/copper-eclipse';
++  let cleanup: (() => void) | undefined;
++  const mount = () => {
++    if (cleanup) return;
++    const panel = document.querySelector<HTMLElement>('[data-eclipse-panel]');
++    if (!panel) return;
++    const light = initCopperEclipse(panel);
++    const host = initFinalCtaAdapter(panel.closest<HTMLElement>('[data-final-cta]')!);
++    cleanup = () => { host.dispose(); light.dispose(); cleanup = undefined; };
++  };
++  mount();
++  window.addEventListener('pagehide', () => cleanup?.());
++  window.addEventListener('pageshow', mount);
++</script>
+
+diff --git a/src/lib/mascot/final-cta-adapter.ts b/src/lib/mascot/final-cta-adapter.ts
+new file mode 100644
+index 0000000..83183ae
+--- /dev/null
++++ b/src/lib/mascot/final-cta-adapter.ts
+@@ -0,0 +1,75 @@
++/** Copper Eclipse geometry and finite button attention; the page journey owns its one runtime. */
++import type { FeatureGridMascotState } from './feature-grid-adapter';
++export interface FinalCtaGeometry {
++  sectionTop: number; sectionBottom: number; centerX: number; floorY: number; visibleWidth: number;
++  buttonX: number; buttonY: number;
++}
++export interface FinalCtaAttention { x: number; y: number; startedAt: number; until: number }
++export interface FinalCtaAdapter {
++  section: HTMLElement;
++  getGeometry(): FinalCtaGeometry | null;
++  invalidateGeometry(): void;
++  getAttention(): FinalCtaAttention | null;
++  clearAttention(): void;
++  setMascotState(state: FeatureGridMascotState): void;
++  setJourneyState(phase: string, live: boolean): void;
++  setFooterOwner(eligible: boolean): void;
++  subscribe(listener: (type: 'geometry' | 'attention') => void): () => void;
++}
++let active: FinalCtaAdapter | null = null;
++let current: {adapter: FinalCtaAdapter; dispose(): void} | null = null;
++export const getFinalCtaAdapter = () => active;
++export function initFinalCtaAdapter(section: HTMLElement) {
++  if (current?.adapter.section === section) return current;
++  current?.dispose();
++  const anchor=section.querySelector<HTMLElement>('[data-cta-anchor]')!;
++  const button=section.querySelector<HTMLAnchorElement>('[data-cta-primary]')!;
++  const root=document.documentElement;
++  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
++  const fine=matchMedia('(hover: hover) and (pointer: fine)');
++  const abort=new AbortController();
++  const listeners=new Set<(type:'geometry'|'attention')=>void>();
++  let cache: FinalCtaGeometry | null=null, target: FinalCtaAttention | null=null;
++  let timer=0, disposed=false, owner=false;
++  const emit=(type:'geometry'|'attention')=>listeners.forEach(fn=>fn(type));
++  const clearAttention=()=>{if(timer)clearTimeout(timer);timer=0;if(target){target=null;emit('attention');}};
++  const allowed=()=>owner && !disposed && !document.hidden && !reduced.matches && root.dataset.motion!=='quiet' && root.dataset.motion!=='off' && root.dataset.motionPaused!=='true';
++  const adapter: FinalCtaAdapter={
++    section,
++    getGeometry(){
++      if(disposed)return null;
++      if(!cache){const s=section.getBoundingClientRect(),a=anchor.getBoundingClientRect(),b=button.getBoundingClientRect();cache={sectionTop:s.top+scrollY,sectionBottom:s.bottom+scrollY,centerX:a.left+scrollX+a.width/2,floorY:a.bottom+scrollY,visibleWidth:a.width,buttonX:b.left+scrollX+b.width/2,buttonY:b.top+scrollY+b.height/2};}
++      return cache;
++    },
++    invalidateGeometry(){cache=null;},
++    getAttention(){return allowed()&&target&&performance.now()<target.until?target:null;},
++    clearAttention,
++    setMascotState(state){anchor.dataset.ctaMascotState=state;},
++    setJourneyState(phase,live){owner=live&&phase==='cta-idle';if(!allowed())clearAttention();if(section.dataset.ctaJourney!==phase)section.dataset.ctaJourney=phase;},
++    setFooterOwner(eligible){anchor.dataset.ctaFooterOwner=String(eligible);},
++    subscribe(fn){listeners.add(fn);return()=>listeners.delete(fn);},
++  };
++  const invalidate=()=>{cache=null;emit('geometry');};
++  const react=()=>{
++    if(!allowed()||target)return;
++    cache=null;
++    const g=adapter.getGeometry();if(!g||g.floorY<=scrollY||g.floorY-g.visibleWidth>=scrollY+innerHeight)return;
++    const now=performance.now();target={x:g.buttonX,y:g.buttonY,startedAt:now,until:now+650};
++    timer=window.setTimeout(()=>{timer=0;clearAttention();},650);emit('attention');
++  };
++  button.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&fine.matches)react();},{signal:abort.signal});
++  button.addEventListener('focus',()=>{if(button.matches(':focus-visible'))react();},{signal:abort.signal});
++  button.addEventListener('blur',clearAttention,{signal:abort.signal});
++  const sync=()=>{if(!allowed())clearAttention();};
++  const mo=new MutationObserver(sync);mo.observe(root,{attributes:true,attributeFilter:['data-motion','data-motion-paused']});
++  const ro=new ResizeObserver(invalidate);ro.observe(section);ro.observe(anchor);ro.observe(button);
++  window.addEventListener('resize',invalidate,{passive:true,signal:abort.signal});
++  window.addEventListener('orientationchange',invalidate,{signal:abort.signal});
++  document.addEventListener('visibilitychange',sync,{signal:abort.signal});
++  document.fonts?.addEventListener('loadingdone',invalidate,{signal:abort.signal});
++  reduced.addEventListener('change',sync,{signal:abort.signal});
++  void document.fonts?.ready.then(()=>{if(!disposed)invalidate();});
++  active=adapter;
++  current={adapter,dispose(){if(disposed)return;clearAttention();disposed=true;abort.abort();mo.disconnect();ro.disconnect();listeners.clear();anchor.dataset.ctaMascotState='static';delete anchor.dataset.ctaFooterOwner;if(active===adapter)active=null;if(current?.adapter===adapter)current=null;}};
++  window.dispatchEvent(new Event('lunes:final-cta-ready'));return current;
++}
+
+diff --git a/src/lib/motion/copper-eclipse.ts b/src/lib/motion/copper-eclipse.ts
+new file mode 100644
+index 0000000..f69b8df
+--- /dev/null
++++ b/src/lib/motion/copper-eclipse.ts
+@@ -0,0 +1,69 @@
++/** CTA-local illumination. CSS owns the 16s breath; JS runs only to converge pointer light. */
++const controllers = new WeakMap<HTMLElement, {dispose(): void}>();
++export function initCopperEclipse(panel: HTMLElement) {
++  const existing = controllers.get(panel);
++  if (existing) return existing;
++  const root = document.documentElement;
++  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
++  const fine = matchMedia('(hover: hover) and (pointer: fine)');
++  const abort = new AbortController();
++  let visible = false, disposed = false, raf = 0, last = 0;
++  let x = .75, y = .48, tx = x, ty = y, opacity = 0, targetOpacity = 0;
++  let rect: {left: number; top: number; width: number; height: number} | null = null;
++  const enabled = () => !disposed && visible && !document.hidden && !reduced.matches &&
++    root.dataset.motion !== 'quiet' && root.dataset.motion !== 'off' && root.dataset.motionPaused !== 'true';
++  const stop = () => { cancelAnimationFrame(raf); raf = 0; last = 0; };
++  const write = () => {
++    panel.style.setProperty('--pointer-x', `${(100*x).toFixed(2)}%`);
++    panel.style.setProperty('--pointer-y', `${(100*y).toFixed(2)}%`);
++    panel.style.setProperty('--pointer-opacity', opacity.toFixed(3));
++  };
++  const schedule = () => {
++    if (!raf && enabled() && Math.abs(tx-x)+Math.abs(ty-y)+Math.abs(targetOpacity-opacity) > .002)
++      raf = requestAnimationFrame(tick);
++  };
++  function tick(now: number) {
++    raf = 0;
++    if (!enabled()) { last = 0; return; }
++    const dt = last ? Math.min((now-last)/1000,.05) : 1/60;
++    last = now;
++    const k = 1-Math.exp(-dt*2.1);
++    x += (tx-x)*k; y += (ty-y)*k; opacity += (targetOpacity-opacity)*k;
++    write(); schedule(); if (!raf) last = 0;
++  }
++  const sync = () => {
++    panel.dataset.lightActive = String(enabled());
++    if (!fine.matches) { stop(); tx=x; ty=y; opacity=targetOpacity=0; write(); }
++    if (!enabled()) {
++      stop(); tx=x; ty=y; targetOpacity=0;
++      // Explicit pause freezes the illumination; static/ineligible modes clear a stale hover.
++      if (root.dataset.motionPaused !== 'true') { opacity=0; write(); }
++    } else schedule();
++  };
++  const invalidate = () => { rect=null; };
++  const io = new IntersectionObserver(entries => { visible=!!entries[0]?.isIntersecting; sync(); }, {threshold:.01});
++  io.observe(panel);
++  const ro = new ResizeObserver(invalidate); ro.observe(panel);
++  const mo = new MutationObserver(sync);
++  mo.observe(root, {attributes:true,attributeFilter:['data-motion','data-motion-paused','data-theme']});
++  panel.addEventListener('pointermove', event => {
++    if (event.pointerType !== 'mouse' || !fine.matches || !enabled()) return;
++    if (!rect) { const r=panel.getBoundingClientRect(); rect={left:r.left+scrollX,top:r.top+scrollY,width:r.width,height:r.height}; }
++    tx=Math.max(0,Math.min(1,(event.clientX+scrollX-rect.left)/rect.width));
++    ty=Math.max(0,Math.min(1,(event.clientY+scrollY-rect.top)/rect.height));
++    targetOpacity=.85; schedule();
++  }, {passive:true,signal:abort.signal});
++  panel.addEventListener('pointerleave', () => { targetOpacity=0; schedule(); }, {signal:abort.signal});
++  window.addEventListener('scroll',invalidate,{passive:true,signal:abort.signal});
++  window.addEventListener('resize',invalidate,{passive:true,signal:abort.signal});
++  document.addEventListener('visibilitychange',sync,{signal:abort.signal});
++  document.fonts?.addEventListener('loadingdone',invalidate,{signal:abort.signal});
++  reduced.addEventListener('change',sync,{signal:abort.signal});
++  fine.addEventListener('change',sync,{signal:abort.signal});
++  const controller = {dispose() {
++    if (disposed) return;
++    disposed=true; stop(); abort.abort(); io.disconnect(); ro.disconnect(); mo.disconnect();
++    panel.dataset.lightActive='false'; controllers.delete(panel);
++  }};
++  controllers.set(panel,controller); sync(); return controller;
++}

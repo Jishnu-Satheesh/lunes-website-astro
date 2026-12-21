@@ -1,0 +1,32 @@
+PASS 1440 900 1 footer [
+  { at: 8206.70000000298, event: 'hopstart' },
+  { at: 8322.80000000447, event: 'takeoff' },
+  { at: 8555.30000000447, event: 'apex' },
+  { at: 8790.60000000149, event: 'landing' },
+  { at: 8995.80000000447, event: 'settled' }
+]
+PASS 390 844 1 footer [
+  { at: 6315.39999999851, event: 'hopstart' },
+  { at: 6430.39999999851, event: 'takeoff' },
+  { at: 6666.39999999851, event: 'apex' },
+  { at: 6897.30000000447, event: 'landing' },
+  { at: 7097.89999999851, event: 'settled' }
+]
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(row.samples.some(s=>s.phase==='cta-hidden'&&s.suspended==='true'))
+
+    at file:///home/matrix/Documents/lunes-website/docs/evidence/task-013/journey.mjs:17:27 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.13.0

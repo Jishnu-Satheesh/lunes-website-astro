@@ -1,0 +1,375 @@
+[
+  {
+    "initial": {
+      "mode": "direct",
+      "phase": "cta-idle",
+      "state": "live",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 1,
+      "runtimes": 1,
+      "runtimeMode": "live",
+      "anchor": "live",
+      "static": "hidden",
+      "light": "true",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "false",
+        "presentation": "false",
+        "live": "false",
+        "hidden": true
+      },
+      "groundError": -0.002566458951491768
+    },
+    "assets": [
+      "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+      "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+      "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb"
+    ],
+    "resized": {
+      "mode": "direct",
+      "phase": "footer",
+      "state": "live",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 1,
+      "runtimes": 1,
+      "runtimeMode": "live",
+      "anchor": "live",
+      "static": "hidden",
+      "light": "true",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "true",
+        "presentation": "true",
+        "live": "true",
+        "hidden": false
+      },
+      "groundError": -0.003096424435327094
+    },
+    "paused": {
+      "mode": "direct",
+      "phase": "footer",
+      "state": "live",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 1,
+      "runtimes": 1,
+      "runtimeMode": "live",
+      "anchor": "live",
+      "static": "hidden",
+      "light": "false",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "true",
+        "presentation": "true",
+        "live": "true",
+        "hidden": false
+      },
+      "groundError": -0.003096424435327094
+    },
+    "restored": {
+      "mode": "direct",
+      "phase": "footer",
+      "state": "live",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 1,
+      "runtimes": 1,
+      "runtimeMode": "live",
+      "anchor": "live",
+      "static": "hidden",
+      "light": "true",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "true",
+        "presentation": "true",
+        "live": "true",
+        "hidden": false
+      },
+      "groundError": -0.003096424435327094
+    },
+    "loss": {
+      "mode": "direct",
+      "phase": "footer",
+      "state": "runtime-fallback",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 1,
+      "runtimes": 1,
+      "runtimeMode": "fallback",
+      "anchor": "runtime-fallback",
+      "static": "hidden",
+      "light": "true",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "true",
+        "presentation": "true",
+        "live": "false",
+        "hidden": false
+      },
+      "groundError": -0.003096424435327094
+    },
+    "footer": {
+      "mode": "direct",
+      "phase": "footer",
+      "state": "runtime-fallback",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 1,
+      "runtimes": 1,
+      "runtimeMode": "fallback",
+      "anchor": "runtime-fallback",
+      "static": "hidden",
+      "light": "false",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "true",
+        "presentation": "true",
+        "live": "false",
+        "hidden": false
+      },
+      "groundError": -0.003096424435341305
+    }
+  },
+  {
+    "initial": {
+      "mode": "paused",
+      "phase": "hero",
+      "state": "static",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "visible",
+      "light": "false",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "false",
+        "presentation": "false",
+        "live": "false",
+        "hidden": true
+      },
+      "groundError": -11088.09375
+    },
+    "assets": [],
+    "footer": {
+      "mode": "paused",
+      "phase": "hero",
+      "state": "static",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "hidden",
+      "light": "false",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "true",
+        "presentation": "true",
+        "live": "false",
+        "hidden": false
+      },
+      "groundError": -11088.09375
+    }
+  },
+  {
+    "initial": {
+      "mode": "quiet",
+      "phase": "cta-idle",
+      "state": "live",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 1,
+      "runtimes": 1,
+      "runtimeMode": "live",
+      "anchor": "live",
+      "static": "hidden",
+      "light": "false",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "false",
+        "presentation": "false",
+        "live": "false",
+        "hidden": true
+      },
+      "groundError": -0.002566458951491768
+    },
+    "assets": [
+      "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+      "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+      "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb"
+    ],
+    "footer": {
+      "mode": "quiet",
+      "phase": "footer",
+      "state": "live",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 1,
+      "runtimes": 1,
+      "runtimeMode": "live",
+      "anchor": "live",
+      "static": "hidden",
+      "light": "false",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "true",
+        "presentation": "true",
+        "live": "true",
+        "hidden": false
+      },
+      "groundError": -0.002566458951491768
+    }
+  },
+  {
+    "initial": {
+      "mode": "reduced",
+      "phase": "hero",
+      "state": "static",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "visible",
+      "light": "false",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "false",
+        "presentation": "false",
+        "live": "false",
+        "hidden": true
+      },
+      "groundError": -9506.09375
+    },
+    "assets": [],
+    "footer": {
+      "mode": "reduced",
+      "phase": "hero",
+      "state": "static",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "hidden",
+      "light": "false",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "true",
+        "presentation": "true",
+        "live": "false",
+        "hidden": false
+      },
+      "groundError": -9506.09375
+    }
+  },
+  {
+    "initial": {
+      "mode": "off",
+      "phase": "hero",
+      "state": "static",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "visible",
+      "light": "false",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "false",
+        "presentation": "false",
+        "live": "false",
+        "hidden": true
+      },
+      "groundError": -9506.09375
+    },
+    "assets": [],
+    "footer": {
+      "mode": "off",
+      "phase": "hero",
+      "state": "static",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "hidden",
+      "light": "false",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "true",
+        "presentation": "true",
+        "live": "false",
+        "hidden": false
+      },
+      "groundError": -9506.09375
+    }
+  },
+  {
+    "initial": {
+      "mode": "failed",
+      "phase": "hero",
+      "state": "fallback",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "fallback",
+      "static": "visible",
+      "light": "true",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "false",
+        "presentation": "false",
+        "live": "false",
+        "hidden": true
+      },
+      "groundError": -11088.09375
+    },
+    "assets": [
+      "http://127.0.0.1:4173/mascot/lunes-rig-v1.json"
+    ],
+    "footer": {
+      "mode": "failed",
+      "phase": "hero",
+      "state": "fallback",
+      "hops": 0,
+      "attention": "neutral",
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "fallback",
+      "static": "hidden",
+      "light": "true",
+      "footer": {
+        "landscapeRider": "",
+        "visible": "true",
+        "presentation": "true",
+        "live": "false",
+        "hidden": false
+      },
+      "groundError": -11088.09375
+    }
+  },
+  {
+    "initial": {
+      "mode": "nojs",
+      "state": "static",
+      "hops": 0,
+      "canvases": 0,
+      "runtimes": 0,
+      "anchor": "static",
+      "static": "visible",
+      "footer": {
+        "landscapeRider": "",
+        "hidden": false
+      },
+      "groundError": -11915.203125
+    },
+    "assets": []
+  }
+]

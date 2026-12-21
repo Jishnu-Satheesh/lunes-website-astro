@@ -1,0 +1,2252 @@
+[
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8235,
+    "phase": "faq-reveal",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8289,
+    "phase": "faq-reveal",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8343,
+    "phase": "faq-reveal",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8397,
+    "phase": "faq-reveal",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8451,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8505,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8559,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8613,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8667,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8721,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8775,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8829,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8883,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8937,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 8991,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9045,
+    "phase": "cta-departure",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9099,
+    "phase": "cta-departure",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9153,
+    "phase": "cta-departure",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9207,
+    "phase": "cta-hidden",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9261,
+    "phase": "cta-reveal",
+    "q": "0.0677",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9315,
+    "phase": "cta-reveal",
+    "q": "0.3981",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9369,
+    "phase": "cta-reveal",
+    "q": "0.3981",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9423,
+    "phase": "cta-arrival",
+    "q": "0.9985",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9477,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9531,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9585,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9639,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9693,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9747,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9801,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9855,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.1082",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9909,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.4657",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 9963,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.4657",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 10017,
+    "phase": "footer",
+    "q": "1.0000",
+    "exit": "1.0000",
+    "eligible": "true",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 10071,
+    "phase": "footer",
+    "q": "1.0000",
+    "exit": "1.0000",
+    "eligible": "true",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 10125,
+    "phase": "footer",
+    "q": "1.0000",
+    "exit": "1.0000",
+    "eligible": "true",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 10179,
+    "phase": "footer",
+    "q": "1.0000",
+    "exit": "1.0000",
+    "eligible": "true",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 10191,
+    "phase": "footer",
+    "q": "1.0000",
+    "exit": "1.0000",
+    "eligible": "true",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 10191,
+    "phase": "footer",
+    "q": "1.0000",
+    "exit": "1.0000",
+    "eligible": "true",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 10191,
+    "phase": "footer",
+    "q": "1.0000",
+    "exit": "1.0000",
+    "eligible": "true",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 10191,
+    "phase": "footer",
+    "q": "1.0000",
+    "exit": "1.0000",
+    "eligible": "true",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 10191,
+    "phase": "footer",
+    "q": "1.0000",
+    "exit": "1.0000",
+    "eligible": "true",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 10191,
+    "phase": "footer",
+    "q": "1.0000",
+    "exit": "1.0000",
+    "eligible": "true",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 900,
+    "y": 10191,
+    "phase": "footer",
+    "q": "1.0000",
+    "exit": "1.0000",
+    "eligible": "true",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9149,
+    "phase": "faq-reveal",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9200,
+    "phase": "faq-reveal",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9251,
+    "phase": "faq-reveal",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9301,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9352,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9403,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9453,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9504,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9555,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9605,
+    "phase": "cta-departure",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9656,
+    "phase": "cta-departure",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9707,
+    "phase": "cta-departure",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9757,
+    "phase": "cta-departure",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9808,
+    "phase": "cta-hidden",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9858,
+    "phase": "cta-hidden",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9909,
+    "phase": "cta-hidden",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 9960,
+    "phase": "cta-hidden",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10010,
+    "phase": "cta-hidden",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10061,
+    "phase": "cta-hidden",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10112,
+    "phase": "cta-hidden",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10162,
+    "phase": "cta-hidden",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10213,
+    "phase": "cta-hidden",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10264,
+    "phase": "cta-hidden",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10314,
+    "phase": "cta-hidden",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10365,
+    "phase": "cta-reveal",
+    "q": "0.1008",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10415,
+    "phase": "cta-reveal",
+    "q": "0.4489",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10466,
+    "phase": "cta-reveal",
+    "q": "0.8330",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10517,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10567,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10618,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10669,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10719,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10770,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10821,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10871,
+    "phase": "cta-arrival",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10922,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.1472",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 10973,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.5248",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 11004,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.7629",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 11004,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.7629",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 11004,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.7629",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 11004,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.7629",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 11004,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.7629",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 11004,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.7629",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 11004,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.7629",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 11004,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.7629",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 11004,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.7629",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 11004,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.7629",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 11004,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.7629",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 11004,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.7629",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "y": 11004,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.7629",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 7985,
+    "phase": "faq-reveal",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 8069,
+    "phase": "faq-reveal",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 8153,
+    "phase": "faq-reveal",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 8237,
+    "phase": "faq-reveal",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 8321,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 8405,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 8489,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 8573,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 8657,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 8741,
+    "phase": "faq-arrival",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 8825,
+    "phase": "cta-departure",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 8909,
+    "phase": "cta-departure",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 8993,
+    "phase": "cta-departure",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "visible",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9077,
+    "phase": "cta-departure",
+    "q": "0.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "mascot-journey-runtime",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "false",
+      "live": "false"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9161,
+    "phase": "cta-reveal",
+    "q": "0.0001",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "false",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9245,
+    "phase": "cta-reveal",
+    "q": "0.1876",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9329,
+    "phase": "cta-reveal",
+    "q": "0.5743",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9413,
+    "phase": "cta-reveal",
+    "q": "0.9166",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9497,
+    "phase": "cta-idle",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9581,
+    "phase": "cta-idle",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9665,
+    "phase": "cta-idle",
+    "q": "1.0000",
+    "exit": "0.0000",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9691,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.0001",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9691,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.0001",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9691,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.0001",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9691,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.0001",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9691,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.0001",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9691,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.0001",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9691,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.0001",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9691,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.0001",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9691,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.0001",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  },
+  {
+    "w": 1440,
+    "h": 1400,
+    "y": 9691,
+    "phase": "cta-exit",
+    "q": "1.0000",
+    "exit": "0.0001",
+    "eligible": "false",
+    "shown": "true",
+    "computed": "hidden",
+    "parent": "landscape-rider",
+    "footer": {
+      "landscapeRider": "",
+      "visible": "true",
+      "live": "true"
+    },
+    "runtime": 1
+  }
+]

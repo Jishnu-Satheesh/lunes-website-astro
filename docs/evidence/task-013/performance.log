@@ -1,0 +1,4 @@
+desktop-active ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6) 55.99272094627977 33.29999999999927 { app: 1681, light: 1570, probe: 1681 }
+desktop-static-paused ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6) 60.04535872355262 16.799999999995634 { app: 0, light: 0, probe: 602 }
+mobile-emulated-active ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6) 59.835377792002475 16.700000000004366 { app: 600, light: 0, probe: 600 }
+footer-handoff ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6) 59.00998783922803 16.700000000004366 { app: 594, light: 0, probe: 297 }

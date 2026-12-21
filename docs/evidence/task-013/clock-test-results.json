@@ -1,0 +1,489 @@
+{
+  "generatedAt": "2026-12-21T17:43:42.338Z",
+  "fixedFrameRates": [
+    {
+      "fps": 60,
+      "frameIntervalMs": 16.667,
+      "logicalCompletionMs": 12600,
+      "presentedCompletionFrameMs": 12600,
+      "presentationOverheadMs": 0,
+      "withinOneFrame": true,
+      "framesToObserve": 756,
+      "stepEvents": [
+        1,
+        2
+      ],
+      "completionEvents": 1,
+      "position": {
+        "totalElapsed": 12600,
+        "step": 2,
+        "elapsed": 4200,
+        "progress": 1,
+        "completed": true
+      }
+    },
+    {
+      "fps": 30,
+      "frameIntervalMs": 33.333,
+      "logicalCompletionMs": 12600,
+      "presentedCompletionFrameMs": 12600,
+      "presentationOverheadMs": 0,
+      "withinOneFrame": true,
+      "framesToObserve": 378,
+      "stepEvents": [
+        1,
+        2
+      ],
+      "completionEvents": 1,
+      "position": {
+        "totalElapsed": 12600,
+        "step": 2,
+        "elapsed": 4200,
+        "progress": 1,
+        "completed": true
+      }
+    },
+    {
+      "fps": 15,
+      "frameIntervalMs": 66.667,
+      "logicalCompletionMs": 12600,
+      "presentedCompletionFrameMs": 12600,
+      "presentationOverheadMs": 0,
+      "withinOneFrame": true,
+      "framesToObserve": 189,
+      "stepEvents": [
+        1,
+        2
+      ],
+      "completionEvents": 1,
+      "position": {
+        "totalElapsed": 12600,
+        "step": 2,
+        "elapsed": 4200,
+        "progress": 1,
+        "completed": true
+      }
+    },
+    {
+      "fps": 10,
+      "frameIntervalMs": 100,
+      "logicalCompletionMs": 12600,
+      "presentedCompletionFrameMs": 12600,
+      "presentationOverheadMs": 0,
+      "withinOneFrame": true,
+      "framesToObserve": 126,
+      "stepEvents": [
+        1,
+        2
+      ],
+      "completionEvents": 1,
+      "position": {
+        "totalElapsed": 12600,
+        "step": 2,
+        "elapsed": 4200,
+        "progress": 1,
+        "completed": true
+      }
+    },
+    {
+      "fps": 5,
+      "frameIntervalMs": 200,
+      "logicalCompletionMs": 12600,
+      "presentedCompletionFrameMs": 12600,
+      "presentationOverheadMs": 0,
+      "withinOneFrame": true,
+      "framesToObserve": 63,
+      "stepEvents": [
+        1,
+        2
+      ],
+      "completionEvents": 1,
+      "position": {
+        "totalElapsed": 12600,
+        "step": 2,
+        "elapsed": 4200,
+        "progress": 1,
+        "completed": true
+      }
+    },
+    {
+      "fps": 4,
+      "frameIntervalMs": 250,
+      "logicalCompletionMs": 12600,
+      "presentedCompletionFrameMs": 12750,
+      "presentationOverheadMs": 150,
+      "withinOneFrame": true,
+      "framesToObserve": 51,
+      "stepEvents": [
+        1,
+        2
+      ],
+      "completionEvents": 1,
+      "position": {
+        "totalElapsed": 12600,
+        "step": 2,
+        "elapsed": 4200,
+        "progress": 1,
+        "completed": true
+      }
+    }
+  ],
+  "checks": [
+    {
+      "name": "position_mapping",
+      "pass": true,
+      "detail": {
+        "boundaries": [
+          {
+            "totalElapsed": 0,
+            "step": 0,
+            "elapsed": 0,
+            "progress": 0,
+            "completed": false
+          },
+          {
+            "totalElapsed": 4200,
+            "step": 1,
+            "elapsed": 0,
+            "progress": 0.3333333333333333,
+            "completed": false
+          },
+          {
+            "totalElapsed": 8400,
+            "step": 2,
+            "elapsed": 0,
+            "progress": 0.6666666666666666,
+            "completed": false
+          },
+          {
+            "totalElapsed": 12600,
+            "step": 2,
+            "elapsed": 4200,
+            "progress": 1,
+            "completed": true
+          }
+        ]
+      }
+    },
+    {
+      "name": "clock_interval_anchors",
+      "pass": true,
+      "detail": {
+        "verified": "open/close/fresh-resume/hold/setTotal/finish"
+      }
+    },
+    {
+      "name": "fixed_fps_60",
+      "pass": true,
+      "detail": {
+        "fps": 60,
+        "frameIntervalMs": 16.667,
+        "logicalCompletionMs": 12600,
+        "presentedCompletionFrameMs": 12600,
+        "presentationOverheadMs": 0,
+        "withinOneFrame": true,
+        "framesToObserve": 756,
+        "stepEvents": [
+          1,
+          2
+        ],
+        "completionEvents": 1,
+        "position": {
+          "totalElapsed": 12600,
+          "step": 2,
+          "elapsed": 4200,
+          "progress": 1,
+          "completed": true
+        }
+      }
+    },
+    {
+      "name": "fixed_fps_30",
+      "pass": true,
+      "detail": {
+        "fps": 30,
+        "frameIntervalMs": 33.333,
+        "logicalCompletionMs": 12600,
+        "presentedCompletionFrameMs": 12600,
+        "presentationOverheadMs": 0,
+        "withinOneFrame": true,
+        "framesToObserve": 378,
+        "stepEvents": [
+          1,
+          2
+        ],
+        "completionEvents": 1,
+        "position": {
+          "totalElapsed": 12600,
+          "step": 2,
+          "elapsed": 4200,
+          "progress": 1,
+          "completed": true
+        }
+      }
+    },
+    {
+      "name": "fixed_fps_15",
+      "pass": true,
+      "detail": {
+        "fps": 15,
+        "frameIntervalMs": 66.667,
+        "logicalCompletionMs": 12600,
+        "presentedCompletionFrameMs": 12600,
+        "presentationOverheadMs": 0,
+        "withinOneFrame": true,
+        "framesToObserve": 189,
+        "stepEvents": [
+          1,
+          2
+        ],
+        "completionEvents": 1,
+        "position": {
+          "totalElapsed": 12600,
+          "step": 2,
+          "elapsed": 4200,
+          "progress": 1,
+          "completed": true
+        }
+      }
+    },
+    {
+      "name": "fixed_fps_10",
+      "pass": true,
+      "detail": {
+        "fps": 10,
+        "frameIntervalMs": 100,
+        "logicalCompletionMs": 12600,
+        "presentedCompletionFrameMs": 12600,
+        "presentationOverheadMs": 0,
+        "withinOneFrame": true,
+        "framesToObserve": 126,
+        "stepEvents": [
+          1,
+          2
+        ],
+        "completionEvents": 1,
+        "position": {
+          "totalElapsed": 12600,
+          "step": 2,
+          "elapsed": 4200,
+          "progress": 1,
+          "completed": true
+        }
+      }
+    },
+    {
+      "name": "fixed_fps_5",
+      "pass": true,
+      "detail": {
+        "fps": 5,
+        "frameIntervalMs": 200,
+        "logicalCompletionMs": 12600,
+        "presentedCompletionFrameMs": 12600,
+        "presentationOverheadMs": 0,
+        "withinOneFrame": true,
+        "framesToObserve": 63,
+        "stepEvents": [
+          1,
+          2
+        ],
+        "completionEvents": 1,
+        "position": {
+          "totalElapsed": 12600,
+          "step": 2,
+          "elapsed": 4200,
+          "progress": 1,
+          "completed": true
+        }
+      }
+    },
+    {
+      "name": "fixed_fps_4",
+      "pass": true,
+      "detail": {
+        "fps": 4,
+        "frameIntervalMs": 250,
+        "logicalCompletionMs": 12600,
+        "presentedCompletionFrameMs": 12750,
+        "presentationOverheadMs": 150,
+        "withinOneFrame": true,
+        "framesToObserve": 51,
+        "stepEvents": [
+          1,
+          2
+        ],
+        "completionEvents": 1,
+        "position": {
+          "totalElapsed": 12600,
+          "step": 2,
+          "elapsed": 4200,
+          "progress": 1,
+          "completed": true
+        }
+      }
+    },
+    {
+      "name": "irregular_intervals",
+      "pass": true,
+      "detail": {
+        "presentedAt": 13015,
+        "events": {
+          "step": [
+            1,
+            2
+          ],
+          "complete": 1
+        },
+        "eventsLogLength": 3
+      }
+    },
+    {
+      "name": "stalls_and_multiple_boundaries",
+      "pass": true,
+      "detail": {
+        "oneBoundary": {
+          "total": 6000,
+          "step": 1,
+          "events": {
+            "step": [
+              1
+            ],
+            "complete": 0
+          }
+        },
+        "twoBoundaries": {
+          "total": 9000,
+          "step": 2,
+          "events": {
+            "step": [
+              2
+            ],
+            "complete": 0
+          }
+        },
+        "directCompletion": {
+          "total": 12600,
+          "events": {
+            "step": [],
+            "complete": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "pause_resume",
+      "pass": true,
+      "detail": {
+        "totalAfterPause": 1200,
+        "totalAfterResumeFrame": 1600
+      }
+    },
+    {
+      "name": "close_boundary_resolution",
+      "pass": true,
+      "detail": {
+        "total": 5100,
+        "stepEvents": [
+          1
+        ]
+      }
+    },
+    {
+      "name": "suspension_hidden-document",
+      "pass": true,
+      "detail": {
+        "totalAtBoundary": 500,
+        "totalAfterResume": 750,
+        "events": {
+          "step": [],
+          "complete": 0
+        }
+      }
+    },
+    {
+      "name": "suspension_offscreen-suspension",
+      "pass": true,
+      "detail": {
+        "totalAtBoundary": 500,
+        "totalAfterResume": 750,
+        "events": {
+          "step": [],
+          "complete": 0
+        }
+      }
+    },
+    {
+      "name": "mobile_next_step_visibility",
+      "pass": true,
+      "detail": {
+        "held": {
+          "total": 4200,
+          "step": 1,
+          "heldStep": 1
+        },
+        "afterResume": {
+          "total": 12600,
+          "events": {
+            "step": [
+              1
+            ],
+            "complete": 1
+          }
+        },
+        "heldUnseenLaterStep": {
+          "total": 8400,
+          "step": 2,
+          "heldStep": 2
+        }
+      }
+    },
+    {
+      "name": "rapid_scenario_replacement",
+      "pass": true,
+      "detail": {
+        "finalTotal": 200,
+        "progress": 0.015873015873015872
+      }
+    },
+    {
+      "name": "manual_step_completion_replay",
+      "pass": true,
+      "detail": {
+        "completionEvents": 2,
+        "replayStart": {
+          "total": 8400,
+          "step": 2
+        },
+        "final": {
+          "totalElapsed": 12600,
+          "step": 2,
+          "elapsed": 4200,
+          "progress": 1,
+          "completed": true
+        }
+      }
+    },
+    {
+      "name": "reduced_mode_changes",
+      "pass": true,
+      "detail": {
+        "staticTotal": 4200,
+        "afterReleaseTotal": 8900
+      }
+    },
+    {
+      "name": "completion_hold",
+      "pass": true,
+      "detail": {
+        "completionEvents": 1,
+        "final": {
+          "totalElapsed": 12600,
+          "step": 2,
+          "elapsed": 4200,
+          "progress": 1,
+          "completed": true
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+how-state {
+  playing: {
+    howItWorks: '',
+    astroCidWkshis2o: '',
+    howReady: 'true',
+    howScenario: '1',
+    howStep: '0',
+    howCompleted: 'false',
+    howPlaying: 'true',
+    howIntent: 'true',
+    howSuspended: 'false',
+    howUserPaused: 'false',
+    howMode: 'expressive',
+    howSharedPaused: 'false',
+    howDocumentVisible: 'true',
+    howActiveStepVisible: 'true',
+    howWorkflowVisible: 'true',
+    howSequence: '1',
+    howState: 'playing',
+    howJourneyPhase: 'guide-arrival',
+    howJourneyLive: 'true',
+    howAutoplay: 'played'
+  },
+  paused: {
+    howItWorks: '',
+    astroCidWkshis2o: '',
+    howReady: 'true',
+    howScenario: '1',
+    howStep: '0',
+    howCompleted: 'false',
+    howPlaying: 'false',
+    howIntent: 'false',
+    howSuspended: 'false',
+    howUserPaused: 'true',
+    howMode: 'expressive',
+    howSharedPaused: 'false',
+    howDocumentVisible: 'true',
+    howActiveStepVisible: 'true',
+    howWorkflowVisible: 'true',
+    howSequence: '1',
+    howState: 'paused',
+    howJourneyPhase: 'guide-arrival',
+    howJourneyLive: 'true',
+    howAutoplay: 'played'
+  }
+}
+PASS

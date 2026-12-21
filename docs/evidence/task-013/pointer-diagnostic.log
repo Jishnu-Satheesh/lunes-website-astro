@@ -1,0 +1,18 @@
+{
+  fine: false,
+  panel: {
+    x: 160,
+    y: 141.5625,
+    width: 1120,
+    height: 543.8125,
+    top: 141.5625,
+    right: 1280,
+    bottom: 685.375,
+    left: 160
+  },
+  element: '<div class="eclipse-content" data-astro-cid-rufwo4jm=""><p class="cta-kicker" data-astro-cid-rufwo4j'
+}
+{
+  events: [ { type: 'mouse', x: 1000 } ],
+  style: '--pointer-x: 75.00%; --pointer-y: 48.00%; --pointer-opacity: 0.000;'
+}

@@ -1,0 +1,25 @@
+PASS 1440 900 1 footer [
+  { at: 6536, event: 'hopstart' },
+  { at: 6648, event: 'takeoff' },
+  { at: 6879.79999999702, event: 'apex' },
+  { at: 7114.19999999553, event: 'landing' },
+  { at: 7314.39999999851, event: 'settled' }
+]
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(Math.abs(row.arrival.stage.top+side*((1.425+.9729424118995667)/2.85)-row.arrival.anchor.bottom)<.1)
+
+    at file:///home/matrix/Documents/lunes-website/docs/evidence/task-013/journey.mjs:13:509 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.13.0

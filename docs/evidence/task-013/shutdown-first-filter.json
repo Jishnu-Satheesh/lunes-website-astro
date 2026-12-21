@@ -1,0 +1,11 @@
+{
+  "ports": {
+    "4173": "closed",
+    "9463": "closed",
+    "9464": "closed"
+  },
+  "taskProfileBrowsers": [
+    "   4932 /bin/bash -c python3 - <<'PY' import socket,json,subprocess,hashlib from pathlib import Path out=Path('docs/evidence/task-013');ports={} for port in [4173,9463,9464]:  s=socket.socket();s.settimeout(.3);ports[str(port)]='closed' if s.connect_ex(('127.0.0.1',port)) else 'open';s.close() ps=subprocess.check_output(['ps','-eo','pid,args'],text=True);owned=[l for l in ps.splitlines()if '/chrome' in l and '--user-data-dir=/tmp/lunes-task-013-' in l] result={'ports':ports,'taskProfileBrowsers':owned,'note':'On resuming final reporting, task preview/browser processes were already absent; verified closed. No unrelated process terminated.'};(out/'shutdown.json').write_text(json.dumps(result,indent=2));print(result) assert all(v=='closed'for v in ports.values()) and not owned base=json.loads((out/'baseline-hashes.json').read_text());allowed={'src/pages/index.astro','src/lib/mascot/mascot-journey-controller.ts','src/lib/motion/homepage-footer-rider.ts'} assert all(hashlib.sha256(Path(p).read_bytes()).hexdigest()==v for p,v in base.items() if p not in allowed) final=json.loads((out/'final-hashes.json').read_text());assert all(hashlib.sha256(Path(p).read_bytes()).hexdigest()==v for p,v in final.items());print('Final hashes match current workspace') PY"
+  ],
+  "note": "On resuming final reporting, task preview/browser processes were already absent; verified closed. No unrelated process terminated."
+}

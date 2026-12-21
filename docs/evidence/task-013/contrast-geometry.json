@@ -1,0 +1,98 @@
+[
+  {
+    "theme": "light",
+    "time": 0,
+    "samples": [
+      {
+        "name": "kicker",
+        "color": "rgb(247, 183, 143)",
+        "x": 720,
+        "y": 198.5625
+      },
+      {
+        "name": "heading",
+        "color": "rgb(245, 242, 238)",
+        "x": 720,
+        "y": 235.15625
+      },
+      {
+        "name": "description",
+        "color": "rgb(217, 205, 197)",
+        "x": 720,
+        "y": 396.59375
+      }
+    ]
+  },
+  {
+    "theme": "light",
+    "time": 8000,
+    "samples": [
+      {
+        "name": "kicker",
+        "color": "rgb(247, 183, 143)",
+        "x": 720,
+        "y": 198.5625
+      },
+      {
+        "name": "heading",
+        "color": "rgb(245, 242, 238)",
+        "x": 720,
+        "y": 235.15625
+      },
+      {
+        "name": "description",
+        "color": "rgb(217, 205, 197)",
+        "x": 720,
+        "y": 396.59375
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "time": 0,
+    "samples": [
+      {
+        "name": "kicker",
+        "color": "rgb(247, 183, 143)",
+        "x": 720,
+        "y": 198.5625
+      },
+      {
+        "name": "heading",
+        "color": "rgb(245, 242, 238)",
+        "x": 720,
+        "y": 235.15625
+      },
+      {
+        "name": "description",
+        "color": "rgb(217, 205, 197)",
+        "x": 720,
+        "y": 396.59375
+      }
+    ]
+  },
+  {
+    "theme": "dark",
+    "time": 8000,
+    "samples": [
+      {
+        "name": "kicker",
+        "color": "rgb(247, 183, 143)",
+        "x": 720,
+        "y": 198.5625
+      },
+      {
+        "name": "heading",
+        "color": "rgb(245, 242, 238)",
+        "x": 720,
+        "y": 235.15625
+      },
+      {
+        "name": "description",
+        "color": "rgb(217, 205, 197)",
+        "x": 720,
+        "y": 396.59375
+      }
+    ]
+  }
+]

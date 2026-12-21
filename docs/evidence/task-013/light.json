@@ -1,0 +1,199 @@
+{
+  "initial": {
+    "active": "true",
+    "pointer": "0.000",
+    "x": "75.00%",
+    "y": "48.00%",
+    "frames": {
+      "all": 60,
+      "light": 0
+    },
+    "animation": {
+      "duration": 16000,
+      "current": 1133.285999997903,
+      "state": "running"
+    }
+  },
+  "converged": {
+    "active": "true",
+    "pointer": "0.848",
+    "x": "75.00%",
+    "y": "40.18%",
+    "frames": {
+      "all": 447,
+      "light": 176
+    },
+    "animation": {
+      "duration": 16000,
+      "current": 4649.9859999979035,
+      "state": "running"
+    }
+  },
+  "idle": {
+    "active": "true",
+    "pointer": "0.848",
+    "x": "75.00%",
+    "y": "40.18%",
+    "frames": {
+      "all": 468,
+      "light": 176
+    },
+    "animation": {
+      "duration": 16000,
+      "current": 4999.985999997903,
+      "state": "running"
+    }
+  },
+  "paused": {
+    "active": "false",
+    "pointer": "0.848",
+    "x": "75.00%",
+    "y": "40.18%",
+    "frames": {
+      "all": 470,
+      "light": 176
+    },
+    "animation": {
+      "duration": 16000,
+      "current": 5033.385999997903,
+      "state": "paused"
+    }
+  },
+  "pauseLater": {
+    "active": "false",
+    "pointer": "0.848",
+    "x": "75.00%",
+    "y": "40.18%",
+    "frames": {
+      "all": 470,
+      "light": 176
+    },
+    "animation": {
+      "duration": 16000,
+      "current": 5033.385999997903,
+      "state": "paused"
+    }
+  },
+  "resumed": {
+    "active": "true",
+    "pointer": "0.002",
+    "x": "75.00%",
+    "y": "40.18%",
+    "frames": {
+      "all": 745,
+      "light": 302
+    },
+    "animation": {
+      "duration": 16000,
+      "current": 8400.117999998283,
+      "state": "running"
+    }
+  },
+  "exit": {
+    "active": "true",
+    "pointer": "0.001",
+    "x": "48.26%",
+    "y": "38.33%",
+    "frames": {
+      "all": 1118,
+      "light": 463
+    },
+    "animation": {
+      "duration": 16000,
+      "current": 12266.717999998282,
+      "state": "running"
+    }
+  },
+  "quiet": {
+    "active": "false",
+    "pointer": "0.000",
+    "x": "48.26%",
+    "y": "38.33%",
+    "frames": {
+      "all": 1142,
+      "light": 463
+    },
+    "animation": {
+      "duration": 16000,
+      "current": 12283.317999998282,
+      "state": "paused"
+    }
+  },
+  "off": {
+    "active": "false",
+    "pointer": "0.000",
+    "x": "48.26%",
+    "y": "38.33%",
+    "frames": {
+      "all": 1145,
+      "light": 463
+    },
+    "animation": {
+      "duration": 16000,
+      "current": 12283.317999998282,
+      "state": "paused"
+    }
+  },
+  "reduced": {
+    "active": "false",
+    "pointer": "0.000",
+    "x": "48.26%",
+    "y": "38.33%",
+    "frames": {
+      "all": 1150,
+      "light": 463
+    },
+    "animation": null
+  },
+  "disposed": {
+    "active": "false",
+    "pointer": "0.000",
+    "x": "48.26%",
+    "y": "38.33%",
+    "frames": {
+      "all": 1154,
+      "light": 463
+    },
+    "animation": {
+      "duration": 16000,
+      "current": 0,
+      "state": "paused"
+    }
+  },
+  "remount": {
+    "active": "true",
+    "pointer": "0.000",
+    "x": "75.00%",
+    "y": "48.00%",
+    "frames": {
+      "all": 1158,
+      "light": 463
+    },
+    "animation": {
+      "duration": 16000,
+      "current": 266.69899999708593,
+      "state": "running"
+    }
+  },
+  "offscreen": {
+    "active": "false",
+    "pointer": "0.000",
+    "x": "75.00%",
+    "y": "48.00%",
+    "frames": {
+      "all": 1170,
+      "light": 463
+    },
+    "animation": {
+      "duration": 16000,
+      "current": 333.30899999708663,
+      "state": "paused"
+    }
+  },
+  "focus": {
+    "focus": true,
+    "transform": "matrix(1, 0, 0, 1, 0, -2)",
+    "outline": "2px solid rgb(247, 183, 143)",
+    "arrow": "matrix(0.990268, 0.139173, -0.139173, 0.990268, 0, 0)"
+  }
+}

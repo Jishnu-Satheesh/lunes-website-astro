@@ -1,0 +1,192 @@
+{
+  "actualAdjacentBackgroundSamples": [
+    {
+      "theme": "light",
+      "time": 0,
+      "samples": [
+        {
+          "name": "kicker",
+          "color": "rgb(247, 183, 143)",
+          "x": 720,
+          "y": 198.5625,
+          "sampledBackground": [
+            48,
+            39,
+            34
+          ],
+          "contrast": 8.425998836146816,
+          "threshold": 4.5
+        },
+        {
+          "name": "heading",
+          "color": "rgb(245, 242, 238)",
+          "x": 720,
+          "y": 235.15625,
+          "sampledBackground": [
+            48,
+            39,
+            33
+          ],
+          "contrast": 13.087617536731912,
+          "threshold": 3
+        },
+        {
+          "name": "description",
+          "color": "rgb(217, 205, 197)",
+          "x": 720,
+          "y": 396.59375,
+          "sampledBackground": [
+            39,
+            32,
+            31
+          ],
+          "contrast": 10.276187599182965,
+          "threshold": 4.5
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "time": 8000,
+      "samples": [
+        {
+          "name": "kicker",
+          "color": "rgb(247, 183, 143)",
+          "x": 720,
+          "y": 198.5625,
+          "sampledBackground": [
+            49,
+            40,
+            34
+          ],
+          "contrast": 8.320604986593064,
+          "threshold": 4.5
+        },
+        {
+          "name": "heading",
+          "color": "rgb(245, 242, 238)",
+          "x": 720,
+          "y": 235.15625,
+          "sampledBackground": [
+            50,
+            40,
+            34
+          ],
+          "contrast": 12.869290785914583,
+          "threshold": 3
+        },
+        {
+          "name": "description",
+          "color": "rgb(217, 205, 197)",
+          "x": 720,
+          "y": 396.59375,
+          "sampledBackground": [
+            45,
+            37,
+            34
+          ],
+          "contrast": 9.639878102218118,
+          "threshold": 4.5
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "time": 0,
+      "samples": [
+        {
+          "name": "kicker",
+          "color": "rgb(247, 183, 143)",
+          "x": 720,
+          "y": 198.5625,
+          "sampledBackground": [
+            44,
+            34,
+            30
+          ],
+          "contrast": 8.950528197546735,
+          "threshold": 4.5
+        },
+        {
+          "name": "heading",
+          "color": "rgb(245, 242, 238)",
+          "x": 720,
+          "y": 235.15625,
+          "sampledBackground": [
+            43,
+            34,
+            30
+          ],
+          "contrast": 13.936370688585805,
+          "threshold": 3
+        },
+        {
+          "name": "description",
+          "color": "rgb(217, 205, 197)",
+          "x": 720,
+          "y": 396.59375,
+          "sampledBackground": [
+            35,
+            30,
+            28
+          ],
+          "contrast": 10.588481511503579,
+          "threshold": 4.5
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "time": 8000,
+      "samples": [
+        {
+          "name": "kicker",
+          "color": "rgb(247, 183, 143)",
+          "x": 720,
+          "y": 198.5625,
+          "sampledBackground": [
+            45,
+            35,
+            30
+          ],
+          "contrast": 8.845498569095879,
+          "threshold": 4.5
+        },
+        {
+          "name": "heading",
+          "color": "rgb(245, 242, 238)",
+          "x": 720,
+          "y": 235.15625,
+          "sampledBackground": [
+            45,
+            35,
+            31
+          ],
+          "contrast": 13.71794995512658,
+          "threshold": 3
+        },
+        {
+          "name": "description",
+          "color": "rgb(217, 205, 197)",
+          "x": 720,
+          "y": 396.59375,
+          "sampledBackground": [
+            41,
+            34,
+            31
+          ],
+          "contrast": 10.044913489133279,
+          "threshold": 4.5
+        }
+      ]
+    }
+  ],
+  "buttonGradientEndpoints": {
+    "ink": "#241a17",
+    "endpointContrast": [
+      9.816557712296303,
+      5.245932582948086
+    ]
+  },
+  "limitation": "Local background samples at lighting extrema; not a full automated accessibility audit."
+}

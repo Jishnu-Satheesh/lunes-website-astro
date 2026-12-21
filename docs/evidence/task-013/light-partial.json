@@ -1,0 +1,32 @@
+{
+  "initial": {
+    "active": "true",
+    "pointer": "0.000",
+    "x": "75.00%",
+    "y": "48.00%",
+    "frames": {
+      "all": 60,
+      "light": 0
+    },
+    "animation": {
+      "duration": 16000,
+      "current": 1133.285999997903,
+      "state": "running"
+    }
+  },
+  "converged": {
+    "active": "true",
+    "pointer": "0.848",
+    "x": "75.00%",
+    "y": "40.18%",
+    "frames": {
+      "all": 447,
+      "light": 176
+    },
+    "animation": {
+      "duration": 16000,
+      "current": 4649.9859999979035,
+      "state": "running"
+    }
+  }
+}

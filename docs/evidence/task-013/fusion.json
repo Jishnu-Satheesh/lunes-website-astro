@@ -1,0 +1,138 @@
+[
+  {
+    "w": 1440,
+    "theme": "light",
+    "route": "/",
+    "footer": {
+      "height": 904.890625,
+      "width": 1440,
+      "landscapeOffset": 372.09375,
+      "landscapeHeight": 532.796875,
+      "padding": "72px"
+    },
+    "cta": {
+      "bottom": 0.375,
+      "footerTop": 0.375,
+      "gap": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 68%, rgba(0, 0, 0, 0.86) 76%, rgba(0, 0, 0, 0.35) 90%, rgba(0, 0, 0, 0) 100%)",
+      "webkitMask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 68%, rgba(0, 0, 0, 0.86) 76%, rgba(0, 0, 0, 0.35) 90%, rgba(0, 0, 0, 0) 100%)",
+      "background": "rgb(245, 242, 238)",
+      "panelDocBottom": 10186.375
+    }
+  },
+  {
+    "w": 1440,
+    "theme": "light",
+    "route": "/pricing/",
+    "footer": {
+      "height": 883.203125,
+      "width": 1440,
+      "landscapeOffset": 350.40625,
+      "landscapeHeight": 532.796875,
+      "padding": "72px"
+    },
+    "cta": null
+  },
+  {
+    "w": 1440,
+    "theme": "dark",
+    "route": "/",
+    "footer": {
+      "height": 904.890625,
+      "width": 1440,
+      "landscapeOffset": 372.09375,
+      "landscapeHeight": 532.796875,
+      "padding": "72px"
+    },
+    "cta": {
+      "bottom": 0.375,
+      "footerTop": 0.375,
+      "gap": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 68%, rgba(0, 0, 0, 0.86) 76%, rgba(0, 0, 0, 0.35) 90%, rgba(0, 0, 0, 0) 100%)",
+      "webkitMask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 68%, rgba(0, 0, 0, 0.86) 76%, rgba(0, 0, 0, 0.35) 90%, rgba(0, 0, 0, 0) 100%)",
+      "background": "rgb(29, 29, 30)",
+      "panelDocBottom": 10186.375
+    }
+  },
+  {
+    "w": 1440,
+    "theme": "dark",
+    "route": "/pricing/",
+    "footer": {
+      "height": 883.203125,
+      "width": 1440,
+      "landscapeOffset": 350.40625,
+      "landscapeHeight": 532.796875,
+      "padding": "72px"
+    },
+    "cta": null
+  },
+  {
+    "w": 390,
+    "theme": "light",
+    "route": "/",
+    "footer": {
+      "height": 636,
+      "width": 390,
+      "landscapeOffset": 436,
+      "landscapeHeight": 200,
+      "padding": "44px"
+    },
+    "cta": {
+      "bottom": 208.296875,
+      "footerTop": 208.296875,
+      "gap": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 72%, rgba(0, 0, 0, 0.84) 79%, rgba(0, 0, 0, 0.32) 92%, rgba(0, 0, 0, 0) 100%)",
+      "webkitMask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 72%, rgba(0, 0, 0, 0.84) 79%, rgba(0, 0, 0, 0.32) 92%, rgba(0, 0, 0, 0) 100%)",
+      "background": "rgb(245, 242, 238)",
+      "panelDocBottom": 11212.296875
+    }
+  },
+  {
+    "w": 390,
+    "theme": "light",
+    "route": "/pricing/",
+    "footer": {
+      "height": 614.3125,
+      "width": 390,
+      "landscapeOffset": 414.3125,
+      "landscapeHeight": 200,
+      "padding": "44px"
+    },
+    "cta": null
+  },
+  {
+    "w": 390,
+    "theme": "dark",
+    "route": "/",
+    "footer": {
+      "height": 636,
+      "width": 390,
+      "landscapeOffset": 436,
+      "landscapeHeight": 200,
+      "padding": "44px"
+    },
+    "cta": {
+      "bottom": 208.296875,
+      "footerTop": 208.296875,
+      "gap": 0,
+      "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 72%, rgba(0, 0, 0, 0.84) 79%, rgba(0, 0, 0, 0.32) 92%, rgba(0, 0, 0, 0) 100%)",
+      "webkitMask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 72%, rgba(0, 0, 0, 0.84) 79%, rgba(0, 0, 0, 0.32) 92%, rgba(0, 0, 0, 0) 100%)",
+      "background": "rgb(29, 29, 30)",
+      "panelDocBottom": 11212.296875
+    }
+  },
+  {
+    "w": 390,
+    "theme": "dark",
+    "route": "/pricing/",
+    "footer": {
+      "height": 614.3125,
+      "width": 390,
+      "landscapeOffset": 414.3125,
+      "landscapeHeight": 200,
+      "padding": "44px"
+    },
+    "cta": null
+  }
+]

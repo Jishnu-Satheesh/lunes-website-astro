@@ -1,0 +1,278 @@
+{
+  "before": {
+    ".ico": {
+      "raw": 655,
+      "gzip": 678
+    },
+    ".html": {
+      "raw": 87662,
+      "gzip": 15072
+    },
+    ".svg": {
+      "raw": 749,
+      "gzip": 454
+    },
+    ".glb": {
+      "raw": 1343720,
+      "gzip": 796345
+    },
+    ".json": {
+      "raw": 635597,
+      "gzip": 101607
+    },
+    ".png": {
+      "raw": 158912,
+      "gzip": 157291
+    },
+    ".woff2": {
+      "raw": 108872,
+      "gzip": 109002
+    },
+    ".txt": {
+      "raw": 8822,
+      "gzip": 3931
+    },
+    ".js": {
+      "raw": 827467,
+      "gzip": 219767
+    },
+    ".css": {
+      "raw": 86091,
+      "gzip": 17501
+    }
+  },
+  "after": {
+    ".ico": {
+      "raw": 655,
+      "gzip": 678
+    },
+    ".html": {
+      "raw": 94562,
+      "gzip": 16291
+    },
+    ".svg": {
+      "raw": 749,
+      "gzip": 454
+    },
+    ".glb": {
+      "raw": 1343720,
+      "gzip": 796345
+    },
+    ".json": {
+      "raw": 635597,
+      "gzip": 101607
+    },
+    ".png": {
+      "raw": 222960,
+      "gzip": 215436
+    },
+    ".woff2": {
+      "raw": 108872,
+      "gzip": 109002
+    },
+    ".txt": {
+      "raw": 8822,
+      "gzip": 3931
+    },
+    ".js": {
+      "raw": 836187,
+      "gzip": 223191
+    },
+    ".css": {
+      "raw": 94414,
+      "gzip": 18997
+    }
+  },
+  "delta": {
+    ".ico": {
+      "raw": 0,
+      "gzip": 0
+    },
+    ".css": {
+      "raw": 8323,
+      "gzip": 1496
+    },
+    ".png": {
+      "raw": 64048,
+      "gzip": 58145
+    },
+    ".json": {
+      "raw": 0,
+      "gzip": 0
+    },
+    ".glb": {
+      "raw": 0,
+      "gzip": 0
+    },
+    ".js": {
+      "raw": 8720,
+      "gzip": 3424
+    },
+    ".html": {
+      "raw": 6900,
+      "gzip": 1219
+    },
+    ".woff2": {
+      "raw": 0,
+      "gzip": 0
+    },
+    ".svg": {
+      "raw": 0,
+      "gzip": 0
+    },
+    ".txt": {
+      "raw": 0,
+      "gzip": 0
+    }
+  },
+  "currentFiles": {
+    "dist/favicon.ico": {
+      "raw": 655,
+      "gzip": 678
+    },
+    "dist/index.html": {
+      "raw": 71253,
+      "gzip": 10573
+    },
+    "dist/favicon.svg": {
+      "raw": 749,
+      "gzip": 454
+    },
+    "dist/mascot/lunes-mascot-v1.glb": {
+      "raw": 1343720,
+      "gzip": 796345
+    },
+    "dist/mascot/lunes-rig-v1.json": {
+      "raw": 5838,
+      "gzip": 2053
+    },
+    "dist/mascot/lunes-fallback-256.png": {
+      "raw": 34771,
+      "gzip": 34511
+    },
+    "dist/mascot/lunes-clips-v1.json": {
+      "raw": 629759,
+      "gzip": 99554
+    },
+    "dist/mascot/lunes-fallback-512.png": {
+      "raw": 124141,
+      "gzip": 122780
+    },
+    "dist/fonts/museomoderno-latin.woff2": {
+      "raw": 30700,
+      "gzip": 30728
+    },
+    "dist/fonts/museomoderno-OFL.txt": {
+      "raw": 4398,
+      "gzip": 1964
+    },
+    "dist/fonts/tasaorbiter-latin-ext.woff2": {
+      "raw": 14912,
+      "gzip": 14935
+    },
+    "dist/fonts/museomoderno-latin-ext.woff2": {
+      "raw": 24120,
+      "gzip": 24148
+    },
+    "dist/fonts/tasaorbiter-OFL.txt": {
+      "raw": 4424,
+      "gzip": 1967
+    },
+    "dist/fonts/tasaorbiter-latin.woff2": {
+      "raw": 31324,
+      "gzip": 31352
+    },
+    "dist/fonts/museomoderno-vietnamese.woff2": {
+      "raw": 7816,
+      "gzip": 7839
+    },
+    "dist/_astro/ProductTabs.astro_astro_type_script_index_0_lang.Cv9xwlDo.js": {
+      "raw": 8628,
+      "gzip": 3088
+    },
+    "dist/_astro/pricing.D2-mhwAC.css": {
+      "raw": 10744,
+      "gzip": 2877
+    },
+    "dist/_astro/feature-grid-adapter.CgKwsTwa.js": {
+      "raw": 6293,
+      "gzip": 2220
+    },
+    "dist/_astro/runtime.DsngYzVk.js": {
+      "raw": 668735,
+      "gzip": 166562
+    },
+    "dist/_astro/final-cta-adapter.CsZOOkYD.js": {
+      "raw": 2641,
+      "gzip": 1199
+    },
+    "dist/_astro/index.DDgfHVkp.css": {
+      "raw": 62522,
+      "gzip": 10787
+    },
+    "dist/_astro/SiteFooter.Dcvz7tBb.css": {
+      "raw": 21148,
+      "gzip": 5333
+    },
+    "dist/_astro/HowItWorks.astro_astro_type_script_index_0_lang.hEFm5-PV.js": {
+      "raw": 21788,
+      "gzip": 6904
+    },
+    "dist/_astro/Hero.astro_astro_type_script_index_0_lang.DqUubPyJ.js": {
+      "raw": 146,
+      "gzip": 149
+    },
+    "dist/_astro/FinalCta.astro_astro_type_script_index_0_lang.bTHvy_TX.js": {
+      "raw": 2546,
+      "gzip": 1184
+    },
+    "dist/_astro/ember-grid.B8lqBSAm.js": {
+      "raw": 3766,
+      "gzip": 1488
+    },
+    "dist/_astro/copper-eclipse-grain.Dgk6MFRU.png": {
+      "raw": 64048,
+      "gzip": 58145
+    },
+    "dist/_astro/preload-helper.C_TS3VOc.js": {
+      "raw": 1863,
+      "gzip": 941
+    },
+    "dist/_astro/hero-motion.eOLpbI-f.js": {
+      "raw": 86222,
+      "gzip": 25628
+    },
+    "dist/_astro/HomepageFaq.astro_astro_type_script_index_0_lang.UQnbGRC_.js": {
+      "raw": 2854,
+      "gzip": 1323
+    },
+    "dist/_astro/FeatureGrid.astro_astro_type_script_index_0_lang.CUUtUCZi.js": {
+      "raw": 301,
+      "gzip": 237
+    },
+    "dist/_astro/SiteFooter.astro_astro_type_script_index_0_lang.mjKCWgFH.js": {
+      "raw": 7283,
+      "gzip": 2724
+    },
+    "dist/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.CHjgBJDc.js": {
+      "raw": 13395,
+      "gzip": 5338
+    },
+    "dist/_astro/TheShift.astro_astro_type_script_index_0_lang.B903Zg6i.js": {
+      "raw": 1748,
+      "gzip": 895
+    },
+    "dist/_astro/pricing.astro_astro_type_script_index_0_lang.CD1-zcRH.js": {
+      "raw": 5191,
+      "gzip": 2039
+    },
+    "dist/_astro/faq-adapter.B-WdacHC.js": {
+      "raw": 2787,
+      "gzip": 1272
+    },
+    "dist/pricing/index.html": {
+      "raw": 23309,
+      "gzip": 5718
+    }
+  }
+}

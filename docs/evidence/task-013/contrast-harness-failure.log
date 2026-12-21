@@ -1,0 +1,9 @@
+file:///home/matrix/Documents/lunes-website/docs/evidence/task-010/lib/cdp.mjs:107
+        throw new Error(
+              ^
+
+Error: evaluate failed: Uncaught "SyntaxError: Identifier 'a' has already been declared"
+    at Object.evaluate (file:///home/matrix/Documents/lunes-website/docs/evidence/task-010/lib/cdp.mjs:107:15)
+    at async file:///home/matrix/Documents/lunes-website/docs/evidence/task-013/contrast.mjs:3:65
+
+Node.js v26.13.0

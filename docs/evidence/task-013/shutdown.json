@@ -1,0 +1,10 @@
+{
+  "ports": {
+    "4173": "closed",
+    "9463": "closed",
+    "9464": "closed"
+  },
+  "taskProfileBrowsers": [],
+  "previewStop": "No preview server is running.",
+  "note": "On resuming final reporting, task preview/browser processes were already absent; verified closed. No unrelated process terminated. Initial process filter matched its own shell text; corrected to Chrome process names."
+}

@@ -1,0 +1,462 @@
+[
+  {
+    "w": 1440,
+    "theme": "light",
+    "overflow": 0,
+    "h1": 1,
+    "kicker": "Your next step",
+    "title": "Make your next move.",
+    "description": "Bring your brand, marketing direction and creative work into one connected process.",
+    "href": "/pricing",
+    "links": 1,
+    "panel": {
+      "x": 160,
+      "y": 141.5625,
+      "width": 1120,
+      "height": 543.8125,
+      "bottom": 685.375
+    },
+    "button": {
+      "left": 630.171875,
+      "right": 809.8125,
+      "top": 483.375,
+      "bottom": 537.375
+    },
+    "h2": {
+      "x": 552.984375,
+      "y": 238.15625,
+      "width": 334.03125,
+      "height": 141.4375,
+      "top": 238.15625,
+      "right": 887.015625,
+      "bottom": 379.59375,
+      "left": 552.984375
+    },
+    "content": {
+      "x": 365,
+      "y": 141.5625,
+      "width": 710,
+      "height": 543.8125,
+      "top": 141.5625,
+      "right": 1075,
+      "bottom": 685.375,
+      "left": 365
+    },
+    "header": 74,
+    "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 68%, rgba(0, 0, 0, 0.86) 76%, rgba(0, 0, 0, 0.35) 90%, rgba(0, 0, 0, 0) 100%)"
+  },
+  {
+    "w": 1440,
+    "theme": "dark",
+    "overflow": 0,
+    "h1": 1,
+    "kicker": "Your next step",
+    "title": "Make your next move.",
+    "description": "Bring your brand, marketing direction and creative work into one connected process.",
+    "href": "/pricing",
+    "links": 1,
+    "panel": {
+      "x": 160,
+      "y": 141.5625,
+      "width": 1120,
+      "height": 543.8125,
+      "bottom": 685.375
+    },
+    "button": {
+      "left": 630.171875,
+      "right": 809.8125,
+      "top": 483.375,
+      "bottom": 537.375
+    },
+    "h2": {
+      "x": 552.984375,
+      "y": 238.15625,
+      "width": 334.03125,
+      "height": 141.4375,
+      "top": 238.15625,
+      "right": 887.015625,
+      "bottom": 379.59375,
+      "left": 552.984375
+    },
+    "content": {
+      "x": 365,
+      "y": 141.5625,
+      "width": 710,
+      "height": 543.8125,
+      "top": 141.5625,
+      "right": 1075,
+      "bottom": 685.375,
+      "left": 365
+    },
+    "header": 74,
+    "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 68%, rgba(0, 0, 0, 0.86) 76%, rgba(0, 0, 0, 0.35) 90%, rgba(0, 0, 0, 0) 100%)"
+  },
+  {
+    "w": 390,
+    "theme": "light",
+    "overflow": 0,
+    "h1": 1,
+    "kicker": "Your next step",
+    "title": "Make your next move.",
+    "description": "Bring your brand, marketing direction and creative work into one connected process.",
+    "href": "/pricing",
+    "links": 1,
+    "panel": {
+      "x": 20,
+      "y": 108.296875,
+      "width": 350,
+      "height": 540,
+      "bottom": 648.296875
+    },
+    "button": {
+      "left": 105.171875,
+      "right": 284.8125,
+      "top": 364.328125,
+      "bottom": 418.328125
+    },
+    "h2": {
+      "x": 104.125,
+      "y": 198.890625,
+      "width": 181.75,
+      "height": 76.9375,
+      "top": 198.890625,
+      "right": 285.875,
+      "bottom": 275.828125,
+      "left": 104.125
+    },
+    "content": {
+      "x": 20,
+      "y": 108.296875,
+      "width": 350,
+      "height": 484.03125,
+      "top": 108.296875,
+      "right": 370,
+      "bottom": 592.328125,
+      "left": 20
+    },
+    "header": 68,
+    "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 72%, rgba(0, 0, 0, 0.84) 79%, rgba(0, 0, 0, 0.32) 92%, rgba(0, 0, 0, 0) 100%)"
+  },
+  {
+    "w": 390,
+    "theme": "dark",
+    "overflow": 0,
+    "h1": 1,
+    "kicker": "Your next step",
+    "title": "Make your next move.",
+    "description": "Bring your brand, marketing direction and creative work into one connected process.",
+    "href": "/pricing",
+    "links": 1,
+    "panel": {
+      "x": 20,
+      "y": 108.296875,
+      "width": 350,
+      "height": 540,
+      "bottom": 648.296875
+    },
+    "button": {
+      "left": 105.171875,
+      "right": 284.8125,
+      "top": 364.328125,
+      "bottom": 418.328125
+    },
+    "h2": {
+      "x": 104.125,
+      "y": 198.890625,
+      "width": 181.75,
+      "height": 76.9375,
+      "top": 198.890625,
+      "right": 285.875,
+      "bottom": 275.828125,
+      "left": 104.125
+    },
+    "content": {
+      "x": 20,
+      "y": 108.296875,
+      "width": 350,
+      "height": 484.03125,
+      "top": 108.296875,
+      "right": 370,
+      "bottom": 592.328125,
+      "left": 20
+    },
+    "header": 68,
+    "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 72%, rgba(0, 0, 0, 0.84) 79%, rgba(0, 0, 0, 0.32) 92%, rgba(0, 0, 0, 0) 100%)"
+  },
+  {
+    "w": 319,
+    "theme": "light",
+    "overflow": 0,
+    "h1": 1,
+    "kicker": "Your next step",
+    "title": "Make your next move.",
+    "description": "Bring your brand, marketing direction and creative work into one connected process.",
+    "href": "/pricing",
+    "links": 1,
+    "panel": {
+      "x": 16,
+      "y": 107.890625,
+      "width": 287,
+      "height": 530,
+      "bottom": 637.890625
+    },
+    "button": {
+      "left": 69.671875,
+      "right": 249.3125,
+      "top": 385.109375,
+      "bottom": 439.109375
+    },
+    "h2": {
+      "x": 71.078125,
+      "y": 198.484375,
+      "width": 176.84375,
+      "height": 74.875,
+      "top": 198.484375,
+      "right": 247.921875,
+      "bottom": 273.359375,
+      "left": 71.078125
+    },
+    "content": {
+      "x": 16,
+      "y": 107.890625,
+      "width": 287,
+      "height": 505.21875,
+      "top": 107.890625,
+      "right": 303,
+      "bottom": 613.109375,
+      "left": 16
+    },
+    "header": 68,
+    "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 72%, rgba(0, 0, 0, 0.84) 79%, rgba(0, 0, 0, 0.32) 92%, rgba(0, 0, 0, 0) 100%)"
+  },
+  {
+    "w": 319,
+    "theme": "dark",
+    "overflow": 0,
+    "h1": 1,
+    "kicker": "Your next step",
+    "title": "Make your next move.",
+    "description": "Bring your brand, marketing direction and creative work into one connected process.",
+    "href": "/pricing",
+    "links": 1,
+    "panel": {
+      "x": 16,
+      "y": 107.890625,
+      "width": 287,
+      "height": 530,
+      "bottom": 637.890625
+    },
+    "button": {
+      "left": 69.671875,
+      "right": 249.3125,
+      "top": 385.109375,
+      "bottom": 439.109375
+    },
+    "h2": {
+      "x": 71.078125,
+      "y": 198.484375,
+      "width": 176.84375,
+      "height": 74.875,
+      "top": 198.484375,
+      "right": 247.921875,
+      "bottom": 273.359375,
+      "left": 71.078125
+    },
+    "content": {
+      "x": 16,
+      "y": 107.890625,
+      "width": 287,
+      "height": 505.21875,
+      "top": 107.890625,
+      "right": 303,
+      "bottom": 613.109375,
+      "left": 16
+    },
+    "header": 68,
+    "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 72%, rgba(0, 0, 0, 0.84) 79%, rgba(0, 0, 0, 0.32) 92%, rgba(0, 0, 0, 0) 100%)"
+  },
+  {
+    "w": 820,
+    "theme": "light",
+    "overflow": 0,
+    "h1": 1,
+    "kicker": "Your next step",
+    "title": "Make your next move.",
+    "description": "Bring your brand, marketing direction and creative work into one connected process.",
+    "href": "/pricing",
+    "links": 1,
+    "panel": {
+      "x": 20,
+      "y": 107.65625,
+      "width": 780,
+      "height": 540,
+      "bottom": 647.65625
+    },
+    "button": {
+      "left": 320.171875,
+      "right": 499.8125,
+      "top": 401.125,
+      "bottom": 455.125
+    },
+    "h2": {
+      "x": 274.90625,
+      "y": 198.25,
+      "width": 270.171875,
+      "height": 114.375,
+      "top": 198.25,
+      "right": 545.078125,
+      "bottom": 312.625,
+      "left": 274.90625
+    },
+    "content": {
+      "x": 85,
+      "y": 107.65625,
+      "width": 650,
+      "height": 521.46875,
+      "top": 107.65625,
+      "right": 735,
+      "bottom": 629.125,
+      "left": 85
+    },
+    "header": 74,
+    "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 72%, rgba(0, 0, 0, 0.84) 79%, rgba(0, 0, 0, 0.32) 92%, rgba(0, 0, 0, 0) 100%)"
+  },
+  {
+    "w": 820,
+    "theme": "dark",
+    "overflow": 0,
+    "h1": 1,
+    "kicker": "Your next step",
+    "title": "Make your next move.",
+    "description": "Bring your brand, marketing direction and creative work into one connected process.",
+    "href": "/pricing",
+    "links": 1,
+    "panel": {
+      "x": 20,
+      "y": 107.65625,
+      "width": 780,
+      "height": 540,
+      "bottom": 647.65625
+    },
+    "button": {
+      "left": 320.171875,
+      "right": 499.8125,
+      "top": 401.125,
+      "bottom": 455.125
+    },
+    "h2": {
+      "x": 274.90625,
+      "y": 198.25,
+      "width": 270.171875,
+      "height": 114.375,
+      "top": 198.25,
+      "right": 545.078125,
+      "bottom": 312.625,
+      "left": 274.90625
+    },
+    "content": {
+      "x": 85,
+      "y": 107.65625,
+      "width": 650,
+      "height": 521.46875,
+      "top": 107.65625,
+      "right": 735,
+      "bottom": 629.125,
+      "left": 85
+    },
+    "header": 74,
+    "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 72%, rgba(0, 0, 0, 0.84) 79%, rgba(0, 0, 0, 0.32) 92%, rgba(0, 0, 0, 0) 100%)"
+  },
+  {
+    "w": 821,
+    "theme": "light",
+    "overflow": 0,
+    "h1": 1,
+    "kicker": "Your next step",
+    "title": "Make your next move.",
+    "description": "Bring your brand, marketing direction and creative work into one connected process.",
+    "href": "/pricing",
+    "links": 1,
+    "panel": {
+      "x": 41.046875,
+      "y": 116.40625,
+      "width": 738.90625,
+      "height": 510,
+      "bottom": 626.40625
+    },
+    "button": {
+      "left": 320.671875,
+      "right": 500.3125,
+      "top": 399,
+      "bottom": 453
+    },
+    "h2": {
+      "x": 302.421875,
+      "y": 213,
+      "width": 216.140625,
+      "height": 91.5,
+      "top": 213,
+      "right": 518.5625,
+      "bottom": 304.5,
+      "left": 302.421875
+    },
+    "content": {
+      "x": 85.5,
+      "y": 116.40625,
+      "width": 650,
+      "height": 484.59375,
+      "top": 116.40625,
+      "right": 735.5,
+      "bottom": 601,
+      "left": 85.5
+    },
+    "header": 74,
+    "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 68%, rgba(0, 0, 0, 0.86) 76%, rgba(0, 0, 0, 0.35) 90%, rgba(0, 0, 0, 0) 100%)"
+  },
+  {
+    "w": 821,
+    "theme": "dark",
+    "overflow": 0,
+    "h1": 1,
+    "kicker": "Your next step",
+    "title": "Make your next move.",
+    "description": "Bring your brand, marketing direction and creative work into one connected process.",
+    "href": "/pricing",
+    "links": 1,
+    "panel": {
+      "x": 41.046875,
+      "y": 116.40625,
+      "width": 738.90625,
+      "height": 510,
+      "bottom": 626.40625
+    },
+    "button": {
+      "left": 320.671875,
+      "right": 500.3125,
+      "top": 399,
+      "bottom": 453
+    },
+    "h2": {
+      "x": 302.421875,
+      "y": 213,
+      "width": 216.140625,
+      "height": 91.5,
+      "top": 213,
+      "right": 518.5625,
+      "bottom": 304.5,
+      "left": 302.421875
+    },
+    "content": {
+      "x": 85.5,
+      "y": 116.40625,
+      "width": 650,
+      "height": 484.59375,
+      "top": 116.40625,
+      "right": 735.5,
+      "bottom": 601,
+      "left": 85.5
+    },
+    "header": 74,
+    "mask": "linear-gradient(rgb(0, 0, 0) 0%, rgb(0, 0, 0) 68%, rgba(0, 0, 0, 0.86) 76%, rgba(0, 0, 0, 0.35) 90%, rgba(0, 0, 0, 0) 100%)"
+  }
+]

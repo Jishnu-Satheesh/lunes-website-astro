@@ -1,0 +1,80 @@
+PASS {
+  mouse: {
+    phase: 'cta-idle',
+    q: 1,
+    attention: 'host:-1.598,-0.072',
+    hops: 0,
+    tilt: 'rotate(-2.544deg)',
+    canvas: 1
+  },
+  mouseNeutral: {
+    phase: 'cta-idle',
+    q: 1,
+    attention: 'neutral',
+    hops: 0,
+    tilt: '',
+    canvas: 1
+  },
+  keyboard: {
+    phase: 'cta-idle',
+    q: 1,
+    attention: 'host:-1.599,-0.064',
+    hops: 0,
+    tilt: 'rotate(-2.513deg)',
+    canvas: 1
+  },
+  beforeInterrupt: {
+    phase: 'cta-arrival',
+    q: 0.9977,
+    attention: 'neutral',
+    hops: 1,
+    hop: 'hopstart',
+    tilt: '',
+    canvas: 1
+  },
+  canceled: {
+    phase: 'faq-idle',
+    q: 0,
+    attention: 'neutral',
+    hops: 1,
+    hop: 'hopstart',
+    tilt: '',
+    canvas: 1
+  },
+  secondArrival: {
+    phase: 'cta-arrival',
+    q: 0.9977,
+    attention: 'neutral',
+    hops: 2,
+    hop: 'hopstart',
+    tilt: '',
+    canvas: 1
+  },
+  settled: {
+    phase: 'cta-idle',
+    q: 0.9977,
+    attention: 'neutral',
+    hops: 2,
+    hop: 'settled',
+    tilt: '',
+    canvas: 1
+  },
+  resized: {
+    phase: 'cta-idle',
+    q: 1,
+    attention: 'neutral',
+    hops: 2,
+    hop: 'settled',
+    tilt: '',
+    canvas: 1
+  },
+  rapid: {
+    phase: 'cta-idle',
+    q: 1,
+    attention: 'neutral',
+    hops: 2,
+    hop: 'settled',
+    tilt: '',
+    canvas: 1
+  }
+}

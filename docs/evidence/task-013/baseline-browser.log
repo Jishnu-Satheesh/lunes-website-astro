@@ -1,0 +1,222 @@
+[
+  {
+    w: 1440,
+    theme: 'light',
+    route: '/',
+    target: '#faq',
+    overflow: 0,
+    noindex: 'noindex',
+    runtimes: 0,
+    canvas: 0,
+    footer: {
+      height: 904.890625,
+      width: 1440,
+      landscapeOffset: 372.09375,
+      landscapeHeight: 532.796875
+    },
+    faq: 8,
+    paused: 'true'
+  },
+  {
+    w: 1440,
+    theme: 'light',
+    route: '/',
+    target: '#footer',
+    overflow: 0,
+    noindex: 'noindex',
+    runtimes: 0,
+    canvas: 0,
+    footer: {
+      height: 904.890625,
+      width: 1440,
+      landscapeOffset: 372.09375,
+      landscapeHeight: 532.796875
+    },
+    faq: 8,
+    paused: 'true'
+  },
+  { faqSelected: true, w: 1440, theme: 'light' },
+  {
+    w: 1440,
+    theme: 'light',
+    route: '/pricing/',
+    target: '#footer',
+    overflow: 0,
+    noindex: 'noindex',
+    runtimes: 0,
+    canvas: 0,
+    footer: {
+      height: 883.203125,
+      width: 1440,
+      landscapeOffset: 350.40625,
+      landscapeHeight: 532.796875
+    },
+    faq: 0,
+    paused: 'true'
+  },
+  {
+    w: 1440,
+    theme: 'dark',
+    route: '/',
+    target: '#faq',
+    overflow: 0,
+    noindex: 'noindex',
+    runtimes: 0,
+    canvas: 0,
+    footer: {
+      height: 904.890625,
+      width: 1440,
+      landscapeOffset: 372.09375,
+      landscapeHeight: 532.796875
+    },
+    faq: 8,
+    paused: 'true'
+  },
+  {
+    w: 1440,
+    theme: 'dark',
+    route: '/',
+    target: '#footer',
+    overflow: 0,
+    noindex: 'noindex',
+    runtimes: 0,
+    canvas: 0,
+    footer: {
+      height: 904.890625,
+      width: 1440,
+      landscapeOffset: 372.09375,
+      landscapeHeight: 532.796875
+    },
+    faq: 8,
+    paused: 'true'
+  },
+  { faqSelected: true, w: 1440, theme: 'dark' },
+  {
+    w: 1440,
+    theme: 'dark',
+    route: '/pricing/',
+    target: '#footer',
+    overflow: 0,
+    noindex: 'noindex',
+    runtimes: 0,
+    canvas: 0,
+    footer: {
+      height: 883.203125,
+      width: 1440,
+      landscapeOffset: 350.40625,
+      landscapeHeight: 532.796875
+    },
+    faq: 0,
+    paused: 'true'
+  },
+  {
+    w: 390,
+    theme: 'light',
+    route: '/',
+    target: '#faq',
+    overflow: 0,
+    noindex: 'noindex',
+    runtimes: 0,
+    canvas: 0,
+    footer: {
+      height: 636,
+      width: 390,
+      landscapeOffset: 436,
+      landscapeHeight: 200
+    },
+    faq: 8,
+    paused: 'true'
+  },
+  {
+    w: 390,
+    theme: 'light',
+    route: '/',
+    target: '#footer',
+    overflow: 0,
+    noindex: 'noindex',
+    runtimes: 0,
+    canvas: 0,
+    footer: {
+      height: 636,
+      width: 390,
+      landscapeOffset: 436,
+      landscapeHeight: 200
+    },
+    faq: 8,
+    paused: 'true'
+  },
+  { faqSelected: true, w: 390, theme: 'light' },
+  {
+    w: 390,
+    theme: 'light',
+    route: '/pricing/',
+    target: '#footer',
+    overflow: 0,
+    noindex: 'noindex',
+    runtimes: 0,
+    canvas: 0,
+    footer: {
+      height: 614.3125,
+      width: 390,
+      landscapeOffset: 414.3125,
+      landscapeHeight: 200
+    },
+    faq: 0,
+    paused: 'true'
+  },
+  {
+    w: 390,
+    theme: 'dark',
+    route: '/',
+    target: '#faq',
+    overflow: 0,
+    noindex: 'noindex',
+    runtimes: 0,
+    canvas: 0,
+    footer: {
+      height: 636,
+      width: 390,
+      landscapeOffset: 436,
+      landscapeHeight: 200
+    },
+    faq: 8,
+    paused: 'true'
+  },
+  {
+    w: 390,
+    theme: 'dark',
+    route: '/',
+    target: '#footer',
+    overflow: 0,
+    noindex: 'noindex',
+    runtimes: 0,
+    canvas: 0,
+    footer: {
+      height: 636,
+      width: 390,
+      landscapeOffset: 436,
+      landscapeHeight: 200
+    },
+    faq: 8,
+    paused: 'true'
+  },
+  { faqSelected: true, w: 390, theme: 'dark' },
+  {
+    w: 390,
+    theme: 'dark',
+    route: '/pricing/',
+    target: '#footer',
+    overflow: 0,
+    noindex: 'noindex',
+    runtimes: 0,
+    canvas: 0,
+    footer: {
+      height: 614.3125,
+      width: 390,
+      landscapeOffset: 414.3125,
+      landscapeHeight: 200
+    },
+    faq: 0,
+    paused: 'true'
+  }
+]

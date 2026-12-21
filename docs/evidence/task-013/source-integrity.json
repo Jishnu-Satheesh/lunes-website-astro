@@ -1,0 +1,24 @@
+{
+  "changed": {
+    "src/pages/index.astro": {
+      "before": "040006e10e24bf55e3eeead1e761436abe7f7a22806941ae0cedc5be699bdfe7",
+      "after": "beccc185be05a6cfc03d98a8468de5b2efbb39d02a67b924c067efa405acbf0f"
+    },
+    "src/lib/mascot/mascot-journey-controller.ts": {
+      "before": "53dca76d269b9fbcfa3177b4f7d2498c2d94767e037c46f4e3483e8eb0954447",
+      "after": "92006dcd2f39d0afbd57d014e7d11b5f37428964348e547f65a365b34ae03c7f"
+    },
+    "src/lib/motion/homepage-footer-rider.ts": {
+      "before": "55ad8b49089d5736a2f7186054396228d0dec2aa1f7edb536658b947ffe395bf",
+      "after": "febdf665f2f665c78d0e3117d56bef213011c8318afdfa7849dd8713e871e500"
+    }
+  },
+  "new": {
+    "src/assets/copper-eclipse-grain.png": "709cb62b3107bcc7b74ab447bd462a8f16c0a8046bd5940f9d5f19f191071aed",
+    "src/components/sections/FinalCta.astro": "831221c95229cd4f7bd6824b03752a9ba0b1586e0de651abe78df8a334943e2c",
+    "src/lib/mascot/final-cta-adapter.ts": "394b835c948eb6523255028cb9ef77984f003e67334aa0788c7427a9f250803f",
+    "src/lib/motion/copper-eclipse.ts": "6e8de730d2a182a0fbecee0846ffafa700ad6f28969fe523f75f33f5236312cd"
+  },
+  "protectedFilesVerified": 119,
+  "protectedAllMatch": true
+}

@@ -1,0 +1,21 @@
+PASS 1440 900 1 footer [
+  { at: 6440.70000000298, event: 'hopstart' },
+  { at: 6558.79999999702, event: 'takeoff' },
+  { at: 6786, event: 'apex' },
+  { at: 7020.79999999702, event: 'landing' },
+  { at: 7219.70000000298, event: 'settled' }
+]
+PASS 390 844 1 footer [
+  { at: 6778.89999999851, event: 'hopstart' },
+  { at: 6893, event: 'takeoff' },
+  { at: 7127.39999999851, event: 'apex' },
+  { at: 7360.79999999702, event: 'landing' },
+  { at: 7560.5, event: 'settled' }
+]
+PASS 1440 1400 1 footer [
+  { at: 6651.70000000298, event: 'hopstart' },
+  { at: 6765.5, event: 'takeoff' },
+  { at: 6999.70000000298, event: 'apex' },
+  { at: 7237.89999999851, event: 'landing' },
+  { at: 7430.30000000447, event: 'settled' }
+]

@@ -1,0 +1,828 @@
+{
+  "generatedAt": "2026-12-21T17:44:06.178Z",
+  "checks": [
+    {
+      "name": "shift_two_loops_order_wrap",
+      "pass": true,
+      "detail": {
+        "activations": [
+          {
+            "idx": 0,
+            "t": 1510,
+            "running": 16
+          },
+          {
+            "idx": 1,
+            "t": 5528,
+            "running": 16
+          },
+          {
+            "idx": 2,
+            "t": 9549,
+            "running": 16
+          },
+          {
+            "idx": 3,
+            "t": 13579,
+            "running": 16
+          },
+          {
+            "idx": 0,
+            "t": 17621,
+            "running": 16
+          },
+          {
+            "idx": 1,
+            "t": 21639,
+            "running": 16
+          },
+          {
+            "idx": 2,
+            "t": 25662,
+            "running": 16
+          },
+          {
+            "idx": 3,
+            "t": 29683,
+            "running": 16
+          },
+          {
+            "idx": 0,
+            "t": 33706,
+            "running": 16
+          }
+        ],
+        "sequence": [
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3,
+          0
+        ],
+        "fades": [
+          {
+            "card": 0,
+            "dwell": 3599,
+            "fade": 420,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00258926
+          },
+          {
+            "card": 1,
+            "dwell": 3600,
+            "fade": 421,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00259657
+          },
+          {
+            "card": 2,
+            "dwell": 3617,
+            "fade": 413,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00258415
+          },
+          {
+            "card": 3,
+            "dwell": 3617,
+            "fade": 425,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.000747094
+          },
+          {
+            "card": 0,
+            "dwell": 3595,
+            "fade": 424,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.000748235
+          },
+          {
+            "card": 1,
+            "dwell": 3602,
+            "fade": 421,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00259876
+          },
+          {
+            "card": 2,
+            "dwell": 3600,
+            "fade": 420,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00257832
+          },
+          {
+            "card": 3,
+            "dwell": 3601,
+            "fade": 422,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.000743374
+          }
+        ],
+        "cycleMs": 16111,
+        "expectedCycleMs": 16080,
+        "activeCountMax": 1,
+        "runningMax": 16,
+        "overlapEvents": 0,
+        "expectedSequence": [
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "name": "shift_two_loops_cycle_16080ms",
+      "pass": true,
+      "detail": {
+        "cycleMs": 16111
+      }
+    },
+    {
+      "name": "shift_two_loops_max_one_active_16_tiles_no_overlap",
+      "pass": true,
+      "detail": {
+        "activeCountMax": 1,
+        "runningMax": 16,
+        "overlapEvents": 0
+      }
+    },
+    {
+      "name": "shift_two_loops_dwell_3600_fade_420_nonoverlap",
+      "pass": true,
+      "detail": {
+        "dwells": [
+          3599,
+          3600,
+          3617,
+          3617,
+          3595,
+          3602,
+          3600,
+          3601
+        ],
+        "fades": [
+          420,
+          421,
+          413,
+          425,
+          424,
+          421,
+          420,
+          422
+        ],
+        "fadesDetail": [
+          {
+            "card": 0,
+            "dwell": 3599,
+            "fade": 420,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00258926
+          },
+          {
+            "card": 1,
+            "dwell": 3600,
+            "fade": 421,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00259657
+          },
+          {
+            "card": 2,
+            "dwell": 3617,
+            "fade": 413,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00258415
+          },
+          {
+            "card": 3,
+            "dwell": 3617,
+            "fade": 425,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.000747094
+          },
+          {
+            "card": 0,
+            "dwell": 3595,
+            "fade": 424,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.000748235
+          },
+          {
+            "card": 1,
+            "dwell": 3602,
+            "fade": 421,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00259876
+          },
+          {
+            "card": 2,
+            "dwell": 3600,
+            "fade": 420,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00257832
+          },
+          {
+            "card": 3,
+            "dwell": 3601,
+            "fade": 422,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.000743374
+          }
+        ]
+      }
+    },
+    {
+      "name": "feature_grid_two_loops_dom_order_wrap",
+      "pass": true,
+      "detail": {
+        "activations": [
+          {
+            "idx": 0,
+            "t": 33915,
+            "running": 16
+          },
+          {
+            "idx": 1,
+            "t": 37932,
+            "running": 16
+          },
+          {
+            "idx": 2,
+            "t": 41954,
+            "running": 16
+          },
+          {
+            "idx": 3,
+            "t": 45975,
+            "running": 16
+          },
+          {
+            "idx": 4,
+            "t": 49997,
+            "running": 16
+          },
+          {
+            "idx": 0,
+            "t": 54021,
+            "running": 16
+          },
+          {
+            "idx": 1,
+            "t": 58040,
+            "running": 16
+          },
+          {
+            "idx": 2,
+            "t": 62062,
+            "running": 16
+          },
+          {
+            "idx": 3,
+            "t": 66088,
+            "running": 16
+          },
+          {
+            "idx": 4,
+            "t": 70104,
+            "running": 16
+          },
+          {
+            "idx": 0,
+            "t": 74128,
+            "running": 16
+          }
+        ],
+        "sequence": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          0,
+          1,
+          2,
+          3,
+          4,
+          0
+        ],
+        "fades": [
+          {
+            "card": 0,
+            "dwell": 3598,
+            "fade": 420,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00074717
+          },
+          {
+            "card": 1,
+            "dwell": 3626,
+            "fade": 396,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00565693
+          },
+          {
+            "card": 2,
+            "dwell": 3602,
+            "fade": 419,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.000745119
+          },
+          {
+            "card": 3,
+            "dwell": 3609,
+            "fade": 412,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.0025916
+          },
+          {
+            "card": 4,
+            "dwell": 3601,
+            "fade": 424,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.0000196959
+          },
+          {
+            "card": 0,
+            "dwell": 3600,
+            "fade": 419,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00074717
+          },
+          {
+            "card": 1,
+            "dwell": 3601,
+            "fade": 422,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.000751586
+          },
+          {
+            "card": 2,
+            "dwell": 3599,
+            "fade": 426,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.000740117
+          },
+          {
+            "card": 3,
+            "dwell": 3599,
+            "fade": 417,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.0000207147
+          },
+          {
+            "card": 4,
+            "dwell": 3600,
+            "fade": 424,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.000745498
+          }
+        ],
+        "cycleMs": 20106,
+        "expectedCycleMs": 20100,
+        "activeCountMax": 1,
+        "runningMax": 16,
+        "overlapEvents": 0,
+        "expectedSequence": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          0,
+          1,
+          2,
+          3,
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "name": "feature_grid_two_loops_cycle_20100ms",
+      "pass": true,
+      "detail": {
+        "cycleMs": 20106
+      }
+    },
+    {
+      "name": "feature_grid_two_loops_max_one_active_16_tiles_no_overlap",
+      "pass": true,
+      "detail": {
+        "activeCountMax": 1,
+        "runningMax": 16,
+        "overlapEvents": 0
+      }
+    },
+    {
+      "name": "feature_grid_two_loops_dwell_3600_fade_420_nonoverlap",
+      "pass": true,
+      "detail": {
+        "dwells": [
+          3598,
+          3626,
+          3602,
+          3609,
+          3601,
+          3600,
+          3601,
+          3599,
+          3599,
+          3600
+        ],
+        "fades": [
+          420,
+          396,
+          419,
+          412,
+          424,
+          419,
+          422,
+          426,
+          417,
+          424
+        ],
+        "fadesDetail": [
+          {
+            "card": 0,
+            "dwell": 3598,
+            "fade": 420,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00074717
+          },
+          {
+            "card": 1,
+            "dwell": 3626,
+            "fade": 396,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00565693
+          },
+          {
+            "card": 2,
+            "dwell": 3602,
+            "fade": 419,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.000745119
+          },
+          {
+            "card": 3,
+            "dwell": 3609,
+            "fade": 412,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.0025916
+          },
+          {
+            "card": 4,
+            "dwell": 3601,
+            "fade": 424,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.0000196959
+          },
+          {
+            "card": 0,
+            "dwell": 3600,
+            "fade": 419,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.00074717
+          },
+          {
+            "card": 1,
+            "dwell": 3601,
+            "fade": 422,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.000751586
+          },
+          {
+            "card": 2,
+            "dwell": 3599,
+            "fade": 426,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.000740117
+          },
+          {
+            "card": 3,
+            "dwell": 3599,
+            "fade": 417,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.0000207147
+          },
+          {
+            "card": 4,
+            "dwell": 3600,
+            "fade": 424,
+            "runningAtFadeStart": 0,
+            "previousOpacityAtNext": 0.000745498
+          }
+        ]
+      }
+    }
+  ],
+  "details": {
+    "shift": {
+      "activations": [
+        {
+          "idx": 0,
+          "t": 1510,
+          "running": 16
+        },
+        {
+          "idx": 1,
+          "t": 5528,
+          "running": 16
+        },
+        {
+          "idx": 2,
+          "t": 9549,
+          "running": 16
+        },
+        {
+          "idx": 3,
+          "t": 13579,
+          "running": 16
+        },
+        {
+          "idx": 0,
+          "t": 17621,
+          "running": 16
+        },
+        {
+          "idx": 1,
+          "t": 21639,
+          "running": 16
+        },
+        {
+          "idx": 2,
+          "t": 25662,
+          "running": 16
+        },
+        {
+          "idx": 3,
+          "t": 29683,
+          "running": 16
+        },
+        {
+          "idx": 0,
+          "t": 33706,
+          "running": 16
+        }
+      ],
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      "fades": [
+        {
+          "card": 0,
+          "dwell": 3599,
+          "fade": 420,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.00258926
+        },
+        {
+          "card": 1,
+          "dwell": 3600,
+          "fade": 421,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.00259657
+        },
+        {
+          "card": 2,
+          "dwell": 3617,
+          "fade": 413,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.00258415
+        },
+        {
+          "card": 3,
+          "dwell": 3617,
+          "fade": 425,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.000747094
+        },
+        {
+          "card": 0,
+          "dwell": 3595,
+          "fade": 424,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.000748235
+        },
+        {
+          "card": 1,
+          "dwell": 3602,
+          "fade": 421,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.00259876
+        },
+        {
+          "card": 2,
+          "dwell": 3600,
+          "fade": 420,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.00257832
+        },
+        {
+          "card": 3,
+          "dwell": 3601,
+          "fade": 422,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.000743374
+        }
+      ],
+      "cycleMs": 16111,
+      "expectedCycleMs": 16080,
+      "activeCountMax": 1,
+      "runningMax": 16,
+      "overlapEvents": 0,
+      "expectedSequence": [
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0
+      ]
+    },
+    "featureGrid": {
+      "activations": [
+        {
+          "idx": 0,
+          "t": 33915,
+          "running": 16
+        },
+        {
+          "idx": 1,
+          "t": 37932,
+          "running": 16
+        },
+        {
+          "idx": 2,
+          "t": 41954,
+          "running": 16
+        },
+        {
+          "idx": 3,
+          "t": 45975,
+          "running": 16
+        },
+        {
+          "idx": 4,
+          "t": 49997,
+          "running": 16
+        },
+        {
+          "idx": 0,
+          "t": 54021,
+          "running": 16
+        },
+        {
+          "idx": 1,
+          "t": 58040,
+          "running": 16
+        },
+        {
+          "idx": 2,
+          "t": 62062,
+          "running": 16
+        },
+        {
+          "idx": 3,
+          "t": 66088,
+          "running": 16
+        },
+        {
+          "idx": 4,
+          "t": 70104,
+          "running": 16
+        },
+        {
+          "idx": 0,
+          "t": 74128,
+          "running": 16
+        }
+      ],
+      "sequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "fades": [
+        {
+          "card": 0,
+          "dwell": 3598,
+          "fade": 420,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.00074717
+        },
+        {
+          "card": 1,
+          "dwell": 3626,
+          "fade": 396,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.00565693
+        },
+        {
+          "card": 2,
+          "dwell": 3602,
+          "fade": 419,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.000745119
+        },
+        {
+          "card": 3,
+          "dwell": 3609,
+          "fade": 412,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.0025916
+        },
+        {
+          "card": 4,
+          "dwell": 3601,
+          "fade": 424,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.0000196959
+        },
+        {
+          "card": 0,
+          "dwell": 3600,
+          "fade": 419,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.00074717
+        },
+        {
+          "card": 1,
+          "dwell": 3601,
+          "fade": 422,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.000751586
+        },
+        {
+          "card": 2,
+          "dwell": 3599,
+          "fade": 426,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.000740117
+        },
+        {
+          "card": 3,
+          "dwell": 3599,
+          "fade": 417,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.0000207147
+        },
+        {
+          "card": 4,
+          "dwell": 3600,
+          "fade": 424,
+          "runningAtFadeStart": 0,
+          "previousOpacityAtNext": 0.000745498
+        }
+      ],
+      "cycleMs": 20106,
+      "expectedCycleMs": 20100,
+      "activeCountMax": 1,
+      "runningMax": 16,
+      "overlapEvents": 0,
+      "expectedSequence": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        0,
+        1,
+        2,
+        3,
+        4,
+        0
+      ]
+    }
+  },
+  "passed": 8,
+  "failed": 0,
+  "pass": true
+}

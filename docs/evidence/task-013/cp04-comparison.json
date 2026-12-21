@@ -1,0 +1,164 @@
+{
+  "footerScreenshots": [
+    {
+      "w": 1440,
+      "theme": "light",
+      "route": "home",
+      "bbox": [
+        0,
+        0,
+        1440,
+        900
+      ],
+      "changedPixels": 618819,
+      "staticContentCrop": [
+        0,
+        76,
+        1440,
+        290
+      ],
+      "meanAbsoluteRgbDifference": 0.1817540671512634
+    },
+    {
+      "w": 1440,
+      "theme": "light",
+      "route": "pricing",
+      "bbox": [
+        0,
+        0,
+        1440,
+        900
+      ],
+      "changedPixels": 615038,
+      "staticContentCrop": [
+        0,
+        76,
+        1440,
+        290
+      ],
+      "meanAbsoluteRgbDifference": 0.14143302180685358
+    },
+    {
+      "w": 1440,
+      "theme": "dark",
+      "route": "home",
+      "bbox": [
+        0,
+        0,
+        1440,
+        900
+      ],
+      "changedPixels": 559214,
+      "staticContentCrop": [
+        0,
+        76,
+        1440,
+        290
+      ],
+      "meanAbsoluteRgbDifference": 0.17507679993077188
+    },
+    {
+      "w": 1440,
+      "theme": "dark",
+      "route": "pricing",
+      "bbox": [
+        0,
+        0,
+        1440,
+        900
+      ],
+      "changedPixels": 602265,
+      "staticContentCrop": [
+        0,
+        76,
+        1440,
+        290
+      ],
+      "meanAbsoluteRgbDifference": 0.09528816199376948
+    },
+    {
+      "w": 390,
+      "theme": "light",
+      "route": "home",
+      "bbox": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "changedPixels": 174974,
+      "staticContentCrop": [
+        0,
+        300,
+        390,
+        570
+      ],
+      "meanAbsoluteRgbDifference": 0.15904083570750238
+    },
+    {
+      "w": 390,
+      "theme": "light",
+      "route": "pricing",
+      "bbox": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "changedPixels": 132030,
+      "staticContentCrop": [
+        0,
+        300,
+        390,
+        570
+      ],
+      "meanAbsoluteRgbDifference": 0.14525482747704968
+    },
+    {
+      "w": 390,
+      "theme": "dark",
+      "route": "home",
+      "bbox": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "changedPixels": 179043,
+      "staticContentCrop": [
+        0,
+        300,
+        390,
+        570
+      ],
+      "meanAbsoluteRgbDifference": 0.21934789490345044
+    },
+    {
+      "w": 390,
+      "theme": "dark",
+      "route": "pricing",
+      "bbox": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "changedPixels": 134007,
+      "staticContentCrop": [
+        0,
+        300,
+        390,
+        570
+      ],
+      "meanAbsoluteRgbDifference": 0.19194365305476416
+    }
+  ],
+  "protected": {
+    "src/components/layout/SiteFooter.astro": true,
+    "src/styles/afterglow.scss": true,
+    "src/lib/motion/afterglow.ts": true,
+    "src/lib/motion/global-motion.ts": true,
+    "src/pages/pricing.astro": true
+  },
+  "geometryMatches": true
+}

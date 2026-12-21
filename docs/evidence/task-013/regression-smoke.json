@@ -1,0 +1,207 @@
+{
+  "out": [
+    {
+      "label": "Hero authored hop through landing",
+      "apex": {
+        "y": 0,
+        "phase": "hero",
+        "clip": "A05_HOP_780",
+        "canvas": 1,
+        "runtime": 1,
+        "hero": "true"
+      },
+      "landed": {
+        "y": 0,
+        "phase": "hero",
+        "clip": "",
+        "canvas": 1,
+        "runtime": 1,
+        "hero": "true"
+      }
+    },
+    {
+      "selector": "[data-shift]",
+      "y": 1585,
+      "phase": "arrival",
+      "clip": "",
+      "canvas": 1,
+      "runtime": 1,
+      "hero": "false"
+    },
+    {
+      "selector": "[data-feature-carousel]",
+      "y": 2718,
+      "phase": "gallery-arrival",
+      "clip": "A05_HOP_780",
+      "canvas": 1,
+      "runtime": 1,
+      "hero": "false"
+    },
+    {
+      "selector": "[data-product-tabs]",
+      "y": 4800,
+      "phase": "lens-reveal",
+      "clip": "",
+      "canvas": 1,
+      "runtime": 1,
+      "hero": "false"
+    },
+    {
+      "selector": "[data-how-it-works]",
+      "y": 6282,
+      "phase": "guide-reveal",
+      "clip": "",
+      "canvas": 1,
+      "runtime": 1,
+      "hero": "false"
+    },
+    {
+      "selector": "[data-feature-grid]",
+      "y": 7405,
+      "phase": "feature-grid-arrival",
+      "clip": "A05_HOP_780",
+      "canvas": 1,
+      "runtime": 1,
+      "hero": "false"
+    },
+    {
+      "selector": "#faq",
+      "y": 8595,
+      "phase": "faq-idle",
+      "clip": "",
+      "canvas": 1,
+      "runtime": 1,
+      "hero": "false"
+    },
+    {
+      "selector": "#footer",
+      "y": 10186,
+      "phase": "footer",
+      "clip": "",
+      "canvas": 1,
+      "runtime": 1,
+      "hero": "false"
+    },
+    {
+      "label": "Product Tabs manual selection",
+      "pass": true
+    },
+    {
+      "label": "How It Works manual pause survives global pause/resume",
+      "playing": {
+        "howItWorks": "",
+        "astroCidWkshis2o": "",
+        "howReady": "true",
+        "howScenario": "1",
+        "howStep": "0",
+        "howCompleted": "false",
+        "howPlaying": "true",
+        "howIntent": "true",
+        "howSuspended": "false",
+        "howUserPaused": "false",
+        "howMode": "expressive",
+        "howSharedPaused": "false",
+        "howDocumentVisible": "true",
+        "howActiveStepVisible": "true",
+        "howWorkflowVisible": "true",
+        "howSequence": "1",
+        "howState": "playing",
+        "howJourneyPhase": "guide-arrival",
+        "howJourneyLive": "true",
+        "howAutoplay": "played"
+      },
+      "paused": {
+        "howItWorks": "",
+        "astroCidWkshis2o": "",
+        "howReady": "true",
+        "howScenario": "1",
+        "howStep": "0",
+        "howCompleted": "false",
+        "howPlaying": "false",
+        "howIntent": "false",
+        "howSuspended": "false",
+        "howUserPaused": "true",
+        "howMode": "expressive",
+        "howSharedPaused": "false",
+        "howDocumentVisible": "true",
+        "howActiveStepVisible": "true",
+        "howWorkflowVisible": "true",
+        "howSequence": "1",
+        "howState": "paused",
+        "howJourneyPhase": "guide-arrival",
+        "howJourneyLive": "true",
+        "howAutoplay": "played"
+      },
+      "shared": {
+        "howItWorks": "",
+        "astroCidWkshis2o": "",
+        "howReady": "true",
+        "howScenario": "1",
+        "howStep": "0",
+        "howCompleted": "false",
+        "howPlaying": "false",
+        "howIntent": "false",
+        "howSuspended": "false",
+        "howUserPaused": "true",
+        "howMode": "expressive",
+        "howSharedPaused": "true",
+        "howDocumentVisible": "true",
+        "howActiveStepVisible": "true",
+        "howWorkflowVisible": "true",
+        "howSequence": "1",
+        "howState": "paused",
+        "howJourneyPhase": "guide-arrival",
+        "howJourneyLive": "true",
+        "howAutoplay": "played"
+      },
+      "resumed": {
+        "howItWorks": "",
+        "astroCidWkshis2o": "",
+        "howReady": "true",
+        "howScenario": "1",
+        "howStep": "0",
+        "howCompleted": "false",
+        "howPlaying": "false",
+        "howIntent": "false",
+        "howSuspended": "false",
+        "howUserPaused": "true",
+        "howMode": "expressive",
+        "howSharedPaused": "false",
+        "howDocumentVisible": "true",
+        "howActiveStepVisible": "true",
+        "howWorkflowVisible": "true",
+        "howSequence": "1",
+        "howState": "paused",
+        "howJourneyPhase": "guide-arrival",
+        "howJourneyLive": "true",
+        "howAutoplay": "played"
+      }
+    },
+    {
+      "label": "Pricing Plan 02 interaction/footer/reverse",
+      "plan": {
+        "plan": "true",
+        "footer": "false",
+        "canvases": 1,
+        "runtimes": 1,
+        "questions": 7
+      },
+      "footer": {
+        "plan": "false",
+        "footer": "true",
+        "canvases": 1,
+        "runtimes": 1,
+        "questions": 7
+      },
+      "reverse": {
+        "plan": "true",
+        "footer": "false",
+        "canvases": 1,
+        "runtimes": 1,
+        "questions": 7
+      }
+    }
+  ],
+  "errors": [],
+  "scope": "Equivalent focused browser smoke, not replacement claims for full historical suites. Canonical landing marker timing/clock constants unchanged and hashed."
+}
