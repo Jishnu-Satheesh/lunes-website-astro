@@ -1,0 +1,15 @@
+{
+  "src/components/sections/FinalCta.astro": "1389b374aabff586f508132aa40e544f3126725d689eefa59aa92dfc9b61a278",
+  "src/components/navigation/SiteHeader.astro": "2a44e0d2d2de9ac6d7564f4faa3cf3d0eb134b62f846441635f2fb9c62110538",
+  "src/components/ui/Button.astro": "5354cba3b5b114e38487cf87e6e06f92ef42c915e2c2e73bac725354bcb3f10e",
+  "src/components/layout/SiteFooter.astro": "c0a5ece127ffc3f2e4ae9cba2fec75602fd25a13a8e0c3e4d6c7457b3f551cbd",
+  "src/styles/afterglow.scss": "200cbd5df323429cc0d0457ce5f55ea15530003d55c6ee100f822ec7ea53f247",
+  "src/lib/motion/afterglow.ts": "64f7caa03ac072ba37b027dcbf53e803366a90c4c2c6471dc40121f8fc310149",
+  "src/lib/motion/living-signal.ts": "4cb9bafae984fc79d4102f592acfe44cb9a911fd34a1379734a1592643dc609c",
+  "src/lib/motion/living-signal-hero.ts": "02738ff7faf90e28b1265af9137709bb80ad3d1188c641ed716e38abd6532269",
+  "src/lib/motion/living-signal-cta.ts": "e28e85bba5f1a0157a2585009fb5f29d41a2c8b2d94ccfb26afd9d5ca2ad24d8",
+  "src/lib/motion/global-motion.ts": "589f179db3348651d25c0cefff5ae0fb5e5d7a96e380d63e7e4f7ad643e698a9",
+  "src/lib/mascot/final-cta-adapter.ts": "394b835c948eb6523255028cb9ef77984f003e67334aa0788c7427a9f250803f",
+  "package.json": "7235d27c580e56aec7d849c2a9b7998805ea813d8b52733b59e04bfd95b223b5",
+  "pnpm-lock.yaml": "d82a79b34132f92f249fc8b760e4b37e318e50a87089413e4c146ef78bc13ce2"
+}

@@ -2,23 +2,24 @@
 import CapabilityCard from '../ui/CapabilityCard.astro';
 
 const cards = [
-  { title: 'Understand', description: 'Start with your Brand DNA.' },
-  { title: 'Discover', description: 'Find opportunities in sources you authorize.' },
-  { title: 'Create', description: 'Plan and prepare campaigns for your review.' },
-  { title: 'Learn', description: 'Use available performance insights to guide what’s next.', mascot: true },
+  { title: 'Your brand', description: 'What makes you recognizable should not disappear every time AI starts a new task.' },
+  { title: 'Your market', description: 'Competitors move. Conversations shift. Opportunities rarely announce themselves.' },
+  { title: 'Your discovery', description: 'People no longer find businesses through search results alone.' },
+  { title: 'Your campaigns', description: 'A good idea means more when the thinking behind it carries into the work.', mascot: true },
 ];
 ---
 <section class="shift" id="shift" data-shift aria-labelledby="shift-heading">
   <div class="shift-inner" id="shift-content">
-    <p class="shift-eyebrow">The shift</p>
+    <p class="shift-eyebrow">MARKETING HAS MOVED</p>
     <h2 class="shift-statement" id="shift-heading" data-shift-statement>
-      <span>Running a business is already a full-time job.</span>
-      <span>Marketing shouldn’t be another.</span>
-      <span>Lunes is designed to bring the work together.</span>
-      <span>You stay in control.</span>
+      <span>Your customers have more ways to choose.</span>
+      <span>Your marketing needs more ways to see.</span>
     </h2>
+    <p class="shift-intro">
+      Search. AI answers. Competitors. Reviews. Trends. Campaigns. More signals shape a decision now, and most of them live in different places.
+    </p>
     <div class="shift-sequence" data-shift-sequence>
-      <p class="shift-sequence-label">A connected marketing loop</p>
+      <p class="shift-sequence-label">Lunes brings the picture together.</p>
       <ul class="shift-cards" data-shift-cards data-ember-group>
         {cards.map((card) => (
           <CapabilityCard title={card.title} description={card.description} mascot={card.mascot} />
@@ -104,6 +105,15 @@ const cards = [
     }
   }
 
+  .shift-intro {
+    max-width: 640px;
+    margin: 24px 0 0;
+    color: #E0D2CA;
+    font-family: var(--ui);
+    font-size: 17px;
+    line-height: 1.55;
+  }
+
   :global(html[data-motion='off']) .shift-statement span {
     --emphasis: 1 !important;
     transition: none;
@@ -168,6 +178,11 @@ const cards = [
     .shift-statement {
       font-size: clamp(27px, 7.4vw, 38px);
       line-height: 1.23;
+    }
+
+    .shift-intro {
+      margin-top: 20px;
+      font-size: 15px;
     }
 
     .shift-sequence {

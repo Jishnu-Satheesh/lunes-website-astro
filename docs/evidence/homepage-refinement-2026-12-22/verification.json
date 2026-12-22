@@ -1,0 +1,3019 @@
+{
+  "url": "http://127.0.0.1:4173/",
+  "capturedAt": "2026-12-22T08:03:22.535Z",
+  "failures": [],
+  "checks": {
+    "hero": [
+      {
+        "name": "eyebrow exact",
+        "pass": true,
+        "detail": "BRAND DNA · BUSINESS INTELLIGENCE · AI MARKETING"
+      },
+      {
+        "name": "headline exact",
+        "pass": true,
+        "detail": "Make them\nlook."
+      },
+      {
+        "name": "description exact",
+        "pass": true,
+        "detail": "Lunes brings your brand, business knowledge, market signals and AI-powered marketing into one place—so every move starts with more context."
+      },
+      {
+        "name": "primary CTA label",
+        "pass": true,
+        "detail": "Explore Lunes"
+      },
+      {
+        "name": "secondary CTA label",
+        "pass": true,
+        "detail": "See how it works"
+      },
+      {
+        "name": "secondary CTA disabled (existing)",
+        "pass": true,
+        "detail": "true"
+      },
+      {
+        "name": "primary CTA href existing",
+        "pass": true,
+        "detail": "/#product"
+      }
+    ],
+    "shift": [
+      {
+        "name": "eyebrow exact",
+        "pass": true,
+        "detail": "MARKETING HAS MOVED"
+      },
+      {
+        "name": "headline exact",
+        "pass": true,
+        "detail": "Your customers have more ways to choose.\nYour marketing needs more ways to see."
+      },
+      {
+        "name": "description exact",
+        "pass": true,
+        "detail": "Search. AI answers. Competitors. Reviews. Trends. Campaigns. More signals shape a decision now—and most of them live in different places."
+      },
+      {
+        "name": "four cards",
+        "pass": true,
+        "detail": "4"
+      },
+      {
+        "name": "card 1 title",
+        "pass": true,
+        "detail": "Your brand"
+      },
+      {
+        "name": "card 1 description",
+        "pass": true,
+        "detail": "What makes you recognizable should not disappear every time AI starts a new task."
+      },
+      {
+        "name": "card 2 title",
+        "pass": true,
+        "detail": "Your market"
+      },
+      {
+        "name": "card 2 description",
+        "pass": true,
+        "detail": "Competitors move. Conversations shift. Opportunities rarely announce themselves."
+      },
+      {
+        "name": "card 3 title",
+        "pass": true,
+        "detail": "Your discovery"
+      },
+      {
+        "name": "card 3 description",
+        "pass": true,
+        "detail": "People no longer find businesses through search results alone."
+      },
+      {
+        "name": "card 4 title",
+        "pass": true,
+        "detail": "Your campaigns"
+      },
+      {
+        "name": "card 4 description",
+        "pass": true,
+        "detail": "A good idea means more when the thinking behind it carries into the work."
+      },
+      {
+        "name": "closing micro-line exact",
+        "pass": true,
+        "detail": "Lunes brings the picture together."
+      }
+    ],
+    "carousel": [
+      {
+        "name": "eyebrow exact",
+        "pass": true,
+        "detail": "BUSINESS MEMORY & INTELLIGENCE"
+      },
+      {
+        "name": "headline exact",
+        "pass": true,
+        "detail": "Your business knows things.\nYour AI should remember them."
+      },
+      {
+        "name": "description exact",
+        "pass": true,
+        "detail": "Turn reviewed business knowledge into reusable context for the marketing decisions that come next."
+      },
+      {
+        "name": "six cards",
+        "pass": true,
+        "detail": "6"
+      },
+      {
+        "name": "card 1 title",
+        "pass": true,
+        "detail": "The brand you built"
+      },
+      {
+        "name": "card 1 description",
+        "pass": true,
+        "detail": "Audience, offers, voice, visual identity and the decisions that make the brand yours."
+      },
+      {
+        "name": "card 1 technical label",
+        "pass": true,
+        "detail": "Brand DNA"
+      },
+      {
+        "name": "card 1 number",
+        "pass": true,
+        "detail": "01"
+      },
+      {
+        "name": "card 2 title",
+        "pass": true,
+        "detail": "The details behind the business"
+      },
+      {
+        "name": "card 2 description",
+        "pass": true,
+        "detail": "Bring useful context from business documents and approved reference material into the picture."
+      },
+      {
+        "name": "card 2 technical label",
+        "pass": true,
+        "detail": "Business Knowledge"
+      },
+      {
+        "name": "card 2 number",
+        "pass": true,
+        "detail": "02"
+      },
+      {
+        "name": "card 3 title",
+        "pass": true,
+        "detail": "What people keep telling you"
+      },
+      {
+        "name": "card 3 description",
+        "pass": true,
+        "detail": "Customer feedback can reveal needs, language, objections and patterns worth paying attention to."
+      },
+      {
+        "name": "card 3 technical label",
+        "pass": true,
+        "detail": "Customer Signals"
+      },
+      {
+        "name": "card 3 number",
+        "pass": true,
+        "detail": "03"
+      },
+      {
+        "name": "card 4 title",
+        "pass": true,
+        "detail": "What the numbers noticed first"
+      },
+      {
+        "name": "card 4 description",
+        "pass": true,
+        "detail": "Sales reports and marketing performance can add evidence to what you think is happening."
+      },
+      {
+        "name": "card 4 technical label",
+        "pass": true,
+        "detail": "Performance Context"
+      },
+      {
+        "name": "card 4 number",
+        "pass": true,
+        "detail": "04"
+      },
+      {
+        "name": "card 5 title",
+        "pass": true,
+        "detail": "What you learned outside the building"
+      },
+      {
+        "name": "card 5 description",
+        "pass": true,
+        "detail": "Reviewed market research and relevant observations can become part of the context behind future decisions."
+      },
+      {
+        "name": "card 5 technical label",
+        "pass": true,
+        "detail": "Research Memory"
+      },
+      {
+        "name": "card 5 number",
+        "pass": true,
+        "detail": "05"
+      },
+      {
+        "name": "card 6 title",
+        "pass": true,
+        "detail": "What happened last time matters."
+      },
+      {
+        "name": "card 6 description",
+        "pass": true,
+        "detail": "Carry approved campaign context and reviewed learnings forward instead of treating every campaign like day one."
+      },
+      {
+        "name": "card 6 technical label",
+        "pass": true,
+        "detail": "Marketing History"
+      },
+      {
+        "name": "card 6 number",
+        "pass": true,
+        "detail": "06"
+      },
+      {
+        "name": "closing headline exact",
+        "pass": true,
+        "detail": "Less re-explaining.\nMore context where it counts."
+      },
+      {
+        "name": "rail accessible label updated",
+        "pass": true,
+        "detail": "Business Memory & Intelligence capabilities"
+      },
+      {
+        "name": "ready and pinned at desktop",
+        "pass": true,
+        "detail": "{\"ready\":\"true\",\"pinned\":\"true\",\"card\":\"6\",\"requested\":\"1\"}"
+      },
+      {
+        "name": "six cards in DOM",
+        "pass": true,
+        "detail": "6"
+      },
+      {
+        "name": "next advances to final requested card",
+        "pass": true,
+        "detail": "{\"card\":\"6\",\"requested\":\"6\",\"scrollLeft\":1009,\"max\":1010,\"nextDisabled\":true,\"prevDisabled\":false,\"lastFullyVisible\":true,\"cardCount\":6}"
+      },
+      {
+        "name": "final card fully reachable",
+        "pass": true,
+        "detail": "{\"card\":\"6\",\"requested\":\"6\",\"scrollLeft\":1009,\"max\":1010,\"nextDisabled\":true,\"prevDisabled\":false,\"lastFullyVisible\":true,\"cardCount\":6}"
+      },
+      {
+        "name": "next disabled at end",
+        "pass": true,
+        "detail": "true"
+      },
+      {
+        "name": "prev enabled at end",
+        "pass": true,
+        "detail": "false"
+      },
+      {
+        "name": "keyboard Home reaches first card",
+        "pass": true,
+        "detail": "{\"card\":\"2\",\"requested\":\"1\",\"prevDisabled\":true}"
+      },
+      {
+        "name": "keyboard End reaches final card",
+        "pass": true,
+        "detail": "{\"card\":\"5\",\"requested\":\"6\",\"nextDisabled\":true}"
+      },
+      {
+        "name": "mobile final card fully reachable",
+        "pass": true,
+        "detail": "{\"card\":\"6\",\"requested\":\"6\",\"scrollLeft\":1582,\"max\":1582,\"lastFullyVisible\":true,\"nextDisabled\":true}"
+      }
+    ],
+    "tabs": [
+      {
+        "name": "eyebrow exact",
+        "pass": true,
+        "detail": "INSIDE LUNES"
+      },
+      {
+        "name": "headline exact",
+        "pass": true,
+        "detail": "Your marketing, in focus."
+      },
+      {
+        "name": "description exact",
+        "pass": true,
+        "detail": "Move from brand understanding to market opportunity, campaign creation and performance—without losing the context between them."
+      },
+      {
+        "name": "exactly four tabs",
+        "pass": true,
+        "detail": "[\"Brand DNA\",\"Market Watch\",\"Campaigns\",\"Performance\"]"
+      },
+      {
+        "name": "tab 1 label",
+        "pass": true,
+        "detail": "Brand DNA"
+      },
+      {
+        "name": "tab 1 title",
+        "pass": true,
+        "detail": "Give AI something better than a prompt."
+      },
+      {
+        "name": "tab 1 description",
+        "pass": true,
+        "detail": "Build a reviewed foundation around your business, audience, offers, voice, visual style and brand rules."
+      },
+      {
+        "name": "tab 1 technical line",
+        "pass": true,
+        "detail": "Identity · Audience · Voice · Visual direction"
+      },
+      {
+        "name": "tab 1 category label",
+        "pass": true,
+        "detail": "Brand DNA"
+      },
+      {
+        "name": "tab 2 label",
+        "pass": true,
+        "detail": "Market Watch"
+      },
+      {
+        "name": "tab 2 title",
+        "pass": true,
+        "detail": "Notice what changed before deciding what to do."
+      },
+      {
+        "name": "tab 2 description",
+        "pass": true,
+        "detail": "Follow relevant competitor activity, market shifts and emerging opportunities through owner-authorized research."
+      },
+      {
+        "name": "tab 2 technical line",
+        "pass": true,
+        "detail": "Competitors · Trends · Opportunities · Sources"
+      },
+      {
+        "name": "tab 2 category label",
+        "pass": true,
+        "detail": "Market Watch"
+      },
+      {
+        "name": "tab 3 label",
+        "pass": true,
+        "detail": "Campaigns"
+      },
+      {
+        "name": "tab 3 title",
+        "pass": true,
+        "detail": "Turn an opportunity into something people can see."
+      },
+      {
+        "name": "tab 3 description",
+        "pass": true,
+        "detail": "Shape strategy, messaging and creative work around the brand and the opportunity behind the campaign."
+      },
+      {
+        "name": "tab 3 technical line",
+        "pass": true,
+        "detail": "Strategy · Messaging · Creative · Review"
+      },
+      {
+        "name": "tab 3 category label",
+        "pass": true,
+        "detail": "Campaigns"
+      },
+      {
+        "name": "tab 4 label",
+        "pass": true,
+        "detail": "Performance"
+      },
+      {
+        "name": "tab 4 title",
+        "pass": true,
+        "detail": "The campaign ends. The learning shouldn’t."
+      },
+      {
+        "name": "tab 4 description",
+        "pass": true,
+        "detail": "Bring observed performance back into reviewed business context, so the next decision has more to work with."
+      },
+      {
+        "name": "tab 4 technical line",
+        "pass": true,
+        "detail": "Performance · Insights · Reviewed learning"
+      },
+      {
+        "name": "tab 4 category label",
+        "pass": true,
+        "detail": "Performance"
+      },
+      {
+        "name": "no generic Intelligence tab",
+        "pass": true,
+        "detail": "[\"Brand DNA\",\"Market Watch\",\"Campaigns\",\"Performance\"]"
+      },
+      {
+        "name": "default selection is Brand DNA",
+        "pass": true,
+        "detail": "{\"selected\":0,\"visible\":0,\"selectedLabel\":\"Brand DNA\"}"
+      },
+      {
+        "name": "click tab 1 displays correct content",
+        "pass": true,
+        "detail": "{\"selectedIndex\":0,\"selectedLabel\":\"Brand DNA\",\"visiblePanels\":[0],\"title\":\"Give AI something better than a prompt.\",\"desc\":\"Build a reviewed foundation around your business, audience, offers, voice, visual style and brand rules.\",\"tech\":\"Identity · Audience · Voice · Visual direction\",\"tabIndex\":[0,-1,-1,-1]}"
+      },
+      {
+        "name": "click tab 2 displays correct content",
+        "pass": true,
+        "detail": "{\"selectedIndex\":1,\"selectedLabel\":\"Market Watch\",\"visiblePanels\":[1],\"title\":\"Notice what changed before deciding what to do.\",\"desc\":\"Follow relevant competitor activity, market shifts and emerging opportunities through owner-authorized research.\",\"tech\":\"Competitors · Trends · Opportunities · Sources\",\"tabIndex\":[-1,0,-1,-1]}"
+      },
+      {
+        "name": "click tab 3 displays correct content",
+        "pass": true,
+        "detail": "{\"selectedIndex\":2,\"selectedLabel\":\"Campaigns\",\"visiblePanels\":[2],\"title\":\"Turn an opportunity into something people can see.\",\"desc\":\"Shape strategy, messaging and creative work around the brand and the opportunity behind the campaign.\",\"tech\":\"Strategy · Messaging · Creative · Review\",\"tabIndex\":[-1,-1,0,-1]}"
+      },
+      {
+        "name": "click tab 4 displays correct content",
+        "pass": true,
+        "detail": "{\"selectedIndex\":3,\"selectedLabel\":\"Performance\",\"visiblePanels\":[3],\"title\":\"The campaign ends. The learning shouldn’t.\",\"desc\":\"Bring observed performance back into reviewed business context, so the next decision has more to work with.\",\"tech\":\"Performance · Insights · Reviewed learning\",\"tabIndex\":[-1,-1,-1,0]}"
+      },
+      {
+        "name": "keyboard ArrowRight moves selection/focus",
+        "pass": true,
+        "detail": "{\"selected\":1,\"focused\":1}"
+      },
+      {
+        "name": "keyboard End selects Performance",
+        "pass": true,
+        "detail": "{\"selected\":3,\"focused\":3}"
+      },
+      {
+        "name": "keyboard Home selects Brand DNA",
+        "pass": true,
+        "detail": "{\"selected\":0,\"focused\":0}"
+      },
+      {
+        "name": "mobile tab selection works",
+        "pass": true,
+        "detail": "{\"selected\":1,\"label\":\"Market Watch\"}"
+      }
+    ],
+    "how": [
+      {
+        "name": "eyebrow exact",
+        "pass": true,
+        "detail": "AI DISCOVERY & MARKETING"
+      },
+      {
+        "name": "headline exact",
+        "pass": true,
+        "detail": "When someone asks AI,\nwill your brand be part of the answer?"
+      },
+      {
+        "name": "description exact",
+        "pass": true,
+        "detail": "Understand how your brand appears across search and AI answers, what shapes that visibility, and where the next opportunity may be."
+      },
+      {
+        "name": "technical line exact",
+        "pass": true,
+        "detail": "SEO · AEO · AIO · GEO"
+      },
+      {
+        "name": "three journey selectors",
+        "pass": true,
+        "detail": "3/3"
+      },
+      {
+        "name": "journey 1 selector",
+        "pass": true,
+        "detail": "What are people asking?"
+      },
+      {
+        "name": "journey 1 support headline",
+        "pass": true,
+        "detail": "Start with the questions behind the search."
+      },
+      {
+        "name": "journey 1 panel title",
+        "pass": true,
+        "detail": "What are people asking?"
+      },
+      {
+        "name": "journey 1 panel support",
+        "pass": true,
+        "detail": "Start with the questions behind the search."
+      },
+      {
+        "name": "journey 1 step count",
+        "pass": true,
+        "detail": "3"
+      },
+      {
+        "name": "journey 1 step 1 number",
+        "pass": true,
+        "detail": "01"
+      },
+      {
+        "name": "journey 1 step 1 title",
+        "pass": true,
+        "detail": "Discover the questions"
+      },
+      {
+        "name": "journey 1 step 1 description",
+        "pass": true,
+        "detail": "Identify the topics and real-world questions that matter around your products, services and category."
+      },
+      {
+        "name": "journey 1 step 2 number",
+        "pass": true,
+        "detail": "02"
+      },
+      {
+        "name": "journey 1 step 2 title",
+        "pass": true,
+        "detail": "Map the intent"
+      },
+      {
+        "name": "journey 1 step 2 description",
+        "pass": true,
+        "detail": "See whether people are comparing, researching, deciding or looking for somewhere to buy."
+      },
+      {
+        "name": "journey 1 step 3 number",
+        "pass": true,
+        "detail": "03"
+      },
+      {
+        "name": "journey 1 step 3 title",
+        "pass": true,
+        "detail": "Choose what matters"
+      },
+      {
+        "name": "journey 1 step 3 description",
+        "pass": true,
+        "detail": "Focus attention on the questions that are actually relevant to your brand and audience."
+      },
+      {
+        "name": "journey 2 selector",
+        "pass": true,
+        "detail": "Where do you appear?"
+      },
+      {
+        "name": "journey 2 support headline",
+        "pass": true,
+        "detail": "See the answer landscape."
+      },
+      {
+        "name": "journey 2 panel title",
+        "pass": true,
+        "detail": "Where do you appear?"
+      },
+      {
+        "name": "journey 2 panel support",
+        "pass": true,
+        "detail": "See the answer landscape."
+      },
+      {
+        "name": "journey 2 step count",
+        "pass": true,
+        "detail": "3"
+      },
+      {
+        "name": "journey 2 step 1 number",
+        "pass": true,
+        "detail": "01"
+      },
+      {
+        "name": "journey 2 step 1 title",
+        "pass": true,
+        "detail": "Check visibility"
+      },
+      {
+        "name": "journey 2 step 1 description",
+        "pass": true,
+        "detail": "Understand whether your brand appears around the questions that matter."
+      },
+      {
+        "name": "journey 2 step 2 number",
+        "pass": true,
+        "detail": "02"
+      },
+      {
+        "name": "journey 2 step 2 title",
+        "pass": true,
+        "detail": "See who appears instead"
+      },
+      {
+        "name": "journey 2 step 2 description",
+        "pass": true,
+        "detail": "Compare the brands, publishers and sources being surfaced around those conversations."
+      },
+      {
+        "name": "journey 2 step 3 number",
+        "pass": true,
+        "detail": "03"
+      },
+      {
+        "name": "journey 2 step 3 title",
+        "pass": true,
+        "detail": "Understand the story"
+      },
+      {
+        "name": "journey 2 step 3 description",
+        "pass": true,
+        "detail": "Look at how the brand is described, where citations come from and where important gaps appear."
+      },
+      {
+        "name": "journey 3 selector",
+        "pass": true,
+        "detail": "What can you do about it?"
+      },
+      {
+        "name": "journey 3 support headline",
+        "pass": true,
+        "detail": "Turn visibility gaps into marketing direction."
+      },
+      {
+        "name": "journey 3 panel title",
+        "pass": true,
+        "detail": "What can you do about it?"
+      },
+      {
+        "name": "journey 3 panel support",
+        "pass": true,
+        "detail": "Turn visibility gaps into marketing direction."
+      },
+      {
+        "name": "journey 3 step count",
+        "pass": true,
+        "detail": "3"
+      },
+      {
+        "name": "journey 3 step 1 number",
+        "pass": true,
+        "detail": "01"
+      },
+      {
+        "name": "journey 3 step 1 title",
+        "pass": true,
+        "detail": "Find the gap"
+      },
+      {
+        "name": "journey 3 step 1 description",
+        "pass": true,
+        "detail": "Spot topics, sources or questions where your brand has room to become more useful and visible."
+      },
+      {
+        "name": "journey 3 step 2 number",
+        "pass": true,
+        "detail": "02"
+      },
+      {
+        "name": "journey 3 step 2 title",
+        "pass": true,
+        "detail": "Shape the response"
+      },
+      {
+        "name": "journey 3 step 2 description",
+        "pass": true,
+        "detail": "Connect the opportunity to content, website improvements, campaigns or broader marketing activity."
+      },
+      {
+        "name": "journey 3 step 3 number",
+        "pass": true,
+        "detail": "03"
+      },
+      {
+        "name": "journey 3 step 3 title",
+        "pass": true,
+        "detail": "Watch what changes"
+      },
+      {
+        "name": "journey 3 step 3 description",
+        "pass": true,
+        "detail": "Track the landscape over time instead of treating visibility as a one-off audit."
+      },
+      {
+        "name": "tablist accessible label",
+        "pass": true,
+        "detail": "AI Discovery & Marketing journeys"
+      },
+      {
+        "name": "approved illustrative questions not displayed (blocked)",
+        "pass": true,
+        "detail": "false"
+      },
+      {
+        "name": "agency callout not displayed (blocked)",
+        "pass": true,
+        "detail": "false"
+      },
+      {
+        "name": "ready and default first journey selected",
+        "pass": true,
+        "detail": "{\"ready\":\"true\",\"selected\":0,\"visible\":[0],\"tablistLabel\":\"AI Discovery & Marketing journeys\",\"tabCount\":3,\"panelCount\":3}"
+      },
+      {
+        "name": "three journey selectors and panels",
+        "pass": true,
+        "detail": "{\"ready\":\"true\",\"selected\":0,\"visible\":[0],\"tablistLabel\":\"AI Discovery & Marketing journeys\",\"tabCount\":3,\"panelCount\":3}"
+      },
+      {
+        "name": "accessible tablist label AI Discovery",
+        "pass": true,
+        "detail": "AI Discovery & Marketing journeys"
+      },
+      {
+        "name": "click journey 1 shows matching panel",
+        "pass": true,
+        "detail": "{\"selected\":0,\"visible\":[0],\"name\":\"What are people asking?\",\"support\":\"Start with the questions behind the search.\",\"panelTitle\":\"What are people asking?\",\"panelSupport\":\"Start with the questions behind the search.\",\"steps\":[{\"num\":\"01\",\"title\":\"Discover the questions\",\"desc\":\"Identify the topics and real-world questions that matter around your products, services and category.\"},{\"num\":\"02\",\"title\":\"Map the intent\",\"desc\":\"See whether people are comparing, researching, deciding or looking for somewhere to buy.\"},{\"num\":\"03\",\"title\":\"Choose what matters\",\"desc\":\"Focus attention on the questions that are actually relevant to your brand and audience.\"}]}"
+      },
+      {
+        "name": "click journey 2 shows matching panel",
+        "pass": true,
+        "detail": "{\"selected\":1,\"visible\":[1],\"name\":\"Where do you appear?\",\"support\":\"See the answer landscape.\",\"panelTitle\":\"Where do you appear?\",\"panelSupport\":\"See the answer landscape.\",\"steps\":[{\"num\":\"01\",\"title\":\"Check visibility\",\"desc\":\"Understand whether your brand appears around the questions that matter.\"},{\"num\":\"02\",\"title\":\"See who appears instead\",\"desc\":\"Compare the brands, publishers and sources being surfaced around those conversations.\"},{\"num\":\"03\",\"title\":\"Understand the story\",\"desc\":\"Look at how the brand is described, where citations come from and where important gaps appear.\"}]}"
+      },
+      {
+        "name": "click journey 3 shows matching panel",
+        "pass": true,
+        "detail": "{\"selected\":2,\"visible\":[2],\"name\":\"What can you do about it?\",\"support\":\"Turn visibility gaps into marketing direction.\",\"panelTitle\":\"What can you do about it?\",\"panelSupport\":\"Turn visibility gaps into marketing direction.\",\"steps\":[{\"num\":\"01\",\"title\":\"Find the gap\",\"desc\":\"Spot topics, sources or questions where your brand has room to become more useful and visible.\"},{\"num\":\"02\",\"title\":\"Shape the response\",\"desc\":\"Connect the opportunity to content, website improvements, campaigns or broader marketing activity.\"},{\"num\":\"03\",\"title\":\"Watch what changes\",\"desc\":\"Track the landscape over time instead of treating visibility as a one-off audit.\"}]}"
+      },
+      {
+        "name": "keyboard ArrowRight moves journey selection",
+        "pass": true,
+        "detail": "{\"selected\":1,\"focused\":1}"
+      },
+      {
+        "name": "keyboard End selects third journey",
+        "pass": true,
+        "detail": "{\"selected\":2,\"focused\":2}"
+      },
+      {
+        "name": "keyboard Home selects first journey",
+        "pass": true,
+        "detail": "{\"selected\":0,\"focused\":0}"
+      },
+      {
+        "name": "mobile journey selection works",
+        "pass": true,
+        "detail": "{\"selected\":2,\"visible\":[2]}"
+      }
+    ],
+    "grid": [
+      {
+        "name": "eyebrow exact",
+        "pass": true,
+        "detail": "BUILT INTO THE WAY LUNES WORKS"
+      },
+      {
+        "name": "headline exact",
+        "pass": true,
+        "detail": "Good marketing needs more than generation."
+      },
+      {
+        "name": "description exact",
+        "pass": true,
+        "detail": "The thinking, evidence and decisions around the creative matter too."
+      },
+      {
+        "name": "five cards",
+        "pass": true,
+        "detail": "5"
+      },
+      {
+        "name": "card 1 title",
+        "pass": true,
+        "detail": "See where an idea came from."
+      },
+      {
+        "name": "card 1 description",
+        "pass": true,
+        "detail": "Keep relevant research connected to its evidence, so a useful suggestion does not arrive as a mysterious AI opinion."
+      },
+      {
+        "name": "card 1 technical line",
+        "pass": true,
+        "detail": "Sources · Evidence · Timestamps"
+      },
+      {
+        "name": "card 2 title",
+        "pass": true,
+        "detail": "One agency. Every client in the right context."
+      },
+      {
+        "name": "card 2 description",
+        "pass": true,
+        "detail": "Move between client brands without turning their voice, knowledge or marketing direction into one giant prompt."
+      },
+      {
+        "name": "card 2 technical line",
+        "pass": true,
+        "detail": "Client brands · Brand switcher · Team roles"
+      },
+      {
+        "name": "card 3 title",
+        "pass": true,
+        "detail": "AI can propose.\nYou make the call."
+      },
+      {
+        "name": "card 3 description",
+        "pass": true,
+        "detail": "Review the work before it moves forward. Publishing and spend remain human decisions."
+      },
+      {
+        "name": "card 3 technical line",
+        "pass": true,
+        "detail": "Review → Revise → Approve"
+      },
+      {
+        "name": "card 4 title",
+        "pass": true,
+        "detail": "Strategy should survive the handoff to creative."
+      },
+      {
+        "name": "card 4 description",
+        "pass": true,
+        "detail": "Carry the campaign direction and brand context into the assets being prepared for review."
+      },
+      {
+        "name": "card 4 technical line",
+        "pass": true,
+        "detail": "Direction · Messaging · Creative"
+      },
+      {
+        "name": "card 5 title",
+        "pass": true,
+        "detail": "The next move shouldn’t forget the last one."
+      },
+      {
+        "name": "card 5 description",
+        "pass": true,
+        "detail": "Keep reviewed knowledge, decisions and learnings available to the work that follows."
+      },
+      {
+        "name": "card 5 technical line",
+        "pass": true,
+        "detail": "Context · Decisions · Learning"
+      },
+      {
+        "name": "human approval remains card 3 central class",
+        "pass": true,
+        "detail": "feature-card feature-3"
+      },
+      {
+        "name": "no Private by Design card",
+        "pass": true,
+        "detail": "[\"See where an idea came from.\",\"One agency. Every client in the right context.\",\"AI can propose.\\nYou make the call.\",\"Strategy should survive the handoff to creative.\",\"The next move shouldn’t forget the last one.\"]"
+      }
+    ],
+    "faq": [
+      {
+        "name": "eyebrow exact",
+        "pass": true,
+        "detail": "FAQ"
+      },
+      {
+        "name": "headline exact",
+        "pass": true,
+        "detail": "Good questions.\nClear answers."
+      },
+      {
+        "name": "nine questions",
+        "pass": true,
+        "detail": "9"
+      },
+      {
+        "name": "default all collapsed",
+        "pass": true,
+        "detail": "[false,false,false,false,false,false,false,false,false]"
+      },
+      {
+        "name": "entry 1 question",
+        "pass": true,
+        "detail": "What exactly is Lunes?"
+      },
+      {
+        "name": "entry 1 answer",
+        "pass": true,
+        "detail": "Lunes is an AI-assisted marketing intelligence workspace that brings brand context, business knowledge, market research, campaign work and reviewed learning into one connected environment."
+      },
+      {
+        "name": "entry 2 question",
+        "pass": true,
+        "detail": "What is Brand DNA?"
+      },
+      {
+        "name": "entry 2 answer",
+        "pass": true,
+        "detail": "Brand DNA is the reviewed foundation Lunes uses to understand how your business should look, sound and communicate—including audience, offers, voice, visual direction and brand rules."
+      },
+      {
+        "name": "entry 3 question",
+        "pass": true,
+        "detail": "What is Business Memory & Intelligence?"
+      },
+      {
+        "name": "entry 3 answer",
+        "pass": true,
+        "detail": "It is the reusable, reviewed context your business builds over time from relevant documents, feedback, research, performance information and marketing history. It helps future work begin with more context rather than a blank conversation."
+      },
+      {
+        "name": "entry 4 question",
+        "pass": true,
+        "detail": "What is Market Watch?"
+      },
+      {
+        "name": "entry 4 answer",
+        "pass": true,
+        "detail": "Market Watch brings relevant competitor activity, market signals and opportunity research into the Lunes workflow so marketing decisions can be considered in the context of what is happening around the brand."
+      },
+      {
+        "name": "entry 5 question",
+        "pass": true,
+        "detail": "What is AI Discovery & Marketing?"
+      },
+      {
+        "name": "entry 5 answer",
+        "pass": true,
+        "detail": "It is the part of Lunes focused on how brands are discovered across traditional search and AI-generated answers. It brings concepts such as SEO, AEO, AIO and GEO into a wider marketing workflow."
+      },
+      {
+        "name": "entry 6 question",
+        "pass": true,
+        "detail": "What do AEO, AIO and GEO mean?"
+      },
+      {
+        "name": "entry 6 answer",
+        "pass": true,
+        "detail": "They are emerging disciplines around making information understandable and discoverable in answer engines and AI-driven search experiences. Lunes treats them as part of marketing visibility rather than expecting every business owner to become a search specialist."
+      },
+      {
+        "name": "entry 7 question",
+        "pass": true,
+        "detail": "Is Lunes useful for marketing agencies?"
+      },
+      {
+        "name": "entry 7 answer",
+        "pass": true,
+        "detail": "Yes. The Lunes model supports agency work across multiple client brands, with each brand maintaining its own context while agency teams work from a shared workspace."
+      },
+      {
+        "name": "entry 8 question",
+        "pass": true,
+        "detail": "Does Lunes automatically publish campaigns or spend money?"
+      },
+      {
+        "name": "entry 8 answer",
+        "pass": true,
+        "detail": "No. Marketing work is prepared for human review. Publication and spending require explicit approval before execution."
+      },
+      {
+        "name": "entry 9 question",
+        "pass": true,
+        "detail": "How is this different from using a general AI assistant?"
+      },
+      {
+        "name": "entry 9 answer",
+        "pass": true,
+        "detail": "A general assistant starts primarily from the context you give it in that interaction. Lunes is structured around reviewed brand context, reusable business knowledge and a connected marketing workflow."
+      },
+      {
+        "name": "existing pricing utility link retained",
+        "pass": true,
+        "detail": "/pricing"
+      },
+      {
+        "name": "nine questions default collapsed",
+        "pass": true,
+        "detail": "{\"count\":9,\"open\":[false,false,false,false,false,false,false,false,false]}"
+      },
+      {
+        "name": "first question expands and answer visible",
+        "pass": true,
+        "detail": "{\"open\":[true,false,false,false,false,false,false,false,false],\"firstAnswerHeight\":90.28125}"
+      },
+      {
+        "name": "second question opens and closes first",
+        "pass": true,
+        "detail": "{\"open\":[false,true,false,false,false,false,false,false,false]}"
+      },
+      {
+        "name": "keyboard Enter expands third question",
+        "pass": true,
+        "detail": "{\"open\":[false,false,true,false,false,false,false,false,false],\"activeIsThird\":true}"
+      },
+      {
+        "name": "question 1 expands with answer",
+        "pass": true,
+        "detail": "{\"open\":[true,false,false,false,false,false,false,false,false],\"h\":90.28125}"
+      },
+      {
+        "name": "question 2 expands with answer",
+        "pass": true,
+        "detail": "{\"open\":[false,true,false,false,false,false,false,false,false],\"h\":90.28125}"
+      },
+      {
+        "name": "question 3 expands with answer",
+        "pass": true,
+        "detail": "{\"open\":[false,false,true,false,false,false,false,false,false],\"h\":113.375}"
+      },
+      {
+        "name": "question 4 expands with answer",
+        "pass": true,
+        "detail": "{\"open\":[false,false,false,true,false,false,false,false,false],\"h\":90.28125}"
+      },
+      {
+        "name": "question 5 expands with answer",
+        "pass": true,
+        "detail": "{\"open\":[false,false,false,false,true,false,false,false,false],\"h\":90.28125}"
+      },
+      {
+        "name": "question 6 expands with answer",
+        "pass": true,
+        "detail": "{\"open\":[false,false,false,false,false,true,false,false,false],\"h\":113.375}"
+      },
+      {
+        "name": "question 7 expands with answer",
+        "pass": true,
+        "detail": "{\"open\":[false,false,false,false,false,false,true,false,false],\"h\":90.28125}"
+      },
+      {
+        "name": "question 8 expands with answer",
+        "pass": true,
+        "detail": "{\"open\":[false,false,false,false,false,false,false,true,false],\"h\":67.1875}"
+      },
+      {
+        "name": "question 9 expands with answer",
+        "pass": true,
+        "detail": "{\"open\":[false,false,false,false,false,false,false,false,true],\"h\":90.28125}"
+      },
+      {
+        "name": "final question collapses",
+        "pass": true,
+        "detail": "[false,false,false,false,false,false,false,false,false]"
+      },
+      {
+        "name": "mobile accordion expands",
+        "pass": true,
+        "detail": "{\"open\":[false,false,false,false,false,true,false,false,false],\"answerHeight\":156.5625}"
+      }
+    ],
+    "final": [
+      {
+        "name": "eyebrow exact",
+        "pass": true,
+        "detail": "YOUR NEXT MOVE"
+      },
+      {
+        "name": "headline exact",
+        "pass": true,
+        "detail": "Make your next move\nworth noticing."
+      },
+      {
+        "name": "description exact",
+        "pass": true,
+        "detail": "Bring the brand you built, the market around it and the intelligence behind your marketing into one place."
+      },
+      {
+        "name": "CTA label exact",
+        "pass": true,
+        "detail": "Explore Lunes"
+      },
+      {
+        "name": "CTA href destination preserved",
+        "pass": true,
+        "detail": "/pricing"
+      }
+    ],
+    "footer": [
+      {
+        "name": "brand statement exact",
+        "pass": true,
+        "detail": "Lunes. Make them look."
+      },
+      {
+        "name": "descriptor exact",
+        "pass": true,
+        "detail": "AI marketing intelligence for businesses and agencies."
+      },
+      {
+        "name": "animated landscape present",
+        "pass": true,
+        "detail": "true"
+      },
+      {
+        "name": "wordmark present",
+        "pass": true,
+        "detail": "Lunes."
+      },
+      {
+        "name": "existing footer links retained",
+        "pass": true,
+        "detail": "[{\"text\":\"Pricing\",\"href\":\"/pricing\"},{\"text\":\"Compare plans\",\"href\":\"/pricing#comparison\"},{\"text\":\"FAQs\",\"href\":\"/pricing#pricing-faq\"},{\"text\":\"Customer stories\",\"href\":\"/pricing#customer-stories\"}]"
+      }
+    ],
+    "dom": {
+      "data": {
+        "hero": {
+          "eyebrow": "BRAND DNA · BUSINESS INTELLIGENCE · AI MARKETING",
+          "headline": "Make them\nlook.",
+          "description": "Lunes brings your brand, business knowledge, market signals and AI-powered marketing into one place—so every move starts with more context.",
+          "primary": "Explore Lunes",
+          "secondary": "See how it works",
+          "secondaryDisabled": true,
+          "primaryHref": "/#product"
+        },
+        "shift": {
+          "eyebrow": "MARKETING HAS MOVED",
+          "headline": "Your customers have more ways to choose.\nYour marketing needs more ways to see.",
+          "description": "Search. AI answers. Competitors. Reviews. Trends. Campaigns. More signals shape a decision now—and most of them live in different places.",
+          "cards": [
+            {
+              "title": "Your brand",
+              "description": "What makes you recognizable should not disappear every time AI starts a new task."
+            },
+            {
+              "title": "Your market",
+              "description": "Competitors move. Conversations shift. Opportunities rarely announce themselves."
+            },
+            {
+              "title": "Your discovery",
+              "description": "People no longer find businesses through search results alone."
+            },
+            {
+              "title": "Your campaigns",
+              "description": "A good idea means more when the thinking behind it carries into the work."
+            }
+          ],
+          "closing": "Lunes brings the picture together."
+        },
+        "carousel": {
+          "eyebrow": "BUSINESS MEMORY & INTELLIGENCE",
+          "headline": "Your business knows things.\nYour AI should remember them.",
+          "description": "Turn reviewed business knowledge into reusable context for the marketing decisions that come next.",
+          "cards": [
+            {
+              "number": "01",
+              "title": "The brand you built",
+              "description": "Audience, offers, voice, visual identity and the decisions that make the brand yours.",
+              "label": "Brand DNA"
+            },
+            {
+              "number": "02",
+              "title": "The details behind the business",
+              "description": "Bring useful context from business documents and approved reference material into the picture.",
+              "label": "Business Knowledge"
+            },
+            {
+              "number": "03",
+              "title": "What people keep telling you",
+              "description": "Customer feedback can reveal needs, language, objections and patterns worth paying attention to.",
+              "label": "Customer Signals"
+            },
+            {
+              "number": "04",
+              "title": "What the numbers noticed first",
+              "description": "Sales reports and marketing performance can add evidence to what you think is happening.",
+              "label": "Performance Context"
+            },
+            {
+              "number": "05",
+              "title": "What you learned outside the building",
+              "description": "Reviewed market research and relevant observations can become part of the context behind future decisions.",
+              "label": "Research Memory"
+            },
+            {
+              "number": "06",
+              "title": "What happened last time matters.",
+              "description": "Carry approved campaign context and reviewed learnings forward instead of treating every campaign like day one.",
+              "label": "Marketing History"
+            }
+          ],
+          "closing": "Less re-explaining.\nMore context where it counts.",
+          "railLabel": "Business Memory & Intelligence capabilities"
+        },
+        "tabs": {
+          "eyebrow": "INSIDE LUNES",
+          "headline": "Your marketing, in focus.",
+          "description": "Move from brand understanding to market opportunity, campaign creation and performance—without losing the context between them.",
+          "labels": [
+            "Brand DNA",
+            "Market Watch",
+            "Campaigns",
+            "Performance"
+          ],
+          "panels": [
+            {
+              "category": "Brand DNA",
+              "title": "Give AI something better than a prompt.",
+              "description": "Build a reviewed foundation around your business, audience, offers, voice, visual style and brand rules.",
+              "tech": "Identity · Audience · Voice · Visual direction"
+            },
+            {
+              "category": "Market Watch",
+              "title": "Notice what changed before deciding what to do.",
+              "description": "Follow relevant competitor activity, market shifts and emerging opportunities through owner-authorized research.",
+              "tech": "Competitors · Trends · Opportunities · Sources"
+            },
+            {
+              "category": "Campaigns",
+              "title": "Turn an opportunity into something people can see.",
+              "description": "Shape strategy, messaging and creative work around the brand and the opportunity behind the campaign.",
+              "tech": "Strategy · Messaging · Creative · Review"
+            },
+            {
+              "category": "Performance",
+              "title": "The campaign ends. The learning shouldn’t.",
+              "description": "Bring observed performance back into reviewed business context, so the next decision has more to work with.",
+              "tech": "Performance · Insights · Reviewed learning"
+            }
+          ]
+        },
+        "how": {
+          "eyebrow": "AI DISCOVERY & MARKETING",
+          "headline": "When someone asks AI,\nwill your brand be part of the answer?",
+          "description": "Understand how your brand appears across search and AI answers, what shapes that visibility, and where the next opportunity may be.",
+          "tech": "SEO · AEO · AIO · GEO",
+          "selectors": [
+            {
+              "name": "What are people asking?",
+              "support": "Start with the questions behind the search."
+            },
+            {
+              "name": "Where do you appear?",
+              "support": "See the answer landscape."
+            },
+            {
+              "name": "What can you do about it?",
+              "support": "Turn visibility gaps into marketing direction."
+            }
+          ],
+          "panels": [
+            {
+              "ariaLabel": "What are people asking?",
+              "title": "What are people asking?",
+              "support": "Start with the questions behind the search.",
+              "steps": [
+                {
+                  "num": "01",
+                  "title": "Discover the questions",
+                  "description": "Identify the topics and real-world questions that matter around your products, services and category."
+                },
+                {
+                  "num": "02",
+                  "title": "Map the intent",
+                  "description": "See whether people are comparing, researching, deciding or looking for somewhere to buy."
+                },
+                {
+                  "num": "03",
+                  "title": "Choose what matters",
+                  "description": "Focus attention on the questions that are actually relevant to your brand and audience."
+                }
+              ]
+            },
+            {
+              "ariaLabel": "Where do you appear?",
+              "title": "Where do you appear?",
+              "support": "See the answer landscape.",
+              "steps": [
+                {
+                  "num": "01",
+                  "title": "Check visibility",
+                  "description": "Understand whether your brand appears around the questions that matter."
+                },
+                {
+                  "num": "02",
+                  "title": "See who appears instead",
+                  "description": "Compare the brands, publishers and sources being surfaced around those conversations."
+                },
+                {
+                  "num": "03",
+                  "title": "Understand the story",
+                  "description": "Look at how the brand is described, where citations come from and where important gaps appear."
+                }
+              ]
+            },
+            {
+              "ariaLabel": "What can you do about it?",
+              "title": "What can you do about it?",
+              "support": "Turn visibility gaps into marketing direction.",
+              "steps": [
+                {
+                  "num": "01",
+                  "title": "Find the gap",
+                  "description": "Spot topics, sources or questions where your brand has room to become more useful and visible."
+                },
+                {
+                  "num": "02",
+                  "title": "Shape the response",
+                  "description": "Connect the opportunity to content, website improvements, campaigns or broader marketing activity."
+                },
+                {
+                  "num": "03",
+                  "title": "Watch what changes",
+                  "description": "Track the landscape over time instead of treating visibility as a one-off audit."
+                }
+              ]
+            }
+          ],
+          "tablistLabel": "AI Discovery & Marketing journeys",
+          "hasExamples": false,
+          "hasAgencyCallout": false
+        },
+        "grid": {
+          "eyebrow": "BUILT INTO THE WAY LUNES WORKS",
+          "headline": "Good marketing needs more than generation.",
+          "description": "The thinking, evidence and decisions around the creative matter too.",
+          "cards": [
+            {
+              "className": "feature-card feature-1",
+              "number": "01",
+              "title": "See where an idea came from.",
+              "description": "Keep relevant research connected to its evidence, so a useful suggestion does not arrive as a mysterious AI opinion.",
+              "tech": "Sources · Evidence · Timestamps"
+            },
+            {
+              "className": "feature-card feature-2",
+              "number": "02",
+              "title": "One agency. Every client in the right context.",
+              "description": "Move between client brands without turning their voice, knowledge or marketing direction into one giant prompt.",
+              "tech": "Client brands · Brand switcher · Team roles"
+            },
+            {
+              "className": "feature-card feature-3",
+              "number": "03",
+              "title": "AI can propose.\nYou make the call.",
+              "description": "Review the work before it moves forward. Publishing and spend remain human decisions.",
+              "tech": "Review → Revise → Approve"
+            },
+            {
+              "className": "feature-card feature-4",
+              "number": "04",
+              "title": "Strategy should survive the handoff to creative.",
+              "description": "Carry the campaign direction and brand context into the assets being prepared for review.",
+              "tech": "Direction · Messaging · Creative"
+            },
+            {
+              "className": "feature-card feature-5",
+              "number": "05",
+              "title": "The next move shouldn’t forget the last one.",
+              "description": "Keep reviewed knowledge, decisions and learnings available to the work that follows.",
+              "tech": "Context · Decisions · Learning"
+            }
+          ]
+        },
+        "faq": {
+          "eyebrow": "FAQ",
+          "headline": "Good questions.\nClear answers.",
+          "questions": [
+            {
+              "question": "What exactly is Lunes?",
+              "answer": "Lunes is an AI-assisted marketing intelligence workspace that brings brand context, business knowledge, market research, campaign work and reviewed learning into one connected environment.",
+              "open": false
+            },
+            {
+              "question": "What is Brand DNA?",
+              "answer": "Brand DNA is the reviewed foundation Lunes uses to understand how your business should look, sound and communicate—including audience, offers, voice, visual direction and brand rules.",
+              "open": false
+            },
+            {
+              "question": "What is Business Memory & Intelligence?",
+              "answer": "It is the reusable, reviewed context your business builds over time from relevant documents, feedback, research, performance information and marketing history. It helps future work begin with more context rather than a blank conversation.",
+              "open": false
+            },
+            {
+              "question": "What is Market Watch?",
+              "answer": "Market Watch brings relevant competitor activity, market signals and opportunity research into the Lunes workflow so marketing decisions can be considered in the context of what is happening around the brand.",
+              "open": false
+            },
+            {
+              "question": "What is AI Discovery & Marketing?",
+              "answer": "It is the part of Lunes focused on how brands are discovered across traditional search and AI-generated answers. It brings concepts such as SEO, AEO, AIO and GEO into a wider marketing workflow.",
+              "open": false
+            },
+            {
+              "question": "What do AEO, AIO and GEO mean?",
+              "answer": "They are emerging disciplines around making information understandable and discoverable in answer engines and AI-driven search experiences. Lunes treats them as part of marketing visibility rather than expecting every business owner to become a search specialist.",
+              "open": false
+            },
+            {
+              "question": "Is Lunes useful for marketing agencies?",
+              "answer": "Yes. The Lunes model supports agency work across multiple client brands, with each brand maintaining its own context while agency teams work from a shared workspace.",
+              "open": false
+            },
+            {
+              "question": "Does Lunes automatically publish campaigns or spend money?",
+              "answer": "No. Marketing work is prepared for human review. Publication and spending require explicit approval before execution.",
+              "open": false
+            },
+            {
+              "question": "How is this different from using a general AI assistant?",
+              "answer": "A general assistant starts primarily from the context you give it in that interaction. Lunes is structured around reviewed brand context, reusable business knowledge and a connected marketing workflow.",
+              "open": false
+            }
+          ],
+          "introDescription": "Get to know Lunes, how it works and where your decisions fit into the process.",
+          "pricingLink": "/pricing"
+        },
+        "final": {
+          "eyebrow": "YOUR NEXT MOVE",
+          "headline": "Make your next move\nworth noticing.",
+          "description": "Bring the brand you built, the market around it and the intelligence behind your marketing into one place.",
+          "cta": "Explore Lunes",
+          "ctaHref": "/pricing"
+        },
+        "footer": {
+          "logo": "Lunes.",
+          "headline": "Make them look.",
+          "descriptor": "AI marketing intelligence for businesses and agencies.",
+          "links": [
+            {
+              "text": "Pricing",
+              "href": "/pricing"
+            },
+            {
+              "text": "Compare plans",
+              "href": "/pricing#comparison"
+            },
+            {
+              "text": "FAQs",
+              "href": "/pricing#pricing-faq"
+            },
+            {
+              "text": "Customer stories",
+              "href": "/pricing#customer-stories"
+            }
+          ],
+          "wordmark": "Lunes.",
+          "hasLandscape": true
+        },
+        "inbox": {
+          "headerNav": [
+            {
+              "text": "Product",
+              "href": "/#product",
+              "pending": false
+            },
+            {
+              "text": "How it works\n(coming soon)",
+              "href": null,
+              "pending": true
+            },
+            {
+              "text": "Pricing",
+              "href": "/pricing",
+              "pending": false
+            },
+            {
+              "text": "FAQ",
+              "href": "/#faq",
+              "pending": false
+            }
+          ],
+          "headerCta": {
+            "text": "Explore Lunes",
+            "href": "/#product"
+          },
+          "skipLinks": [
+            {
+              "text": "Skip to content",
+              "href": "#main"
+            },
+            {
+              "text": "Skip to motion control",
+              "href": "#footer-motion"
+            }
+          ]
+        }
+      },
+      "inbox": {
+        "headerNav": [
+          {
+            "text": "Product",
+            "href": "/#product",
+            "pending": false
+          },
+          {
+            "text": "How it works\n(coming soon)",
+            "href": null,
+            "pending": true
+          },
+          {
+            "text": "Pricing",
+            "href": "/pricing",
+            "pending": false
+          },
+          {
+            "text": "FAQ",
+            "href": "/#faq",
+            "pending": false
+          }
+        ],
+        "headerCta": {
+          "text": "Explore Lunes",
+          "href": "/#product"
+        },
+        "skipLinks": [
+          {
+            "text": "Skip to content",
+            "href": "#main"
+          },
+          {
+            "text": "Skip to motion control",
+            "href": "#footer-motion"
+          }
+        ]
+      }
+    },
+    "responsive": [
+      {
+        "name": "375: no page horizontal overflow",
+        "pass": true,
+        "detail": "scrollW=375 vw=375"
+      },
+      {
+        "name": "375: no text outside viewport",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "375: no clipped text containers",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "375: no text overlaps",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "375: required content present/visible",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "375: no runtime page errors",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "390: no page horizontal overflow",
+        "pass": true,
+        "detail": "scrollW=390 vw=390"
+      },
+      {
+        "name": "390: no text outside viewport",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "390: no clipped text containers",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "390: no text overlaps",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "390: required content present/visible",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "390: no runtime page errors",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "768: no page horizontal overflow",
+        "pass": true,
+        "detail": "scrollW=768 vw=768"
+      },
+      {
+        "name": "768: no text outside viewport",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "768: no clipped text containers",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "768: no text overlaps",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "768: required content present/visible",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "768: no runtime page errors",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1024: no page horizontal overflow",
+        "pass": true,
+        "detail": "scrollW=1024 vw=1024"
+      },
+      {
+        "name": "1024: no text outside viewport",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1024: no clipped text containers",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1024: no text overlaps",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1024: required content present/visible",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1024: no runtime page errors",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1440: no page horizontal overflow",
+        "pass": true,
+        "detail": "scrollW=1440 vw=1440"
+      },
+      {
+        "name": "1440: no text outside viewport",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1440: no clipped text containers",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1440: no text overlaps",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1440: required content present/visible",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1440: no runtime page errors",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1920: no page horizontal overflow",
+        "pass": true,
+        "detail": "scrollW=1920 vw=1920"
+      },
+      {
+        "name": "1920: no text outside viewport",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1920: no clipped text containers",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1920: no text overlaps",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1920: required content present/visible",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "1920: no runtime page errors",
+        "pass": true,
+        "detail": "[]"
+      }
+    ],
+    "navigation": [
+      {
+        "name": "desktop FAQ nav link points to #faq",
+        "pass": true,
+        "detail": "[{\"text\":\"Product\",\"href\":\"/#product\",\"pending\":false},{\"text\":\"How it works\\n(coming soon)\",\"href\":null,\"pending\":true},{\"text\":\"Pricing\",\"href\":\"/pricing\",\"pending\":false},{\"text\":\"FAQ\",\"href\":\"/#faq\",\"pending\":false}]"
+      },
+      {
+        "name": "header CTA href preserved /#product",
+        "pass": true,
+        "detail": "/#product"
+      },
+      {
+        "name": "hero primary CTA /#product",
+        "pass": true,
+        "detail": "[{\"text\":\"Explore Lunes\",\"href\":\"/#product\",\"disabled\":false},{\"text\":\"See how it works\",\"href\":null,\"disabled\":true}]"
+      },
+      {
+        "name": "hero secondary CTA disabled (pre-existing)",
+        "pass": true,
+        "detail": "[{\"text\":\"Explore Lunes\",\"href\":\"/#product\",\"disabled\":false},{\"text\":\"See how it works\",\"href\":null,\"disabled\":true}]"
+      },
+      {
+        "name": "final CTA href /pricing",
+        "pass": true,
+        "detail": "/pricing"
+      },
+      {
+        "name": "FAQ nav navigates to #faq",
+        "pass": true,
+        "detail": "{\"hash\":\"#faq\",\"faqTop\":89.796875,\"scrollY\":9402}"
+      },
+      {
+        "name": "mobile menu opens with links",
+        "pass": true,
+        "detail": "{\"expanded\":\"true\",\"open\":\"true\",\"visibleLinks\":[\"Product\",\"How it works\\n(coming soon)\",\"Pricing\",\"FAQ\"]}"
+      },
+      {
+        "name": "Escape closes mobile menu",
+        "pass": true,
+        "detail": "{\"expanded\":\"false\",\"open\":null,\"panelHidden\":true}"
+      }
+    ],
+    "motion": [
+      {
+        "name": "footer motion control exists",
+        "pass": true,
+        "detail": "{\"motion\":null,\"paused\":null,\"hasFooterMotion\":true}"
+      },
+      {
+        "name": "motion pause toggles shared state",
+        "pass": true,
+        "detail": "{\"after\":{\"motion\":null,\"paused\":\"true\",\"pressed\":\"true\"},\"restored\":{\"motion\":null,\"paused\":null,\"pressed\":\"false\"}}"
+      }
+    ],
+    "runtime": [
+      {
+        "name": "no console/page errors during desktop checks",
+        "pass": true,
+        "detail": "[]"
+      },
+      {
+        "name": "no console/page errors during mobile checks",
+        "pass": true,
+        "detail": "[]"
+      }
+    ],
+    "reduced-motion": [
+      {
+        "name": "prefers-reduced-motion detected",
+        "pass": true,
+        "detail": "{\"reduce\":true,\"dataMotion\":null,\"galleryPinnedClass\":false,\"galleryTrackHeight\":529,\"galleryStagePosition\":\"relative\",\"railScrollable\":true,\"tabTransition\":\"0s / none\",\"faqTransition\":\"0s / none\",\"heroCanvasVisible\":\"false\",\"pageOverflow\":false,\"howMode\":\"reduced\",\"heroMotionState\":\"static\"}"
+      },
+      {
+        "name": "carousel unpinned / static layout",
+        "pass": true,
+        "detail": "{\"reduce\":true,\"dataMotion\":null,\"galleryPinnedClass\":false,\"galleryTrackHeight\":529,\"galleryStagePosition\":\"relative\",\"railScrollable\":true,\"tabTransition\":\"0s / none\",\"faqTransition\":\"0s / none\",\"heroCanvasVisible\":\"false\",\"pageOverflow\":false,\"howMode\":\"reduced\",\"heroMotionState\":\"static\"}"
+      },
+      {
+        "name": "no horizontal page overflow",
+        "pass": true,
+        "detail": "false"
+      },
+      {
+        "name": "tabs usable under reduced motion",
+        "pass": true,
+        "detail": "2"
+      },
+      {
+        "name": "journey usable under reduced motion",
+        "pass": true,
+        "detail": "1"
+      },
+      {
+        "name": "FAQ usable under reduced motion",
+        "pass": true,
+        "detail": "true"
+      },
+      {
+        "name": "no runtime errors",
+        "pass": true,
+        "detail": "[]"
+      }
+    ]
+  },
+  "responsive": {
+    "375x812": {
+      "vw": 375,
+      "docScrollWidth": 375,
+      "docClientWidth": 375,
+      "bodyScrollWidth": 375,
+      "pageHorizontalOverflow": false,
+      "sections": [
+        {
+          "id": "hero",
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "width": 375,
+          "height": 852.78125,
+          "top": 0
+        },
+        {
+          "id": "shift",
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "width": 375,
+          "height": 1220.0625,
+          "top": 852.78125
+        },
+        {
+          "id": "feature-carousel",
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "width": 375,
+          "height": 2761.015625,
+          "top": 2072.84375
+        },
+        {
+          "id": "product-tabs",
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "width": 375,
+          "height": 1045.5625,
+          "top": 4833.859375
+        },
+        {
+          "id": "how-it-works",
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "width": 375,
+          "height": 1994.484375,
+          "top": 5879.421875
+        },
+        {
+          "id": "feature-grid",
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "width": 375,
+          "height": 2465.375,
+          "top": 7873.90625
+        },
+        {
+          "id": "faq",
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "width": 375,
+          "height": 1180.8125,
+          "top": 10339.28125
+        },
+        {
+          "id": "next-move",
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "width": 375,
+          "height": 569.75,
+          "top": 11520.09375
+        },
+        {
+          "id": "footer",
+          "scrollWidth": 375,
+          "clientWidth": 375,
+          "width": 375,
+          "height": 614.3125,
+          "top": 12089.84375
+        }
+      ],
+      "outside": [],
+      "clipped": [],
+      "overlaps": [],
+      "hiddenApproved": [],
+      "textCount": 86,
+      "headerHeight": 64,
+      "errors": []
+    },
+    "390x844": {
+      "vw": 390,
+      "docScrollWidth": 390,
+      "docClientWidth": 390,
+      "bodyScrollWidth": 390,
+      "pageHorizontalOverflow": false,
+      "sections": [
+        {
+          "id": "hero",
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "width": 390,
+          "height": 851.328125,
+          "top": 0
+        },
+        {
+          "id": "shift",
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "width": 390,
+          "height": 1161.984375,
+          "top": 851.328125
+        },
+        {
+          "id": "feature-carousel",
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "width": 390,
+          "height": 2843.515625,
+          "top": 2013.3125
+        },
+        {
+          "id": "product-tabs",
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "width": 390,
+          "height": 1032.8125,
+          "top": 4856.828125
+        },
+        {
+          "id": "how-it-works",
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "width": 390,
+          "height": 2004.984375,
+          "top": 5889.640625
+        },
+        {
+          "id": "feature-grid",
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "width": 390,
+          "height": 2493.265625,
+          "top": 7894.625
+        },
+        {
+          "id": "faq",
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "width": 390,
+          "height": 1138.4375,
+          "top": 10387.890625
+        },
+        {
+          "id": "next-move",
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "width": 390,
+          "height": 569.75,
+          "top": 11526.328125
+        },
+        {
+          "id": "footer",
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "width": 390,
+          "height": 614.3125,
+          "top": 12096.078125
+        }
+      ],
+      "outside": [],
+      "clipped": [],
+      "overlaps": [],
+      "hiddenApproved": [],
+      "textCount": 86,
+      "headerHeight": 64,
+      "errors": []
+    },
+    "768x1024": {
+      "vw": 768,
+      "docScrollWidth": 768,
+      "docClientWidth": 768,
+      "bodyScrollWidth": 768,
+      "pageHorizontalOverflow": false,
+      "sections": [
+        {
+          "id": "hero",
+          "scrollWidth": 768,
+          "clientWidth": 768,
+          "width": 768,
+          "height": 1085.640625,
+          "top": 0
+        },
+        {
+          "id": "shift",
+          "scrollWidth": 768,
+          "clientWidth": 768,
+          "width": 768,
+          "height": 1097.34375,
+          "top": 1085.640625
+        },
+        {
+          "id": "feature-carousel",
+          "scrollWidth": 768,
+          "clientWidth": 768,
+          "width": 768,
+          "height": 2315.6875,
+          "top": 2182.984375
+        },
+        {
+          "id": "product-tabs",
+          "scrollWidth": 768,
+          "clientWidth": 768,
+          "width": 768,
+          "height": 1156.421875,
+          "top": 4498.671875
+        },
+        {
+          "id": "how-it-works",
+          "scrollWidth": 768,
+          "clientWidth": 768,
+          "width": 768,
+          "height": 1070.328125,
+          "top": 5655.09375
+        },
+        {
+          "id": "feature-grid",
+          "scrollWidth": 768,
+          "clientWidth": 768,
+          "width": 768,
+          "height": 1596.515625,
+          "top": 6725.421875
+        },
+        {
+          "id": "faq",
+          "scrollWidth": 768,
+          "clientWidth": 768,
+          "width": 768,
+          "height": 1135.28125,
+          "top": 8321.9375
+        },
+        {
+          "id": "next-move",
+          "scrollWidth": 768,
+          "clientWidth": 768,
+          "width": 768,
+          "height": 564,
+          "top": 9457.21875
+        },
+        {
+          "id": "footer",
+          "scrollWidth": 768,
+          "clientWidth": 768,
+          "width": 768,
+          "height": 605.03125,
+          "top": 10021.21875
+        }
+      ],
+      "outside": [],
+      "clipped": [],
+      "overlaps": [],
+      "hiddenApproved": [],
+      "textCount": 86,
+      "headerHeight": 80,
+      "errors": []
+    },
+    "1024x900": {
+      "vw": 1024,
+      "docScrollWidth": 1024,
+      "docClientWidth": 1024,
+      "bodyScrollWidth": 1024,
+      "pageHorizontalOverflow": false,
+      "sections": [
+        {
+          "id": "hero",
+          "scrollWidth": 1024,
+          "clientWidth": 1024,
+          "width": 1024,
+          "height": 1300.53125,
+          "top": 0
+        },
+        {
+          "id": "shift",
+          "scrollWidth": 1024,
+          "clientWidth": 1024,
+          "width": 1024,
+          "height": 914.53125,
+          "top": 1300.53125
+        },
+        {
+          "id": "feature-carousel",
+          "scrollWidth": 1024,
+          "clientWidth": 1024,
+          "width": 1024,
+          "height": 2180.96875,
+          "top": 2215.0625
+        },
+        {
+          "id": "product-tabs",
+          "scrollWidth": 1024,
+          "clientWidth": 1024,
+          "width": 1024,
+          "height": 1324.375,
+          "top": 4396.03125
+        },
+        {
+          "id": "how-it-works",
+          "scrollWidth": 1024,
+          "clientWidth": 1024,
+          "width": 1024,
+          "height": 986.59375,
+          "top": 5720.40625
+        },
+        {
+          "id": "feature-grid",
+          "scrollWidth": 1024,
+          "clientWidth": 1024,
+          "width": 1024,
+          "height": 1161.140625,
+          "top": 6707
+        },
+        {
+          "id": "faq",
+          "scrollWidth": 1024,
+          "clientWidth": 1024,
+          "width": 1024,
+          "height": 914.546875,
+          "top": 7868.140625
+        },
+        {
+          "id": "next-move",
+          "scrollWidth": 1024,
+          "clientWidth": 1024,
+          "width": 1024,
+          "height": 550.953125,
+          "top": 8782.6875
+        },
+        {
+          "id": "footer",
+          "scrollWidth": 1024,
+          "clientWidth": 1024,
+          "width": 1024,
+          "height": 717.421875,
+          "top": 9333.640625
+        }
+      ],
+      "outside": [],
+      "clipped": [],
+      "overlaps": [],
+      "hiddenApproved": [],
+      "textCount": 86,
+      "headerHeight": 80,
+      "errors": []
+    },
+    "1440x900": {
+      "vw": 1440,
+      "docScrollWidth": 1440,
+      "docClientWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "pageHorizontalOverflow": false,
+      "sections": [
+        {
+          "id": "hero",
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "width": 1440,
+          "height": 1614.078125,
+          "top": 0
+        },
+        {
+          "id": "shift",
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "width": 1440,
+          "height": 1124.25,
+          "top": 1614.078125
+        },
+        {
+          "id": "feature-carousel",
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "width": 1440,
+          "height": 2687.28125,
+          "top": 2738.328125
+        },
+        {
+          "id": "product-tabs",
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "width": 1440,
+          "height": 1521.578125,
+          "top": 5425.609375
+        },
+        {
+          "id": "how-it-works",
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "width": 1440,
+          "height": 1220.8125,
+          "top": 6947.1875
+        },
+        {
+          "id": "feature-grid",
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "width": 1440,
+          "height": 1323.796875,
+          "top": 8168
+        },
+        {
+          "id": "faq",
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "width": 1440,
+          "height": 979.59375,
+          "top": 9491.796875
+        },
+        {
+          "id": "next-move",
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "width": 1440,
+          "height": 672.125,
+          "top": 10471.390625
+        },
+        {
+          "id": "footer",
+          "scrollWidth": 1440,
+          "clientWidth": 1440,
+          "width": 1440,
+          "height": 883.203125,
+          "top": 11143.515625
+        }
+      ],
+      "outside": [],
+      "clipped": [],
+      "overlaps": [],
+      "hiddenApproved": [],
+      "textCount": 86,
+      "headerHeight": 80,
+      "errors": []
+    },
+    "1920x1080": {
+      "vw": 1920,
+      "docScrollWidth": 1920,
+      "docClientWidth": 1920,
+      "bodyScrollWidth": 1920,
+      "pageHorizontalOverflow": false,
+      "sections": [
+        {
+          "id": "hero",
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "width": 1920,
+          "height": 1614.109375,
+          "top": 0
+        },
+        {
+          "id": "shift",
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "width": 1920,
+          "height": 1129.4375,
+          "top": 1614.109375
+        },
+        {
+          "id": "feature-carousel",
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "width": 1920,
+          "height": 2724.75,
+          "top": 2743.546875
+        },
+        {
+          "id": "product-tabs",
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "width": 1920,
+          "height": 1533.59375,
+          "top": 5468.296875
+        },
+        {
+          "id": "how-it-works",
+          "scrollWidth": 1600,
+          "clientWidth": 1600,
+          "width": 1600,
+          "height": 1221.578125,
+          "top": 7001.890625
+        },
+        {
+          "id": "feature-grid",
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "width": 1920,
+          "height": 1339.25,
+          "top": 8223.46875
+        },
+        {
+          "id": "faq",
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "width": 1920,
+          "height": 982,
+          "top": 9562.71875
+        },
+        {
+          "id": "next-move",
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "width": 1920,
+          "height": 672.53125,
+          "top": 10544.71875
+        },
+        {
+          "id": "footer",
+          "scrollWidth": 1920,
+          "clientWidth": 1920,
+          "width": 1920,
+          "height": 1063.078125,
+          "top": 11217.25
+        }
+      ],
+      "outside": [],
+      "clipped": [],
+      "overlaps": [],
+      "hiddenApproved": [],
+      "textCount": 86,
+      "headerHeight": 80,
+      "errors": []
+    }
+  },
+  "interactions": {
+    "navigation": {
+      "headerNav": [
+        {
+          "text": "Product",
+          "href": "/#product",
+          "pending": false
+        },
+        {
+          "text": "How it works\n(coming soon)",
+          "href": null,
+          "pending": true
+        },
+        {
+          "text": "Pricing",
+          "href": "/pricing",
+          "pending": false
+        },
+        {
+          "text": "FAQ",
+          "href": "/#faq",
+          "pending": false
+        }
+      ],
+      "headerCta": {
+        "text": "Explore Lunes",
+        "href": "/#product"
+      },
+      "footerLinks": [
+        {
+          "text": "Pricing",
+          "href": "/pricing"
+        },
+        {
+          "text": "Compare plans",
+          "href": "/pricing#comparison"
+        },
+        {
+          "text": "FAQs",
+          "href": "/pricing#pricing-faq"
+        },
+        {
+          "text": "Customer stories",
+          "href": "/pricing#customer-stories"
+        }
+      ],
+      "heroCtas": [
+        {
+          "text": "Explore Lunes",
+          "href": "/#product",
+          "disabled": false
+        },
+        {
+          "text": "See how it works",
+          "href": null,
+          "disabled": true
+        }
+      ],
+      "finalCta": {
+        "text": "Explore Lunes",
+        "href": "/pricing"
+      }
+    },
+    "faqNav": {
+      "hash": "#faq",
+      "faqTop": 89.796875,
+      "scrollY": 9402
+    },
+    "carousel": {
+      "start": {
+        "ready": "true",
+        "pinned": "true",
+        "card": "6",
+        "requested": "1"
+      },
+      "steps": [
+        {
+          "card": "2",
+          "requested": "2",
+          "scrollLeft": 181,
+          "max": 1010,
+          "nextDisabled": false,
+          "lastLeft": 1809,
+          "lastRight": 2169,
+          "railLeft": 0,
+          "railRight": 1440,
+          "lastReachable": false
+        },
+        {
+          "card": "3",
+          "requested": "3",
+          "scrollLeft": 371,
+          "max": 1010,
+          "nextDisabled": false,
+          "lastLeft": 1619,
+          "lastRight": 1979,
+          "railLeft": 0,
+          "railRight": 1440,
+          "lastReachable": false
+        },
+        {
+          "card": "4",
+          "requested": "4",
+          "scrollLeft": 573,
+          "max": 1010,
+          "nextDisabled": false,
+          "lastLeft": 1417,
+          "lastRight": 1777,
+          "railLeft": 0,
+          "railRight": 1440,
+          "lastReachable": false
+        },
+        {
+          "card": "5",
+          "requested": "5",
+          "scrollLeft": 775,
+          "max": 1010,
+          "nextDisabled": false,
+          "lastLeft": 1215,
+          "lastRight": 1575,
+          "railLeft": 0,
+          "railRight": 1440,
+          "lastReachable": false
+        },
+        {
+          "card": "6",
+          "requested": "6",
+          "scrollLeft": 1009,
+          "max": 1010,
+          "nextDisabled": true,
+          "lastLeft": 981,
+          "lastRight": 1341,
+          "railLeft": 0,
+          "railRight": 1440,
+          "lastReachable": true
+        }
+      ],
+      "end": {
+        "card": "6",
+        "requested": "6",
+        "scrollLeft": 1009,
+        "max": 1010,
+        "nextDisabled": true,
+        "prevDisabled": false,
+        "lastFullyVisible": true,
+        "cardCount": 6
+      },
+      "keyboard": {
+        "home": {
+          "card": "2",
+          "requested": "1",
+          "prevDisabled": true
+        },
+        "end": {
+          "card": "5",
+          "requested": "6",
+          "nextDisabled": true
+        }
+      }
+    },
+    "tabs": {
+      "defaultTab": {
+        "selected": 0,
+        "visible": 0,
+        "selectedLabel": "Brand DNA"
+      },
+      "clicks": [
+        {
+          "selectedIndex": 0,
+          "selectedLabel": "Brand DNA",
+          "visiblePanels": [
+            0
+          ],
+          "title": "Give AI something better than a prompt.",
+          "desc": "Build a reviewed foundation around your business, audience, offers, voice, visual style and brand rules.",
+          "tech": "Identity · Audience · Voice · Visual direction",
+          "tabIndex": [
+            0,
+            -1,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selectedIndex": 1,
+          "selectedLabel": "Market Watch",
+          "visiblePanels": [
+            1
+          ],
+          "title": "Notice what changed before deciding what to do.",
+          "desc": "Follow relevant competitor activity, market shifts and emerging opportunities through owner-authorized research.",
+          "tech": "Competitors · Trends · Opportunities · Sources",
+          "tabIndex": [
+            -1,
+            0,
+            -1,
+            -1
+          ]
+        },
+        {
+          "selectedIndex": 2,
+          "selectedLabel": "Campaigns",
+          "visiblePanels": [
+            2
+          ],
+          "title": "Turn an opportunity into something people can see.",
+          "desc": "Shape strategy, messaging and creative work around the brand and the opportunity behind the campaign.",
+          "tech": "Strategy · Messaging · Creative · Review",
+          "tabIndex": [
+            -1,
+            -1,
+            0,
+            -1
+          ]
+        },
+        {
+          "selectedIndex": 3,
+          "selectedLabel": "Performance",
+          "visiblePanels": [
+            3
+          ],
+          "title": "The campaign ends. The learning shouldn’t.",
+          "desc": "Bring observed performance back into reviewed business context, so the next decision has more to work with.",
+          "tech": "Performance · Insights · Reviewed learning",
+          "tabIndex": [
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        }
+      ],
+      "keyboard": {
+        "right": {
+          "selected": 1,
+          "focused": 1
+        },
+        "end": {
+          "selected": 3,
+          "focused": 3
+        },
+        "home": {
+          "selected": 0,
+          "focused": 0
+        }
+      }
+    },
+    "howItWorks": {
+      "default": {
+        "ready": "true",
+        "selected": 0,
+        "visible": [
+          0
+        ],
+        "tablistLabel": "AI Discovery & Marketing journeys",
+        "tabCount": 3,
+        "panelCount": 3
+      },
+      "clicks": [
+        {
+          "selected": 0,
+          "visible": [
+            0
+          ],
+          "name": "What are people asking?",
+          "support": "Start with the questions behind the search.",
+          "panelTitle": "What are people asking?",
+          "panelSupport": "Start with the questions behind the search.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "Discover the questions",
+              "desc": "Identify the topics and real-world questions that matter around your products, services and category."
+            },
+            {
+              "num": "02",
+              "title": "Map the intent",
+              "desc": "See whether people are comparing, researching, deciding or looking for somewhere to buy."
+            },
+            {
+              "num": "03",
+              "title": "Choose what matters",
+              "desc": "Focus attention on the questions that are actually relevant to your brand and audience."
+            }
+          ]
+        },
+        {
+          "selected": 1,
+          "visible": [
+            1
+          ],
+          "name": "Where do you appear?",
+          "support": "See the answer landscape.",
+          "panelTitle": "Where do you appear?",
+          "panelSupport": "See the answer landscape.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "Check visibility",
+              "desc": "Understand whether your brand appears around the questions that matter."
+            },
+            {
+              "num": "02",
+              "title": "See who appears instead",
+              "desc": "Compare the brands, publishers and sources being surfaced around those conversations."
+            },
+            {
+              "num": "03",
+              "title": "Understand the story",
+              "desc": "Look at how the brand is described, where citations come from and where important gaps appear."
+            }
+          ]
+        },
+        {
+          "selected": 2,
+          "visible": [
+            2
+          ],
+          "name": "What can you do about it?",
+          "support": "Turn visibility gaps into marketing direction.",
+          "panelTitle": "What can you do about it?",
+          "panelSupport": "Turn visibility gaps into marketing direction.",
+          "steps": [
+            {
+              "num": "01",
+              "title": "Find the gap",
+              "desc": "Spot topics, sources or questions where your brand has room to become more useful and visible."
+            },
+            {
+              "num": "02",
+              "title": "Shape the response",
+              "desc": "Connect the opportunity to content, website improvements, campaigns or broader marketing activity."
+            },
+            {
+              "num": "03",
+              "title": "Watch what changes",
+              "desc": "Track the landscape over time instead of treating visibility as a one-off audit."
+            }
+          ]
+        }
+      ],
+      "keyboard": {
+        "right": {
+          "selected": 1,
+          "focused": 1
+        },
+        "end": {
+          "selected": 2,
+          "focused": 2
+        },
+        "home": {
+          "selected": 0,
+          "focused": 0
+        }
+      }
+    },
+    "faq": {
+      "default": {
+        "count": 9,
+        "open": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "first": {
+        "open": [
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "firstAnswerHeight": 90.28125
+      },
+      "second": {
+        "open": [
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "keyboard": {
+        "open": [
+          false,
+          false,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "activeIsThird": true
+      },
+      "cycle": [
+        {
+          "index": 0,
+          "open": [
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "answerHeight": 90.28125,
+          "answerText": "Lunes is an AI-assisted marketing intelligence workspace that brings brand context, business knowledge, market research, campaign work and reviewed learning into one connected environment."
+        },
+        {
+          "index": 1,
+          "open": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "answerHeight": 90.28125,
+          "answerText": "Brand DNA is the reviewed foundation Lunes uses to understand how your business should look, sound and communicate—including audience, offers, voice, visual direction and brand rules."
+        },
+        {
+          "index": 2,
+          "open": [
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "answerHeight": 113.375,
+          "answerText": "It is the reusable, reviewed context your business builds over time from relevant documents, feedback, research, performance information and marketing history. It helps future work begin with more context rather than a blank conversation."
+        },
+        {
+          "index": 3,
+          "open": [
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "answerHeight": 90.28125,
+          "answerText": "Market Watch brings relevant competitor activity, market signals and opportunity research into the Lunes workflow so marketing decisions can be considered in the context of what is happening around the brand."
+        },
+        {
+          "index": 4,
+          "open": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "answerHeight": 90.28125,
+          "answerText": "It is the part of Lunes focused on how brands are discovered across traditional search and AI-generated answers. It brings concepts such as SEO, AEO, AIO and GEO into a wider marketing workflow."
+        },
+        {
+          "index": 5,
+          "open": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false
+          ],
+          "answerHeight": 113.375,
+          "answerText": "They are emerging disciplines around making information understandable and discoverable in answer engines and AI-driven search experiences. Lunes treats them as part of marketing visibility rather than expecting every business owner to become a search specialist."
+        },
+        {
+          "index": 6,
+          "open": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false
+          ],
+          "answerHeight": 90.28125,
+          "answerText": "Yes. The Lunes model supports agency work across multiple client brands, with each brand maintaining its own context while agency teams work from a shared workspace."
+        },
+        {
+          "index": 7,
+          "open": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false
+          ],
+          "answerHeight": 67.1875,
+          "answerText": "No. Marketing work is prepared for human review. Publication and spending require explicit approval before execution."
+        },
+        {
+          "index": 8,
+          "open": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "answerHeight": 90.28125,
+          "answerText": "A general assistant starts primarily from the context you give it in that interaction. Lunes is structured around reviewed brand context, reusable business knowledge and a connected marketing workflow."
+        }
+      ]
+    },
+    "motion": {
+      "before": {
+        "motion": null,
+        "paused": null,
+        "hasFooterMotion": true
+      },
+      "after": {
+        "motion": null,
+        "paused": "true",
+        "pressed": "true"
+      },
+      "restored": {
+        "motion": null,
+        "paused": null,
+        "pressed": "false"
+      }
+    },
+    "mobileNav": {
+      "open": {
+        "expanded": "true",
+        "open": "true",
+        "visibleLinks": [
+          "Product",
+          "How it works\n(coming soon)",
+          "Pricing",
+          "FAQ"
+        ]
+      },
+      "closed": {
+        "expanded": "false",
+        "open": null,
+        "panelHidden": true
+      }
+    },
+    "mobileCarousel": {
+      "card": "6",
+      "requested": "6",
+      "scrollLeft": 1582,
+      "max": 1582,
+      "lastFullyVisible": true,
+      "nextDisabled": true
+    },
+    "mobile": {
+      "tab": {
+        "selected": 1,
+        "label": "Market Watch"
+      },
+      "journey": {
+        "selected": 2,
+        "visible": [
+          2
+        ]
+      },
+      "faq": {
+        "open": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          false,
+          false,
+          false
+        ],
+        "answerHeight": 156.5625
+      }
+    }
+  },
+  "reducedMotion": {
+    "state": {
+      "reduce": true,
+      "dataMotion": null,
+      "galleryPinnedClass": false,
+      "galleryTrackHeight": 529,
+      "galleryStagePosition": "relative",
+      "railScrollable": true,
+      "tabTransition": "0s / none",
+      "faqTransition": "0s / none",
+      "heroCanvasVisible": "false",
+      "pageOverflow": false,
+      "howMode": "reduced",
+      "heroMotionState": "static"
+    },
+    "interactions": {
+      "tabSelected": 2,
+      "howSelected": 1,
+      "faqOpen": true
+    },
+    "errors": []
+  },
+  "consoleErrors": [],
+  "passed": true,
+  "summary": {
+    "totalChecks": 277,
+    "failedChecks": 0
+  }
+}

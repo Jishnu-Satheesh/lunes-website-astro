@@ -1,0 +1,11 @@
+{
+  "taskOwnedRemainingProcessesTerminated": [],
+  "openTaskPorts": [],
+  "portsChecked": [
+    4173,
+    9473
+  ],
+  "previewStopLog": "shutdown-preview.log",
+  "unrelatedProcessesTerminated": false,
+  "stopped": true
+}

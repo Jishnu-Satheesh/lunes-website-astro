@@ -1,0 +1,25 @@
+$ astro build
+19:05:45 [types] Generated 123ms
+19:05:45 [build] output: "static"
+19:05:45 [build] mode: "static"
+19:05:45 [build] directory: /home/matrix/Documents/lunes-website/dist/
+19:05:45 [build] Collecting build info...
+19:05:45 [build] ✓ Completed in 182ms.
+19:05:45 [build] Building static entrypoints...
+19:05:46 [vite] ✓ built in 845ms
+19:05:46 [WARN] [vite] [plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+19:05:46 [vite] ✓ built in 428ms
+19:05:46 [build] Rearranging server assets...
+
+ generating static routes 
+19:05:46   ├─ /pricing/index.html (+28ms) 
+19:05:46   ├─ /index.html (+16ms) 
+19:05:46 ✓ Completed in 64ms.
+
+19:05:46 [build] ✓ Completed in 1.43s.
+19:05:46 [build] 2 page(s) built in 1.62s
+19:05:46 [build] Complete!

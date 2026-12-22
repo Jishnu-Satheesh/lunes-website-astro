@@ -1,0 +1,53 @@
+{
+  "cards": [
+    {
+      "title": "Your brand",
+      "titleLines": 1,
+      "titleTop": 2427.7,
+      "descTop": 2475.61,
+      "cardWidth": 298,
+      "cardHeight": 173.16,
+      "h3Width": 252,
+      "padding": "30px 22px 28px"
+    },
+    {
+      "title": "Your market",
+      "titleLines": 1,
+      "titleTop": 2427.7,
+      "descTop": 2475.61,
+      "cardWidth": 298,
+      "cardHeight": 173.16,
+      "h3Width": 252,
+      "padding": "30px 22px 28px"
+    },
+    {
+      "title": "Your discovery",
+      "titleLines": 1,
+      "titleTop": 2427.7,
+      "descTop": 2475.61,
+      "cardWidth": 298,
+      "cardHeight": 173.16,
+      "h3Width": 252,
+      "padding": "30px 22px 28px"
+    },
+    {
+      "title": "Your campaigns",
+      "titleLines": 1,
+      "titleTop": 2427.7,
+      "descTop": 2475.61,
+      "cardWidth": 298,
+      "cardHeight": 173.16,
+      "h3Width": 252,
+      "padding": "30px 22px 28px"
+    }
+  ],
+  "heading": {
+    "text": "Your business knows things.\nYour AI should remember them.",
+    "width": 820.69,
+    "headingHeight": 208.03,
+    "headWidth": 1240,
+    "introTop": 3006.14,
+    "introRight": 1339.98
+  },
+  "closing": null
+}

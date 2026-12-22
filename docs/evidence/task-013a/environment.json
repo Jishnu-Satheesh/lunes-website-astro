@@ -1,0 +1,8 @@
+{
+  "os": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "node": "v26.13.0",
+  "pnpm": "12.18.0",
+  "chrome": "Google Chrome 159.0.8154.107 ",
+  "cpu": "Architecture:                            x86_64\nCPU op-mode(s):                          32-bit, 64-bit\nAddress sizes:                           39 bits physical, 48 bits virtual\nByte Order:                              Little Endian\nCPU(s):                                  4\nOn-line CPU(s) list:                     0-3\nVendor ID:                               GenuineIntel\nModel name:                              Intel(R) Core(TM) i3-7020U CPU @ 2.30GHz\nCPU family:                              6\nModel:                                   142\nThread(s) per core:                      2\nCore(s) per socket:                      2\nSocket(s):                               1\nStepping:                                9\nCPU(s) scaling MHz:                      100%\nCPU max MHz:                             2300.0000\nCPU min MHz:                             400.0000\nBogoMIPS:                                4599.93",
+  "tools": "Existing Node/CDP, TypeScript, Python Pillow, ffmpeg/ffprobe. No installation. Firefox 155.0.1 available after initial snap launcher warnings; limited screenshot smoke attempted. Safari unavailable on Linux."
+}

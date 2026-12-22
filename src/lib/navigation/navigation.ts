@@ -16,13 +16,6 @@ export const HOME_HREF = '/';
 
 export const PRIMARY_NAVIGATION: readonly NavigationItem[] = [
   { label: 'Product', state: 'available', href: '/#product' },
-  {
-    label: 'How it works',
-    state: 'pending',
-    href: null,
-    plannedHref: '/#workflow',
-    note: 'Inactive until the workflow section exists.',
-  },
   { label: 'Pricing', state: 'available', href: '/pricing' },
   { label: 'FAQ', state: 'available', href: '/#faq' },
 ];

@@ -1,0 +1,62 @@
+{
+  "entrypoints": {
+    "index.html": [
+      "_astro/Hero.astro_astro_type_script_index_0_lang.DAvQrDgk.js",
+      "_astro/TheShift.astro_astro_type_script_index_0_lang.B903Zg6i.js",
+      "_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.CkQ2KGPO.js",
+      "_astro/ProductTabs.astro_astro_type_script_index_0_lang.BCOVE2Y_.js",
+      "_astro/HowItWorks.astro_astro_type_script_index_0_lang.Bwy3YBPw.js",
+      "_astro/FeatureGrid.astro_astro_type_script_index_0_lang.CUUtUCZi.js",
+      "_astro/HomepageFaq.astro_astro_type_script_index_0_lang.UQnbGRC_.js",
+      "_astro/FinalCta.astro_astro_type_script_index_0_lang.CAkOy0F_.js",
+      "_astro/SiteFooter.astro_astro_type_script_index_0_lang.mjKCWgFH.js"
+    ],
+    "pricing/index.html": [
+      "_astro/SiteFooter.astro_astro_type_script_index_0_lang.mjKCWgFH.js",
+      "_astro/pricing.astro_astro_type_script_index_0_lang.CD1-zcRH.js"
+    ]
+  },
+  "graphs": {
+    "index.html": [
+      "_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.CkQ2KGPO.js",
+      "_astro/FeatureGrid.astro_astro_type_script_index_0_lang.CUUtUCZi.js",
+      "_astro/FinalCta.astro_astro_type_script_index_0_lang.CAkOy0F_.js",
+      "_astro/Hero.astro_astro_type_script_index_0_lang.DAvQrDgk.js",
+      "_astro/HomepageFaq.astro_astro_type_script_index_0_lang.UQnbGRC_.js",
+      "_astro/HowItWorks.astro_astro_type_script_index_0_lang.Bwy3YBPw.js",
+      "_astro/ProductTabs.astro_astro_type_script_index_0_lang.BCOVE2Y_.js",
+      "_astro/SiteFooter.astro_astro_type_script_index_0_lang.mjKCWgFH.js",
+      "_astro/TheShift.astro_astro_type_script_index_0_lang.B903Zg6i.js",
+      "_astro/ember-grid.B8lqBSAm.js",
+      "_astro/faq-adapter.B-WdacHC.js",
+      "_astro/feature-grid-adapter.CgKwsTwa.js",
+      "_astro/hero-motion.Axx__h5N.js",
+      "_astro/living-signal.BF0PbqQP.js",
+      "_astro/preload-helper.C_TS3VOc.js"
+    ],
+    "pricing/index.html": [
+      "_astro/SiteFooter.astro_astro_type_script_index_0_lang.mjKCWgFH.js",
+      "_astro/preload-helper.C_TS3VOc.js",
+      "_astro/pricing.astro_astro_type_script_index_0_lang.CD1-zcRH.js"
+    ]
+  },
+  "fieldChunks": [
+    "_astro/living-signal.BF0PbqQP.js"
+  ],
+  "fieldOnlyHomepage": true,
+  "obsolete": {},
+  "leaks": [],
+  "htmlChecks": {
+    "index.html": {
+      "privateNoindex": true,
+      "noPublicDebug": true,
+      "noDataUriMascot": true
+    },
+    "pricing/index.html": {
+      "privateNoindex": true,
+      "noPublicDebug": true,
+      "noDataUriMascot": true
+    }
+  },
+  "note": "Static + quoted lazy JS imports traversed recursively; original mascot/Three runtime remains on existing routes. Gzip sizes are estimates, actual transfer sizes recorded separately from Resource Timing."
+}

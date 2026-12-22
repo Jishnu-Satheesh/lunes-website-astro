@@ -1,0 +1,199 @@
+{
+  "checks": [
+    {
+      "name": "Hero baseline hero retained",
+      "pass": true,
+      "detail": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 1614.078125,
+        "top": 0,
+        "bottom": 1614.078125
+      }
+    },
+    {
+      "name": "Hero baseline copy retained",
+      "pass": true,
+      "detail": {
+        "x": 340,
+        "y": 191.984375,
+        "width": 760,
+        "height": 455.109375,
+        "top": 191.984375,
+        "bottom": 647.09375
+      }
+    },
+    {
+      "name": "Hero baseline preview retained",
+      "pass": true,
+      "detail": {
+        "x": 100,
+        "y": 743.078125,
+        "width": 1240,
+        "height": 775,
+        "top": 743.078125,
+        "bottom": 1518.078125
+      }
+    },
+    {
+      "name": "Hero baseline mascot retained",
+      "pass": true,
+      "detail": {
+        "x": 1200,
+        "y": 663.09375,
+        "width": 110,
+        "height": 107.59375,
+        "top": 663.09375,
+        "bottom": 770.6875
+      }
+    },
+    {
+      "name": "Hero baseline heroText retained",
+      "pass": true,
+      "detail": "BRAND DNA · BUSINESS INTELLIGENCE · AI MARKETING\nMake them\nlook.\n\nLunes brings your brand, business knowledge, market signals and AI-powered marketing into one place, so every move starts with more context.\n\nExplore Lunes\nSee how it works"
+    },
+    {
+      "name": "Hero baseline links retained",
+      "pass": true,
+      "detail": [
+        [
+          "Explore Lunes",
+          "/#product"
+        ]
+      ]
+    },
+    {
+      "name": "Hero usable Canvas2D backend",
+      "pass": true,
+      "detail": {
+        "hero": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 1614.078125,
+          "top": 0,
+          "bottom": 1614.078125
+        },
+        "copy": {
+          "x": 340,
+          "y": 191.984375,
+          "width": 760,
+          "height": 455.109375,
+          "top": 191.984375,
+          "bottom": 647.09375
+        },
+        "preview": {
+          "x": 100,
+          "y": 743.078125,
+          "width": 1240,
+          "height": 775,
+          "top": 743.078125,
+          "bottom": 1518.078125
+        },
+        "mascot": {
+          "x": 1200,
+          "y": 663.09375,
+          "width": 110,
+          "height": 107.59375,
+          "top": 663.09375,
+          "bottom": 770.6875
+        },
+        "heroText": "BRAND DNA · BUSINESS INTELLIGENCE · AI MARKETING\nMake them\nlook.\n\nLunes brings your brand, business knowledge, market signals and AI-powered marketing into one place, so every move starts with more context.\n\nExplore Lunes\nSee how it works",
+        "links": [
+          [
+            "Explore Lunes",
+            "/#product"
+          ]
+        ],
+        "backend": "canvas2d"
+      }
+    },
+    {
+      "name": "One persistent runtime and canvas",
+      "pass": true
+    },
+    {
+      "name": "Decorative raw pointer follows existing coordinator",
+      "pass": true
+    },
+    {
+      "name": "Existing suppression .hero-copy h1",
+      "pass": true
+    },
+    {
+      "name": "Existing suppression .hero-cta-primary",
+      "pass": true
+    },
+    {
+      "name": "Existing suppression [data-hero-preview]",
+      "pass": true
+    },
+    {
+      "name": "Existing suppression [data-hero-mascot-hop]",
+      "pass": true
+    },
+    {
+      "name": "One pointer press pulse",
+      "pass": true
+    },
+    {
+      "name": "Pause mid-hop freezes shared interaction clock",
+      "pass": true
+    },
+    {
+      "name": "Authored keyboard hop lands once; airborne clicks never queue",
+      "pass": true,
+      "detail": [
+        {
+          "x": 50,
+          "y": 300,
+          "strength": 1,
+          "source": "pointer",
+          "bornAt": 2.8332999999999986
+        },
+        {
+          "x": 1255,
+          "y": 770.6991183223823,
+          "strength": 0.35,
+          "source": "mascot",
+          "bornAt": 5.733145999999989
+        }
+      ]
+    },
+    {
+      "name": "Mascot activation adds no background pointer pulse",
+      "pass": true
+    },
+    {
+      "name": "Quiet static field retains original deliberate mascot control",
+      "pass": true
+    },
+    {
+      "name": "Theme redraw retains canvas while paused",
+      "pass": true
+    },
+    {
+      "name": "No browser exceptions",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "pulses": [
+    {
+      "x": 50,
+      "y": 300,
+      "strength": 1,
+      "source": "pointer",
+      "bornAt": 2.8332999999999986
+    },
+    {
+      "x": 1255,
+      "y": 770.6991183223823,
+      "strength": 0.35,
+      "source": "mascot",
+      "bornAt": 5.733145999999989
+    }
+  ]
+}

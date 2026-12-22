@@ -1,5 +1,5 @@
 ---
-import Button from '../ui/Button.astro';
+import ExploreButton from '../ui/ExploreButton.astro';
 import {
   DESKTOP_NAV_QUERY,
   EXPLORE_CTA,
@@ -40,7 +40,7 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
     </nav>
 
     <div class="header-actions">
-      <Button variant="primary" href={EXPLORE_CTA.href} class="header-cta">{EXPLORE_CTA.label}</Button>
+      <ExploreButton href={EXPLORE_CTA.href} class="header-cta">{EXPLORE_CTA.label}</ExploreButton>
       <button
         type="button"
         class="menu-toggle"
@@ -72,7 +72,7 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
           ))}
         </ul>
       </nav>
-      <Button variant="primary" href={EXPLORE_CTA.href} class="mobile-cta">{EXPLORE_CTA.label}</Button>
+      <ExploreButton href={EXPLORE_CTA.href} class="mobile-cta">{EXPLORE_CTA.label}</ExploreButton>
     </div>
   </header>
 </div>
@@ -185,7 +185,8 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
   }
 
   .nav-link {
-    &[aria-current='page'] { color: var(--brand); font-weight: 650; }
+    &[aria-current='page'],
+    &[aria-current='location'] { color: var(--brand); font-weight: 650; }
     display: inline-flex;
     align-items: center;
     min-height: 44px;
@@ -212,17 +213,20 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
     gap: 8px;
   }
 
-  .site-header :global(.header-cta.button) {
+  .site-header :global(.header-cta.explore-button) {
     min-height: 44px;
-    padding: 5px 12px 5px 20px;
-    gap: 12px;
-    font-size: 15px;
-    white-space: nowrap;
+    padding: 5px 8px 5px 18px;
+    gap: 10px;
   }
 
-  .site-header.is-floating :global(.header-cta.button) {
-    padding-left: 13px;
-    gap: 6px;
+  .site-header :global(.header-cta .cta-arrow) {
+    width: 28px;
+    height: 28px;
+  }
+
+  .site-header :global(.header-cta .cta-arrow svg) {
+    width: 16px;
+    height: 16px;
   }
 
   .menu-toggle {
@@ -249,7 +253,8 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
   }
 
   .mobile-link {
-    &[aria-current='page'] { color: var(--brand); font-weight: 650; }
+    &[aria-current='page'],
+    &[aria-current='location'] { color: var(--brand); font-weight: 650; }
     display: flex;
     align-items: center;
     min-height: 48px;
@@ -264,7 +269,7 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
     }
   }
 
-  .site-header :global(.mobile-cta.button) {
+  .site-header :global(.mobile-cta.explore-button) {
     display: flex;
     width: 100%;
     justify-content: center;
@@ -298,7 +303,7 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
     }
 
     .site-nav,
-    .site-header :global(.header-cta.button) {
+    .site-header :global(.header-cta.explore-button) {
       display: none;
     }
 
@@ -349,6 +354,91 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
 
 <script>
   import { DESKTOP_NAV_QUERY, SCROLL_ENTER, SCROLL_EXIT } from '../../lib/navigation/navigation';
+
+  interface SectionSpyTarget {
+    id: string;
+    element: HTMLElement;
+    links: HTMLAnchorElement[];
+  }
+
+  function initSectionSpy(header: HTMLElement) {
+    const pagePath = window.location.pathname.replace(/\/$/, '') || '/';
+    const targets = new Map<string, SectionSpyTarget>();
+
+    for (const link of header.querySelectorAll<HTMLAnchorElement>(
+      '.nav-link[href*="#"], .mobile-link[href*="#"]',
+    )) {
+      const url = new URL(link.href, window.location.href);
+      const linkPath = url.pathname.replace(/\/$/, '') || '/';
+      if (url.origin !== window.location.origin || linkPath !== pagePath || url.hash.length < 2) continue;
+
+      const id = decodeURIComponent(url.hash.slice(1));
+      const element = document.getElementById(id);
+      if (!element) continue;
+
+      const target = targets.get(id);
+      if (target) {
+        target.links.push(link);
+      } else {
+        targets.set(id, { id, element, links: [link] });
+      }
+      link.dataset.navSection = id;
+    }
+
+    if (targets.size === 0) return;
+
+    const ordered = Array.from(targets.values()).sort((a, b) =>
+      a.element.compareDocumentPosition(b.element) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1,
+    );
+    let activeId: string | null = null;
+
+    function setActive(id: string | null) {
+      if (id === activeId) return;
+      activeId = id;
+      for (const target of ordered) {
+        for (const link of target.links) {
+          if (target.id === id) link.setAttribute('aria-current', 'location');
+          else link.removeAttribute('aria-current');
+        }
+      }
+    }
+
+    function update() {
+      // Use the header edge as the reference line, but keep a comfortable
+      // reading position on short viewports.
+      const line = Math.max(header.getBoundingClientRect().bottom + 24, window.innerHeight * 0.35);
+      let next: string | null = null;
+      for (const target of ordered) {
+        const rect = target.element.getBoundingClientRect();
+        if (rect.top <= line && rect.bottom > line) next = target.id;
+      }
+      setActive(next);
+    }
+
+    let scheduled = false;
+    function schedule() {
+      if (scheduled) return;
+      scheduled = true;
+      requestAnimationFrame(() => {
+        scheduled = false;
+        update();
+      });
+    }
+
+    header.addEventListener('click', (event) => {
+      const eventTarget = event.target;
+      if (!(eventTarget instanceof Element)) return;
+      const link = eventTarget.closest<HTMLAnchorElement>('a[data-nav-section]');
+      if (!link || !header.contains(link)) return;
+      setActive(link.dataset.navSection ?? null);
+      schedule();
+    });
+
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule, { passive: true });
+    window.addEventListener('pageshow', schedule);
+    update();
+  }
 
   function initHeader(header: HTMLElement) {
     const enter = Number(header.dataset.scrollEnter ?? SCROLL_ENTER);
@@ -424,5 +514,8 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
   }
 
   const header = document.querySelector<HTMLElement>('[data-site-header]');
-  if (header) initHeader(header);
+  if (header) {
+    initHeader(header);
+    initSectionSpy(header);
+  }
 </script>

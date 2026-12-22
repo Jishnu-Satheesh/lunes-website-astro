@@ -1,0 +1,187 @@
+[
+  {
+    "path": "dist/favicon.ico",
+    "raw": 655,
+    "gzipEstimate": 678
+  },
+  {
+    "path": "dist/index.html",
+    "raw": 74987,
+    "gzipEstimate": 12279
+  },
+  {
+    "path": "dist/favicon.svg",
+    "raw": 749,
+    "gzipEstimate": 454
+  },
+  {
+    "path": "dist/mascot/lunes-mascot-v1.glb",
+    "raw": 1343720,
+    "gzipEstimate": 796345
+  },
+  {
+    "path": "dist/mascot/lunes-rig-v1.json",
+    "raw": 5838,
+    "gzipEstimate": 2053
+  },
+  {
+    "path": "dist/mascot/lunes-fallback-256.png",
+    "raw": 34771,
+    "gzipEstimate": 34511
+  },
+  {
+    "path": "dist/mascot/lunes-clips-v1.json",
+    "raw": 629759,
+    "gzipEstimate": 99554
+  },
+  {
+    "path": "dist/mascot/lunes-fallback-512.png",
+    "raw": 124141,
+    "gzipEstimate": 122780
+  },
+  {
+    "path": "dist/fonts/museomoderno-latin.woff2",
+    "raw": 30700,
+    "gzipEstimate": 30728
+  },
+  {
+    "path": "dist/fonts/museomoderno-OFL.txt",
+    "raw": 4398,
+    "gzipEstimate": 1964
+  },
+  {
+    "path": "dist/fonts/tasaorbiter-latin-ext.woff2",
+    "raw": 14912,
+    "gzipEstimate": 14935
+  },
+  {
+    "path": "dist/fonts/museomoderno-latin-ext.woff2",
+    "raw": 24120,
+    "gzipEstimate": 24148
+  },
+  {
+    "path": "dist/fonts/tasaorbiter-OFL.txt",
+    "raw": 4424,
+    "gzipEstimate": 1967
+  },
+  {
+    "path": "dist/fonts/tasaorbiter-latin.woff2",
+    "raw": 31324,
+    "gzipEstimate": 31352
+  },
+  {
+    "path": "dist/fonts/museomoderno-vietnamese.woff2",
+    "raw": 7816,
+    "gzipEstimate": 7839
+  },
+  {
+    "path": "dist/_astro/ProductTabs.astro_astro_type_script_index_0_lang.Cv9xwlDo.js",
+    "raw": 8628,
+    "gzipEstimate": 3088
+  },
+  {
+    "path": "dist/_astro/pricing.D2-mhwAC.css",
+    "raw": 10744,
+    "gzipEstimate": 2877
+  },
+  {
+    "path": "dist/_astro/feature-grid-adapter.CgKwsTwa.js",
+    "raw": 6293,
+    "gzipEstimate": 2220
+  },
+  {
+    "path": "dist/_astro/runtime.DsngYzVk.js",
+    "raw": 668735,
+    "gzipEstimate": 166562
+  },
+  {
+    "path": "dist/_astro/HowItWorks.astro_astro_type_script_index_0_lang.CkKj4GpA.js",
+    "raw": 21803,
+    "gzipEstimate": 6915
+  },
+  {
+    "path": "dist/_astro/final-cta-adapter.CsZOOkYD.js",
+    "raw": 2641,
+    "gzipEstimate": 1199
+  },
+  {
+    "path": "dist/_astro/Hero.astro_astro_type_script_index_0_lang.DqUubPyJ.js",
+    "raw": 146,
+    "gzipEstimate": 149
+  },
+  {
+    "path": "dist/_astro/FinalCta.astro_astro_type_script_index_0_lang.bTHvy_TX.js",
+    "raw": 2546,
+    "gzipEstimate": 1184
+  },
+  {
+    "path": "dist/_astro/ember-grid.B8lqBSAm.js",
+    "raw": 3766,
+    "gzipEstimate": 1488
+  },
+  {
+    "path": "dist/_astro/copper-eclipse-grain.Dgk6MFRU.png",
+    "raw": 64048,
+    "gzipEstimate": 58145
+  },
+  {
+    "path": "dist/_astro/preload-helper.C_TS3VOc.js",
+    "raw": 1863,
+    "gzipEstimate": 941
+  },
+  {
+    "path": "dist/_astro/hero-motion.eOLpbI-f.js",
+    "raw": 86222,
+    "gzipEstimate": 25628
+  },
+  {
+    "path": "dist/_astro/HomepageFaq.astro_astro_type_script_index_0_lang.UQnbGRC_.js",
+    "raw": 2854,
+    "gzipEstimate": 1323
+  },
+  {
+    "path": "dist/_astro/FeatureGrid.astro_astro_type_script_index_0_lang.CUUtUCZi.js",
+    "raw": 301,
+    "gzipEstimate": 237
+  },
+  {
+    "path": "dist/_astro/SiteFooter.astro_astro_type_script_index_0_lang.mjKCWgFH.js",
+    "raw": 7283,
+    "gzipEstimate": 2724
+  },
+  {
+    "path": "dist/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.CHjgBJDc.js",
+    "raw": 13395,
+    "gzipEstimate": 5338
+  },
+  {
+    "path": "dist/_astro/TheShift.astro_astro_type_script_index_0_lang.B903Zg6i.js",
+    "raw": 1748,
+    "gzipEstimate": 895
+  },
+  {
+    "path": "dist/_astro/index.DieKsUXf.css",
+    "raw": 63510,
+    "gzipEstimate": 10922
+  },
+  {
+    "path": "dist/_astro/pricing.astro_astro_type_script_index_0_lang.CD1-zcRH.js",
+    "raw": 5191,
+    "gzipEstimate": 2039
+  },
+  {
+    "path": "dist/_astro/SiteFooter.Do5OO1Nl.css",
+    "raw": 21267,
+    "gzipEstimate": 5348
+  },
+  {
+    "path": "dist/_astro/faq-adapter.B-WdacHC.js",
+    "raw": 2787,
+    "gzipEstimate": 1272
+  },
+  {
+    "path": "dist/pricing/index.html",
+    "raw": 24208,
+    "gzipEstimate": 6228
+  }
+]

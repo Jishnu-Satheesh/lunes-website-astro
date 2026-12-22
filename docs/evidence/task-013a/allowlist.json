@@ -1,0 +1,16 @@
+{
+  "production": [
+    "src/components/sections/Hero.astro",
+    "src/components/sections/FinalCta.astro",
+    "src/lib/motion/hero-motion.ts",
+    "src/lib/motion/living-signal.ts",
+    "src/lib/motion/living-signal-hero.ts",
+    "src/lib/motion/living-signal-cta.ts"
+  ],
+  "evidence": [
+    "docs/task-013a/",
+    "docs/evidence/task-013a/"
+  ],
+  "rationale": "Shared field with thin coordinator/CTA adapters; only material and CTA markup/styles change. All existing dirty edits included in baseline. No shared coordinator correction planned.",
+  "referenceManifest": "No package SHA256SUMS.txt supplied; all individual supplied HTML/PNG/JSON hashes pinned in reference.sha256."
+}

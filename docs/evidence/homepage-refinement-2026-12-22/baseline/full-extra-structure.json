@@ -1,0 +1,27 @@
+{
+  "url": "http://127.0.0.1:4322/",
+  "capturedAt": "2026-12-22T08:09:39.977Z",
+  "viewports": {
+    "375": {
+      "width": 375,
+      "height": 812,
+      "documentHeight": 11760,
+      "documentWidth": 375,
+      "errors": []
+    },
+    "1024": {
+      "width": 1024,
+      "height": 768,
+      "documentHeight": 9426,
+      "documentWidth": 1024,
+      "errors": []
+    },
+    "1920": {
+      "width": 1920,
+      "height": 1080,
+      "documentHeight": 11345,
+      "documentWidth": 1920,
+      "errors": []
+    }
+  }
+}

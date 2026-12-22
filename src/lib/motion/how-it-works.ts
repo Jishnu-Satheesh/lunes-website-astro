@@ -30,7 +30,7 @@ import {
   type PlaybackPosition,
 } from './how-it-works-clock';
 
-const TABLIST_LABEL = 'Marketing journeys';
+const TABLIST_LABEL = 'AI Discovery & Marketing journeys';
 const FINE_POINTER_QUERY = '(hover: hover) and (pointer: fine)';
 const MOBILE_QUERY = '(max-width: 640px)';
 const LAYOUT_QUERY = '(max-width: 1000px)';

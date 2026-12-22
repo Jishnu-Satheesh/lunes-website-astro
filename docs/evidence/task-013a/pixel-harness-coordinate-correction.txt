@@ -1,0 +1,1 @@
+Initial comparator incorrectly included viewport-relative y for Hero measured while scrolled to footer. Approved mobile CTA height moves the document footer by 24.25px and thus changes scrollY; Hero document-space geometry was identical. Compare x/width/height/document top/bottom; footer compares local origin and dimensions, never absolute document y. No implementation change.

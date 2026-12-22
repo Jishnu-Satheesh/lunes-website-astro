@@ -1,0 +1,724 @@
+{
+  "checks": [
+    {
+      "name": "Persisted pause: zero recurring field draws",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 1,
+            "cta": 0
+          },
+          "heroReady": "true",
+          "fields": 1,
+          "runtimes": 0,
+          "mascotCanvases": 0,
+          "phase": "hero",
+          "heroState": "paused"
+        },
+        "b": {
+          "draws": {
+            "hero": 1,
+            "cta": 0
+          },
+          "heroReady": "true",
+          "fields": 1,
+          "runtimes": 0,
+          "mascotCanvases": 0,
+          "phase": "hero",
+          "heroState": "paused"
+        }
+      }
+    },
+    {
+      "name": "CTA does not initialize at page start",
+      "pass": true,
+      "detail": {
+        "draws": {
+          "hero": 1,
+          "cta": 0
+        },
+        "heroReady": "true",
+        "fields": 1,
+        "runtimes": 0,
+        "mascotCanvases": 0,
+        "phase": "hero",
+        "heroState": "paused"
+      }
+    },
+    {
+      "name": "Persisted pause does not load mascot runtime",
+      "pass": true,
+      "detail": {
+        "draws": {
+          "hero": 1,
+          "cta": 0
+        },
+        "heroReady": "true",
+        "fields": 1,
+        "runtimes": 0,
+        "mascotCanvases": 0,
+        "phase": "hero",
+        "heroState": "paused"
+      }
+    },
+    {
+      "name": "Hero animates while CTA remains lazy",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 15,
+            "cta": 0
+          },
+          "heroReady": "true",
+          "fields": 1,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "hero",
+          "heroState": "canvas2d"
+        },
+        "b": {
+          "draws": {
+            "hero": 23,
+            "cta": 0
+          },
+          "heroReady": "true",
+          "fields": 1,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "hero",
+          "heroState": "canvas2d"
+        }
+      }
+    },
+    {
+      "name": "CTA animates while Hero draws stop",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 24,
+            "cta": 2
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "cta-idle",
+          "heroState": "canvas2d"
+        },
+        "b": {
+          "draws": {
+            "hero": 24,
+            "cta": 6
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "cta-idle",
+          "heroState": "canvas2d"
+        }
+      }
+    },
+    {
+      "name": "Global pause freezes both fields",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 24,
+            "cta": 6
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "cta-idle",
+          "heroState": "paused"
+        },
+        "b": {
+          "draws": {
+            "hero": 24,
+            "cta": 6
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "cta-idle",
+          "heroState": "paused"
+        }
+      }
+    },
+    {
+      "name": "Theme redraw while paused has no recurring draws",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 24,
+            "cta": 6
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "cta-idle",
+          "heroState": "paused"
+        },
+        "b": {
+          "draws": {
+            "hero": 24,
+            "cta": 6
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "cta-idle",
+          "heroState": "paused"
+        }
+      }
+    },
+    {
+      "name": "Resize while paused redraws one frozen frame",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 24,
+            "cta": 7
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "cta-idle",
+          "heroState": "paused"
+        },
+        "b": {
+          "draws": {
+            "hero": 24,
+            "cta": 7
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "cta-idle",
+          "heroState": "paused"
+        }
+      }
+    },
+    {
+      "name": "quiet has zero recurring field draws",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 24,
+            "cta": 8
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "cta-idle",
+          "heroState": "static"
+        },
+        "b": {
+          "draws": {
+            "hero": 24,
+            "cta": 8
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "cta-idle",
+          "heroState": "static"
+        }
+      }
+    },
+    {
+      "name": "off has zero recurring field draws",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 24,
+            "cta": 8
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 0,
+          "mascotCanvases": 0,
+          "phase": "hero",
+          "heroState": "static"
+        },
+        "b": {
+          "draws": {
+            "hero": 24,
+            "cta": 8
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 0,
+          "mascotCanvases": 0,
+          "phase": "hero",
+          "heroState": "static"
+        }
+      }
+    },
+    {
+      "name": "Live reduced-motion switch stops both fields",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 24,
+            "cta": 11
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 0,
+          "mascotCanvases": 0,
+          "phase": "hero",
+          "heroState": "static"
+        },
+        "b": {
+          "draws": {
+            "hero": 24,
+            "cta": 11
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 0,
+          "mascotCanvases": 0,
+          "phase": "hero",
+          "heroState": "static"
+        }
+      }
+    },
+    {
+      "name": "Actual background tab reports hidden",
+      "pass": true
+    },
+    {
+      "name": "Actual background tab has zero recurring field draws",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 24,
+            "cta": 11
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 0,
+          "mascotCanvases": 0,
+          "phase": "hero",
+          "heroState": "static"
+        },
+        "b": {
+          "draws": {
+            "hero": 24,
+            "cta": 11
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 0,
+          "mascotCanvases": 0,
+          "phase": "hero",
+          "heroState": "static"
+        }
+      }
+    },
+    {
+      "name": "Hidden document event stops both fields (instrumented visibility)",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 24,
+            "cta": 12
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 0,
+          "mascotCanvases": 0,
+          "phase": "hero",
+          "heroState": "canvas2d"
+        },
+        "b": {
+          "draws": {
+            "hero": 24,
+            "cta": 12
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 0,
+          "mascotCanvases": 0,
+          "phase": "hero",
+          "heroState": "canvas2d"
+        }
+      }
+    },
+    {
+      "name": "Offscreen fields stop",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 24,
+            "cta": 18
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "faq-idle",
+          "heroState": "canvas2d"
+        },
+        "b": {
+          "draws": {
+            "hero": 24,
+            "cta": 18
+          },
+          "heroReady": "true",
+          "ctaReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "faq-idle",
+          "heroState": "canvas2d"
+        }
+      }
+    },
+    {
+      "name": "Pagehide disposes all field callbacks",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 24,
+            "cta": 18
+          },
+          "fields": 0,
+          "runtimes": 0,
+          "mascotCanvases": 0,
+          "phase": "hero",
+          "heroState": "disposed"
+        },
+        "b": {
+          "draws": {
+            "hero": 24,
+            "cta": 18
+          },
+          "fields": 0,
+          "runtimes": 0,
+          "mascotCanvases": 0,
+          "phase": "hero",
+          "heroState": "disposed"
+        }
+      }
+    },
+    {
+      "name": "Pagehide removes both field canvases",
+      "pass": true,
+      "detail": {
+        "draws": {
+          "hero": 24,
+          "cta": 18
+        },
+        "fields": 0,
+        "runtimes": 0,
+        "mascotCanvases": 0,
+        "phase": "hero",
+        "heroState": "disposed"
+      }
+    },
+    {
+      "name": "Pageshow remounts one field per section and one mascot runtime",
+      "pass": true,
+      "detail": {
+        "draws": {
+          "hero": 26,
+          "cta": 29
+        },
+        "heroReady": "true",
+        "ctaReady": "true",
+        "fields": 2,
+        "runtimes": 1,
+        "mascotCanvases": 1,
+        "phase": "cta-idle",
+        "heroState": "canvas2d"
+      }
+    },
+    {
+      "name": "Zero-size/hidden CTA suspends",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 26,
+            "cta": 29
+          },
+          "heroReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "footer",
+          "heroState": "canvas2d"
+        },
+        "b": {
+          "draws": {
+            "hero": 26,
+            "cta": 29
+          },
+          "heroReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "footer",
+          "heroState": "canvas2d"
+        }
+      }
+    },
+    {
+      "name": "Zero-size recovery restores canvas",
+      "pass": true,
+      "detail": {
+        "draws": {
+          "hero": 26,
+          "cta": 37
+        },
+        "heroReady": "true",
+        "ctaReady": "true",
+        "fields": 2,
+        "runtimes": 1,
+        "mascotCanvases": 1,
+        "phase": "cta-idle",
+        "heroState": "canvas2d"
+      }
+    },
+    {
+      "name": "Canvas2D runtime failure stops CTA draw loop",
+      "pass": true,
+      "detail": {
+        "a": {
+          "draws": {
+            "hero": 26,
+            "cta": 37
+          },
+          "heroReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "cta-idle",
+          "heroState": "canvas2d"
+        },
+        "b": {
+          "draws": {
+            "hero": 26,
+            "cta": 37
+          },
+          "heroReady": "true",
+          "fields": 2,
+          "runtimes": 1,
+          "mascotCanvases": 1,
+          "phase": "cta-idle",
+          "heroState": "canvas2d"
+        }
+      }
+    },
+    {
+      "name": "Runtime failure exposes CSS fallback; mascot independent",
+      "pass": true,
+      "detail": {
+        "draws": {
+          "hero": 26,
+          "cta": 37
+        },
+        "heroReady": "true",
+        "fields": 2,
+        "runtimes": 1,
+        "mascotCanvases": 1,
+        "phase": "cta-idle",
+        "heroState": "canvas2d"
+      }
+    },
+    {
+      "name": "Pricing imports/initializes no new field",
+      "pass": true
+    },
+    {
+      "name": "Actual browser back restores native CTA",
+      "pass": true
+    },
+    {
+      "name": "null has visible static field/native content",
+      "pass": true,
+      "detail": {
+        "fallback": "block",
+        "cta": "/pricing",
+        "runtimes": 1,
+        "mascotCanvas": 1,
+        "body": true
+      }
+    },
+    {
+      "name": "null Canvas2D failure leaves original live mascot independent",
+      "pass": true,
+      "detail": {
+        "fallback": "block",
+        "cta": "/pricing",
+        "runtimes": 1,
+        "mascotCanvas": 1,
+        "body": true
+      }
+    },
+    {
+      "name": "throw has visible static field/native content",
+      "pass": true,
+      "detail": {
+        "fallback": "block",
+        "cta": "/pricing",
+        "runtimes": 1,
+        "mascotCanvas": 1,
+        "body": true
+      }
+    },
+    {
+      "name": "throw Canvas2D failure leaves original live mascot independent",
+      "pass": true,
+      "detail": {
+        "fallback": "block",
+        "cta": "/pricing",
+        "runtimes": 1,
+        "mascotCanvas": 1,
+        "body": true
+      }
+    },
+    {
+      "name": "draw has visible static field/native content",
+      "pass": true,
+      "detail": {
+        "fallback": "block",
+        "cta": "/pricing",
+        "runtimes": 1,
+        "mascotCanvas": 1,
+        "body": true
+      }
+    },
+    {
+      "name": "draw Canvas2D failure leaves original live mascot independent",
+      "pass": true,
+      "detail": {
+        "fallback": "block",
+        "cta": "/pricing",
+        "runtimes": 1,
+        "mascotCanvas": 1,
+        "body": true
+      }
+    },
+    {
+      "name": "nojs has visible static field/native content",
+      "pass": true,
+      "detail": {
+        "fallback": "block",
+        "cta": "/pricing",
+        "runtimes": 0,
+        "mascotCanvas": 0,
+        "body": true
+      }
+    },
+    {
+      "name": "NoJS requests no runtime/GLB/live JSON",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:4173/?failure=nojs",
+        "http://127.0.0.1:4173/_astro/SiteFooter.Do5OO1Nl.css",
+        "http://127.0.0.1:4173/_astro/index.DzDBvIXO.css",
+        "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+        "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+        "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2"
+      ]
+    },
+    {
+      "name": "No browser exceptions in normal lifecycle",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "requests": [
+    "http://127.0.0.1:4173/?lifecycle",
+    "http://127.0.0.1:4173/_astro/SiteFooter.Do5OO1Nl.css",
+    "http://127.0.0.1:4173/_astro/index.DzDBvIXO.css",
+    "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+    "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.D3k3yrny.js",
+    "http://127.0.0.1:4173/_astro/TheShift.astro_astro_type_script_index_0_lang.B903Zg6i.js",
+    "http://127.0.0.1:4173/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.DIz6jfLr.js",
+    "http://127.0.0.1:4173/_astro/ProductTabs.astro_astro_type_script_index_0_lang.CNQ9ET4v.js",
+    "http://127.0.0.1:4173/_astro/HowItWorks.astro_astro_type_script_index_0_lang.B5SzJmze.js",
+    "http://127.0.0.1:4173/_astro/FeatureGrid.astro_astro_type_script_index_0_lang.CUUtUCZi.js",
+    "http://127.0.0.1:4173/_astro/HomepageFaq.astro_astro_type_script_index_0_lang.UQnbGRC_.js",
+    "http://127.0.0.1:4173/_astro/FinalCta.astro_astro_type_script_index_0_lang.Ck7T9-cO.js",
+    "http://127.0.0.1:4173/_astro/SiteFooter.astro_astro_type_script_index_0_lang.mjKCWgFH.js",
+    "http://127.0.0.1:4173/_astro/hero-motion.4d_JUd99.js",
+    "http://127.0.0.1:4173/_astro/living-signal.Bvq-h4r1.js",
+    "http://127.0.0.1:4173/_astro/ember-grid.B8lqBSAm.js",
+    "http://127.0.0.1:4173/_astro/feature-grid-adapter.CgKwsTwa.js",
+    "http://127.0.0.1:4173/_astro/faq-adapter.B-WdacHC.js",
+    "http://127.0.0.1:4173/_astro/preload-helper.C_TS3VOc.js",
+    "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+    "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+    "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+    "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+    "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+    "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+    "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+    "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+    "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+    "http://127.0.0.1:4173/pricing/?signal-lifecycle",
+    "http://127.0.0.1:4173/_astro/SiteFooter.Do5OO1Nl.css",
+    "http://127.0.0.1:4173/_astro/pricing.D2-mhwAC.css",
+    "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+    "http://127.0.0.1:4173/_astro/SiteFooter.astro_astro_type_script_index_0_lang.mjKCWgFH.js",
+    "http://127.0.0.1:4173/_astro/pricing.astro_astro_type_script_index_0_lang.CD1-zcRH.js",
+    "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+    "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+    "http://127.0.0.1:4173/_astro/preload-helper.C_TS3VOc.js"
+  ]
+}

@@ -1,0 +1,1044 @@
+{
+  "footer": [
+    {
+      "w": 1440,
+      "theme": "light",
+      "dimensions": [
+        1440,
+        883
+      ],
+      "identical": false,
+      "meanAbsRGB": [
+        0.22004844595444822,
+        0.430830816660375,
+        0.402321630804077
+      ],
+      "maxRGB": [
+        208,
+        138,
+        144
+      ],
+      "differingPixelFraction": 0.07185887756386056,
+      "note": "Matched local footer origins, same loaded fonts/theme/initial persisted pause. Fractional document translation may alter raster rounding."
+    },
+    {
+      "w": 1440,
+      "theme": "dark",
+      "dimensions": [
+        1440,
+        883
+      ],
+      "identical": false,
+      "meanAbsRGB": [
+        2.3593808984522463e-06,
+        3.93230149742041e-06,
+        2.3593808984522463e-06
+      ],
+      "maxRGB": [
+        1,
+        2,
+        1
+      ],
+      "differingPixelFraction": 3.1458411979823353e-06,
+      "note": "Matched local footer origins, same loaded fonts/theme/initial persisted pause. Fractional document translation may alter raster rounding."
+    },
+    {
+      "w": 390,
+      "theme": "light",
+      "dimensions": [
+        390,
+        614
+      ],
+      "identical": false,
+      "meanAbsRGB": [
+        0.5593543806898855,
+        0.5432222500626409,
+        0.5427044182744508
+      ],
+      "maxRGB": [
+        147,
+        159,
+        163
+      ],
+      "differingPixelFraction": 0.35720788440658147,
+      "note": "Matched local footer origins, same loaded fonts/theme/initial persisted pause. Fractional document translation may alter raster rounding."
+    },
+    {
+      "w": 390,
+      "theme": "dark",
+      "dimensions": [
+        390,
+        614
+      ],
+      "identical": false,
+      "meanAbsRGB": [
+        0.5532949135554999,
+        0.5634051616136306,
+        0.5684206130460202
+      ],
+      "maxRGB": [
+        180,
+        174,
+        168
+      ],
+      "differingPixelFraction": 0.35156602355299427,
+      "note": "Matched local footer origins, same loaded fonts/theme/initial persisted pause. Fractional document translation may alter raster rounding."
+    }
+  ],
+  "seams": [
+    {
+      "w": 319,
+      "theme": "light",
+      "gap": 0,
+      "panelBottom": 11770.453125,
+      "canvas": "rgb(245, 242, 238)",
+      "image": "docs/evidence/task-013a/seam-319-light.png",
+      "samples": [
+        {
+          "x": 79,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "x": 159,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "x": 239,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "maxDelta": 1,
+      "pass": true
+    },
+    {
+      "w": 319,
+      "theme": "dark",
+      "gap": 0,
+      "panelBottom": 11770.453125,
+      "canvas": "rgb(29, 29, 30)",
+      "image": "docs/evidence/task-013a/seam-319-dark.png",
+      "samples": [
+        {
+          "x": 79,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 159,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 239,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "maxDelta": 0,
+      "pass": true
+    },
+    {
+      "w": 390,
+      "theme": "light",
+      "gap": 0,
+      "panelBottom": 11930.4375,
+      "canvas": "rgb(245, 242, 238)",
+      "image": "docs/evidence/task-013a/seam-390-light.png",
+      "samples": [
+        {
+          "x": 97,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "x": 195,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "x": 292,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "maxDelta": 1,
+      "pass": true
+    },
+    {
+      "w": 390,
+      "theme": "dark",
+      "gap": 0,
+      "panelBottom": 11930.4375,
+      "canvas": "rgb(29, 29, 30)",
+      "image": "docs/evidence/task-013a/seam-390-dark.png",
+      "samples": [
+        {
+          "x": 97,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 195,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 292,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "maxDelta": 0,
+      "pass": true
+    },
+    {
+      "w": 768,
+      "theme": "light",
+      "gap": 0,
+      "panelBottom": 9911.71875,
+      "canvas": "rgb(245, 242, 238)",
+      "image": "docs/evidence/task-013a/seam-768-light.png",
+      "samples": [
+        {
+          "x": 192,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "x": 384,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "x": 576,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "maxDelta": 1,
+      "pass": true
+    },
+    {
+      "w": 768,
+      "theme": "dark",
+      "gap": 0,
+      "panelBottom": 9911.71875,
+      "canvas": "rgb(29, 29, 30)",
+      "image": "docs/evidence/task-013a/seam-768-dark.png",
+      "samples": [
+        {
+          "x": 192,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 384,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 576,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "maxDelta": 0,
+      "pass": true
+    },
+    {
+      "w": 1000,
+      "theme": "light",
+      "gap": 0,
+      "panelBottom": 9849.203125,
+      "canvas": "rgb(245, 242, 238)",
+      "image": "docs/evidence/task-013a/seam-1000-light.png",
+      "samples": [
+        {
+          "x": 250,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "x": 500,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "x": 750,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "maxDelta": 1,
+      "pass": true
+    },
+    {
+      "w": 1000,
+      "theme": "dark",
+      "gap": 0,
+      "panelBottom": 9849.203125,
+      "canvas": "rgb(29, 29, 30)",
+      "image": "docs/evidence/task-013a/seam-1000-dark.png",
+      "samples": [
+        {
+          "x": 250,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 500,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 750,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "maxDelta": 0,
+      "pass": true
+    },
+    {
+      "w": 1001,
+      "theme": "light",
+      "gap": 0,
+      "panelBottom": 9175.96875,
+      "canvas": "rgb(245, 242, 238)",
+      "image": "docs/evidence/task-013a/seam-1001-light.png",
+      "samples": [
+        {
+          "x": 250,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "x": 500,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "x": 750,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "maxDelta": 1,
+      "pass": true
+    },
+    {
+      "w": 1001,
+      "theme": "dark",
+      "gap": 0,
+      "panelBottom": 9175.96875,
+      "canvas": "rgb(29, 29, 30)",
+      "image": "docs/evidence/task-013a/seam-1001-dark.png",
+      "samples": [
+        {
+          "x": 250,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 500,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 750,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "maxDelta": 0,
+      "pass": true
+    },
+    {
+      "w": 1440,
+      "theme": "light",
+      "gap": 0,
+      "panelBottom": 10715.234375,
+      "canvas": "rgb(245, 242, 238)",
+      "image": "docs/evidence/task-013a/seam-1440-light.png",
+      "samples": [
+        {
+          "x": 360,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "x": 720,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "x": 1080,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "maxDelta": 1,
+      "pass": true
+    },
+    {
+      "w": 1440,
+      "theme": "dark",
+      "gap": 0,
+      "panelBottom": 10715.234375,
+      "canvas": "rgb(29, 29, 30)",
+      "image": "docs/evidence/task-013a/seam-1440-dark.png",
+      "samples": [
+        {
+          "x": 360,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 720,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 1080,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "maxDelta": 0,
+      "pass": true
+    },
+    {
+      "w": 1920,
+      "theme": "light",
+      "gap": 0,
+      "panelBottom": 10788.40625,
+      "canvas": "rgb(245, 242, 238)",
+      "image": "docs/evidence/task-013a/seam-1920-light.png",
+      "samples": [
+        {
+          "x": 480,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "x": 960,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "x": 1440,
+          "lastMaterial": [
+            244,
+            241,
+            237
+          ],
+          "canvas": [
+            245,
+            242,
+            238
+          ],
+          "delta": [
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "maxDelta": 1,
+      "pass": true
+    },
+    {
+      "w": 1920,
+      "theme": "dark",
+      "gap": 0,
+      "panelBottom": 10788.40625,
+      "canvas": "rgb(29, 29, 30)",
+      "image": "docs/evidence/task-013a/seam-1920-dark.png",
+      "samples": [
+        {
+          "x": 480,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 960,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "x": 1440,
+          "lastMaterial": [
+            29,
+            29,
+            30
+          ],
+          "canvas": [
+            29,
+            29,
+            30
+          ],
+          "delta": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "maxDelta": 0,
+      "pass": true
+    }
+  ],
+  "geometry": [
+    {
+      "w": 1440,
+      "theme": "light",
+      "footerDimensionsMatch": true,
+      "heroGeometryMatch": true,
+      "heroCopyLinksMatch": true
+    },
+    {
+      "w": 1440,
+      "theme": "dark",
+      "footerDimensionsMatch": true,
+      "heroGeometryMatch": true,
+      "heroCopyLinksMatch": true
+    },
+    {
+      "w": 390,
+      "theme": "light",
+      "footerDimensionsMatch": true,
+      "heroGeometryMatch": true,
+      "heroCopyLinksMatch": true
+    },
+    {
+      "w": 390,
+      "theme": "dark",
+      "footerDimensionsMatch": true,
+      "heroGeometryMatch": true,
+      "heroCopyLinksMatch": true
+    }
+  ]
+}

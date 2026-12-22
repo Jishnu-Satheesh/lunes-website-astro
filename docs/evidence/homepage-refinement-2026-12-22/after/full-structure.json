@@ -1,0 +1,48 @@
+{
+  "url": "http://127.0.0.1:4173/",
+  "capturedAt": "2026-12-22T08:08:18.258Z",
+  "viewports": {
+    "375": {
+      "width": 375,
+      "height": 812,
+      "documentHeight": 12704,
+      "documentWidth": 375,
+      "errors": []
+    },
+    "390": {
+      "width": 390,
+      "height": 844,
+      "documentHeight": 12710,
+      "documentWidth": 390,
+      "errors": []
+    },
+    "768": {
+      "width": 768,
+      "height": 1024,
+      "documentHeight": 10626,
+      "documentWidth": 768,
+      "errors": []
+    },
+    "1024": {
+      "width": 1024,
+      "height": 768,
+      "documentHeight": 9182,
+      "documentWidth": 1024,
+      "errors": []
+    },
+    "1440": {
+      "width": 1440,
+      "height": 900,
+      "documentHeight": 12027,
+      "documentWidth": 1440,
+      "errors": []
+    },
+    "1920": {
+      "width": 1920,
+      "height": 1080,
+      "documentHeight": 12280,
+      "documentWidth": 1920,
+      "errors": []
+    }
+  }
+}

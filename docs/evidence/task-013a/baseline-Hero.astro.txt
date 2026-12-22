@@ -1,0 +1,373 @@
+---
+import Button from '../ui/Button.astro';
+import Container from '../ui/Container.astro';
+import { EXPLORE_CTA, SECONDARY_HERO_CTA } from '../../lib/navigation/navigation';
+
+const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
+const mascotFallback256 = `${mascotBase}/lunes-fallback-256.png`;
+const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
+---
+<section class="hero" id="hero" data-hero aria-labelledby="hero-title">
+  <div class="hero-background" id="hero-background" data-hero-background aria-hidden="true"></div>
+  <div class="hero-cursor" id="hero-cursor" data-hero-cursor aria-hidden="true"></div>
+
+  <Container size="reading" class="hero-copy">
+    <div class="hero-announcement">
+      <span class="hero-badge">
+        <span class="hero-badge-dot" aria-hidden="true"></span>
+        <span class="hero-badge-text">BRAND DNA · BUSINESS INTELLIGENCE · AI MARKETING</span>
+      </span>
+    </div>
+
+    <h1 id="hero-title">Make them<br />look<span class="hero-dot">.</span></h1>
+
+    <p class="hero-lead">
+      Lunes brings your brand, business knowledge, market signals and AI-powered marketing into one place, so every move starts with more context.
+    </p>
+
+    <div class="hero-actions">
+      <Button href={EXPLORE_CTA.href} class="hero-cta-primary">{EXPLORE_CTA.label}</Button>
+      <Button variant="secondary" disabled>{SECONDARY_HERO_CTA.label}</Button>
+    </div>
+  </Container>
+
+  <Container size="product" class="hero-preview">
+    <div
+      class="hero-mascot-anchor"
+      id="hero-mascot"
+      data-hero-mascot
+      data-hero-mascot-state="static"
+    >
+      <div class="hero-mascot-stage" data-hero-mascot-stage aria-hidden="true">
+        <img
+          class="hero-mascot-static"
+          data-hero-mascot-static
+          src={mascotFallback512}
+          srcset={`${mascotFallback256} 256w, ${mascotFallback512} 512w`}
+          sizes="(max-width: 640px) 115px, 158px"
+          width="512"
+          height="512"
+          alt=""
+          decoding="async"
+          draggable="false"
+        />
+      </div>
+      <button
+        type="button"
+        class="hero-mascot-hop"
+        data-hero-mascot-hop
+        aria-label="Make the Lunes mascot hop"
+        hidden
+        disabled
+      ></button>
+    </div>
+    <div
+      class="hero-preview-surface"
+      id="product"
+      data-hero-preview
+      role="img"
+      aria-label="Blank reserved product preview"
+    ></div>
+  </Container>
+
+</section>
+
+<style lang="scss">
+  @use '../../styles/abstracts' as a;
+
+  .hero {
+    --hero-header: 80px;
+    position: relative;
+    isolation: isolate;
+    overflow: clip;
+    margin-top: calc(-1 * var(--hero-header));
+    padding-top: calc(var(--hero-header) + var(--hero));
+    padding-bottom: a.fluid(64px, 96px);
+    background: radial-gradient(ellipse at 91% 1%, var(--flare) 0%, var(--hero-mid) 34%, var(--canvas) 76%);
+
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background: radial-gradient(ellipse at 50% 23%, var(--canvas) 0%, transparent 58%);
+      background: radial-gradient(ellipse at 50% 23%, var(--canvas) 0%, color-mix(in srgb, var(--canvas) 92%, transparent) 23%, transparent 58%);
+      opacity: .87;
+    }
+  }
+
+  .hero-background {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    overflow: hidden;
+    pointer-events: none;
+
+    :global(.hero-canvas) {
+      position: absolute;
+      inset: 0;
+      display: block;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      pointer-events: none;
+      mask-image: linear-gradient(#000 0%, #000 72%, transparent 100%);
+      -webkit-mask-image: linear-gradient(#000 0%, #000 72%, transparent 100%);
+    }
+
+    :global(.hero-canvas[data-visible="true"]) {
+      opacity: 1;
+    }
+  }
+
+  .hero-cursor {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    overflow: hidden;
+    pointer-events: none;
+
+    :global(.hero-cursor-ring) {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 28px;
+      height: 28px;
+      border: 1.5px solid var(--focus);
+      border-radius: 50%;
+      box-shadow: 0 0 14px color-mix(in srgb, var(--brand) 22%, transparent);
+      opacity: 0;
+      pointer-events: none;
+      will-change: transform, opacity;
+    }
+  }
+
+
+  :global(html[data-motion="off"]) .hero-cursor :global(.hero-cursor-ring),
+  .hero[data-hero-motion-state="paused"] .hero-cursor :global(.hero-cursor-ring),
+  .hero[data-hero-motion-state="static"] .hero-cursor :global(.hero-cursor-ring),
+  .hero[data-hero-motion-state="unavailable"] .hero-cursor :global(.hero-cursor-ring) {
+    display: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .hero-cursor :global(.hero-cursor-ring) {
+      display: none;
+    }
+  }
+
+  @media (pointer: coarse) {
+    .hero-cursor :global(.hero-cursor-ring) {
+      display: none;
+    }
+  }
+
+  .hero :global(.hero-copy) {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+  }
+
+  .hero-announcement {
+    display: flex;
+    justify-content: center;
+    margin: 0 auto 24px;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 100%;
+    gap: 8px;
+    padding: 8px 15px;
+    border-radius: 999px;
+    background: var(--surface);
+    box-shadow: 0 3px 12px color-mix(in srgb, var(--dark) 12%, transparent);
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  .hero-badge-dot {
+    flex: none;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--brand);
+  }
+
+  .hero-badge-text {
+    text-align: center;
+  }
+
+  .hero h1 {
+    text-align: center;
+  }
+
+  .hero-dot {
+    color: var(--brand);
+  }
+
+  .hero-lead {
+    max-width: 540px;
+    margin: 24px auto 0;
+    color: var(--muted);
+    font-size: clamp(1rem, 1.4vw, 1.1875rem);
+    line-height: 1.55;
+  }
+
+  .hero-actions {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 32px;
+  }
+
+  .hero :global(.hero-preview) {
+    position: relative;
+    z-index: 1;
+    margin-top: var(--hero-gap);
+  }
+
+  .hero-preview-surface {
+    aspect-ratio: 16 / 10;
+    border: 1px solid var(--border);
+    border-radius: var(--frame-radius);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+    scroll-margin-top: 96px;
+  }
+
+  .hero-mascot-anchor {
+    --mascot-visible-width: 110px;
+    position: absolute;
+    top: calc(16px - var(--hero-gap));
+    right: 30px;
+    z-index: 2;
+    width: var(--mascot-visible-width);
+    height: calc(var(--mascot-visible-width) * 0.9782126885656006);
+    pointer-events: none;
+  }
+
+  .hero-mascot-stage {
+    position: absolute;
+    top: calc(var(--mascot-visible-width) * -0.2230890427429213);
+    left: 50%;
+    width: calc(var(--mascot-visible-width) * 1.4277698735546962);
+    height: calc(var(--mascot-visible-width) * 1.4277698735546962);
+    transform: translateX(-50%);
+    overflow: visible;
+    pointer-events: none;
+  }
+
+  .hero-mascot-static {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    object-fit: contain;
+    user-select: none;
+    -webkit-user-drag: none;
+  }
+
+  .hero-mascot-anchor[data-hero-mascot-state="live"] .hero-mascot-static,
+  .hero-mascot-anchor[data-hero-mascot-state="runtime-fallback"] .hero-mascot-static {
+    display: none;
+  }
+
+  .hero-mascot-hop {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-width: 44px;
+    min-height: 44px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 16px;
+    background: transparent;
+    color: transparent;
+    font-size: 0;
+    line-height: 0;
+    pointer-events: auto;
+    appearance: none;
+    -webkit-appearance: none;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+  }
+
+  .hero-mascot-hop[hidden] {
+    display: none;
+  }
+
+  .hero-mascot-hop:enabled {
+    cursor: pointer;
+  }
+
+  .hero-mascot-hop:disabled {
+    cursor: default;
+  }
+
+  .hero-mascot-hop:focus-visible {
+    outline: 2px solid var(--focus);
+    outline-offset: 3px;
+  }
+
+  @media (max-width: a.$mobile) {
+    .hero {
+      --hero-header: 64px;
+      padding-bottom: 64px;
+    }
+
+    .hero-announcement {
+      margin-bottom: 18px;
+    }
+
+    .hero-badge {
+      padding: 8px 11px;
+      font-size: 12px;
+    }
+
+    .hero-lead {
+      margin-top: 20px;
+    }
+
+    .hero-actions {
+      margin-top: 24px;
+    }
+
+    .hero-preview-surface {
+      aspect-ratio: 4 / 3;
+      scroll-margin-top: 80px;
+    }
+
+    .hero-mascot-anchor {
+      --mascot-visible-width: 80px;
+      top: -40px;
+      right: 12px;
+    }
+
+  }
+</style>
+
+<script>
+  import { initHeroMotion } from '../../lib/motion/hero-motion';
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', () => initHeroMotion(), { once: true });
+  } else {
+    initHeroMotion();
+  }
+</script>

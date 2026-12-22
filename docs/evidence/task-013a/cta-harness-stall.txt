@@ -1,0 +1,1 @@
+First responsive run stopped after 319 light, all 3 checks passed. Harness reused identical fragment URL on second navigation; CDP correctly made a same-document navigation without the load event the helper awaited. Task-owned browser and script stopped; added distinct query per case. No production change for this harness correction.

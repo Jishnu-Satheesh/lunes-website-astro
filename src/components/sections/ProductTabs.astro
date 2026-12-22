@@ -6,27 +6,31 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
 const tabs = [
   {
     label: 'Brand DNA',
-    title: 'Start with your business, not a blank prompt.',
+    title: 'Give AI something better than a prompt.',
     description:
-      'Define your identity, audience, offers and voice to give future marketing work a consistent foundation.',
+      'Build a reviewed foundation around your business, audience, offers, voice, visual style and brand rules.',
+    tech: 'Identity · Audience · Voice · Visual direction',
   },
   {
-    label: 'Intelligence',
-    title: 'Discover what deserves your attention.',
+    label: 'Market Watch',
+    title: 'Notice what changed before deciding what to do.',
     description:
-      'Explore relevant market and channel signals from authorized sources, with context for your next decision.',
+      'Follow relevant competitor activity, market shifts and emerging opportunities through owner-authorized research.',
+    tech: 'Competitors · Trends · Opportunities · Sources',
   },
   {
     label: 'Campaigns',
-    title: 'Turn a direction into work you can review.',
+    title: 'Turn an opportunity into something people can see.',
     description:
-      'Shape a proposed plan, prepare brand-aware assets and review them before supported publication.',
+      'Shape strategy, messaging and creative work around the brand and the opportunity behind the campaign.',
+    tech: 'Strategy · Messaging · Creative · Review',
   },
   {
     label: 'Performance',
-    title: 'Make learning part of the next move.',
+    title: 'The campaign ends. The learning shouldn’t.',
     description:
-      'Use available performance insights and reviewed context to inform what you try next.',
+      'Bring observed performance back into reviewed business context, so the next decision has more to work with.',
+    tech: 'Performance · Insights · Reviewed learning',
   },
 ] as const;
 ---
@@ -38,10 +42,10 @@ const tabs = [
 >
   <div class="lens-inner">
     <header class="lens-head">
-      <p class="lens-kicker">A closer look</p>
+      <p class="lens-kicker">INSIDE LUNES</p>
       <h2 id="lens-heading">Your marketing, <span>in focus.</span></h2>
       <p class="lens-intro">
-        One place to bring brand understanding, marketing decisions and creative work together.
+        Move from brand understanding to market opportunity, campaign creation and performance, without losing the context between them.
       </p>
     </header>
 
@@ -93,6 +97,7 @@ const tabs = [
             <span class="lens-category">{tab.label}</span>
             <h3>{tab.title}</h3>
             <p>{tab.description}</p>
+            <p class="lens-tech">{tab.tech}</p>
           </div>
         </article>
       ))}
@@ -330,6 +335,14 @@ const tabs = [
     font-family: var(--ui);
     font-size: 15px;
     line-height: 1.6;
+  }
+
+  .lens-caption .lens-tech {
+    margin-top: 10px;
+    font-size: 13px;
+    font-weight: 550;
+    line-height: 1.5;
+    letter-spacing: 0.01em;
   }
 
   .lens-enhanced .lens-category {

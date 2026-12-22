@@ -1,0 +1,182 @@
+[
+  {
+    "path": "favicon.ico",
+    "raw": 655,
+    "gzipEstimate": 678
+  },
+  {
+    "path": "index.html",
+    "raw": 69903,
+    "gzipEstimate": 11321
+  },
+  {
+    "path": "favicon.svg",
+    "raw": 749,
+    "gzipEstimate": 454
+  },
+  {
+    "path": "mascot/lunes-mascot-v1.glb",
+    "raw": 1343720,
+    "gzipEstimate": 796345
+  },
+  {
+    "path": "mascot/lunes-rig-v1.json",
+    "raw": 5838,
+    "gzipEstimate": 2053
+  },
+  {
+    "path": "mascot/lunes-fallback-256.png",
+    "raw": 34771,
+    "gzipEstimate": 34511
+  },
+  {
+    "path": "mascot/lunes-clips-v1.json",
+    "raw": 629759,
+    "gzipEstimate": 99554
+  },
+  {
+    "path": "mascot/lunes-fallback-512.png",
+    "raw": 124141,
+    "gzipEstimate": 122780
+  },
+  {
+    "path": "fonts/museomoderno-latin.woff2",
+    "raw": 30700,
+    "gzipEstimate": 30728
+  },
+  {
+    "path": "fonts/museomoderno-OFL.txt",
+    "raw": 4398,
+    "gzipEstimate": 1964
+  },
+  {
+    "path": "fonts/tasaorbiter-latin-ext.woff2",
+    "raw": 14912,
+    "gzipEstimate": 14935
+  },
+  {
+    "path": "fonts/museomoderno-latin-ext.woff2",
+    "raw": 24120,
+    "gzipEstimate": 24148
+  },
+  {
+    "path": "fonts/tasaorbiter-OFL.txt",
+    "raw": 4424,
+    "gzipEstimate": 1967
+  },
+  {
+    "path": "fonts/tasaorbiter-latin.woff2",
+    "raw": 31324,
+    "gzipEstimate": 31352
+  },
+  {
+    "path": "fonts/museomoderno-vietnamese.woff2",
+    "raw": 7816,
+    "gzipEstimate": 7839
+  },
+  {
+    "path": "_astro/pricing.D2-mhwAC.css",
+    "raw": 10744,
+    "gzipEstimate": 2877
+  },
+  {
+    "path": "_astro/feature-grid-adapter.CgKwsTwa.js",
+    "raw": 6293,
+    "gzipEstimate": 2220
+  },
+  {
+    "path": "_astro/index.DzDBvIXO.css",
+    "raw": 62791,
+    "gzipEstimate": 10770
+  },
+  {
+    "path": "_astro/runtime.DsngYzVk.js",
+    "raw": 668735,
+    "gzipEstimate": 166562
+  },
+  {
+    "path": "_astro/Hero.astro_astro_type_script_index_0_lang.DAvQrDgk.js",
+    "raw": 146,
+    "gzipEstimate": 151
+  },
+  {
+    "path": "_astro/HowItWorks.astro_astro_type_script_index_0_lang.Bwy3YBPw.js",
+    "raw": 21803,
+    "gzipEstimate": 6917
+  },
+  {
+    "path": "_astro/ember-grid.B8lqBSAm.js",
+    "raw": 3766,
+    "gzipEstimate": 1488
+  },
+  {
+    "path": "_astro/FinalCta.astro_astro_type_script_index_0_lang.CAkOy0F_.js",
+    "raw": 2922,
+    "gzipEstimate": 1269
+  },
+  {
+    "path": "_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.CkQ2KGPO.js",
+    "raw": 13395,
+    "gzipEstimate": 5339
+  },
+  {
+    "path": "_astro/preload-helper.C_TS3VOc.js",
+    "raw": 1863,
+    "gzipEstimate": 941
+  },
+  {
+    "path": "_astro/HomepageFaq.astro_astro_type_script_index_0_lang.UQnbGRC_.js",
+    "raw": 2854,
+    "gzipEstimate": 1323
+  },
+  {
+    "path": "_astro/FeatureGrid.astro_astro_type_script_index_0_lang.CUUtUCZi.js",
+    "raw": 301,
+    "gzipEstimate": 237
+  },
+  {
+    "path": "_astro/SiteFooter.astro_astro_type_script_index_0_lang.mjKCWgFH.js",
+    "raw": 7283,
+    "gzipEstimate": 2724
+  },
+  {
+    "path": "_astro/living-signal.BF0PbqQP.js",
+    "raw": 10267,
+    "gzipEstimate": 4083
+  },
+  {
+    "path": "_astro/ProductTabs.astro_astro_type_script_index_0_lang.BCOVE2Y_.js",
+    "raw": 8628,
+    "gzipEstimate": 3089
+  },
+  {
+    "path": "_astro/hero-motion.Axx__h5N.js",
+    "raw": 72418,
+    "gzipEstimate": 20883
+  },
+  {
+    "path": "_astro/TheShift.astro_astro_type_script_index_0_lang.B903Zg6i.js",
+    "raw": 1748,
+    "gzipEstimate": 895
+  },
+  {
+    "path": "_astro/pricing.astro_astro_type_script_index_0_lang.CD1-zcRH.js",
+    "raw": 5191,
+    "gzipEstimate": 2039
+  },
+  {
+    "path": "_astro/SiteFooter.Do5OO1Nl.css",
+    "raw": 21267,
+    "gzipEstimate": 5348
+  },
+  {
+    "path": "_astro/faq-adapter.B-WdacHC.js",
+    "raw": 2787,
+    "gzipEstimate": 1272
+  },
+  {
+    "path": "pricing/index.html",
+    "raw": 24208,
+    "gzipEstimate": 6228
+  }
+]

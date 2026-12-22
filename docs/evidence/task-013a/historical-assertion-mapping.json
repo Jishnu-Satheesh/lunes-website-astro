@@ -1,0 +1,11 @@
+{
+  "superseded": [
+    {"old":"Task005 renderer backend webgl / Solar Veil framebuffer geometry", "new":"Canvas2D usable-frame readiness, strict per-section pixel caps, independent failure fallback"},
+    {"old":"Task013 Copper Eclipse SVG folds/grain and CSS pointer properties", "new":"Shared deterministic cells, exact founder palettes/envelopes/damping, no obsolete requests/imports"},
+    {"old":"Task013 16000ms CSS breath animation", "new":"Independent eligible field time at 1.00x; 30Hz material draw target"},
+    {"old":"Task013 two-line CTA heading and prior panel height/floor", "new":"Approved three-line h2, 575/570/565 minima and 75/80% floor"}
+  ],
+  "retained": ["Task005 cursor/pointer/touch suppression", "Task005 deliberate hop, no airborne queue, single .35 landing, shared pause continuity", "Task009A eligible playback clock 19", "Task010 Ember sequence 8 and hover override 4", "Task012 FAQ 38", "Task013 one persistent runtime, journey, 650ms attention, footer-owner guard, native links, seam"],
+  "historicalNotReclassified": ["Task011 PARTIAL", "Task009 legacy mobile reactions 12/14: paused-vs-suspended failures", "Task005 prior performance samples including deferred 41.7fps sample"],
+  "policy":"No historical test/evidence edits; focused copies may change only import/output locations and run against current production preview. Report unrun cases explicitly."
+}

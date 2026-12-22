@@ -1,0 +1,564 @@
+{
+  "tolerance": 1e-12,
+  "reference": "Functions extracted verbatim from supplied HTML, executed independently in VM with recording Canvas2D",
+  "checks": [
+    {
+      "name": "Founder preset fixed typed constants",
+      "pass": true
+    },
+    {
+      "name": "hero 390 cells/grid/envelope and light t=0 bins/width",
+      "pass": true
+    },
+    {
+      "name": "hero 390 dark t=1 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "hero 390 dark t=7.3 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "hero 640 cells/grid/envelope and light t=0 bins/width",
+      "pass": true
+    },
+    {
+      "name": "hero 640 dark t=1 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "hero 640 dark t=7.3 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "hero 641 cells/grid/envelope and light t=0 bins/width",
+      "pass": true
+    },
+    {
+      "name": "hero 641 dark t=1 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "hero 641 dark t=7.3 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "hero 1440 cells/grid/envelope and light t=0 bins/width",
+      "pass": true
+    },
+    {
+      "name": "hero 1440 dark t=1 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "hero 1440 dark t=7.3 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "hero 1920 cells/grid/envelope and light t=0 bins/width",
+      "pass": true
+    },
+    {
+      "name": "hero 1920 dark t=1 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "hero 1920 dark t=7.3 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "cta 390 cells/grid/envelope and light t=0 bins/width",
+      "pass": true
+    },
+    {
+      "name": "cta 390 dark t=1 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "cta 390 dark t=7.3 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "cta 640 cells/grid/envelope and light t=0 bins/width",
+      "pass": true
+    },
+    {
+      "name": "cta 640 dark t=1 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "cta 640 dark t=7.3 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "cta 641 cells/grid/envelope and light t=0 bins/width",
+      "pass": true
+    },
+    {
+      "name": "cta 641 dark t=1 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "cta 641 dark t=7.3 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "cta 1440 cells/grid/envelope and light t=0 bins/width",
+      "pass": true
+    },
+    {
+      "name": "cta 1440 dark t=1 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "cta 1440 dark t=7.3 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "cta 1920 cells/grid/envelope and light t=0 bins/width",
+      "pass": true
+    },
+    {
+      "name": "cta 1920 dark t=1 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "cta 1920 dark t=7.3 pointer/pulse palette/bin/path parity",
+      "pass": true
+    },
+    {
+      "name": "hash 0,0 exact deterministic reference",
+      "pass": true
+    },
+    {
+      "name": "noise 0,0 exact deterministic reference",
+      "pass": true
+    },
+    {
+      "name": "fb 0,0 exact deterministic reference",
+      "pass": true
+    },
+    {
+      "name": "hash -3.7,2.8 exact deterministic reference",
+      "pass": true
+    },
+    {
+      "name": "noise -3.7,2.8 exact deterministic reference",
+      "pass": true
+    },
+    {
+      "name": "fb -3.7,2.8 exact deterministic reference",
+      "pass": true
+    },
+    {
+      "name": "hash 199,300 exact deterministic reference",
+      "pass": true
+    },
+    {
+      "name": "noise 199,300 exact deterministic reference",
+      "pass": true
+    },
+    {
+      "name": "fb 199,300 exact deterministic reference",
+      "pass": true
+    },
+    {
+      "name": "hash 0.42,0.91 exact deterministic reference",
+      "pass": true
+    },
+    {
+      "name": "noise 0.42,0.91 exact deterministic reference",
+      "pass": true
+    },
+    {
+      "name": "fb 0.42,0.91 exact deterministic reference",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 319 DPR1",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 319 DPR2",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 319 DPR4",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 640 DPR1",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 640 DPR2",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 640 DPR4",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 641 DPR1",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 641 DPR2",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 641 DPR4",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 1440 DPR1",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 1440 DPR2",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 1440 DPR4",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 1920 DPR1",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 1920 DPR2",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 1920 DPR4",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 8192 DPR1",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 8192 DPR2",
+      "pass": true
+    },
+    {
+      "name": "hero strict pixel cap 8192 DPR4",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 319 DPR1",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 319 DPR2",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 319 DPR4",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 640 DPR1",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 640 DPR2",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 640 DPR4",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 641 DPR1",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 641 DPR2",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 641 DPR4",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 1440 DPR1",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 1440 DPR2",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 1440 DPR4",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 1920 DPR1",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 1920 DPR2",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 1920 DPR4",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 8192 DPR1",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 8192 DPR2",
+      "pass": true
+    },
+    {
+      "name": "cta strict pixel cap 8192 DPR4",
+      "pass": true
+    },
+    {
+      "name": "Actual eligible model clock 1s at 30Hz",
+      "pass": true
+    },
+    {
+      "name": "Frozen redraw preserves 30Hz phase",
+      "pass": true
+    },
+    {
+      "name": "Delta bounded to .05 at 30Hz",
+      "pass": true
+    },
+    {
+      "name": "Actual eligible model clock 1s at 60Hz",
+      "pass": true
+    },
+    {
+      "name": "Frozen redraw preserves 60Hz phase",
+      "pass": true
+    },
+    {
+      "name": "Delta bounded to .05 at 60Hz",
+      "pass": true
+    },
+    {
+      "name": "Actual eligible model clock 1s at 120Hz",
+      "pass": true
+    },
+    {
+      "name": "Frozen redraw preserves 120Hz phase",
+      "pass": true
+    },
+    {
+      "name": "Delta bounded to .05 at 120Hz",
+      "pass": true
+    },
+    {
+      "name": "Actual eligible model clock 1s at 144Hz",
+      "pass": true
+    },
+    {
+      "name": "Frozen redraw preserves 144Hz phase",
+      "pass": true
+    },
+    {
+      "name": "Delta bounded to .05 at 144Hz",
+      "pass": true
+    },
+    {
+      "name": "Stable resize does not reset canvas",
+      "pass": true
+    },
+    {
+      "name": "Zero-size clears readiness and hides canvas",
+      "pass": true
+    },
+    {
+      "name": "Positive resize restores usable canvas",
+      "pass": true
+    },
+    {
+      "name": "Dispose is idempotent, buffers released",
+      "pass": true
+    },
+    {
+      "name": "Canvas null fail-safe fallback",
+      "pass": true
+    },
+    {
+      "name": "Canvas throw fail-safe fallback",
+      "pass": true
+    },
+    {
+      "name": "Canvas draw fail-safe fallback",
+      "pass": true
+    },
+    {
+      "name": "Pointer 3.0/s location and 1.7/s amplitude damping over actual eligible second",
+      "pass": true
+    },
+    {
+      "name": "Offscreen optimistic initial snapshot retains fallback without allocating cells",
+      "pass": true
+    },
+    {
+      "name": "Hero snapshot publications consume clock once; shared .25 ambient unchanged",
+      "pass": true
+    },
+    {
+      "name": "Hero explicit pause freezes renderer phase",
+      "pass": true
+    },
+    {
+      "name": "Hero resume has no wall-time catchup",
+      "pass": true
+    },
+    {
+      "name": "BFCache suspension has no field advancement",
+      "pass": true
+    },
+    {
+      "name": "BFCache restore resets eligible timestamp",
+      "pass": true
+    },
+    {
+      "name": "Hero disposal removes lifecycle listeners/canvas and cannot notify again",
+      "pass": true
+    },
+    {
+      "name": "Dropped frames never create draw debt on duplicate zero-delta publications",
+      "pass": true
+    },
+    {
+      "name": "Recovering display cadence returns to 30Hz without catch-up burst",
+      "pass": true
+    },
+    {
+      "name": "Reference pointer target clips to CSS surface width and pattern height",
+      "pass": true
+    }
+  ],
+  "samples": [
+    {
+      "kind": "hero",
+      "w": 390,
+      "h": 900,
+      "dpr": 2,
+      "pitch": 6,
+      "cells": 9481,
+      "backing": [
+        585,
+        1350
+      ]
+    },
+    {
+      "kind": "hero",
+      "w": 640,
+      "h": 1100,
+      "dpr": 1,
+      "pitch": 6,
+      "cells": 18882,
+      "backing": [
+        640,
+        1100
+      ]
+    },
+    {
+      "kind": "hero",
+      "w": 641,
+      "h": 1100,
+      "dpr": 2,
+      "pitch": 7,
+      "cells": 13916,
+      "backing": [
+        853,
+        1464
+      ]
+    },
+    {
+      "kind": "hero",
+      "w": 1440,
+      "h": 1700,
+      "dpr": 1,
+      "pitch": 7,
+      "cells": 36590,
+      "backing": [
+        1178,
+        1060
+      ]
+    },
+    {
+      "kind": "hero",
+      "w": 1920,
+      "h": 1500,
+      "dpr": 2,
+      "pitch": 7,
+      "cells": 56914,
+      "backing": [
+        1264,
+        988
+      ]
+    },
+    {
+      "kind": "cta",
+      "w": 390,
+      "h": 900,
+      "dpr": 2,
+      "pitch": 6,
+      "cells": 9750,
+      "backing": [
+        585,
+        1350
+      ]
+    },
+    {
+      "kind": "cta",
+      "w": 640,
+      "h": 1100,
+      "dpr": 1,
+      "pitch": 6,
+      "cells": 19581,
+      "backing": [
+        640,
+        1100
+      ]
+    },
+    {
+      "kind": "cta",
+      "w": 641,
+      "h": 1100,
+      "dpr": 2,
+      "pitch": 7,
+      "cells": 14444,
+      "backing": [
+        744,
+        1276
+      ]
+    },
+    {
+      "kind": "cta",
+      "w": 1440,
+      "h": 1700,
+      "dpr": 1,
+      "pitch": 7,
+      "cells": 50058,
+      "backing": [
+        897,
+        1059
+      ]
+    },
+    {
+      "kind": "cta",
+      "w": 1920,
+      "h": 1500,
+      "dpr": 2,
+      "pitch": 7,
+      "cells": 58636,
+      "backing": [
+        1102,
+        861
+      ]
+    }
+  ]
+}

@@ -1,14 +1,15 @@
 ---
 const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
 const questions = [
-  ['What is Lunes?', 'Lunes is an agentic AI marketing platform designed to connect brand understanding, marketing decisions and creative work. Its intended workflow brings research, planning, creation, review and learning into one connected process.'],
-  ['Who is Lunes designed for?', 'Lunes is designed primarily for business owners and their teams, with agencies as a secondary audience. The goal is to help businesses approach marketing with the context of their own brand, rather than starting every task from scratch.'],
-  ['What is Brand DNA?', 'Brand DNA is the reviewed foundation of your brand: its identity, audience, offerings, voice and business context. It is designed to guide marketing work and must be approved before operational generation begins.'],
-  ['How is Lunes different from a standalone AI generator?', 'The intended difference is the connected workflow. Instead of treating each piece of creative work as a separate prompt, Lunes is designed to carry reviewed brand context and marketing direction from planning into creation and subsequent learning.'],
-  ['Does Lunes make decisions or publish on my behalf?', 'Your business retains authority. Lunes is designed to propose work for review; publication on supported channels and any spending require separate explicit human approvals.'],
-  ['What information does Lunes use for research?', 'The intended research workflow uses brand context and relevant signals from authorized sources. The channels, access permissions and available data depend on the supported connections and their release readiness.'],
-  ['Can Lunes help me understand marketing performance?', 'The planned performance workflow uses available authorized signals and reviewed insights to help inform the next marketing proposal. Availability depends on supported channels and the product release stage; outcomes are not guaranteed.'],
-  ['Where can I learn about plans and billing?', 'The dedicated pricing page is where plan details, usage allowances and subscription-related questions will be explained. Commercial terms are still being finalized. Explore pricing ↗'],
+  ['What exactly is Lunes?', 'Lunes is an AI-assisted marketing intelligence workspace that brings brand context, business knowledge, market research, campaign work and reviewed learning into one connected environment.'],
+  ['What is Brand DNA?', 'Brand DNA is the reviewed foundation Lunes uses to understand how your business should look, sound and communicate, including audience, offers, voice, visual direction and brand rules.'],
+  ['What is Business Memory & Intelligence?', 'It is the reusable, reviewed context your business builds over time from relevant documents, feedback, research, performance information and marketing history. It helps future work begin with more context rather than a blank conversation.'],
+  ['What is Market Watch?', 'Market Watch brings relevant competitor activity, market signals and opportunity research into the Lunes workflow so marketing decisions can be considered in the context of what is happening around the brand.'],
+  ['What is AI Discovery & Marketing?', 'It is the part of Lunes focused on how brands are discovered across traditional search and AI-generated answers. It brings concepts such as SEO, AEO, AIO and GEO into a wider marketing workflow.'],
+  ['What do AEO, AIO and GEO mean?', 'They are emerging disciplines around making information understandable and discoverable in answer engines and AI-driven search experiences. Lunes treats them as part of marketing visibility rather than expecting every business owner to become a search specialist.'],
+  ['Is Lunes useful for marketing agencies?', 'Yes. The Lunes model supports agency work across multiple client brands, with each brand maintaining its own context while agency teams work from a shared workspace.'],
+  ['Does Lunes automatically publish campaigns or spend money?', 'No. Marketing work is prepared for human review. Publication and spending require explicit approval before execution.'],
+  ['How is this different from using a general AI assistant?', 'A general assistant starts primarily from the context you give it in that interaction. Lunes is structured around reviewed brand context, reusable business knowledge and a connected marketing workflow.'],
 ] as const;
 ---
 <section id="faq" class="home-faq" data-home-faq aria-labelledby="faq-heading">
@@ -26,9 +27,9 @@ const questions = [
       </div>
     </div>
     <div class="faq-list">
-      {questions.map(([question, answer], i) => <details class="faq-question" name="lunes-home-faq">
+      {questions.map(([question, answer]) => <details class="faq-question" name="lunes-home-faq">
         <summary><span>{question}</span><span class="faq-disclosure" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M5 12h14" /><path class="faq-vertical" d="M12 5v14" /></svg></span></summary>
-        <div class="faq-answer">{i === 7 ? <p>{answer.replace(' Explore pricing ↗', '')}{' '}<a href="/pricing">Explore pricing <span aria-hidden="true">↗</span></a></p> : <p>{answer}</p>}</div>
+        <div class="faq-answer"><p>{answer}</p></div>
       </details>)}
     </div>
   </div>

@@ -7,38 +7,50 @@ const cards = [
   {
     number: '01',
     tone: 0,
-    title: 'Know your brand.',
-    description: 'Start with your Brand DNA, so the work reflects your business.',
+    title: 'The brand you built',
+    description:
+      'Audience, offers, voice, visual identity and the decisions that make the brand yours.',
+    label: 'Brand DNA',
   },
   {
     number: '02',
     tone: 1,
-    title: 'Find the next opportunity.',
-    description: 'Explore relevant signals from sources you authorize.',
+    title: 'The details behind the business',
+    description:
+      'Bring useful context from business documents and approved reference material into the picture.',
+    label: 'Business Knowledge',
   },
   {
     number: '03',
     tone: 2,
-    title: 'Give ideas a direction.',
-    description: 'Turn opportunities into a proposed marketing plan.',
+    title: 'What people keep telling you',
+    description:
+      'Customer feedback can reveal needs, language, objections and patterns worth paying attention to.',
+    label: 'Customer Signals',
   },
   {
     number: '04',
     tone: 0,
-    title: 'Create with purpose.',
-    description: 'Prepare campaign content and creative assets in your brand context.',
+    title: 'What the numbers noticed first',
+    description:
+      'Sales reports and marketing performance can add evidence to what you think is happening.',
+    label: 'Performance Context',
   },
   {
     number: '05',
     tone: 1,
-    title: 'Review before it goes live.',
-    description: 'Review the work and approve publication where supported.',
+    title: 'What you learned outside the building',
+    description:
+      'Reviewed market research and relevant observations can become part of the context behind future decisions.',
+    label: 'Research Memory',
   },
   {
     number: '06',
     tone: 2,
-    title: 'Make the next move smarter.',
-    description: 'Use available performance insights to inform future work.',
+    title: 'What happened last time matters.',
+    description:
+      'Carry approved campaign context and reviewed learnings forward instead of treating every campaign like day one.',
+    label: 'Marketing History',
   },
 ] as const;
 ---
@@ -53,13 +65,13 @@ const cards = [
 >
   <div class="gallery-head">
     <div>
-      <p class="gallery-kicker">Inside Lunes</p>
+      <p class="gallery-kicker">BUSINESS MEMORY & INTELLIGENCE</p>
       <h2 id="gallery-heading">
-        <span class="soft">From brand to action.</span><br />One connected workflow.
+        <span class="soft">Your business knows things.</span><br />Your AI should remember them.
       </h2>
     </div>
     <p class="gallery-intro">
-      Understand your brand, discover opportunities and turn strategy into work you can review.
+      Turn reviewed business knowledge into reusable context for the marketing decisions that come next.
     </p>
   </div>
 
@@ -110,7 +122,7 @@ const cards = [
         />
       </div>
 
-      <ol class="rail" data-gallery-rail tabindex="0" aria-label="Marketing workflow gallery">
+      <ol class="rail" data-gallery-rail tabindex="0" aria-label="Business Memory & Intelligence capabilities">
         {cards.map((card, index) => (
           <li class="feature" data-gallery-card aria-label={`${index + 1} of ${cards.length}`}>
             <div
@@ -123,6 +135,7 @@ const cards = [
               <div>
                 <h3>{card.title}</h3>
                 <p>{card.description}</p>
+                <span class="feature-label">{card.label}</span>
               </div>
             </div>
           </li>
@@ -166,7 +179,6 @@ const cards = [
   }
 
   .gallery h2 {
-    max-width: 720px;
     margin: 0;
     color: var(--ink);
     font-family: var(--display);
@@ -434,6 +446,22 @@ const cards = [
     font-size: 15px;
     font-weight: 400;
     line-height: 1.5;
+  }
+
+  .feature-label {
+    display: block;
+    margin-top: 10px;
+    color: var(--muted);
+    font-family: var(--ui);
+    font-size: 12px;
+    font-weight: 550;
+    line-height: 1.5;
+  }
+
+  @media (min-width: 1200px) {
+    .gallery-head {
+      grid-template-columns: minmax(0, 2fr) minmax(0, 0.9fr);
+    }
   }
 
   @media (max-width: a.$tablet) {

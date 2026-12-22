@@ -1,6 +1,6 @@
 import { createMascotJourneyController } from '../mascot/mascot-journey-controller';
 import { CursorFollower } from './cursor-follower';
-import { MoltenHorizonRenderer } from './molten-horizon';
+import { LivingSignalHero } from './living-signal-hero';
 import { MotionCoordinator } from './motion-coordinator';
 import type { HeroMotionController, MotionSnapshot } from './types';
 
@@ -15,7 +15,7 @@ function createHeroMotion(): HeroMotionController | null {
   const coordinator = new MotionCoordinator(hero);
 
   let disposed = false;
-  const renderer = new MoltenHorizonRenderer(background, (backend) => {
+  const renderer = new LivingSignalHero(background, (backend) => {
     if (!disposed) coordinator.setRendererBackend(backend);
   });
   const cursor = cursorMount ? new CursorFollower(cursorMount) : null;

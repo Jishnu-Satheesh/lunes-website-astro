@@ -1,0 +1,635 @@
+{
+  "cases": [
+    {
+      "w": 1440,
+      "theme": "light",
+      "route": "/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 1319,
+        "headerRight": 1320,
+        "overflow": 0
+      },
+      "cta": {
+        "label": "Explore Lunes",
+        "href": "/pricing",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "color": "rgb(36, 26, 23)",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "overlap": false,
+        "transform": "none"
+      }
+    },
+    {
+      "w": 1440,
+      "theme": "light",
+      "route": "/pricing/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 1319,
+        "headerRight": 1320,
+        "overflow": 0
+      },
+      "cta": null
+    },
+    {
+      "w": 1440,
+      "theme": "dark",
+      "route": "/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 1319,
+        "headerRight": 1320,
+        "overflow": 0
+      },
+      "cta": {
+        "label": "Explore Lunes",
+        "href": "/pricing",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "color": "rgb(36, 26, 23)",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "overlap": false,
+        "transform": "none"
+      }
+    },
+    {
+      "w": 1440,
+      "theme": "dark",
+      "route": "/pricing/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 1319,
+        "headerRight": 1320,
+        "overflow": 0
+      },
+      "cta": null
+    },
+    {
+      "w": 1001,
+      "theme": "light",
+      "route": "/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 954.390625,
+        "headerRight": 955.390625,
+        "overflow": 0
+      },
+      "cta": {
+        "label": "Explore Lunes",
+        "href": "/pricing",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "color": "rgb(36, 26, 23)",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "overlap": false,
+        "transform": "none"
+      }
+    },
+    {
+      "w": 1001,
+      "theme": "light",
+      "route": "/pricing/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 954.390625,
+        "headerRight": 955.390625,
+        "overflow": 0
+      },
+      "cta": null
+    },
+    {
+      "w": 1001,
+      "theme": "dark",
+      "route": "/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 954.390625,
+        "headerRight": 955.390625,
+        "overflow": 0
+      },
+      "cta": {
+        "label": "Explore Lunes",
+        "href": "/pricing",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "color": "rgb(36, 26, 23)",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "overlap": false,
+        "transform": "none"
+      }
+    },
+    {
+      "w": 1001,
+      "theme": "dark",
+      "route": "/pricing/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 954.390625,
+        "headerRight": 955.390625,
+        "overflow": 0
+      },
+      "cta": null
+    },
+    {
+      "w": 1000,
+      "theme": "light",
+      "route": "/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 880.875,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 940.4375,
+        "headerRight": 954.4375,
+        "overflow": 0
+      },
+      "cta": {
+        "label": "Explore Lunes",
+        "href": "/pricing",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "color": "rgb(36, 26, 23)",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "overlap": false,
+        "transform": "none"
+      }
+    },
+    {
+      "w": 1000,
+      "theme": "light",
+      "route": "/pricing/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 880.875,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 940.4375,
+        "headerRight": 954.4375,
+        "overflow": 0
+      },
+      "cta": null
+    },
+    {
+      "w": 1000,
+      "theme": "dark",
+      "route": "/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 880.875,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 940.4375,
+        "headerRight": 954.4375,
+        "overflow": 0
+      },
+      "cta": {
+        "label": "Explore Lunes",
+        "href": "/pricing",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "color": "rgb(36, 26, 23)",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "overlap": false,
+        "transform": "none"
+      }
+    },
+    {
+      "w": 1000,
+      "theme": "dark",
+      "route": "/pricing/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 880.875,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 940.4375,
+        "headerRight": 954.4375,
+        "overflow": 0
+      },
+      "cta": null
+    },
+    {
+      "w": 390,
+      "theme": "light",
+      "route": "/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 321.984375,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 355.984375,
+        "headerRight": 369.984375,
+        "overflow": 0
+      },
+      "cta": {
+        "label": "Explore Lunes",
+        "href": "/pricing",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "color": "rgb(36, 26, 23)",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "overlap": false,
+        "transform": "none"
+      }
+    },
+    {
+      "w": 390,
+      "theme": "light",
+      "route": "/pricing/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 321.984375,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 355.984375,
+        "headerRight": 369.984375,
+        "overflow": 0
+      },
+      "cta": null
+    },
+    {
+      "w": 390,
+      "theme": "dark",
+      "route": "/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 321.984375,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 355.984375,
+        "headerRight": 369.984375,
+        "overflow": 0
+      },
+      "cta": {
+        "label": "Explore Lunes",
+        "href": "/pricing",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "color": "rgb(36, 26, 23)",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "overlap": false,
+        "transform": "none"
+      }
+    },
+    {
+      "w": 390,
+      "theme": "dark",
+      "route": "/pricing/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 321.984375,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 355.984375,
+        "headerRight": 369.984375,
+        "overflow": 0
+      },
+      "cta": null
+    },
+    {
+      "w": 319,
+      "theme": "light",
+      "route": "/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 251,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 285,
+        "headerRight": 299,
+        "overflow": 0
+      },
+      "cta": {
+        "label": "Explore Lunes",
+        "href": "/pricing",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "color": "rgb(36, 26, 23)",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "overlap": false,
+        "transform": "none"
+      }
+    },
+    {
+      "w": 319,
+      "theme": "light",
+      "route": "/pricing/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 251,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 285,
+        "headerRight": 299,
+        "overflow": 0
+      },
+      "cta": null
+    },
+    {
+      "w": 319,
+      "theme": "dark",
+      "route": "/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 251,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 285,
+        "headerRight": 299,
+        "overflow": 0
+      },
+      "cta": {
+        "label": "Explore Lunes",
+        "href": "/pricing",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 183.46875,
+        "color": "rgb(36, 26, 23)",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "overlap": false,
+        "transform": "none"
+      }
+    },
+    {
+      "w": 319,
+      "theme": "dark",
+      "route": "/pricing/",
+      "nav": {
+        "label": "Explore Lunes",
+        "href": "/#product",
+        "gradient": "linear-gradient(155deg, rgb(247, 183, 143), rgb(230, 106, 54))",
+        "height": 54,
+        "width": 251,
+        "display": "flex",
+        "radius": "999px",
+        "orb": {
+          "width": "36px",
+          "height": "36px",
+          "radius": "50%",
+          "color": "rgba(245, 242, 238, 0.86)"
+        },
+        "right": 285,
+        "headerRight": 299,
+        "overflow": 0
+      },
+      "cta": null
+    }
+  ],
+  "errors": []
+}

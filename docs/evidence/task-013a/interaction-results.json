@@ -1,0 +1,448 @@
+{
+  "checks": [
+    {
+      "name": "Existing fine pen support retained",
+      "pass": true
+    },
+    {
+      "name": "Touch generates one pulse and no continuous hover/follower",
+      "pass": true
+    },
+    {
+      "name": "CTA fine mouse attention and approved hover treatment",
+      "pass": true,
+      "detail": {
+        "attention": "host:-1.597,-0.098",
+        "color": "rgb(247, 183, 143)",
+        "transform": "matrix(1, 0, 0, 1, 0, -1.67947)",
+        "arrow": "matrix(0.993134, 0.11698, -0.11698, 0.993134, 0, 0)",
+        "phase": "cta-idle",
+        "hops": "0"
+      }
+    },
+    {
+      "name": "CTA attention returns neutral after finite 650ms",
+      "pass": true
+    },
+    {
+      "name": "Native keyboard focus has clear peach 2px outline",
+      "pass": true,
+      "detail": {
+        "focus": true,
+        "outline": "2px solid rgb(247, 183, 143)",
+        "offset": "4px",
+        "transform": "matrix(1, 0, 0, 1, 0, -2)"
+      }
+    },
+    {
+      "name": "Paused control has no animated lift/rotation",
+      "pass": true
+    },
+    {
+      "name": "Nine-destination 1 [data-hero] one owner",
+      "pass": true,
+      "detail": {
+        "phase": "hero",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 2 [data-shift] one owner",
+      "pass": true,
+      "detail": {
+        "phase": "arrival",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 3 [data-feature-carousel] one owner",
+      "pass": true,
+      "detail": {
+        "phase": "arrival",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 4 [data-product-tabs] one owner",
+      "pass": true,
+      "detail": {
+        "phase": "lens-reveal",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 5 [data-how-it-works] one owner",
+      "pass": true,
+      "detail": {
+        "phase": "guide-reveal",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 6 [data-feature-grid] one owner",
+      "pass": true,
+      "detail": {
+        "phase": "feature-grid-reveal",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 7 #faq one owner",
+      "pass": true,
+      "detail": {
+        "phase": "faq-idle",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 8 #next-move one owner",
+      "pass": true,
+      "detail": {
+        "phase": "cta-arrival",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 9 #footer one owner",
+      "pass": true,
+      "detail": {
+        "phase": "footer",
+        "eligible": "true",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "landscape-rider",
+        "footerHidden": false
+      }
+    },
+    {
+      "name": "Nine-destination 10 #footer one owner",
+      "pass": true,
+      "detail": {
+        "phase": "footer",
+        "eligible": "true",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "landscape-rider",
+        "footerHidden": false
+      }
+    },
+    {
+      "name": "Nine-destination 11 #next-move one owner",
+      "pass": true,
+      "detail": {
+        "phase": "cta-idle",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 12 #faq one owner",
+      "pass": true,
+      "detail": {
+        "phase": "faq-idle",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 13 [data-feature-grid] one owner",
+      "pass": true,
+      "detail": {
+        "phase": "feature-grid-reveal",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 14 [data-how-it-works] one owner",
+      "pass": true,
+      "detail": {
+        "phase": "guide-reveal",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 15 [data-product-tabs] one owner",
+      "pass": true,
+      "detail": {
+        "phase": "lens-reveal",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 16 [data-feature-carousel] one owner",
+      "pass": true,
+      "detail": {
+        "phase": "card-hop",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 17 [data-shift] one owner",
+      "pass": true,
+      "detail": {
+        "phase": "arrival",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Nine-destination 18 [data-hero] one owner",
+      "pass": true,
+      "detail": {
+        "phase": "hero",
+        "eligible": "false",
+        "runtimeCount": 1,
+        "canvasCount": 1,
+        "parent": "mascot-journey-runtime",
+        "footerHidden": true
+      }
+    },
+    {
+      "name": "Landscape/tall/short 1440×600 no overflow",
+      "pass": true
+    },
+    {
+      "name": "Landscape/tall/short 1440×1400 no overflow",
+      "pass": true
+    },
+    {
+      "name": "Landscape/tall/short 844×390 no overflow",
+      "pass": true
+    },
+    {
+      "name": "Rapid forward/reverse does not duplicate runtime",
+      "pass": true
+    },
+    {
+      "name": "No browser exceptions",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "No-JS native keyboard CTA navigates to /pricing exactly",
+      "pass": true
+    }
+  ],
+  "states": [
+    {
+      "target": "[data-hero]",
+      "phase": "hero",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "[data-shift]",
+      "phase": "arrival",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "[data-feature-carousel]",
+      "phase": "arrival",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "[data-product-tabs]",
+      "phase": "lens-reveal",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "[data-how-it-works]",
+      "phase": "guide-reveal",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "[data-feature-grid]",
+      "phase": "feature-grid-reveal",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "#faq",
+      "phase": "faq-idle",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "#next-move",
+      "phase": "cta-arrival",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "#footer",
+      "phase": "footer",
+      "eligible": "true",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "landscape-rider",
+      "footerHidden": false
+    },
+    {
+      "target": "#footer",
+      "phase": "footer",
+      "eligible": "true",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "landscape-rider",
+      "footerHidden": false
+    },
+    {
+      "target": "#next-move",
+      "phase": "cta-idle",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "#faq",
+      "phase": "faq-idle",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "[data-feature-grid]",
+      "phase": "feature-grid-reveal",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "[data-how-it-works]",
+      "phase": "guide-reveal",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "[data-product-tabs]",
+      "phase": "lens-reveal",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "[data-feature-carousel]",
+      "phase": "card-hop",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "[data-shift]",
+      "phase": "arrival",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    },
+    {
+      "target": "[data-hero]",
+      "phase": "hero",
+      "eligible": "false",
+      "runtimeCount": 1,
+      "canvasCount": 1,
+      "parent": "mascot-journey-runtime",
+      "footerHidden": true
+    }
+  ],
+  "errors": []
+}

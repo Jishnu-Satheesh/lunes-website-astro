@@ -1,0 +1,86 @@
+[
+  {
+    label: '#hero',
+    phase: 'hero',
+    eligible: 'false',
+    rider: {
+      landscapeRider: '',
+      visible: 'false',
+      presentation: 'false',
+      live: 'false',
+      hidden: true,
+      visibility: 'hidden',
+      display: 'none'
+    }
+  },
+  {
+    label: '#next-move',
+    phase: 'hero',
+    eligible: 'false',
+    rider: {
+      landscapeRider: '',
+      visible: 'false',
+      presentation: 'false',
+      live: 'false',
+      hidden: true,
+      visibility: 'hidden',
+      display: 'none'
+    }
+  },
+  {
+    label: '#faq',
+    phase: 'hero',
+    eligible: 'false',
+    rider: {
+      landscapeRider: '',
+      visible: 'false',
+      presentation: 'false',
+      live: 'false',
+      hidden: true,
+      visibility: 'hidden',
+      display: 'none'
+    }
+  },
+  {
+    label: '#footer',
+    phase: 'hero',
+    eligible: 'true',
+    rider: {
+      landscapeRider: '',
+      visible: 'true',
+      presentation: 'true',
+      live: 'false',
+      hidden: false,
+      visibility: 'visible',
+      display: 'block'
+    }
+  },
+  {
+    label: 'wait1s',
+    phase: 'hero',
+    eligible: 'true',
+    rider: {
+      landscapeRider: '',
+      visible: 'true',
+      presentation: 'true',
+      live: 'false',
+      hidden: false,
+      visibility: 'visible',
+      display: 'block'
+    }
+  },
+  {
+    label: 'resize',
+    phase: 'hero',
+    eligible: 'true',
+    rider: {
+      landscapeRider: '',
+      visible: 'true',
+      presentation: 'true',
+      live: 'false',
+      hidden: false,
+      visibility: 'visible',
+      display: 'block'
+    }
+  }
+]

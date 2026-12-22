@@ -1,0 +1,2 @@
+$ astro preview stop
+{"message":"Stopped preview server (pid 75834).","label":"SKIP_FORMAT","level":"info"}

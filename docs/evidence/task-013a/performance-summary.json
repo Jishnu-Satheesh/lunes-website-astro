@@ -1,0 +1,14 @@
+{
+  "status": "PARTIAL",
+  "fullFinalPageRequests": {
+    "cold": 26,
+    "warm": 25
+  },
+  "allExternal": [],
+  "coldGLB": 1,
+  "protectedIntegrity": true,
+  "finalFieldChunk": [
+    "_astro/living-signal.BF0PbqQP.js"
+  ],
+  "rawResults": "final-performance.json"
+}

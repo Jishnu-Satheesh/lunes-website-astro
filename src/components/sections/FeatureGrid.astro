@@ -8,33 +8,38 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
 const features = [
   {
     number: '01',
-    title: 'Brand context, carried forward.',
+    title: 'See where an idea came from.',
     description:
-      'Bring reviewed Brand DNA into the work, so decisions start from your business rather than a blank prompt.',
+      'Keep relevant research connected to its evidence, so a useful suggestion does not arrive as a mysterious AI opinion.',
+    tech: 'Sources · Evidence · Timestamps',
   },
   {
     number: '02',
-    title: 'Research with permission.',
+    title: 'One agency. Every client in the right context.',
     description:
-      'Explore relevant signals from authorized sources to give opportunities a clearer context.',
+      'Move between client brands without turning their voice, knowledge or marketing direction into one giant prompt.',
+    tech: 'Client brands · Brand switcher · Team roles',
   },
   {
     number: '03',
-    title: 'The final say is yours.',
+    title: 'AI can propose.\nYou make the call.',
     description:
-      'Review proposed work before it moves forward. Supported publication and spend require separate approvals.',
+      'Review the work before it moves forward. Publishing and spend remain human decisions.',
+    tech: 'Review → Revise → Approve',
   },
   {
     number: '04',
-    title: 'Creative that stays connected.',
+    title: 'Strategy should survive the handoff to creative.',
     description:
-      'Prepare campaign assets in the context of your brand and the proposed marketing direction.',
+      'Carry the campaign direction and brand context into the assets being prepared for review.',
+    tech: 'Direction · Messaging · Creative',
   },
   {
     number: '05',
-    title: 'Learning that carries forward.',
+    title: 'The next move shouldn’t forget the last one.',
     description:
-      'Use reviewed insights and available performance signals to inform the next proposal.',
+      'Keep reviewed knowledge, decisions and learnings available to the work that follows.',
+    tech: 'Context · Decisions · Learning',
   },
 ] as const;
 ---
@@ -46,12 +51,10 @@ const features = [
 >
   <div class="feature-inner">
     <header class="feature-heading">
-      <p class="feature-kicker">Features</p>
-      <h2 id="feature-grid-title">
-        <span>Every detail.</span>{' '}Working together.
-      </h2>
+      <p class="feature-kicker">BUILT INTO THE WAY LUNES WORKS</p>
+      <h2 id="feature-grid-title">Good marketing needs more than generation.</h2>
       <p class="feature-intro">
-        Brand context, relevant signals and human decisions stay connected from one move to the next.
+        The thinking, evidence and decisions around the creative matter too.
       </p>
     </header>
 
@@ -83,6 +86,7 @@ const features = [
               <span class="feature-number" aria-hidden="true">{feature.number}</span>
               <h3 id={`feature-title-${index + 1}`}>{feature.title}</h3>
               <p>{feature.description}</p>
+              <p class="feature-tech">{feature.tech}</p>
             </div>
           </article>
         ))}
@@ -285,6 +289,7 @@ const features = [
     font-weight: 650;
     line-height: 1.28;
     letter-spacing: -.018em;
+    white-space: pre-line;
   }
 
   .feature-copy p {
@@ -293,6 +298,14 @@ const features = [
     font-family: var(--ui);
     font-size: 14px;
     line-height: 1.48;
+  }
+
+  .feature-copy .feature-tech {
+    margin-top: 10px;
+    font-size: 11px;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: .08em;
+    line-height: 1.45;
   }
 
   .feature-3 .feature-copy h3 {

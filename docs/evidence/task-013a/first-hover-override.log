@@ -1,0 +1,9 @@
+file:///home/matrix/Documents/lunes-website/docs/evidence/task-013a/regression-hover-override.mjs:4
+const wait=async(p,expr,t=10000)=>{const s=Date.now();while(Date.now()-s<t){if(await p.evaluate(expr))return;await sleep(50)}throw Error('timeout '+expr)};
+                                                                                                                                   ^
+
+Error: timeout document.querySelector('[data-mascot-journey]')?.dataset.mascotJourneyState==='live'
+    at wait (file:///home/matrix/Documents/lunes-website/docs/evidence/task-013a/regression-hover-override.mjs:4:132)
+    at async file:///home/matrix/Documents/lunes-website/docs/evidence/task-013a/regression-hover-override.mjs:6:156
+
+Node.js v26.13.0

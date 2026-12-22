@@ -1,0 +1,114 @@
+[
+  {
+    "w": 319,
+    "theme": "light",
+    "gap": 0,
+    "panelBottom": 11770.453125,
+    "canvas": "rgb(245, 242, 238)",
+    "image": "docs/evidence/task-013a/seam-319-light.png"
+  },
+  {
+    "w": 319,
+    "theme": "dark",
+    "gap": 0,
+    "panelBottom": 11770.453125,
+    "canvas": "rgb(29, 29, 30)",
+    "image": "docs/evidence/task-013a/seam-319-dark.png"
+  },
+  {
+    "w": 390,
+    "theme": "light",
+    "gap": 0,
+    "panelBottom": 11930.4375,
+    "canvas": "rgb(245, 242, 238)",
+    "image": "docs/evidence/task-013a/seam-390-light.png"
+  },
+  {
+    "w": 390,
+    "theme": "dark",
+    "gap": 0,
+    "panelBottom": 11930.4375,
+    "canvas": "rgb(29, 29, 30)",
+    "image": "docs/evidence/task-013a/seam-390-dark.png"
+  },
+  {
+    "w": 768,
+    "theme": "light",
+    "gap": 0,
+    "panelBottom": 9911.71875,
+    "canvas": "rgb(245, 242, 238)",
+    "image": "docs/evidence/task-013a/seam-768-light.png"
+  },
+  {
+    "w": 768,
+    "theme": "dark",
+    "gap": 0,
+    "panelBottom": 9911.71875,
+    "canvas": "rgb(29, 29, 30)",
+    "image": "docs/evidence/task-013a/seam-768-dark.png"
+  },
+  {
+    "w": 1000,
+    "theme": "light",
+    "gap": 0,
+    "panelBottom": 9849.203125,
+    "canvas": "rgb(245, 242, 238)",
+    "image": "docs/evidence/task-013a/seam-1000-light.png"
+  },
+  {
+    "w": 1000,
+    "theme": "dark",
+    "gap": 0,
+    "panelBottom": 9849.203125,
+    "canvas": "rgb(29, 29, 30)",
+    "image": "docs/evidence/task-013a/seam-1000-dark.png"
+  },
+  {
+    "w": 1001,
+    "theme": "light",
+    "gap": 0,
+    "panelBottom": 9175.96875,
+    "canvas": "rgb(245, 242, 238)",
+    "image": "docs/evidence/task-013a/seam-1001-light.png"
+  },
+  {
+    "w": 1001,
+    "theme": "dark",
+    "gap": 0,
+    "panelBottom": 9175.96875,
+    "canvas": "rgb(29, 29, 30)",
+    "image": "docs/evidence/task-013a/seam-1001-dark.png"
+  },
+  {
+    "w": 1440,
+    "theme": "light",
+    "gap": 0,
+    "panelBottom": 10715.234375,
+    "canvas": "rgb(245, 242, 238)",
+    "image": "docs/evidence/task-013a/seam-1440-light.png"
+  },
+  {
+    "w": 1440,
+    "theme": "dark",
+    "gap": 0,
+    "panelBottom": 10715.234375,
+    "canvas": "rgb(29, 29, 30)",
+    "image": "docs/evidence/task-013a/seam-1440-dark.png"
+  },
+  {
+    "w": 1920,
+    "theme": "light",
+    "gap": 0,
+    "panelBottom": 10788.40625,
+    "canvas": "rgb(245, 242, 238)",
+    "image": "docs/evidence/task-013a/seam-1920-light.png"
+  },
+  {
+    "w": 1920,
+    "theme": "dark",
+    "gap": 0,
+    "panelBottom": 10788.40625,
+    "canvas": "rgb(29, 29, 30)",
+    "image": "docs/evidence/task-013a/seam-1920-dark.png"
+  }
+]

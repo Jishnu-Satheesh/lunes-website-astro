@@ -1,0 +1,11 @@
+{
+  "changed": [
+    "src/components/sections/FinalCta.astro",
+    "src/components/navigation/SiteHeader.astro"
+  ],
+  "added": [
+    "src/components/ui/ExploreButton.astro"
+  ],
+  "otherSampledHashesUnchanged": true,
+  "referenceSHA256": "5656e26ca3234f4f759178804348e1246543bf488e35e909f739db8f0f23efe9"
+}

@@ -1,0 +1,19 @@
+ M src/components/layout/SiteFooter.astro
+ M src/components/navigation/SiteHeader.astro
+ M src/components/sections/FeatureCarousel.astro
+ M src/components/sections/FeatureGrid.astro
+ M src/components/sections/FinalCta.astro
+ M src/components/sections/Hero.astro
+ M src/components/sections/HomepageFaq.astro
+ M src/components/sections/HowItWorks.astro
+ M src/components/sections/ProductTabs.astro
+ M src/components/sections/TheShift.astro
+ M src/components/ui/CapabilityCard.astro
+ M src/lib/motion/how-it-works.ts
+ M src/lib/navigation/navigation.ts
+ M src/pages/index.astro
+ M src/pages/pricing.astro
+?? docs/evidence/homepage-refinement-2026-12-22/
+?? docs/evidence/task-013a/
+?? lunes-task-013a-deepseek.md
+?? references/task-013a/

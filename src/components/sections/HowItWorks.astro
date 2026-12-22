@@ -5,65 +5,73 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
 
 const journeys = [
   {
-    name: 'Establish your brand',
-    support: 'Give Lunes the context it needs.',
+    name: 'What are people asking?',
+    support: 'Start with the questions behind the search.',
     steps: [
       {
         num: '01',
-        title: 'Share your business context.',
-        description: 'Describe your identity, audience, offers and voice.',
+        title: 'Discover the questions',
+        description:
+          'Identify the topics and real-world questions that matter around your products, services and category.',
       },
       {
         num: '02',
-        title: 'Review your Brand DNA.',
-        description: 'Refine the proposed brand foundation until it reflects your business.',
+        title: 'Map the intent',
+        description:
+          'See whether people are comparing, researching, deciding or looking for somewhere to buy.',
       },
       {
         num: '03',
-        title: 'Approve your foundation.',
-        description: 'Confirm Brand DNA before operational marketing work begins.',
+        title: 'Choose what matters',
+        description:
+          'Focus attention on the questions that are actually relevant to your brand and audience.',
       },
     ],
   },
   {
-    name: 'Run a campaign',
-    support: 'Take an opportunity into action.',
+    name: 'Where do you appear?',
+    support: 'See the answer landscape.',
     steps: [
       {
         num: '01',
-        title: 'Find a direction.',
-        description: 'Explore authorized signals and choose an opportunity to pursue.',
+        title: 'Check visibility',
+        description: 'Understand whether your brand appears around the questions that matter.',
       },
       {
         num: '02',
-        title: 'Plan and create.',
-        description: 'Prepare a campaign proposal and brand-aware creative for review.',
+        title: 'See who appears instead',
+        description:
+          'Compare the brands, publishers and sources being surfaced around those conversations.',
       },
       {
         num: '03',
-        title: 'Review and approve.',
-        description: 'Approve supported publication and any spend separately before execution.',
+        title: 'Understand the story',
+        description:
+          'Look at how the brand is described, where citations come from and where important gaps appear.',
       },
     ],
   },
   {
-    name: 'Learn and improve',
-    support: 'Make the next decision better informed.',
+    name: 'What can you do about it?',
+    support: 'Turn visibility gaps into marketing direction.',
     steps: [
       {
         num: '01',
-        title: 'Observe performance.',
-        description: 'Review available performance signals from authorized channels.',
+        title: 'Find the gap',
+        description:
+          'Spot topics, sources or questions where your brand has room to become more useful and visible.',
       },
       {
         num: '02',
-        title: 'Understand what happened.',
-        description: 'Consider the results, context and uncertainties before drawing conclusions.',
+        title: 'Shape the response',
+        description:
+          'Connect the opportunity to content, website improvements, campaigns or broader marketing activity.',
       },
       {
         num: '03',
-        title: 'Shape the next move.',
-        description: 'Use reviewed insights to guide the next marketing proposal.',
+        title: 'Watch what changes',
+        description:
+          'Track the landscape over time instead of treating visibility as a one-off audit.',
       },
     ],
   },
@@ -77,14 +85,15 @@ const journeys = [
 >
   <div class="how-inner">
     <header class="how-head">
-      <p class="how-kicker">How it works</p>
+      <p class="how-kicker">AI DISCOVERY & MARKETING</p>
       <h2 id="how-heading">
-        Start with your brand.
-        <span>Build on every move.</span>
+        When someone asks AI,
+        <span>will your brand be part of the answer?</span>
       </h2>
       <p class="how-intro">
-        From the first understanding of your business to the next marketing decision, see how the pieces work together.
+        Understand how your brand appears across search and AI answers, what shapes that visibility, and where the next opportunity may be.
       </p>
+      <p class="how-tech">SEO · AEO · AIO · GEO</p>
     </header>
 
     <p id="how-journey-help" class="sr-only" data-how-help hidden>
@@ -206,6 +215,16 @@ const journeys = [
     font-family: var(--ui);
     font-size: 17px;
     line-height: 1.55;
+  }
+
+  .how-tech {
+    margin: 14px 0 0;
+    color: var(--muted);
+    font-family: var(--ui);
+    font-size: 13px;
+    font-weight: 550;
+    line-height: 1.5;
+    letter-spacing: 0.01em;
   }
 
   .how-workflow {

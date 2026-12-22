@@ -1,0 +1,18 @@
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+'' !== 'A05_HOP_780'
+
+    at file:///home/matrix/Documents/lunes-website/docs/evidence/task-013a/regression-regression-smoke.mjs:5:168 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: '',
+  expected: 'A05_HOP_780',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.13.0

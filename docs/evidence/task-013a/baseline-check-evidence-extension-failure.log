@@ -1,0 +1,145 @@
+$ astro check
+17:03:32 [types] Generated 188ms
+17:03:32 [check] Getting diagnostics for Astro files in /home/matrix/Documents/lunes-website...
+[96mdocs/evidence/task-009a/a-acceptance.mjs[0m:[93m291[0m:[93m13[0m - [93mwarning[0m[90m ts(6133): [0m't' is declared but its value is never read.
+
+[7m291[0m       const t = cap.tabs[0];
+[7m   [0m [93m            ~[0m
+[96mdocs/evidence/task-009a/a-acceptance.mjs[0m:[93m171[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'selectedBg' is declared but its value is never read.
+
+[7m171[0m   const selectedBg = parseRgb(selected.backgroundColor);
+[7m   [0m [93m        ~~~~~~~~~~[0m
+[96mdocs/evidence/task-009a/a-acceptance.mjs[0m:[93m159[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'canvas' is declared but its value is never read.
+
+[7m159[0m   const canvas = parseRgb(getComputedStyleColorFromCap(cap));
+[7m   [0m [93m        ~~~~~~[0m
+[96mdocs/evidence/task-009a/a-acceptance.mjs[0m:[93m153[0m:[93m10[0m - [93mwarning[0m[90m ts(6133): [0m'contrastReport' is declared but its value is never read.
+
+[7m153[0m function contrastReport(cap) {
+[7m   [0m [93m         ~~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-009a/c-benchmark.mjs[0m:[93m887[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'mobileCompleteWallMs' is declared but its value is never read.
+
+[7m887[0m   const mobileCompleteWallMs = Date.now() - mobileCompleteMark.t;
+[7m   [0m [93m        ~~~~~~~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-009a/c-benchmark.mjs[0m:[93m819[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'mobileWaitMark' is declared but its value is never read.
+
+[7m819[0m   const mobileWaitMark = await mark(page, 'mobile_wait_click');
+[7m   [0m [93m        ~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-009a/c-benchmark.mjs[0m:[93m719[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'resumePrepMark' is declared but its value is never read.
+
+[7m719[0m   const resumePrepMark = await mark(page, 'shared_pause_replay_prep');
+[7m   [0m [93m        ~~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-009a/c-hardware-probe.mjs[0m:[93m2[0m:[93m46[0m - [93mwarning[0m[90m ts(6133): [0m'sleep' is declared but its value is never read.
+
+[7m2[0m import { launchChrome, newPage, closeChrome, sleep } from './lib/cdp.mjs';
+[7m [0m [93m                                             ~~~~~[0m
+
+[96mdocs/evidence/task-010/cp03-browser-tests.mjs[0m:[93m512[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'fgRetainedIndex' is declared but its value is never read.
+
+[7m512[0m   const fgRetainedIndex = fgNext ? 1 : 0;
+[7m   [0m [93m        ~~~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp03-controller-tests.mjs[0m:[93m314[0m:[93m10[0m - [93mwarning[0m[90m ts(6133): [0m'maxActiveDuring' is declared but its value is never read.
+
+[7m314[0m function maxActiveDuring(env, cards, from, to, step = 10) {
+[7m   [0m [93m         ~~~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp05-validate.mjs[0m:[93m158[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'hopEventOrder' is declared but its value is never read.
+
+[7m158[0m   const hopEventOrder = ['feature-grid-arrival', 'feature-grid-idle'];
+[7m   [0m [93m        ~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp06-lifecycle.mjs[0m:[93m648[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'pausedCaptured' is declared but its value is never read.
+
+[7m648[0m   const pausedCaptured = await waitFor(page, `true`, 100);
+[7m   [0m [93m        ~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-010/cp06-lifecycle.mjs[0m:[93m448[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'waitLoopReduced' is declared but its value is never read.
+
+[7m448[0m   const waitLoopReduced = await waitFor(page, `document.querySelectorAll('[data-feature-grid-card].ember-active').length === 1 && document.querySelector('.bento').classList.contains('ember-loop-on')`, 3000);
+[7m   [0m [93m        ~~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-010/cp06-lifecycle.mjs[0m:[93m439[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'waitLoopOff' is declared but its value is never read.
+
+[7m439[0m   const waitLoopOff = await waitFor(page, `document.querySelectorAll('[data-feature-grid-card].ember-active').length === 1 && document.querySelector('.bento').classList.contains('ember-loop-on')`, 3000);
+[7m   [0m [93m        ~~~~~~~~~~~[0m
+[96mdocs/evidence/task-010/cp06-lifecycle.mjs[0m:[93m329[0m:[93m9[0m - [93mwarning[0m[90m ts(6133): [0m'preFlight' is declared but its value is never read.
+
+[7m329[0m   const preFlight = await page.evaluate(stateExpr);
+[7m   [0m [93m        ~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp07-recording.mjs[0m:[93m6[0m:[93m54[0m - [93mwarning[0m[90m ts(6133): [0m'existsSync' is declared but its value is never read.
+
+[7m6[0m import { writeFileSync, mkdirSync, rmSync, statSync, existsSync } from 'node:fs';
+[7m [0m [93m                                                     ~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-010/cp07-responsive.mjs[0m:[93m4[0m:[93m25[0m - [93mwarning[0m[90m ts(6133): [0m'mkdirSync' is declared but its value is never read.
+
+[7m4[0m import { writeFileSync, mkdirSync } from 'node:fs';
+[7m [0m [93m                        ~~~~~~~~~[0m
+
+[96mdocs/evidence/task-013a/baseline-FinalCta.astro[0m:[93m85[0m:[93m37[0m - [91merror[0m[90m ts(2307): [0mCannot find module '../../lib/motion/copper-eclipse' or its corresponding type declarations.
+
+[7m85[0m   import { initCopperEclipse } from '../../lib/motion/copper-eclipse';
+[7m  [0m [91m                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-013a/baseline-FinalCta.astro[0m:[93m84[0m:[93m39[0m - [91merror[0m[90m ts(2307): [0mCannot find module '../../lib/mascot/final-cta-adapter' or its corresponding type declarations.
+
+[7m84[0m   import { initFinalCtaAdapter } from '../../lib/mascot/final-cta-adapter';
+[7m  [0m [91m                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-013a/baseline-Hero.astro[0m:[93m4[0m:[93m49[0m - [91merror[0m[90m ts(2307): [0mCannot find module '../../lib/navigation/navigation' or its corresponding type declarations.
+
+[7m4[0m import { EXPLORE_CTA, SECONDARY_HERO_CTA } from '../../lib/navigation/navigation';
+[7m [0m [91m                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-013a/baseline-Hero.astro[0m:[93m3[0m:[93m23[0m - [91merror[0m[90m ts(2307): [0mCannot find module '../ui/Container.astro' or its corresponding type declarations.
+
+[7m3[0m import Container from '../ui/Container.astro';
+[7m [0m [91m                      ~~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-013a/baseline-Hero.astro[0m:[93m2[0m:[93m20[0m - [91merror[0m[90m ts(2307): [0mCannot find module '../ui/Button.astro' or its corresponding type declarations.
+
+[7m2[0m import Button from '../ui/Button.astro';
+[7m [0m [91m                   ~~~~~~~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-013a/baseline-Hero.astro[0m:[93m366[0m:[93m34[0m - [91merror[0m[90m ts(2307): [0mCannot find module '../../lib/motion/hero-motion' or its corresponding type declarations.
+
+[7m366[0m   import { initHeroMotion } from '../../lib/motion/hero-motion';
+[7m   [0m [91m                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[96mdocs/evidence/task-013a/baseline-hero-motion.ts[0m:[93m49[0m:[93m57[0m - [91merror[0m[90m ts(7006): [0mParameter 'state' implicitly has an 'any' type.
+
+[7m49[0m   if (cursor) unsubscribers.push(coordinator.subscribe((state) => cursor.update(state)));
+[7m  [0m [91m                                                        ~~~~~[0m
+[96mdocs/evidence/task-013a/baseline-hero-motion.ts[0m:[93m47[0m:[93m45[0m - [91merror[0m[90m ts(7006): [0mParameter 'state' implicitly has an 'any' type.
+
+[7m47[0m   unsubscribers.push(coordinator.subscribe((state) => renderer.render(state)));
+[7m  [0m [91m                                            ~~~~~[0m
+[96mdocs/evidence/task-013a/baseline-hero-motion.ts[0m:[93m18[0m:[93m59[0m - [91merror[0m[90m ts(7006): [0mParameter 'backend' implicitly has an 'any' type.
+
+[7m18[0m   const renderer = new MoltenHorizonRenderer(background, (backend) => {
+[7m  [0m [91m                                                          ~~~~~~~[0m
+[96mdocs/evidence/task-013a/baseline-hero-motion.ts[0m:[93m5[0m:[93m59[0m - [91merror[0m[90m ts(2307): [0mCannot find module './types' or its corresponding type declarations.
+
+[7m5[0m import type { HeroMotionController, MotionSnapshot } from './types';
+[7m [0m [91m                                                          ~~~~~~~~~[0m
+[96mdocs/evidence/task-013a/baseline-hero-motion.ts[0m:[93m4[0m:[93m35[0m - [91merror[0m[90m ts(2307): [0mCannot find module './motion-coordinator' or its corresponding type declarations.
+
+[7m4[0m import { MotionCoordinator } from './motion-coordinator';
+[7m [0m [91m                                  ~~~~~~~~~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-013a/baseline-hero-motion.ts[0m:[93m3[0m:[93m39[0m - [91merror[0m[90m ts(2307): [0mCannot find module './molten-horizon' or its corresponding type declarations.
+
+[7m3[0m import { MoltenHorizonRenderer } from './molten-horizon';
+[7m [0m [91m                                      ~~~~~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-013a/baseline-hero-motion.ts[0m:[93m2[0m:[93m32[0m - [91merror[0m[90m ts(2307): [0mCannot find module './cursor-follower' or its corresponding type declarations.
+
+[7m2[0m import { CursorFollower } from './cursor-follower';
+[7m [0m [91m                               ~~~~~~~~~~~~~~~~~~~[0m
+[96mdocs/evidence/task-013a/baseline-hero-motion.ts[0m:[93m1[0m:[93m47[0m - [91merror[0m[90m ts(2307): [0mCannot find module '../mascot/mascot-journey-controller' or its corresponding type declarations.
+
+[7m1[0m import { createMascotJourneyController } from '../mascot/mascot-journey-controller';
+[7m [0m [91m                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+Result (161 files): 
+- 14 errors
+- 0 warnings
+- 17 hints
+
+[ELIFECYCLE] Command failed with exit code 1.

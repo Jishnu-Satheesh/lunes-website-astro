@@ -1,0 +1,1 @@
+PASS 103 protected hashes; production paths ['src/components/sections/Hero.astro', 'src/components/sections/FinalCta.astro', 'src/lib/motion/hero-motion.ts', 'src/lib/motion/living-signal-cta.ts', 'src/lib/motion/living-signal.ts', 'src/lib/motion/living-signal-hero.ts'] field chunks ['_astro/living-signal.BF0PbqQP.js'] homepage-only

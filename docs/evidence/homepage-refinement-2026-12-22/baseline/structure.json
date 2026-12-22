@@ -1,0 +1,831 @@
+{
+  "url": "http://127.0.0.1:4321/",
+  "capturedAt": "2026-12-22T07:36:39.623Z",
+  "viewports": {
+    "desktop-1440": {
+      "width": 1440,
+      "height": 900,
+      "documentHeight": 11091,
+      "errors": [],
+      "sections": [
+        {
+          "name": "hero",
+          "selector": "section.hero",
+          "found": true,
+          "tag": "section",
+          "id": "hero",
+          "classes": "hero",
+          "top": 0,
+          "height": 1584.671875,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h1",
+              "text": "Make them look."
+            }
+          ],
+          "text": "Brand DNA · AI Campaign Strategist Make them look. An agentic AI marketing platform designed to understand your brand and turn marketing ideas into action. Explore Lunes See how it works",
+          "captureScrollY": 0
+        },
+        {
+          "name": "shift",
+          "selector": "section.shift",
+          "found": true,
+          "tag": "section",
+          "id": "shift",
+          "classes": "shift",
+          "top": 1584.671875,
+          "height": 1132.875,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Running a business is already a full-time job. Marketing shouldn’t be another. Lunes is designed to bring the work together. You stay in control."
+            },
+            {
+              "tag": "h3",
+              "text": "Understand"
+            },
+            {
+              "tag": "h3",
+              "text": "Discover"
+            },
+            {
+              "tag": "h3",
+              "text": "Create"
+            },
+            {
+              "tag": "h3",
+              "text": "Learn"
+            }
+          ],
+          "text": "The shift Running a business is already a full-time job. Marketing shouldn’t be another. Lunes is designed to bring the work together. You stay in control. A connected marketing loop Understand Start with your Brand DNA. Discover Find opportunities in sources you authorize. Create Plan and prepare campaigns for your review. Learn Use available performance insights to guide what’s next.",
+          "captureScrollY": 1701
+        },
+        {
+          "name": "carousel",
+          "selector": "section.gallery",
+          "found": true,
+          "tag": "section",
+          "id": "feature-carousel",
+          "classes": "gallery is-linked is-pinned",
+          "top": 2717.546875,
+          "height": 2177.5625,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "From brand to action. One connected workflow."
+            },
+            {
+              "tag": "h3",
+              "text": "Know your brand."
+            },
+            {
+              "tag": "h3",
+              "text": "Find the next opportunity."
+            },
+            {
+              "tag": "h3",
+              "text": "Give ideas a direction."
+            },
+            {
+              "tag": "h3",
+              "text": "Create with purpose."
+            },
+            {
+              "tag": "h3",
+              "text": "Review before it goes live."
+            },
+            {
+              "tag": "h3",
+              "text": "Make the next move smarter."
+            }
+          ],
+          "text": "Inside Lunes From brand to action. One connected workflow. Understand your brand, discover opportunities and turn strategy into work you can review. 01 Know your brand. Start with your Brand DNA, so the work reflects your business. 02 Find the next opportunity. Explore relevant signals from sources you authorize. 03 Give ideas a direction. Turn opportunities into a proposed marketing plan. 04 Create with purpose. Prepare campaign content and creative assets in your brand context. 05 Review before it goes live. Review the work and approve publication where supported. 06 Make the next move smarter. Use available performance insights to inform future work.",
+          "captureScrollY": 3356
+        },
+        {
+          "name": "product-tabs",
+          "selector": "section.product-lens",
+          "found": true,
+          "tag": "section",
+          "id": "product-tabs",
+          "classes": "product-lens lens-enhanced",
+          "top": 4895.109375,
+          "height": 1491.890625,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Your marketing, in focus."
+            },
+            {
+              "tag": "h3",
+              "text": "Start with your business, not a blank prompt."
+            },
+            {
+              "tag": "h3",
+              "text": "Discover what deserves your attention."
+            },
+            {
+              "tag": "h3",
+              "text": "Turn a direction into work you can review."
+            },
+            {
+              "tag": "h3",
+              "text": "Make learning part of the next move."
+            }
+          ],
+          "text": "A closer look Your marketing, in focus. One place to bring brand understanding, marketing decisions and creative work together. Brand DNA Intelligence Campaigns Performance Start with your business, not a blank prompt. Define your identity, audience, offers and voice to give future marketing work a consistent foundation.",
+          "captureScrollY": 5144
+        },
+        {
+          "name": "how-it-works",
+          "selector": "section.how-it-works",
+          "found": true,
+          "tag": "section",
+          "id": "how-it-works",
+          "classes": "how-it-works how-enhanced",
+          "top": 6387,
+          "height": 1107.6875,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Start with your brand. Build on every move."
+            },
+            {
+              "tag": "h3",
+              "text": "Establish your brand"
+            },
+            {
+              "tag": "h3",
+              "text": "Run a campaign"
+            },
+            {
+              "tag": "h3",
+              "text": "Learn and improve"
+            }
+          ],
+          "text": "How it works Start with your brand. Build on every move. From the first understanding of your business to the next marketing decision, see how the pieces work together. Select a journey to start its walkthrough. Select the current journey again to pause, resume or replay. Select a step caption to begin from that step. Motion preferences take precedence. Establish your brand selected. Step 01, Share your business context. Ready. Activate to play.Select this journey from step 01.Select this journey from step 01. Establish your brand Give Lunes the context it needs. Run a campaign Take an opportunity into action. Learn and improve Make the next decision better informed. Establish your brand Give Lunes the context it needs. 01 Share your business context. Describe your identity, audience, offers and voice. 02 Review your Brand DNA. Refine the proposed brand foundation until it reflects your business. 03 Approve your foundation. Confirm Brand DNA before operational marketing work begins.",
+          "captureScrollY": 6438
+        },
+        {
+          "name": "feature-grid",
+          "selector": "section.feature-grid",
+          "found": true,
+          "tag": "section",
+          "id": "feature-grid",
+          "classes": "feature-grid",
+          "top": 7494.6875,
+          "height": 1190.71875,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Every detail. Working together."
+            },
+            {
+              "tag": "h3",
+              "text": "Brand context, carried forward."
+            },
+            {
+              "tag": "h3",
+              "text": "Research with permission."
+            },
+            {
+              "tag": "h3",
+              "text": "The final say is yours."
+            },
+            {
+              "tag": "h3",
+              "text": "Creative that stays connected."
+            },
+            {
+              "tag": "h3",
+              "text": "Learning that carries forward."
+            }
+          ],
+          "text": "Features Every detail. Working together. Brand context, relevant signals and human decisions stay connected from one move to the next. 01 Brand context, carried forward. Bring reviewed Brand DNA into the work, so decisions start from your business rather than a blank prompt. 02 Research with permission. Explore relevant signals from authorized sources to give opportunities a clearer context. 03 The final say is yours. Review proposed work before it moves forward. Supported publication and spend require separate approvals. 04 Creative that stays connected. Prepare campaign assets in the context of your brand and the proposed marketing direction. 05 Learning that carries forward. Use reviewed insights and available performance signals to inform the next proposal.",
+          "captureScrollY": 7595
+        },
+        {
+          "name": "faq",
+          "selector": "section.home-faq",
+          "found": true,
+          "tag": "section",
+          "id": "faq",
+          "classes": "home-faq",
+          "top": 8685.40625,
+          "height": 899.59375,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Good questions. Clear answers."
+            }
+          ],
+          "text": "FAQ Good questions. Clear answers. Get to know Lunes, how it works and where your decisions fit into the process. Looking for plan details? ↗ What is Lunes? Who is Lunes designed for? What is Brand DNA? How is Lunes different from a standalone AI generator? Does Lunes make decisions or publish on my behalf? What information does Lunes use for research? Can Lunes help me understand marketing performance? Where can I learn about plans and billing?",
+          "captureScrollY": 8640
+        },
+        {
+          "name": "final-cta",
+          "selector": "section.final-cta",
+          "found": true,
+          "tag": "section",
+          "id": "next-move",
+          "classes": "final-cta",
+          "top": 9585,
+          "height": 601.40625,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Make your next move."
+            }
+          ],
+          "text": "YOUR NEXT STEP Make your next move. Bring your brand, marketing direction and creative work into one connected process. Explore plans",
+          "captureScrollY": 9394
+        },
+        {
+          "name": "footer",
+          "selector": "footer.afterglow",
+          "found": true,
+          "tag": "footer",
+          "id": "footer",
+          "classes": "afterglow",
+          "top": 10186.40625,
+          "height": 904.890625,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Make them look."
+            },
+            {
+              "tag": "h3",
+              "text": "Explore"
+            },
+            {
+              "tag": "h3",
+              "text": "Resources"
+            }
+          ],
+          "text": "Lunes . Make them look. An agentic AI marketing platform designed to understand your brand and turn marketing ideas into action. Explore Pricing Compare plans Resources FAQs Customer stories © 2026 Lunes Theme Lunes.",
+          "captureScrollY": 10186
+        }
+      ]
+    },
+    "tablet-768": {
+      "width": 768,
+      "height": 1024,
+      "documentHeight": 10053,
+      "errors": [],
+      "sections": [
+        {
+          "name": "hero",
+          "selector": "section.hero",
+          "found": true,
+          "tag": "section",
+          "id": "hero",
+          "classes": "hero",
+          "top": 0,
+          "height": 1060.84375,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h1",
+              "text": "Make them look."
+            }
+          ],
+          "text": "Brand DNA · AI Campaign Strategist Make them look. An agentic AI marketing platform designed to understand your brand and turn marketing ideas into action. Explore Lunes See how it works",
+          "captureScrollY": 0
+        },
+        {
+          "name": "shift",
+          "selector": "section.shift",
+          "found": true,
+          "tag": "section",
+          "id": "shift",
+          "classes": "shift",
+          "top": 1060.84375,
+          "height": 1071.4375,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Running a business is already a full-time job. Marketing shouldn’t be another. Lunes is designed to bring the work together. You stay in control."
+            },
+            {
+              "tag": "h3",
+              "text": "Understand"
+            },
+            {
+              "tag": "h3",
+              "text": "Discover"
+            },
+            {
+              "tag": "h3",
+              "text": "Create"
+            },
+            {
+              "tag": "h3",
+              "text": "Learn"
+            }
+          ],
+          "text": "The shift Running a business is already a full-time job. Marketing shouldn’t be another. Lunes is designed to bring the work together. You stay in control. A connected marketing loop Understand Start with your Brand DNA. Discover Find opportunities in sources you authorize. Create Plan and prepare campaigns for your review. Learn Use available performance insights to guide what’s next.",
+          "captureScrollY": 1085
+        },
+        {
+          "name": "carousel",
+          "selector": "section.gallery",
+          "found": true,
+          "tag": "section",
+          "id": "feature-carousel",
+          "classes": "gallery is-linked is-pinned",
+          "top": 2132.28125,
+          "height": 2095.53125,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "From brand to action. One connected workflow."
+            },
+            {
+              "tag": "h3",
+              "text": "Know your brand."
+            },
+            {
+              "tag": "h3",
+              "text": "Find the next opportunity."
+            },
+            {
+              "tag": "h3",
+              "text": "Give ideas a direction."
+            },
+            {
+              "tag": "h3",
+              "text": "Create with purpose."
+            },
+            {
+              "tag": "h3",
+              "text": "Review before it goes live."
+            },
+            {
+              "tag": "h3",
+              "text": "Make the next move smarter."
+            }
+          ],
+          "text": "Inside Lunes From brand to action. One connected workflow. Understand your brand, discover opportunities and turn strategy into work you can review. 01 Know your brand. Start with your Brand DNA, so the work reflects your business. 02 Find the next opportunity. Explore relevant signals from sources you authorize. 03 Give ideas a direction. Turn opportunities into a proposed marketing plan. 04 Create with purpose. Prepare campaign content and creative assets in your brand context. 05 Review before it goes live. Review the work and approve publication where supported. 06 Make the next move smarter. Use available performance insights to inform future work.",
+          "captureScrollY": 2668
+        },
+        {
+          "name": "product-tabs",
+          "selector": "section.product-lens",
+          "found": true,
+          "tag": "section",
+          "id": "product-tabs",
+          "classes": "product-lens lens-enhanced",
+          "top": 4227.8125,
+          "height": 1126.734375,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Your marketing, in focus."
+            },
+            {
+              "tag": "h3",
+              "text": "Start with your business, not a blank prompt."
+            },
+            {
+              "tag": "h3",
+              "text": "Discover what deserves your attention."
+            },
+            {
+              "tag": "h3",
+              "text": "Turn a direction into work you can review."
+            },
+            {
+              "tag": "h3",
+              "text": "Make learning part of the next move."
+            }
+          ],
+          "text": "A closer look Your marketing, in focus. One place to bring brand understanding, marketing decisions and creative work together. Brand DNA Intelligence Campaigns Performance Start with your business, not a blank prompt. Define your identity, audience, offers and voice to give future marketing work a consistent foundation.",
+          "captureScrollY": 4232
+        },
+        {
+          "name": "how-it-works",
+          "selector": "section.how-it-works",
+          "found": true,
+          "tag": "section",
+          "id": "how-it-works",
+          "classes": "how-it-works how-enhanced",
+          "top": 5354.546875,
+          "height": 998.265625,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Start with your brand. Build on every move."
+            },
+            {
+              "tag": "h3",
+              "text": "Establish your brand"
+            },
+            {
+              "tag": "h3",
+              "text": "Run a campaign"
+            },
+            {
+              "tag": "h3",
+              "text": "Learn and improve"
+            }
+          ],
+          "text": "How it works Start with your brand. Build on every move. From the first understanding of your business to the next marketing decision, see how the pieces work together. Select a journey to start its walkthrough. Select the current journey again to pause, resume or replay. Select a step caption to begin from that step. Motion preferences take precedence. Establish your brand selected. Step 01, Share your business context. Ready. Activate to play.Select this journey from step 01.Select this journey from step 01. Establish your brand Give Lunes the context it needs. Run a campaign Take an opportunity into action. Learn and improve Make the next decision better informed. Establish your brand Give Lunes the context it needs. 01 Share your business context. Describe your identity, audience, offers and voice. 02 Review your Brand DNA. Refine the proposed brand foundation until it reflects your business. 03 Approve your foundation. Confirm Brand DNA before operational marketing work begins.",
+          "captureScrollY": 5289
+        },
+        {
+          "name": "feature-grid",
+          "selector": "section.feature-grid",
+          "found": true,
+          "tag": "section",
+          "id": "feature-grid",
+          "classes": "feature-grid",
+          "top": 6352.8125,
+          "height": 1449.734375,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Every detail. Working together."
+            },
+            {
+              "tag": "h3",
+              "text": "Brand context, carried forward."
+            },
+            {
+              "tag": "h3",
+              "text": "Research with permission."
+            },
+            {
+              "tag": "h3",
+              "text": "The final say is yours."
+            },
+            {
+              "tag": "h3",
+              "text": "Creative that stays connected."
+            },
+            {
+              "tag": "h3",
+              "text": "Learning that carries forward."
+            }
+          ],
+          "text": "Features Every detail. Working together. Brand context, relevant signals and human decisions stay connected from one move to the next. 01 Brand context, carried forward. Bring reviewed Brand DNA into the work, so decisions start from your business rather than a blank prompt. 02 Research with permission. Explore relevant signals from authorized sources to give opportunities a clearer context. 03 The final say is yours. Review proposed work before it moves forward. Supported publication and spend require separate approvals. 04 Creative that stays connected. Prepare campaign assets in the context of your brand and the proposed marketing direction. 05 Learning that carries forward. Use reviewed insights and available performance signals to inform the next proposal.",
+          "captureScrollY": 6521
+        },
+        {
+          "name": "faq",
+          "selector": "section.home-faq",
+          "found": true,
+          "tag": "section",
+          "id": "faq",
+          "classes": "home-faq",
+          "top": 7802.546875,
+          "height": 1059.28125,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Good questions. Clear answers."
+            }
+          ],
+          "text": "FAQ Good questions. Clear answers. Get to know Lunes, how it works and where your decisions fit into the process. Looking for plan details? ↗ What is Lunes? Who is Lunes designed for? What is Brand DNA? How is Lunes different from a standalone AI generator? Does Lunes make decisions or publish on my behalf? What information does Lunes use for research? Can Lunes help me understand marketing performance? Where can I learn about plans and billing?",
+          "captureScrollY": 7775
+        },
+        {
+          "name": "final-cta",
+          "selector": "section.final-cta",
+          "found": true,
+          "tag": "section",
+          "id": "next-move",
+          "classes": "final-cta",
+          "top": 8861.828125,
+          "height": 564,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Make your next move."
+            }
+          ],
+          "text": "YOUR NEXT STEP Make your next move. Bring your brand, marketing direction and creative work into one connected process. Explore plans",
+          "captureScrollY": 8590
+        },
+        {
+          "name": "footer",
+          "selector": "footer.afterglow",
+          "found": true,
+          "tag": "footer",
+          "id": "footer",
+          "classes": "afterglow",
+          "top": 9425.828125,
+          "height": 626.71875,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Make them look."
+            },
+            {
+              "tag": "h3",
+              "text": "Explore"
+            },
+            {
+              "tag": "h3",
+              "text": "Resources"
+            }
+          ],
+          "text": "Lunes . Make them look. An agentic AI marketing platform designed to understand your brand and turn marketing ideas into action. Explore Pricing Compare plans Resources FAQs Customer stories © 2026 Lunes Theme Lunes.",
+          "captureScrollY": 9029
+        }
+      ]
+    },
+    "mobile-390": {
+      "width": 390,
+      "height": 844,
+      "documentHeight": 11848,
+      "errors": [],
+      "sections": [
+        {
+          "name": "hero",
+          "selector": "section.hero",
+          "found": true,
+          "tag": "section",
+          "id": "hero",
+          "classes": "hero",
+          "top": 0,
+          "height": 810.546875,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h1",
+              "text": "Make them look."
+            }
+          ],
+          "text": "Brand DNA · AI Campaign Strategist Make them look. An agentic AI marketing platform designed to understand your brand and turn marketing ideas into action. Explore Lunes See how it works",
+          "captureScrollY": 0
+        },
+        {
+          "name": "shift",
+          "selector": "section.shift",
+          "found": true,
+          "tag": "section",
+          "id": "shift",
+          "classes": "shift",
+          "top": 810.546875,
+          "height": 1100.3125,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Running a business is already a full-time job. Marketing shouldn’t be another. Lunes is designed to bring the work together. You stay in control."
+            },
+            {
+              "tag": "h3",
+              "text": "Understand"
+            },
+            {
+              "tag": "h3",
+              "text": "Discover"
+            },
+            {
+              "tag": "h3",
+              "text": "Create"
+            },
+            {
+              "tag": "h3",
+              "text": "Learn"
+            }
+          ],
+          "text": "The shift Running a business is already a full-time job. Marketing shouldn’t be another. Lunes is designed to bring the work together. You stay in control. A connected marketing loop Understand Start with your Brand DNA. Discover Find opportunities in sources you authorize. Create Plan and prepare campaigns for your review. Learn Use available performance insights to guide what’s next.",
+          "captureScrollY": 811
+        },
+        {
+          "name": "carousel",
+          "selector": "section.gallery",
+          "found": true,
+          "tag": "section",
+          "id": "feature-carousel",
+          "classes": "gallery is-linked is-pinned",
+          "top": 1910.859375,
+          "height": 2542.078125,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "From brand to action. One connected workflow."
+            },
+            {
+              "tag": "h3",
+              "text": "Know your brand."
+            },
+            {
+              "tag": "h3",
+              "text": "Find the next opportunity."
+            },
+            {
+              "tag": "h3",
+              "text": "Give ideas a direction."
+            },
+            {
+              "tag": "h3",
+              "text": "Create with purpose."
+            },
+            {
+              "tag": "h3",
+              "text": "Review before it goes live."
+            },
+            {
+              "tag": "h3",
+              "text": "Make the next move smarter."
+            }
+          ],
+          "text": "Inside Lunes From brand to action. One connected workflow. Understand your brand, discover opportunities and turn strategy into work you can review. 01 Know your brand. Start with your Brand DNA, so the work reflects your business. 02 Find the next opportunity. Explore relevant signals from sources you authorize. 03 Give ideas a direction. Turn opportunities into a proposed marketing plan. 04 Create with purpose. Prepare campaign content and creative assets in your brand context. 05 Review before it goes live. Review the work and approve publication where supported. 06 Make the next move smarter. Use available performance insights to inform future work.",
+          "captureScrollY": 2760
+        },
+        {
+          "name": "product-tabs",
+          "selector": "section.product-lens",
+          "found": true,
+          "tag": "section",
+          "id": "product-tabs",
+          "classes": "product-lens lens-enhanced",
+          "top": 4452.9375,
+          "height": 1008.8125,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Your marketing, in focus."
+            },
+            {
+              "tag": "h3",
+              "text": "Start with your business, not a blank prompt."
+            },
+            {
+              "tag": "h3",
+              "text": "Discover what deserves your attention."
+            },
+            {
+              "tag": "h3",
+              "text": "Turn a direction into work you can review."
+            },
+            {
+              "tag": "h3",
+              "text": "Make learning part of the next move."
+            }
+          ],
+          "text": "A closer look Your marketing, in focus. One place to bring brand understanding, marketing decisions and creative work together. Brand DNA Intelligence Campaigns Performance Start with your business, not a blank prompt. Define your identity, audience, offers and voice to give future marketing work a consistent foundation.",
+          "captureScrollY": 4488
+        },
+        {
+          "name": "how-it-works",
+          "selector": "section.how-it-works",
+          "found": true,
+          "tag": "section",
+          "id": "how-it-works",
+          "classes": "how-it-works how-enhanced",
+          "top": 5461.75,
+          "height": 1879.421875,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Start with your brand. Build on every move."
+            },
+            {
+              "tag": "h3",
+              "text": "Establish your brand"
+            },
+            {
+              "tag": "h3",
+              "text": "Run a campaign"
+            },
+            {
+              "tag": "h3",
+              "text": "Learn and improve"
+            }
+          ],
+          "text": "How it works Start with your brand. Build on every move. From the first understanding of your business to the next marketing decision, see how the pieces work together. Select a journey to start its walkthrough. Select the current journey again to pause, resume or replay. Select a step caption to begin from that step. Motion preferences take precedence. Establish your brand selected. Step 01, Share your business context. Ready. Activate to play.Select this journey from step 01.Select this journey from step 01. Establish your brand Give Lunes the context it needs. Run a campaign Take an opportunity into action. Learn and improve Make the next decision better informed. Establish your brand Give Lunes the context it needs. 01 Share your business context. Describe your identity, audience, offers and voice. 02 Review your Brand DNA. Refine the proposed brand foundation until it reflects your business. 03 Approve your foundation. Confirm Brand DNA before operational marketing work begins.",
+          "captureScrollY": 5927
+        },
+        {
+          "name": "feature-grid",
+          "selector": "section.feature-grid",
+          "found": true,
+          "tag": "section",
+          "id": "feature-grid",
+          "classes": "feature-grid",
+          "top": 7341.171875,
+          "height": 2230.328125,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Every detail. Working together."
+            },
+            {
+              "tag": "h3",
+              "text": "Brand context, carried forward."
+            },
+            {
+              "tag": "h3",
+              "text": "Research with permission."
+            },
+            {
+              "tag": "h3",
+              "text": "The final say is yours."
+            },
+            {
+              "tag": "h3",
+              "text": "Creative that stays connected."
+            },
+            {
+              "tag": "h3",
+              "text": "Learning that carries forward."
+            }
+          ],
+          "text": "Features Every detail. Working together. Brand context, relevant signals and human decisions stay connected from one move to the next. 01 Brand context, carried forward. Bring reviewed Brand DNA into the work, so decisions start from your business rather than a blank prompt. 02 Research with permission. Explore relevant signals from authorized sources to give opportunities a clearer context. 03 The final say is yours. Review proposed work before it moves forward. Supported publication and spend require separate approvals. 04 Creative that stays connected. Prepare campaign assets in the context of your brand and the proposed marketing direction. 05 Learning that carries forward. Use reviewed insights and available performance signals to inform the next proposal.",
+          "captureScrollY": 7979
+        },
+        {
+          "name": "faq",
+          "selector": "section.home-faq",
+          "found": true,
+          "tag": "section",
+          "id": "faq",
+          "classes": "home-faq",
+          "top": 9571.5,
+          "height": 1076.8125,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Good questions. Clear answers."
+            }
+          ],
+          "text": "FAQ Good questions. Clear answers. Get to know Lunes, how it works and where your decisions fit into the process. Looking for plan details? ↗ What is Lunes? Who is Lunes designed for? What is Brand DNA? How is Lunes different from a standalone AI generator? Does Lunes make decisions or publish on my behalf? What information does Lunes use for research? Can Lunes help me understand marketing performance? Where can I learn about plans and billing?",
+          "captureScrollY": 9643
+        },
+        {
+          "name": "final-cta",
+          "selector": "section.final-cta",
+          "found": true,
+          "tag": "section",
+          "id": "next-move",
+          "classes": "final-cta",
+          "top": 10648.3125,
+          "height": 564,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Make your next move."
+            }
+          ],
+          "text": "YOUR NEXT STEP Make your next move. Bring your brand, marketing direction and creative work into one connected process. Explore plans",
+          "captureScrollY": 10466
+        },
+        {
+          "name": "footer",
+          "selector": "footer.afterglow",
+          "found": true,
+          "tag": "footer",
+          "id": "footer",
+          "classes": "afterglow",
+          "top": 11212.3125,
+          "height": 636,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Make them look."
+            },
+            {
+              "tag": "h3",
+              "text": "Explore"
+            },
+            {
+              "tag": "h3",
+              "text": "Resources"
+            }
+          ],
+          "text": "Lunes . Make them look. An agentic AI marketing platform designed to understand your brand and turn marketing ideas into action. Explore Pricing Compare plans Resources FAQs Customer stories © 2026 Lunes Theme Lunes.",
+          "captureScrollY": 11004
+        }
+      ]
+    }
+  }
+}

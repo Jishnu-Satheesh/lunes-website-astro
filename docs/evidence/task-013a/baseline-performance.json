@@ -1,0 +1,677 @@
+{
+  "stage": "baseline",
+  "configuration": {
+    "headless": false,
+    "args": [
+      "--ignore-gpu-blocklist",
+      "--use-gl=angle",
+      "--use-angle=gl",
+      "--enable-gpu"
+    ],
+    "warmupMs": 2000,
+    "throttle": "none",
+    "display": ":0.0"
+  },
+  "samples": [
+    {
+      "label": "hero-idle",
+      "elapsed": 30014.10000000149,
+      "fps": 59.03891837502747,
+      "frame": {
+        "count": 1772,
+        "mean": 16.930191873589234,
+        "median": 16.699999999999818,
+        "p95": 16.799999999999272,
+        "max": 33.400000000001455,
+        "over50": 0
+      },
+      "callbacks": 5319,
+      "field": {
+        "hero": {
+          "draws": 0,
+          "hz": 0,
+          "cost": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          },
+          "interval": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          }
+        },
+        "cta": {
+          "draws": 0,
+          "hz": 0,
+          "cost": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          },
+          "interval": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          }
+        }
+      },
+      "longs": [],
+      "shifts": [],
+      "heap": 16000611,
+      "canvases": [
+        {
+          "width": 762,
+          "height": 855,
+          "cssWidth": 1440,
+          "cssHeight": 1614.078125
+        }
+      ],
+      "runtimeCount": 1,
+      "phase": "hero"
+    },
+    {
+      "label": "hero-active-hop",
+      "elapsed": 30018.60000000149,
+      "fps": 59.563070896041495,
+      "frame": {
+        "count": 1788,
+        "mean": 16.788031319910516,
+        "median": 16.69999999999709,
+        "p95": 16.799999999995634,
+        "max": 199.90000000000146,
+        "over50": 1
+      },
+      "callbacks": 5367,
+      "field": {
+        "hero": {
+          "draws": 0,
+          "hz": 0,
+          "cost": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          },
+          "interval": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          }
+        },
+        "cta": {
+          "draws": 0,
+          "hz": 0,
+          "cost": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          },
+          "interval": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          }
+        }
+      },
+      "longs": [],
+      "shifts": [],
+      "heap": 10518725,
+      "canvases": [
+        {
+          "width": 762,
+          "height": 855,
+          "cssWidth": 1440,
+          "cssHeight": 1614.078125
+        }
+      ],
+      "runtimeCount": 1,
+      "phase": "hero"
+    },
+    {
+      "label": "cta-active",
+      "elapsed": 30017.80000000447,
+      "fps": 56.89957292005895,
+      "frame": {
+        "count": 1708,
+        "mean": 17.574297423887586,
+        "median": 16.69999999999709,
+        "p95": 16.80000000000291,
+        "max": 100,
+        "over50": 3
+      },
+      "callbacks": 5126,
+      "field": {
+        "hero": {
+          "draws": 0,
+          "hz": 0,
+          "cost": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          },
+          "interval": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          }
+        },
+        "cta": {
+          "draws": 0,
+          "hz": 0,
+          "cost": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          },
+          "interval": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          }
+        }
+      },
+      "longs": [],
+      "shifts": [],
+      "heap": 9804478,
+      "canvases": [
+        {
+          "width": 762,
+          "height": 855,
+          "cssWidth": 1440,
+          "cssHeight": 1614.078125
+        }
+      ],
+      "runtimeCount": 1,
+      "phase": "cta-idle"
+    },
+    {
+      "label": "cta-paused",
+      "elapsed": 10001.79999999702,
+      "fps": 60.08918394690746,
+      "frame": {
+        "count": 601,
+        "mean": 16.66605657237937,
+        "median": 16.69999999999709,
+        "p95": 16.70000000001164,
+        "max": 16.80000000000291,
+        "over50": 0
+      },
+      "callbacks": 602,
+      "field": {
+        "hero": {
+          "draws": 0,
+          "hz": 0,
+          "cost": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          },
+          "interval": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          }
+        },
+        "cta": {
+          "draws": 0,
+          "hz": 0,
+          "cost": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          },
+          "interval": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          }
+        }
+      },
+      "longs": [],
+      "shifts": [],
+      "heap": 9323481,
+      "canvases": [
+        {
+          "width": 762,
+          "height": 855,
+          "cssWidth": 1440,
+          "cssHeight": 1614.078125
+        }
+      ],
+      "runtimeCount": 1,
+      "phase": "cta-idle"
+    },
+    {
+      "label": "offscreen",
+      "elapsed": 10012.39999999851,
+      "fps": 59.92569214175316,
+      "frame": {
+        "count": 600,
+        "mean": 16.666666666666668,
+        "median": 16.69999999999709,
+        "p95": 16.79999999998836,
+        "max": 16.80000000000291,
+        "over50": 0
+      },
+      "callbacks": 1202,
+      "field": {
+        "hero": {
+          "draws": 0,
+          "hz": 0,
+          "cost": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          },
+          "interval": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          }
+        },
+        "cta": {
+          "draws": 0,
+          "hz": 0,
+          "cost": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          },
+          "interval": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          }
+        }
+      },
+      "longs": [],
+      "shifts": [],
+      "heap": 10616364,
+      "canvases": [
+        {
+          "width": 762,
+          "height": 855,
+          "cssWidth": 1440,
+          "cssHeight": 1614.078125
+        }
+      ],
+      "runtimeCount": 1,
+      "phase": "faq-idle"
+    },
+    {
+      "label": "mobile-coarse",
+      "elapsed": 10016.89999999851,
+      "fps": 59.69910850663269,
+      "frame": {
+        "count": 598,
+        "mean": 16.722408026755854,
+        "median": 16.69999999999709,
+        "p95": 16.79999999998836,
+        "max": 33.39999999999418,
+        "over50": 0
+      },
+      "callbacks": 1198,
+      "field": {
+        "hero": {
+          "draws": 0,
+          "hz": 0,
+          "cost": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          },
+          "interval": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          }
+        },
+        "cta": {
+          "draws": 0,
+          "hz": 0,
+          "cost": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          },
+          "interval": {
+            "count": 0,
+            "mean": null,
+            "over50": 0
+          }
+        }
+      },
+      "longs": [],
+      "shifts": [],
+      "heap": 10106142,
+      "canvases": [
+        {
+          "width": 390,
+          "height": 851,
+          "cssWidth": 390,
+          "cssHeight": 851.328125
+        }
+      ],
+      "runtimeCount": 1,
+      "phase": "cta-idle"
+    }
+  ],
+  "errors": [],
+  "browser": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/159.0.8154.107",
+    "revision": "@2a7b1f031fc4b877e64bbd3fd319b8ebe3d95db2",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+    "jsVersion": "15.9.128.73"
+  },
+  "gpu": {
+    "renderer": "ANGLE (Intel, Mesa Intel(R) HD Graphics 620 (KBL GT2), OpenGL 4.6)",
+    "vendor": "Google Inc. (Intel)",
+    "dpr": 1,
+    "fine": true
+  },
+  "cold": [
+    {
+      "url": "http://127.0.0.1:4173/_astro/SiteFooter.Do5OO1Nl.css",
+      "transfer": 5683,
+      "encoded": 5383,
+      "raw": 21267
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/index.DieKsUXf.css",
+      "transfer": 11305,
+      "encoded": 11005,
+      "raw": 63510
+    },
+    {
+      "url": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+      "transfer": 35071,
+      "encoded": 34771,
+      "raw": 34771
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.DqUubPyJ.js",
+      "transfer": 446,
+      "encoded": 146,
+      "raw": 146
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/TheShift.astro_astro_type_script_index_0_lang.B903Zg6i.js",
+      "transfer": 1193,
+      "encoded": 893,
+      "raw": 1748
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.CHjgBJDc.js",
+      "transfer": 5666,
+      "encoded": 5366,
+      "raw": 13395
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/ProductTabs.astro_astro_type_script_index_0_lang.Cv9xwlDo.js",
+      "transfer": 3392,
+      "encoded": 3092,
+      "raw": 8628
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/HowItWorks.astro_astro_type_script_index_0_lang.CkKj4GpA.js",
+      "transfer": 7229,
+      "encoded": 6929,
+      "raw": 21803
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/FeatureGrid.astro_astro_type_script_index_0_lang.CUUtUCZi.js",
+      "transfer": 601,
+      "encoded": 301,
+      "raw": 301
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/HomepageFaq.astro_astro_type_script_index_0_lang.UQnbGRC_.js",
+      "transfer": 1622,
+      "encoded": 1322,
+      "raw": 2854
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/FinalCta.astro_astro_type_script_index_0_lang.bTHvy_TX.js",
+      "transfer": 1490,
+      "encoded": 1190,
+      "raw": 2546
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/SiteFooter.astro_astro_type_script_index_0_lang.mjKCWgFH.js",
+      "transfer": 3041,
+      "encoded": 2741,
+      "raw": 7283
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/hero-motion.eOLpbI-f.js",
+      "transfer": 26104,
+      "encoded": 25804,
+      "raw": 86222
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/copper-eclipse-grain.Dgk6MFRU.png",
+      "transfer": 64348,
+      "encoded": 64048,
+      "raw": 64048
+    },
+    {
+      "url": "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+      "transfer": 31624,
+      "encoded": 31324,
+      "raw": 31324
+    },
+    {
+      "url": "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+      "transfer": 31000,
+      "encoded": 30700,
+      "raw": 30700
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/ember-grid.B8lqBSAm.js",
+      "transfer": 1791,
+      "encoded": 1491,
+      "raw": 3766
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/feature-grid-adapter.CgKwsTwa.js",
+      "transfer": 2523,
+      "encoded": 2223,
+      "raw": 6293
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/faq-adapter.B-WdacHC.js",
+      "transfer": 1566,
+      "encoded": 1266,
+      "raw": 2787
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/final-cta-adapter.CsZOOkYD.js",
+      "transfer": 1490,
+      "encoded": 1190,
+      "raw": 2641
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/preload-helper.C_TS3VOc.js",
+      "transfer": 1235,
+      "encoded": 935,
+      "raw": 1863
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+      "transfer": 168452,
+      "encoded": 168152,
+      "raw": 668735
+    },
+    {
+      "url": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+      "transfer": 2360,
+      "encoded": 2060,
+      "raw": 5838
+    },
+    {
+      "url": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+      "transfer": 99778,
+      "encoded": 99478,
+      "raw": 629759
+    },
+    {
+      "url": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+      "transfer": 1344020,
+      "encoded": 1343720,
+      "raw": 1343720
+    }
+  ],
+  "warm": [
+    {
+      "url": "http://127.0.0.1:4173/_astro/SiteFooter.Do5OO1Nl.css",
+      "transfer": 300,
+      "encoded": 5383,
+      "raw": 21267
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/index.DieKsUXf.css",
+      "transfer": 300,
+      "encoded": 11005,
+      "raw": 63510
+    },
+    {
+      "url": "http://127.0.0.1:4173/mascot/lunes-fallback-256.png",
+      "transfer": 300,
+      "encoded": 0,
+      "raw": 0
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/Hero.astro_astro_type_script_index_0_lang.DqUubPyJ.js",
+      "transfer": 300,
+      "encoded": 146,
+      "raw": 146
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/TheShift.astro_astro_type_script_index_0_lang.B903Zg6i.js",
+      "transfer": 300,
+      "encoded": 893,
+      "raw": 1748
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/FeatureCarousel.astro_astro_type_script_index_0_lang.CHjgBJDc.js",
+      "transfer": 300,
+      "encoded": 5366,
+      "raw": 13395
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/ProductTabs.astro_astro_type_script_index_0_lang.Cv9xwlDo.js",
+      "transfer": 300,
+      "encoded": 3092,
+      "raw": 8628
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/HowItWorks.astro_astro_type_script_index_0_lang.CkKj4GpA.js",
+      "transfer": 300,
+      "encoded": 6929,
+      "raw": 21803
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/FeatureGrid.astro_astro_type_script_index_0_lang.CUUtUCZi.js",
+      "transfer": 300,
+      "encoded": 301,
+      "raw": 301
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/HomepageFaq.astro_astro_type_script_index_0_lang.UQnbGRC_.js",
+      "transfer": 300,
+      "encoded": 1322,
+      "raw": 2854
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/FinalCta.astro_astro_type_script_index_0_lang.bTHvy_TX.js",
+      "transfer": 300,
+      "encoded": 1190,
+      "raw": 2546
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/SiteFooter.astro_astro_type_script_index_0_lang.mjKCWgFH.js",
+      "transfer": 300,
+      "encoded": 2741,
+      "raw": 7283
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/copper-eclipse-grain.Dgk6MFRU.png",
+      "transfer": 300,
+      "encoded": 0,
+      "raw": 0
+    },
+    {
+      "url": "http://127.0.0.1:4173/fonts/tasaorbiter-latin.woff2",
+      "transfer": 300,
+      "encoded": 0,
+      "raw": 0
+    },
+    {
+      "url": "http://127.0.0.1:4173/fonts/museomoderno-latin.woff2",
+      "transfer": 300,
+      "encoded": 0,
+      "raw": 0
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/hero-motion.eOLpbI-f.js",
+      "transfer": 300,
+      "encoded": 25804,
+      "raw": 86222
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/ember-grid.B8lqBSAm.js",
+      "transfer": 300,
+      "encoded": 1491,
+      "raw": 3766
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/feature-grid-adapter.CgKwsTwa.js",
+      "transfer": 300,
+      "encoded": 2223,
+      "raw": 6293
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/faq-adapter.B-WdacHC.js",
+      "transfer": 300,
+      "encoded": 1266,
+      "raw": 2787
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/final-cta-adapter.CsZOOkYD.js",
+      "transfer": 300,
+      "encoded": 1190,
+      "raw": 2641
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/preload-helper.C_TS3VOc.js",
+      "transfer": 300,
+      "encoded": 935,
+      "raw": 1863
+    },
+    {
+      "url": "http://127.0.0.1:4173/_astro/runtime.DsngYzVk.js",
+      "transfer": 300,
+      "encoded": 168152,
+      "raw": 668735
+    },
+    {
+      "url": "http://127.0.0.1:4173/mascot/lunes-rig-v1.json",
+      "transfer": 300,
+      "encoded": 2060,
+      "raw": 5838
+    },
+    {
+      "url": "http://127.0.0.1:4173/mascot/lunes-clips-v1.json",
+      "transfer": 300,
+      "encoded": 99478,
+      "raw": 629759
+    },
+    {
+      "url": "http://127.0.0.1:4173/mascot/lunes-mascot-v1.glb",
+      "transfer": 300,
+      "encoded": 1343720,
+      "raw": 1343720
+    }
+  ]
+}

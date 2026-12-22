@@ -1,0 +1,86 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+
+type Props = Omit<HTMLAttributes<'a'>, 'href'> & { href: string };
+const { class: className, ...attrs } = Astro.props;
+---
+<a class:list={['explore-button', className]} {...attrs}>
+  <slot />
+  <span class="cta-arrow" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24">
+      <path d="M7 17 17 7M7 7h10v10" />
+    </svg>
+  </span>
+</a>
+
+<style>
+  .explore-button {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    gap: 18px;
+    max-width: 100%;
+    min-height: 54px;
+    padding: 7px 8px 7px 23px;
+    border: 1px solid #f7b78f70;
+    border-radius: 999px;
+    background: linear-gradient(155deg, #f7b78f, #e66a36);
+    color: #241a17;
+    box-shadow: 0 5px 24px #e66a3635, inset 0 1px 0 #fff4;
+    font-size: 15px;
+    font-weight: 650;
+    line-height: 1.55;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: transform .32s var(--ease), box-shadow .32s var(--ease);
+  }
+
+  .cta-arrow {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #f5f2eedb;
+    color: #292625;
+    transition: transform .32s var(--ease);
+  }
+
+  .cta-arrow svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .explore-button:hover,
+  .explore-button:focus-visible {
+    transform: translateY(-2px);
+    box-shadow: 0 9px 30px #e66a3655, inset 0 1px 0 #fff4;
+  }
+
+  .explore-button:hover .cta-arrow,
+  .explore-button:focus-visible .cta-arrow { transform: rotate(8deg); }
+
+  .explore-button:focus-visible {
+    outline: 2px solid var(--explore-button-focus, var(--focus));
+    outline-offset: 4px;
+  }
+
+  :global(html[data-motion-paused=true]) .explore-button,
+  :global(html[data-motion-paused=true]) .cta-arrow,
+  :global(html:is([data-motion=quiet], [data-motion=off])) .explore-button,
+  :global(html:is([data-motion=quiet], [data-motion=off])) .cta-arrow {
+    transition: none;
+    transform: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .explore-button, .cta-arrow { transition: none; transform: none; }
+  }
+</style>

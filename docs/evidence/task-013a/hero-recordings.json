@@ -1,0 +1,54 @@
+[
+  {
+    "output": "docs/evidence/task-013a/hero-1440-interaction.mp4",
+    "width": 1440,
+    "height": 900,
+    "emulatedMobile": false,
+    "capturedFrames": 76,
+    "capturedSpanSeconds": 5.399909973144531,
+    "captureMeanFps": 13.88912044330347,
+    "encodedBytes": 344511,
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1440,
+          "height": 900,
+          "r_frame_rate": "30/1",
+          "nb_frames": "164"
+        }
+      ],
+      "format": {
+        "duration": "5.466667"
+      }
+    },
+    "note": "Actual CDP screencast of live production browser interaction, normalized to 30fps encoding; capture cadence is separately recorded. Mobile is emulated, not a physical device."
+  },
+  {
+    "output": "docs/evidence/task-013a/hero-390-interaction.mp4",
+    "width": 390,
+    "height": 844,
+    "emulatedMobile": true,
+    "capturedFrames": 166,
+    "capturedSpanSeconds": 4.316596031188965,
+    "captureMeanFps": 38.224563708953866,
+    "encodedBytes": 68916,
+    "probe": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 390,
+          "height": 844,
+          "r_frame_rate": "30/1",
+          "nb_frames": "132"
+        }
+      ],
+      "format": {
+        "duration": "4.400000"
+      }
+    },
+    "note": "Actual CDP screencast of live production browser interaction, normalized to 30fps encoding; capture cadence is separately recorded. Mobile is emulated, not a physical device."
+  }
+]

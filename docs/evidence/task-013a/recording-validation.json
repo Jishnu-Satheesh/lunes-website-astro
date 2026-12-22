@@ -1,0 +1,82 @@
+[
+  {
+    "path": "docs/evidence/task-013a/hero-1440-interaction.mp4",
+    "ffprobe": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1440,
+          "height": 900,
+          "r_frame_rate": "30/1",
+          "nb_frames": "164"
+        }
+      ],
+      "format": {
+        "duration": "5.466667"
+      }
+    },
+    "decodeExit": 0,
+    "decodeErrors": ""
+  },
+  {
+    "path": "docs/evidence/task-013a/hero-390-interaction.mp4",
+    "ffprobe": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 390,
+          "height": 844,
+          "r_frame_rate": "30/1",
+          "nb_frames": "132"
+        }
+      ],
+      "format": {
+        "duration": "4.400000"
+      }
+    },
+    "decodeExit": 0,
+    "decodeErrors": ""
+  },
+  {
+    "path": "docs/evidence/task-013a/home-1440-journey.mp4",
+    "ffprobe": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1440,
+          "height": 900,
+          "r_frame_rate": "30/1",
+          "nb_frames": "406"
+        }
+      ],
+      "format": {
+        "duration": "13.533333"
+      }
+    },
+    "decodeExit": 0,
+    "decodeErrors": ""
+  },
+  {
+    "path": "docs/evidence/task-013a/home-390-journey.mp4",
+    "ffprobe": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 390,
+          "height": 844,
+          "r_frame_rate": "30/1",
+          "nb_frames": "397"
+        }
+      ],
+      "format": {
+        "duration": "13.233333"
+      }
+    },
+    "decodeExit": 0,
+    "decodeErrors": ""
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "desktopLight": {
+    "baseline": "baseline-footer-isolated-1440-light.png",
+    "new": "first-final-footer-isolated-1440-light.png",
+    "result": {
+      "w": 1440,
+      "theme": "light",
+      "dimensions": [
+        1440,
+        883
+      ],
+      "identical": true,
+      "meanAbsRGB": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "maxRGB": [
+        0,
+        0,
+        0
+      ],
+      "differingPixelFraction": 0.0,
+      "note": "Matched local footer origins, same loaded fonts/theme/initial persisted pause. Fractional document translation may alter raster rounding."
+    }
+  },
+  "desktopDark": {
+    "baseline": "baseline-footer-isolated-1440-dark.png",
+    "new": "final-footer-isolated-1440-dark.png",
+    "result": {
+      "w": 1440,
+      "theme": "dark",
+      "dimensions": [
+        1440,
+        883
+      ],
+      "identical": false,
+      "meanAbsRGB": [
+        2.3593808984522463e-06,
+        3.93230149742041e-06,
+        2.3593808984522463e-06
+      ],
+      "maxRGB": [
+        1,
+        2,
+        1
+      ],
+      "differingPixelFraction": 3.1458411979823353e-06,
+      "note": "Matched local footer origins, same loaded fonts/theme/initial persisted pause. Fractional document translation may alter raster rounding."
+    }
+  },
+  "mobile": [
+    {
+      "w": 390,
+      "theme": "light",
+      "dimensions": [
+        390,
+        614
+      ],
+      "identical": false,
+      "meanAbsRGB": [
+        0.5593543806898855,
+        0.5432222500626409,
+        0.5427044182744508
+      ],
+      "maxRGB": [
+        147,
+        159,
+        163
+      ],
+      "differingPixelFraction": 0.35720788440658147,
+      "note": "Matched local footer origins, same loaded fonts/theme/initial persisted pause. Fractional document translation may alter raster rounding."
+    },
+    {
+      "w": 390,
+      "theme": "dark",
+      "dimensions": [
+        390,
+        614
+      ],
+      "identical": false,
+      "meanAbsRGB": [
+        0.5532949135554999,
+        0.5634051616136306,
+        0.5684206130460202
+      ],
+      "maxRGB": [
+        180,
+        174,
+        168
+      ],
+      "differingPixelFraction": 0.35156602355299427,
+      "note": "Matched local footer origins, same loaded fonts/theme/initial persisted pause. Fractional document translation may alter raster rounding."
+    }
+  ],
+  "limitations": "Initial paused footer rider presentation varies with pre-existing observer/guard settlement, even across the baseline themes. First light capture matches baseline missing-rider state exactly; settled dark matches visible-rider state to max 2 RGB (four pixels). Both retained. Mobile footer shifts by 24.25px with approved CTA height, with quarter-pixel raster origin differences: mean per-channel absolute difference <0.57, no claim of bit identity. All footer dimensions and protected implementation hashes match. No footer/ownership/rider repair."
+}

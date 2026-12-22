@@ -5,7 +5,7 @@ import SiteFooter from '../components/layout/SiteFooter.astro';
 import { plans, billingLabels, highlights, comparisonGroups, pricingFaq, PENDING } from '../lib/pricing/data';
 import '../styles/pricing.scss';
 ---
-<BaseLayout title="Lunes — Pricing preview" description="A private preview of proposed Lunes plan and subscription information. Details are pending approval." noindex>
+<BaseLayout title="Lunes | Pricing preview" description="A private preview of proposed Lunes plan and subscription information. Details are pending approval." noindex>
   <SiteHeader slot="header" />
   <section id="plans" class="pricing-hero">
     <div class="pricing-wrap">
@@ -52,7 +52,7 @@ import '../styles/pricing.scss';
     </div>
   </div></section>
   <section class="faq-section" id="pricing-faq"><div class="pricing-wrap faq-layout">
-    <div class="faq-head"><div class="pricing-kicker">Pricing FAQ</div><h2 class="pricing-display">A little more <span class="pricing-muted">clarity.</span></h2><p>Questions to resolve about subscriptions, credits, trial access and approvals.</p><span class="subnote">Draft answers — verify before release.</span></div>
+    <div class="faq-head"><div class="pricing-kicker">Pricing FAQ</div><h2 class="pricing-display">A little more <span class="pricing-muted">clarity.</span></h2><p>Questions to resolve about subscriptions, credits, trial access and approvals.</p><span class="subnote">Draft answers. Verify before release.</span></div>
     <div class="faq-list">{pricingFaq.map(([question, answer], index) => <details open={index === 0}><summary>{question}<span aria-hidden="true" class="plus"></span></summary><p>{answer}</p></details>)}</div>
   </div></section>
   <section class="stories" id="customer-stories"><div class="pricing-wrap"><div class="pricing-section-head"><div class="pricing-kicker">Customer stories</div><h2 class="pricing-display">Real experiences. <span class="pricing-muted">Real voices.</span></h2><p>Reserved for verified, permissioned customer feedback. No testimonials or results have been supplied for this concept.</p></div><div class="story-stage"><div class="story-grid">{plans.map((plan) => <article class="story"><div class="quote-space">Approved quotation goes here</div><div><strong>Customer story {plan.number}</strong><small>Identity and consent pending</small></div></article>)}</div></div></div></section>

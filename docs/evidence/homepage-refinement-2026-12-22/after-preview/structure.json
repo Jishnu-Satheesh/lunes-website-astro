@@ -1,0 +1,843 @@
+{
+  "url": "http://127.0.0.1:4321/",
+  "capturedAt": "2026-12-22T07:47:08.528Z",
+  "viewports": {
+    "desktop-1440": {
+      "width": 1440,
+      "height": 900,
+      "documentHeight": 12027,
+      "errors": [],
+      "sections": [
+        {
+          "name": "hero",
+          "selector": "section.hero",
+          "found": true,
+          "tag": "section",
+          "id": "hero",
+          "classes": "hero",
+          "top": 0,
+          "height": 1614.109375,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h1",
+              "text": "Make them look."
+            }
+          ],
+          "text": "BRAND DNA · BUSINESS INTELLIGENCE · AI MARKETING Make them look. Lunes brings your brand, business knowledge, market signals and AI-powered marketing into one place—so every move starts with more context. Explore Lunes See how it works",
+          "captureScrollY": 0
+        },
+        {
+          "name": "shift",
+          "selector": "section.shift",
+          "found": true,
+          "tag": "section",
+          "id": "shift",
+          "classes": "shift",
+          "top": 1614.109375,
+          "height": 1124.25,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Your customers have more ways to choose. Your marketing needs more ways to see."
+            },
+            {
+              "tag": "h3",
+              "text": "Your brand"
+            },
+            {
+              "tag": "h3",
+              "text": "Your market"
+            },
+            {
+              "tag": "h3",
+              "text": "Your discovery"
+            },
+            {
+              "tag": "h3",
+              "text": "Your campaigns"
+            }
+          ],
+          "text": "MARKETING HAS MOVED Your customers have more ways to choose. Your marketing needs more ways to see. Search. AI answers. Competitors. Reviews. Trends. Campaigns. More signals shape a decision now—and most of them live in different places. Lunes brings the picture together. Your brand What makes you recognizable should not disappear every time AI starts a new task. Your market Competitors move. Conversations shift. Opportunities rarely announce themselves. Your discovery People no longer find businesses through search results alone. Your campaigns A good idea means more when the thinking behind it carries into the work.",
+          "captureScrollY": 1726
+        },
+        {
+          "name": "carousel",
+          "selector": "section.gallery",
+          "found": true,
+          "tag": "section",
+          "id": "feature-carousel",
+          "classes": "gallery is-linked is-pinned",
+          "top": 2738.359375,
+          "height": 2687.28125,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Your business knows things. Your AI should remember them."
+            },
+            {
+              "tag": "h3",
+              "text": "The brand you built"
+            },
+            {
+              "tag": "h3",
+              "text": "The details behind the business"
+            },
+            {
+              "tag": "h3",
+              "text": "What people keep telling you"
+            },
+            {
+              "tag": "h3",
+              "text": "What the numbers noticed first"
+            },
+            {
+              "tag": "h3",
+              "text": "What you learned outside the building"
+            },
+            {
+              "tag": "h3",
+              "text": "What happened last time matters."
+            },
+            {
+              "tag": "h2",
+              "text": "Less re-explaining. More context where it counts."
+            }
+          ],
+          "text": "BUSINESS MEMORY & INTELLIGENCE Your business knows things. Your AI should remember them. Turn reviewed business knowledge into reusable context for the marketing decisions that come next. 01 The brand you built Audience, offers, voice, visual identity and the decisions that make the brand yours. Brand DNA 02 The details behind the business Bring useful context from business documents and approved reference material into the picture. Business Knowledge 03 What people keep telling you Customer feedback can reveal needs, language, objections and patterns worth paying attention to. Customer Signals 04 What the numbers noticed first Sales reports and marketing performance can add evidence to what you think is happening. Performance Context 05 What you learned outside the building Reviewed market research and relevant observations can become part of the context behind future decisions. Research Memory 06 What happened last time matters. Carry approved campaign context and reviewed learnings forward instead of treating every campaign like day one. Marketing History Less re-explaining. More context where it counts.",
+          "captureScrollY": 3632
+        },
+        {
+          "name": "product-tabs",
+          "selector": "section.product-lens",
+          "found": true,
+          "tag": "section",
+          "id": "product-tabs",
+          "classes": "product-lens lens-enhanced",
+          "top": 5425.640625,
+          "height": 1521.578125,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Your marketing, in focus."
+            },
+            {
+              "tag": "h3",
+              "text": "Give AI something better than a prompt."
+            },
+            {
+              "tag": "h3",
+              "text": "Notice what changed before deciding what to do."
+            },
+            {
+              "tag": "h3",
+              "text": "Turn an opportunity into something people can see."
+            },
+            {
+              "tag": "h3",
+              "text": "The campaign ends. The learning shouldn’t."
+            }
+          ],
+          "text": "INSIDE LUNES Your marketing, in focus. Move from brand understanding to market opportunity, campaign creation and performance—without losing the context between them. Brand DNA Market Watch Campaigns Performance Give AI something better than a prompt. Build a reviewed foundation around your business, audience, offers, voice, visual style and brand rules. Identity · Audience · Voice · Visual direction",
+          "captureScrollY": 5689
+        },
+        {
+          "name": "how-it-works",
+          "selector": "section.how-it-works",
+          "found": true,
+          "tag": "section",
+          "id": "how-it-works",
+          "classes": "how-it-works how-enhanced",
+          "top": 6947.21875,
+          "height": 1220.8125,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "When someone asks AI, will your brand be part of the answer?"
+            },
+            {
+              "tag": "h3",
+              "text": "What are people asking?"
+            },
+            {
+              "tag": "h3",
+              "text": "Where do you appear?"
+            },
+            {
+              "tag": "h3",
+              "text": "What can you do about it?"
+            }
+          ],
+          "text": "AI DISCOVERY & MARKETING When someone asks AI, will your brand be part of the answer? Understand how your brand appears across search and AI answers, what shapes that visibility, and where the next opportunity may be. SEO · AEO · AIO · GEO Select a journey to start its walkthrough. Select the current journey again to pause, resume or replay. Select a step caption to begin from that step. Motion preferences take precedence. What are people asking? selected. Step 01, Discover the questions. Ready. Activate to play.Select this journey from step 01.Select this journey from step 01. What are people asking? Start with the questions behind the search. Where do you appear? See the answer landscape. What can you do about it? Turn visibility gaps into marketing direction. What are people asking? Start with the questions behind the search. 01 Discover the questions Identify the topics and real-world questions that matter around your products, services and category. 02 Map the intent See whether people are comparing, researching, deciding or looking for somewhere to buy. 03 Choose what matters Focus attention on the questions that are actually relevant to your brand and audience.",
+          "captureScrollY": 7055
+        },
+        {
+          "name": "feature-grid",
+          "selector": "section.feature-grid",
+          "found": true,
+          "tag": "section",
+          "id": "feature-grid",
+          "classes": "feature-grid",
+          "top": 8168.03125,
+          "height": 1323.796875,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Good marketing needs more than generation."
+            },
+            {
+              "tag": "h3",
+              "text": "See where an idea came from."
+            },
+            {
+              "tag": "h3",
+              "text": "One agency. Every client in the right context."
+            },
+            {
+              "tag": "h3",
+              "text": "AI can propose. You make the call."
+            },
+            {
+              "tag": "h3",
+              "text": "Strategy should survive the handoff to creative."
+            },
+            {
+              "tag": "h3",
+              "text": "The next move shouldn’t forget the last one."
+            }
+          ],
+          "text": "BUILT INTO THE WAY LUNES WORKS Good marketing needs more than generation. The thinking, evidence and decisions around the creative matter too. 01 See where an idea came from. Keep relevant research connected to its evidence, so a useful suggestion does not arrive as a mysterious AI opinion. Sources · Evidence · Timestamps 02 One agency. Every client in the right context. Move between client brands without turning their voice, knowledge or marketing direction into one giant prompt. Client brands · Brand switcher · Team roles 03 AI can propose. You make the call. Review the work before it moves forward. Publishing and spend remain human decisions. Review → Revise → Approve 04 Strategy should survive the handoff to creative. Carry the campaign direction and brand context into the assets being prepared for review. Direction · Messaging · Creative 05 The next move shouldn’t forget the last one. Keep reviewed knowledge, decisions and learnings available to the work that follows. Context · Decisions · Learning",
+          "captureScrollY": 8335
+        },
+        {
+          "name": "faq",
+          "selector": "section.home-faq",
+          "found": true,
+          "tag": "section",
+          "id": "faq",
+          "classes": "home-faq",
+          "top": 9491.828125,
+          "height": 979.59375,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Good questions. Clear answers."
+            }
+          ],
+          "text": "FAQ Good questions. Clear answers. Get to know Lunes, how it works and where your decisions fit into the process. Looking for plan details? ↗ What exactly is Lunes? What is Brand DNA? What is Business Memory & Intelligence? What is Market Watch? What is AI Discovery & Marketing? What do AEO, AIO and GEO mean? Is Lunes useful for marketing agencies? Does Lunes automatically publish campaigns or spend money? How is this different from using a general AI assistant?",
+          "captureScrollY": 9487
+        },
+        {
+          "name": "final-cta",
+          "selector": "section.final-cta",
+          "found": true,
+          "tag": "section",
+          "id": "next-move",
+          "classes": "final-cta",
+          "top": 10471.421875,
+          "height": 672.125,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Make your next move worth noticing."
+            }
+          ],
+          "text": "YOUR NEXT MOVE Make your next move worth noticing. Bring the brand you built, the market around it and the intelligence behind your marketing into one place. Explore Lunes",
+          "captureScrollY": 10315
+        },
+        {
+          "name": "footer",
+          "selector": "footer.afterglow",
+          "found": true,
+          "tag": "footer",
+          "id": "footer",
+          "classes": "afterglow",
+          "top": 11143.546875,
+          "height": 883.203125,
+          "width": 1440,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Make them look."
+            },
+            {
+              "tag": "h3",
+              "text": "Explore"
+            },
+            {
+              "tag": "h3",
+              "text": "Resources"
+            }
+          ],
+          "text": "Lunes . Make them look. AI marketing intelligence for businesses and agencies. Explore Pricing Compare plans Resources FAQs Customer stories © 2026 Lunes Theme Lunes.",
+          "captureScrollY": 11127
+        }
+      ]
+    },
+    "tablet-768": {
+      "width": 768,
+      "height": 1024,
+      "documentHeight": 10626,
+      "errors": [],
+      "sections": [
+        {
+          "name": "hero",
+          "selector": "section.hero",
+          "found": true,
+          "tag": "section",
+          "id": "hero",
+          "classes": "hero",
+          "top": 0,
+          "height": 1085.640625,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h1",
+              "text": "Make them look."
+            }
+          ],
+          "text": "BRAND DNA · BUSINESS INTELLIGENCE · AI MARKETING Make them look. Lunes brings your brand, business knowledge, market signals and AI-powered marketing into one place—so every move starts with more context. Explore Lunes See how it works",
+          "captureScrollY": 0
+        },
+        {
+          "name": "shift",
+          "selector": "section.shift",
+          "found": true,
+          "tag": "section",
+          "id": "shift",
+          "classes": "shift",
+          "top": 1085.640625,
+          "height": 1097.34375,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Your customers have more ways to choose. Your marketing needs more ways to see."
+            },
+            {
+              "tag": "h3",
+              "text": "Your brand"
+            },
+            {
+              "tag": "h3",
+              "text": "Your market"
+            },
+            {
+              "tag": "h3",
+              "text": "Your discovery"
+            },
+            {
+              "tag": "h3",
+              "text": "Your campaigns"
+            }
+          ],
+          "text": "MARKETING HAS MOVED Your customers have more ways to choose. Your marketing needs more ways to see. Search. AI answers. Competitors. Reviews. Trends. Campaigns. More signals shape a decision now—and most of them live in different places. Lunes brings the picture together. Your brand What makes you recognizable should not disappear every time AI starts a new task. Your market Competitors move. Conversations shift. Opportunities rarely announce themselves. Your discovery People no longer find businesses through search results alone. Your campaigns A good idea means more when the thinking behind it carries into the work.",
+          "captureScrollY": 1122
+        },
+        {
+          "name": "carousel",
+          "selector": "section.gallery",
+          "found": true,
+          "tag": "section",
+          "id": "feature-carousel",
+          "classes": "gallery is-linked is-pinned",
+          "top": 2182.984375,
+          "height": 2315.6875,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Your business knows things. Your AI should remember them."
+            },
+            {
+              "tag": "h3",
+              "text": "The brand you built"
+            },
+            {
+              "tag": "h3",
+              "text": "The details behind the business"
+            },
+            {
+              "tag": "h3",
+              "text": "What people keep telling you"
+            },
+            {
+              "tag": "h3",
+              "text": "What the numbers noticed first"
+            },
+            {
+              "tag": "h3",
+              "text": "What you learned outside the building"
+            },
+            {
+              "tag": "h3",
+              "text": "What happened last time matters."
+            },
+            {
+              "tag": "h2",
+              "text": "Less re-explaining. More context where it counts."
+            }
+          ],
+          "text": "BUSINESS MEMORY & INTELLIGENCE Your business knows things. Your AI should remember them. Turn reviewed business knowledge into reusable context for the marketing decisions that come next. 01 The brand you built Audience, offers, voice, visual identity and the decisions that make the brand yours. Brand DNA 02 The details behind the business Bring useful context from business documents and approved reference material into the picture. Business Knowledge 03 What people keep telling you Customer feedback can reveal needs, language, objections and patterns worth paying attention to. Customer Signals 04 What the numbers noticed first Sales reports and marketing performance can add evidence to what you think is happening. Performance Context 05 What you learned outside the building Reviewed market research and relevant observations can become part of the context behind future decisions. Research Memory 06 What happened last time matters. Carry approved campaign context and reviewed learnings forward instead of treating every campaign like day one. Marketing History Less re-explaining. More context where it counts.",
+          "captureScrollY": 2829
+        },
+        {
+          "name": "product-tabs",
+          "selector": "section.product-lens",
+          "found": true,
+          "tag": "section",
+          "id": "product-tabs",
+          "classes": "product-lens lens-enhanced",
+          "top": 4498.671875,
+          "height": 1156.421875,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Your marketing, in focus."
+            },
+            {
+              "tag": "h3",
+              "text": "Give AI something better than a prompt."
+            },
+            {
+              "tag": "h3",
+              "text": "Notice what changed before deciding what to do."
+            },
+            {
+              "tag": "h3",
+              "text": "Turn an opportunity into something people can see."
+            },
+            {
+              "tag": "h3",
+              "text": "The campaign ends. The learning shouldn’t."
+            }
+          ],
+          "text": "INSIDE LUNES Your marketing, in focus. Move from brand understanding to market opportunity, campaign creation and performance—without losing the context between them. Brand DNA Market Watch Campaigns Performance Give AI something better than a prompt. Build a reviewed foundation around your business, audience, offers, voice, visual style and brand rules. Identity · Audience · Voice · Visual direction",
+          "captureScrollY": 4517
+        },
+        {
+          "name": "how-it-works",
+          "selector": "section.how-it-works",
+          "found": true,
+          "tag": "section",
+          "id": "how-it-works",
+          "classes": "how-it-works how-enhanced",
+          "top": 5655.09375,
+          "height": 1070.328125,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "When someone asks AI, will your brand be part of the answer?"
+            },
+            {
+              "tag": "h3",
+              "text": "What are people asking?"
+            },
+            {
+              "tag": "h3",
+              "text": "Where do you appear?"
+            },
+            {
+              "tag": "h3",
+              "text": "What can you do about it?"
+            }
+          ],
+          "text": "AI DISCOVERY & MARKETING When someone asks AI, will your brand be part of the answer? Understand how your brand appears across search and AI answers, what shapes that visibility, and where the next opportunity may be. SEO · AEO · AIO · GEO Select a journey to start its walkthrough. Select the current journey again to pause, resume or replay. Select a step caption to begin from that step. Motion preferences take precedence. What are people asking? selected. Step 01, Discover the questions. Ready. Activate to play.Select this journey from step 01.Select this journey from step 01. What are people asking? Start with the questions behind the search. Where do you appear? See the answer landscape. What can you do about it? Turn visibility gaps into marketing direction. What are people asking? Start with the questions behind the search. 01 Discover the questions Identify the topics and real-world questions that matter around your products, services and category. 02 Map the intent See whether people are comparing, researching, deciding or looking for somewhere to buy. 03 Choose what matters Focus attention on the questions that are actually relevant to your brand and audience.",
+          "captureScrollY": 5626
+        },
+        {
+          "name": "feature-grid",
+          "selector": "section.feature-grid",
+          "found": true,
+          "tag": "section",
+          "id": "feature-grid",
+          "classes": "feature-grid",
+          "top": 6725.421875,
+          "height": 1596.515625,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Good marketing needs more than generation."
+            },
+            {
+              "tag": "h3",
+              "text": "See where an idea came from."
+            },
+            {
+              "tag": "h3",
+              "text": "One agency. Every client in the right context."
+            },
+            {
+              "tag": "h3",
+              "text": "AI can propose. You make the call."
+            },
+            {
+              "tag": "h3",
+              "text": "Strategy should survive the handoff to creative."
+            },
+            {
+              "tag": "h3",
+              "text": "The next move shouldn’t forget the last one."
+            }
+          ],
+          "text": "BUILT INTO THE WAY LUNES WORKS Good marketing needs more than generation. The thinking, evidence and decisions around the creative matter too. 01 See where an idea came from. Keep relevant research connected to its evidence, so a useful suggestion does not arrive as a mysterious AI opinion. Sources · Evidence · Timestamps 02 One agency. Every client in the right context. Move between client brands without turning their voice, knowledge or marketing direction into one giant prompt. Client brands · Brand switcher · Team roles 03 AI can propose. You make the call. Review the work before it moves forward. Publishing and spend remain human decisions. Review → Revise → Approve 04 Strategy should survive the handoff to creative. Carry the campaign direction and brand context into the assets being prepared for review. Direction · Messaging · Creative 05 The next move shouldn’t forget the last one. Keep reviewed knowledge, decisions and learnings available to the work that follows. Context · Decisions · Learning",
+          "captureScrollY": 6967
+        },
+        {
+          "name": "faq",
+          "selector": "section.home-faq",
+          "found": true,
+          "tag": "section",
+          "id": "faq",
+          "classes": "home-faq",
+          "top": 8321.9375,
+          "height": 1135.28125,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Good questions. Clear answers."
+            }
+          ],
+          "text": "FAQ Good questions. Clear answers. Get to know Lunes, how it works and where your decisions fit into the process. Looking for plan details? ↗ What exactly is Lunes? What is Brand DNA? What is Business Memory & Intelligence? What is Market Watch? What is AI Discovery & Marketing? What do AEO, AIO and GEO mean? Is Lunes useful for marketing agencies? Does Lunes automatically publish campaigns or spend money? How is this different from using a general AI assistant?",
+          "captureScrollY": 8333
+        },
+        {
+          "name": "final-cta",
+          "selector": "section.final-cta",
+          "found": true,
+          "tag": "section",
+          "id": "next-move",
+          "classes": "final-cta",
+          "top": 9457.21875,
+          "height": 564,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Make your next move worth noticing."
+            }
+          ],
+          "text": "YOUR NEXT MOVE Make your next move worth noticing. Bring the brand you built, the market around it and the intelligence behind your marketing into one place. Explore Lunes",
+          "captureScrollY": 9185
+        },
+        {
+          "name": "footer",
+          "selector": "footer.afterglow",
+          "found": true,
+          "tag": "footer",
+          "id": "footer",
+          "classes": "afterglow",
+          "top": 10021.21875,
+          "height": 605.03125,
+          "width": 768,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Make them look."
+            },
+            {
+              "tag": "h3",
+              "text": "Explore"
+            },
+            {
+              "tag": "h3",
+              "text": "Resources"
+            }
+          ],
+          "text": "Lunes . Make them look. AI marketing intelligence for businesses and agencies. Explore Pricing Compare plans Resources FAQs Customer stories © 2026 Lunes Theme Lunes.",
+          "captureScrollY": 9602
+        }
+      ]
+    },
+    "mobile-390": {
+      "width": 390,
+      "height": 844,
+      "documentHeight": 12710,
+      "errors": [],
+      "sections": [
+        {
+          "name": "hero",
+          "selector": "section.hero",
+          "found": true,
+          "tag": "section",
+          "id": "hero",
+          "classes": "hero",
+          "top": 0,
+          "height": 851.34375,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h1",
+              "text": "Make them look."
+            }
+          ],
+          "text": "BRAND DNA · BUSINESS INTELLIGENCE · AI MARKETING Make them look. Lunes brings your brand, business knowledge, market signals and AI-powered marketing into one place—so every move starts with more context. Explore Lunes See how it works",
+          "captureScrollY": 0
+        },
+        {
+          "name": "shift",
+          "selector": "section.shift",
+          "found": true,
+          "tag": "section",
+          "id": "shift",
+          "classes": "shift",
+          "top": 851.34375,
+          "height": 1161.984375,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Your customers have more ways to choose. Your marketing needs more ways to see."
+            },
+            {
+              "tag": "h3",
+              "text": "Your brand"
+            },
+            {
+              "tag": "h3",
+              "text": "Your market"
+            },
+            {
+              "tag": "h3",
+              "text": "Your discovery"
+            },
+            {
+              "tag": "h3",
+              "text": "Your campaigns"
+            }
+          ],
+          "text": "MARKETING HAS MOVED Your customers have more ways to choose. Your marketing needs more ways to see. Search. AI answers. Competitors. Reviews. Trends. Campaigns. More signals shape a decision now—and most of them live in different places. Lunes brings the picture together. Your brand What makes you recognizable should not disappear every time AI starts a new task. Your market Competitors move. Conversations shift. Opportunities rarely announce themselves. Your discovery People no longer find businesses through search results alone. Your campaigns A good idea means more when the thinking behind it carries into the work.",
+          "captureScrollY": 1010
+        },
+        {
+          "name": "carousel",
+          "selector": "section.gallery",
+          "found": true,
+          "tag": "section",
+          "id": "feature-carousel",
+          "classes": "gallery is-linked is-pinned",
+          "top": 2013.328125,
+          "height": 2843.515625,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Your business knows things. Your AI should remember them."
+            },
+            {
+              "tag": "h3",
+              "text": "The brand you built"
+            },
+            {
+              "tag": "h3",
+              "text": "The details behind the business"
+            },
+            {
+              "tag": "h3",
+              "text": "What people keep telling you"
+            },
+            {
+              "tag": "h3",
+              "text": "What the numbers noticed first"
+            },
+            {
+              "tag": "h3",
+              "text": "What you learned outside the building"
+            },
+            {
+              "tag": "h3",
+              "text": "What happened last time matters."
+            },
+            {
+              "tag": "h2",
+              "text": "Less re-explaining. More context where it counts."
+            }
+          ],
+          "text": "BUSINESS MEMORY & INTELLIGENCE Your business knows things. Your AI should remember them. Turn reviewed business knowledge into reusable context for the marketing decisions that come next. 01 The brand you built Audience, offers, voice, visual identity and the decisions that make the brand yours. Brand DNA 02 The details behind the business Bring useful context from business documents and approved reference material into the picture. Business Knowledge 03 What people keep telling you Customer feedback can reveal needs, language, objections and patterns worth paying attention to. Customer Signals 04 What the numbers noticed first Sales reports and marketing performance can add evidence to what you think is happening. Performance Context 05 What you learned outside the building Reviewed market research and relevant observations can become part of the context behind future decisions. Research Memory 06 What happened last time matters. Carry approved campaign context and reviewed learnings forward instead of treating every campaign like day one. Marketing History Less re-explaining. More context where it counts.",
+          "captureScrollY": 3013
+        },
+        {
+          "name": "product-tabs",
+          "selector": "section.product-lens",
+          "found": true,
+          "tag": "section",
+          "id": "product-tabs",
+          "classes": "product-lens lens-enhanced",
+          "top": 4856.84375,
+          "height": 1032.8125,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Your marketing, in focus."
+            },
+            {
+              "tag": "h3",
+              "text": "Give AI something better than a prompt."
+            },
+            {
+              "tag": "h3",
+              "text": "Notice what changed before deciding what to do."
+            },
+            {
+              "tag": "h3",
+              "text": "Turn an opportunity into something people can see."
+            },
+            {
+              "tag": "h3",
+              "text": "The campaign ends. The learning shouldn’t."
+            }
+          ],
+          "text": "INSIDE LUNES Your marketing, in focus. Move from brand understanding to market opportunity, campaign creation and performance—without losing the context between them. Brand DNA Market Watch Campaigns Performance Give AI something better than a prompt. Build a reviewed foundation around your business, audience, offers, voice, visual style and brand rules. Identity · Audience · Voice · Visual direction",
+          "captureScrollY": 4904
+        },
+        {
+          "name": "how-it-works",
+          "selector": "section.how-it-works",
+          "found": true,
+          "tag": "section",
+          "id": "how-it-works",
+          "classes": "how-it-works how-enhanced",
+          "top": 5889.65625,
+          "height": 2004.984375,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "When someone asks AI, will your brand be part of the answer?"
+            },
+            {
+              "tag": "h3",
+              "text": "What are people asking?"
+            },
+            {
+              "tag": "h3",
+              "text": "Where do you appear?"
+            },
+            {
+              "tag": "h3",
+              "text": "What can you do about it?"
+            }
+          ],
+          "text": "AI DISCOVERY & MARKETING When someone asks AI, will your brand be part of the answer? Understand how your brand appears across search and AI answers, what shapes that visibility, and where the next opportunity may be. SEO · AEO · AIO · GEO Select a journey to start its walkthrough. Select the current journey again to pause, resume or replay. Select a step caption to begin from that step. Motion preferences take precedence. What are people asking? selected. Step 01, Discover the questions. Ready. Activate to play.Select this journey from step 01.Select this journey from step 01. What are people asking? Start with the questions behind the search. Where do you appear? See the answer landscape. What can you do about it? Turn visibility gaps into marketing direction. What are people asking? Start with the questions behind the search. 01 Discover the questions Identify the topics and real-world questions that matter around your products, services and category. 02 Map the intent See whether people are comparing, researching, deciding or looking for somewhere to buy. 03 Choose what matters Focus attention on the questions that are actually relevant to your brand and audience.",
+          "captureScrollY": 6418
+        },
+        {
+          "name": "feature-grid",
+          "selector": "section.feature-grid",
+          "found": true,
+          "tag": "section",
+          "id": "feature-grid",
+          "classes": "feature-grid",
+          "top": 7894.640625,
+          "height": 2493.265625,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Good marketing needs more than generation."
+            },
+            {
+              "tag": "h3",
+              "text": "See where an idea came from."
+            },
+            {
+              "tag": "h3",
+              "text": "One agency. Every client in the right context."
+            },
+            {
+              "tag": "h3",
+              "text": "AI can propose. You make the call."
+            },
+            {
+              "tag": "h3",
+              "text": "Strategy should survive the handoff to creative."
+            },
+            {
+              "tag": "h3",
+              "text": "The next move shouldn’t forget the last one."
+            }
+          ],
+          "text": "BUILT INTO THE WAY LUNES WORKS Good marketing needs more than generation. The thinking, evidence and decisions around the creative matter too. 01 See where an idea came from. Keep relevant research connected to its evidence, so a useful suggestion does not arrive as a mysterious AI opinion. Sources · Evidence · Timestamps 02 One agency. Every client in the right context. Move between client brands without turning their voice, knowledge or marketing direction into one giant prompt. Client brands · Brand switcher · Team roles 03 AI can propose. You make the call. Review the work before it moves forward. Publishing and spend remain human decisions. Review → Revise → Approve 04 Strategy should survive the handoff to creative. Carry the campaign direction and brand context into the assets being prepared for review. Direction · Messaging · Creative 05 The next move shouldn’t forget the last one. Keep reviewed knowledge, decisions and learnings available to the work that follows. Context · Decisions · Learning",
+          "captureScrollY": 8664
+        },
+        {
+          "name": "faq",
+          "selector": "section.home-faq",
+          "found": true,
+          "tag": "section",
+          "id": "faq",
+          "classes": "home-faq",
+          "top": 10387.90625,
+          "height": 1138.4375,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Good questions. Clear answers."
+            }
+          ],
+          "text": "FAQ Good questions. Clear answers. Get to know Lunes, how it works and where your decisions fit into the process. Looking for plan details? ↗ What exactly is Lunes? What is Brand DNA? What is Business Memory & Intelligence? What is Market Watch? What is AI Discovery & Marketing? What do AEO, AIO and GEO mean? Is Lunes useful for marketing agencies? Does Lunes automatically publish campaigns or spend money? How is this different from using a general AI assistant?",
+          "captureScrollY": 10490
+        },
+        {
+          "name": "final-cta",
+          "selector": "section.final-cta",
+          "found": true,
+          "tag": "section",
+          "id": "next-move",
+          "classes": "final-cta",
+          "top": 11526.34375,
+          "height": 569.75,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Make your next move worth noticing."
+            }
+          ],
+          "text": "YOUR NEXT MOVE Make your next move worth noticing. Bring the brand you built, the market around it and the intelligence behind your marketing into one place. Explore Lunes",
+          "captureScrollY": 11347
+        },
+        {
+          "name": "footer",
+          "selector": "footer.afterglow",
+          "found": true,
+          "tag": "footer",
+          "id": "footer",
+          "classes": "afterglow",
+          "top": 12096.09375,
+          "height": 614.3125,
+          "width": 390,
+          "headings": [
+            {
+              "tag": "h2",
+              "text": "Make them look."
+            },
+            {
+              "tag": "h3",
+              "text": "Explore"
+            },
+            {
+              "tag": "h3",
+              "text": "Resources"
+            }
+          ],
+          "text": "Lunes . Make them look. AI marketing intelligence for businesses and agencies. Explore Pricing Compare plans Resources FAQs Customer stories © 2026 Lunes Theme Lunes.",
+          "captureScrollY": 11866
+        }
+      ]
+    }
+  }
+}

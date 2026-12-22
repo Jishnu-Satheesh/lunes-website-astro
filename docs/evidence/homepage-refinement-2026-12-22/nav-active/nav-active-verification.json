@@ -1,0 +1,54 @@
+{
+  "initial": {
+    "active": [],
+    "scrollY": 0
+  },
+  "productClicked": {
+    "active": [
+      [
+        "Product",
+        "location"
+      ]
+    ],
+    "scrollY": 647
+  },
+  "faqClicked": {
+    "active": [
+      [
+        "FAQ",
+        "location"
+      ]
+    ],
+    "scrollY": 8974
+  },
+  "middleNoMatchingNavItem": {
+    "active": [],
+    "scrollY": 6519
+  },
+  "pricingPage": {
+    "nav": [
+      [
+        "Product",
+        null
+      ],
+      [
+        "Pricing",
+        "page"
+      ],
+      [
+        "FAQ",
+        null
+      ]
+    ],
+    "locationStates": 0
+  },
+  "mobile": {
+    "active": [
+      [
+        "FAQ",
+        "location"
+      ]
+    ],
+    "menuOpen": "true"
+  }
+}

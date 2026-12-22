@@ -1,0 +1,4 @@
+PASS 98 independent model assertions
+PASS total 106 independent assertions including actual adapter clocks
+PASS final 108 independent assertions including slow-frame recovery
+PASS complete 109 reference and lifecycle assertions

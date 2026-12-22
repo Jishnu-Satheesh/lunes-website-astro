@@ -1,0 +1,820 @@
+diff --git a/src/components/layout/SiteFooter.astro b/src/components/layout/SiteFooter.astro
+index 277cf0f..afc9a54 100644
+--- a/src/components/layout/SiteFooter.astro
++++ b/src/components/layout/SiteFooter.astro
+@@ -9,7 +9,7 @@ const link = (anchor: string) => pricing ? `#${anchor}` : `/pricing#${anchor}`;
+ <footer class="afterglow" id="footer" data-afterglow>
+   <div class="afterglow-wrap afterglow-content">
+     <div class="afterglow-top">
+-      <div class="afterglow-brand"><a class="afterglow-logo" href={HOME_HREF}>Lunes<span aria-hidden="true">.</span></a><h2>{pricing ? 'Make your next move.' : 'Make them look.'}</h2><p>{pricing ? 'Explore the plan details and find answers to your questions.' : 'An agentic AI marketing platform designed to understand your brand and turn marketing ideas into action.'}</p></div>
++      <div class="afterglow-brand"><a class="afterglow-logo" href={HOME_HREF}>Lunes<span aria-hidden="true">.</span></a><h2>{pricing ? 'Make your next move.' : 'Make them look.'}</h2><p>{pricing ? 'Explore the plan details and find answers to your questions.' : 'AI marketing intelligence for businesses and agencies.'}</p></div>
+       <nav class="afterglow-links" aria-label="Footer navigation"><div><h3>Explore</h3><a href={pricing ? '#plans' : '/pricing'}>Pricing</a><a href={link('comparison')}>Compare plans</a></div><div><h3>Resources</h3><a href={link('pricing-faq')}>FAQs</a><a href={link('customer-stories')}>Customer stories</a></div></nav>
+     </div>
+     <div class="afterglow-utility"><span class="afterglow-copy">© {year} Lunes</span><div class="afterglow-controls"><button class="motion-button" id="footer-motion" type="button" aria-label="Pause motion" aria-pressed="false" title="Pause motion" data-global-motion-toggle><svg class="pause-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg><svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></button><span class="afterglow-theme-label" aria-hidden="true">Theme</span><ThemeToggle /></div></div>
+diff --git a/src/components/navigation/SiteHeader.astro b/src/components/navigation/SiteHeader.astro
+index 4a2a98b..0960af0 100644
+--- a/src/components/navigation/SiteHeader.astro
++++ b/src/components/navigation/SiteHeader.astro
+@@ -185,7 +185,8 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
+   }
+ 
+   .nav-link {
+-    &[aria-current='page'] { color: var(--brand); font-weight: 650; }
++    &[aria-current='page'],
++    &[aria-current='location'] { color: var(--brand); font-weight: 650; }
+     display: inline-flex;
+     align-items: center;
+     min-height: 44px;
+@@ -249,7 +250,8 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
+   }
+ 
+   .mobile-link {
+-    &[aria-current='page'] { color: var(--brand); font-weight: 650; }
++    &[aria-current='page'],
++    &[aria-current='location'] { color: var(--brand); font-weight: 650; }
+     display: flex;
+     align-items: center;
+     min-height: 48px;
+@@ -350,6 +352,91 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
+ <script>
+   import { DESKTOP_NAV_QUERY, SCROLL_ENTER, SCROLL_EXIT } from '../../lib/navigation/navigation';
+ 
++  interface SectionSpyTarget {
++    id: string;
++    element: HTMLElement;
++    links: HTMLAnchorElement[];
++  }
++
++  function initSectionSpy(header: HTMLElement) {
++    const pagePath = window.location.pathname.replace(/\/$/, '') || '/';
++    const targets = new Map<string, SectionSpyTarget>();
++
++    for (const link of header.querySelectorAll<HTMLAnchorElement>(
++      '.nav-link[href*="#"], .mobile-link[href*="#"]',
++    )) {
++      const url = new URL(link.href, window.location.href);
++      const linkPath = url.pathname.replace(/\/$/, '') || '/';
++      if (url.origin !== window.location.origin || linkPath !== pagePath || url.hash.length < 2) continue;
++
++      const id = decodeURIComponent(url.hash.slice(1));
++      const element = document.getElementById(id);
++      if (!element) continue;
++
++      const target = targets.get(id);
++      if (target) {
++        target.links.push(link);
++      } else {
++        targets.set(id, { id, element, links: [link] });
++      }
++      link.dataset.navSection = id;
++    }
++
++    if (targets.size === 0) return;
++
++    const ordered = Array.from(targets.values()).sort((a, b) =>
++      a.element.compareDocumentPosition(b.element) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1,
++    );
++    let activeId: string | null = null;
++
++    function setActive(id: string | null) {
++      if (id === activeId) return;
++      activeId = id;
++      for (const target of ordered) {
++        for (const link of target.links) {
++          if (target.id === id) link.setAttribute('aria-current', 'location');
++          else link.removeAttribute('aria-current');
++        }
++      }
++    }
++
++    function update() {
++      // Use the header edge as the reference line, but keep a comfortable
++      // reading position on short viewports.
++      const line = Math.max(header.getBoundingClientRect().bottom + 24, window.innerHeight * 0.35);
++      let next: string | null = null;
++      for (const target of ordered) {
++        const rect = target.element.getBoundingClientRect();
++        if (rect.top <= line && rect.bottom > line) next = target.id;
++      }
++      setActive(next);
++    }
++
++    let scheduled = false;
++    function schedule() {
++      if (scheduled) return;
++      scheduled = true;
++      requestAnimationFrame(() => {
++        scheduled = false;
++        update();
++      });
++    }
++
++    header.addEventListener('click', (event) => {
++      const eventTarget = event.target;
++      if (!(eventTarget instanceof Element)) return;
++      const link = eventTarget.closest<HTMLAnchorElement>('a[data-nav-section]');
++      if (!link || !header.contains(link)) return;
++      setActive(link.dataset.navSection ?? null);
++      schedule();
++    });
++
++    window.addEventListener('scroll', schedule, { passive: true });
++    window.addEventListener('resize', schedule, { passive: true });
++    window.addEventListener('pageshow', schedule);
++    update();
++  }
++
+   function initHeader(header: HTMLElement) {
+     const enter = Number(header.dataset.scrollEnter ?? SCROLL_ENTER);
+     const exit = Number(header.dataset.scrollExit ?? SCROLL_EXIT);
+@@ -424,5 +511,8 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
+   }
+ 
+   const header = document.querySelector<HTMLElement>('[data-site-header]');
+-  if (header) initHeader(header);
++  if (header) {
++    initHeader(header);
++    initSectionSpy(header);
++  }
+ </script>
+diff --git a/src/components/sections/FeatureCarousel.astro b/src/components/sections/FeatureCarousel.astro
+index b35acf2..18e1344 100644
+--- a/src/components/sections/FeatureCarousel.astro
++++ b/src/components/sections/FeatureCarousel.astro
+@@ -7,38 +7,50 @@ const cards = [
+   {
+     number: '01',
+     tone: 0,
+-    title: 'Know your brand.',
+-    description: 'Start with your Brand DNA, so the work reflects your business.',
++    title: 'The brand you built',
++    description:
++      'Audience, offers, voice, visual identity and the decisions that make the brand yours.',
++    label: 'Brand DNA',
+   },
+   {
+     number: '02',
+     tone: 1,
+-    title: 'Find the next opportunity.',
+-    description: 'Explore relevant signals from sources you authorize.',
++    title: 'The details behind the business',
++    description:
++      'Bring useful context from business documents and approved reference material into the picture.',
++    label: 'Business Knowledge',
+   },
+   {
+     number: '03',
+     tone: 2,
+-    title: 'Give ideas a direction.',
+-    description: 'Turn opportunities into a proposed marketing plan.',
++    title: 'What people keep telling you',
++    description:
++      'Customer feedback can reveal needs, language, objections and patterns worth paying attention to.',
++    label: 'Customer Signals',
+   },
+   {
+     number: '04',
+     tone: 0,
+-    title: 'Create with purpose.',
+-    description: 'Prepare campaign content and creative assets in your brand context.',
++    title: 'What the numbers noticed first',
++    description:
++      'Sales reports and marketing performance can add evidence to what you think is happening.',
++    label: 'Performance Context',
+   },
+   {
+     number: '05',
+     tone: 1,
+-    title: 'Review before it goes live.',
+-    description: 'Review the work and approve publication where supported.',
++    title: 'What you learned outside the building',
++    description:
++      'Reviewed market research and relevant observations can become part of the context behind future decisions.',
++    label: 'Research Memory',
+   },
+   {
+     number: '06',
+     tone: 2,
+-    title: 'Make the next move smarter.',
+-    description: 'Use available performance insights to inform future work.',
++    title: 'What happened last time matters.',
++    description:
++      'Carry approved campaign context and reviewed learnings forward instead of treating every campaign like day one.',
++    label: 'Marketing History',
+   },
+ ] as const;
+ ---
+@@ -53,13 +65,13 @@ const cards = [
+ >
+   <div class="gallery-head">
+     <div>
+-      <p class="gallery-kicker">Inside Lunes</p>
++      <p class="gallery-kicker">BUSINESS MEMORY & INTELLIGENCE</p>
+       <h2 id="gallery-heading">
+-        <span class="soft">From brand to action.</span><br />One connected workflow.
++        <span class="soft">Your business knows things.</span><br />Your AI should remember them.
+       </h2>
+     </div>
+     <p class="gallery-intro">
+-      Understand your brand, discover opportunities and turn strategy into work you can review.
++      Turn reviewed business knowledge into reusable context for the marketing decisions that come next.
+     </p>
+   </div>
+ 
+@@ -110,7 +122,7 @@ const cards = [
+         />
+       </div>
+ 
+-      <ol class="rail" data-gallery-rail tabindex="0" aria-label="Marketing workflow gallery">
++      <ol class="rail" data-gallery-rail tabindex="0" aria-label="Business Memory & Intelligence capabilities">
+         {cards.map((card, index) => (
+           <li class="feature" data-gallery-card aria-label={`${index + 1} of ${cards.length}`}>
+             <div
+@@ -123,6 +135,7 @@ const cards = [
+               <div>
+                 <h3>{card.title}</h3>
+                 <p>{card.description}</p>
++                <span class="feature-label">{card.label}</span>
+               </div>
+             </div>
+           </li>
+@@ -166,7 +179,6 @@ const cards = [
+   }
+ 
+   .gallery h2 {
+-    max-width: 720px;
+     margin: 0;
+     color: var(--ink);
+     font-family: var(--display);
+@@ -436,6 +448,22 @@ const cards = [
+     line-height: 1.5;
+   }
+ 
++  .feature-label {
++    display: block;
++    margin-top: 10px;
++    color: var(--muted);
++    font-family: var(--ui);
++    font-size: 12px;
++    font-weight: 550;
++    line-height: 1.5;
++  }
++
++  @media (min-width: 1200px) {
++    .gallery-head {
++      grid-template-columns: minmax(0, 2fr) minmax(0, 0.9fr);
++    }
++  }
++
+   @media (max-width: a.$tablet) {
+     .gallery-head {
+       grid-template-columns: 1fr;
+diff --git a/src/components/sections/FeatureGrid.astro b/src/components/sections/FeatureGrid.astro
+index 3a54a73..f19a966 100644
+--- a/src/components/sections/FeatureGrid.astro
++++ b/src/components/sections/FeatureGrid.astro
+@@ -8,33 +8,38 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
+ const features = [
+   {
+     number: '01',
+-    title: 'Brand context, carried forward.',
++    title: 'See where an idea came from.',
+     description:
+-      'Bring reviewed Brand DNA into the work, so decisions start from your business rather than a blank prompt.',
++      'Keep relevant research connected to its evidence, so a useful suggestion does not arrive as a mysterious AI opinion.',
++    tech: 'Sources · Evidence · Timestamps',
+   },
+   {
+     number: '02',
+-    title: 'Research with permission.',
++    title: 'One agency. Every client in the right context.',
+     description:
+-      'Explore relevant signals from authorized sources to give opportunities a clearer context.',
++      'Move between client brands without turning their voice, knowledge or marketing direction into one giant prompt.',
++    tech: 'Client brands · Brand switcher · Team roles',
+   },
+   {
+     number: '03',
+-    title: 'The final say is yours.',
++    title: 'AI can propose.\nYou make the call.',
+     description:
+-      'Review proposed work before it moves forward. Supported publication and spend require separate approvals.',
++      'Review the work before it moves forward. Publishing and spend remain human decisions.',
++    tech: 'Review → Revise → Approve',
+   },
+   {
+     number: '04',
+-    title: 'Creative that stays connected.',
++    title: 'Strategy should survive the handoff to creative.',
+     description:
+-      'Prepare campaign assets in the context of your brand and the proposed marketing direction.',
++      'Carry the campaign direction and brand context into the assets being prepared for review.',
++    tech: 'Direction · Messaging · Creative',
+   },
+   {
+     number: '05',
+-    title: 'Learning that carries forward.',
++    title: 'The next move shouldn’t forget the last one.',
+     description:
+-      'Use reviewed insights and available performance signals to inform the next proposal.',
++      'Keep reviewed knowledge, decisions and learnings available to the work that follows.',
++    tech: 'Context · Decisions · Learning',
+   },
+ ] as const;
+ ---
+@@ -46,12 +51,10 @@ const features = [
+ >
+   <div class="feature-inner">
+     <header class="feature-heading">
+-      <p class="feature-kicker">Features</p>
+-      <h2 id="feature-grid-title">
+-        <span>Every detail.</span>{' '}Working together.
+-      </h2>
++      <p class="feature-kicker">BUILT INTO THE WAY LUNES WORKS</p>
++      <h2 id="feature-grid-title">Good marketing needs more than generation.</h2>
+       <p class="feature-intro">
+-        Brand context, relevant signals and human decisions stay connected from one move to the next.
++        The thinking, evidence and decisions around the creative matter too.
+       </p>
+     </header>
+ 
+@@ -83,6 +86,7 @@ const features = [
+               <span class="feature-number" aria-hidden="true">{feature.number}</span>
+               <h3 id={`feature-title-${index + 1}`}>{feature.title}</h3>
+               <p>{feature.description}</p>
++              <p class="feature-tech">{feature.tech}</p>
+             </div>
+           </article>
+         ))}
+@@ -285,6 +289,7 @@ const features = [
+     font-weight: 650;
+     line-height: 1.28;
+     letter-spacing: -.018em;
++    white-space: pre-line;
+   }
+ 
+   .feature-copy p {
+@@ -295,6 +300,14 @@ const features = [
+     line-height: 1.48;
+   }
+ 
++  .feature-copy .feature-tech {
++    margin-top: 10px;
++    font-size: 11px;
++    font-variant-numeric: tabular-nums;
++    letter-spacing: .08em;
++    line-height: 1.45;
++  }
++
+   .feature-3 .feature-copy h3 {
+     font-size: 23px;
+     letter-spacing: -.03em;
+diff --git a/src/components/sections/FinalCta.astro b/src/components/sections/FinalCta.astro
+index 7828c68..24d4734 100644
+--- a/src/components/sections/FinalCta.astro
++++ b/src/components/sections/FinalCta.astro
+@@ -33,10 +33,10 @@ const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
+         <div class="eclipse-pointer"></div>
+       </div>
+       <div class="eclipse-content">
+-        <p class="cta-kicker">Your next step</p>
+-        <h2 id="next-move-title"><span class="cta-line">Make your </span><span class="cta-line">next move<span>.</span></span></h2>
+-        <p class="cta-support">Bring your brand, marketing direction and creative work into one connected process.</p>
+-        <a class="cta-primary" data-cta-primary href="/pricing">Explore plans<span class="cta-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10" /></svg></span></a>
++        <p class="cta-kicker">YOUR NEXT MOVE</p>
++        <h2 id="next-move-title"><span class="cta-line">Make your next move </span><span class="cta-line">worth noticing<span>.</span></span></h2>
++        <p class="cta-support">Bring the brand you built, the market around it and the intelligence behind your marketing into one place.</p>
++        <a class="cta-primary" data-cta-primary href="/pricing">Explore Lunes<span class="cta-arrow" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10" /></svg></span></a>
+       </div>
+       <div class="eclipse-host-anchor" data-cta-anchor data-cta-mascot-state="static" aria-hidden="true"><img src={`${mascotBase}/lunes-fallback-512.png`} srcset={`${mascotBase}/lunes-fallback-256.png 256w, ${mascotBase}/lunes-fallback-512.png 512w`} sizes="(max-width: 820px) 103px, 137px" width="512" height="512" alt="" decoding="async" draggable="false" /></div>
+       <div class="eclipse-host-rim" aria-hidden="true"></div>
+diff --git a/src/components/sections/Hero.astro b/src/components/sections/Hero.astro
+index c5550dd..4ff42b3 100644
+--- a/src/components/sections/Hero.astro
++++ b/src/components/sections/Hero.astro
+@@ -15,14 +15,14 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
+     <div class="hero-announcement">
+       <span class="hero-badge">
+         <span class="hero-badge-dot" aria-hidden="true"></span>
+-        <span class="hero-badge-text">Brand DNA · AI Campaign Strategist</span>
++        <span class="hero-badge-text">BRAND DNA · BUSINESS INTELLIGENCE · AI MARKETING</span>
+       </span>
+     </div>
+ 
+     <h1 id="hero-title">Make them<br />look<span class="hero-dot">.</span></h1>
+ 
+     <p class="hero-lead">
+-      An agentic AI marketing platform designed to understand your brand and turn marketing ideas into action.
++      Lunes brings your brand, business knowledge, market signals and AI-powered marketing into one place, so every move starts with more context.
+     </p>
+ 
+     <div class="hero-actions">
+diff --git a/src/components/sections/HomepageFaq.astro b/src/components/sections/HomepageFaq.astro
+index dd25e18..bb50c9e 100644
+--- a/src/components/sections/HomepageFaq.astro
++++ b/src/components/sections/HomepageFaq.astro
+@@ -1,14 +1,15 @@
+ ---
+ const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
+ const questions = [
+-  ['What is Lunes?', 'Lunes is an agentic AI marketing platform designed to connect brand understanding, marketing decisions and creative work. Its intended workflow brings research, planning, creation, review and learning into one connected process.'],
+-  ['Who is Lunes designed for?', 'Lunes is designed primarily for business owners and their teams, with agencies as a secondary audience. The goal is to help businesses approach marketing with the context of their own brand, rather than starting every task from scratch.'],
+-  ['What is Brand DNA?', 'Brand DNA is the reviewed foundation of your brand: its identity, audience, offerings, voice and business context. It is designed to guide marketing work and must be approved before operational generation begins.'],
+-  ['How is Lunes different from a standalone AI generator?', 'The intended difference is the connected workflow. Instead of treating each piece of creative work as a separate prompt, Lunes is designed to carry reviewed brand context and marketing direction from planning into creation and subsequent learning.'],
+-  ['Does Lunes make decisions or publish on my behalf?', 'Your business retains authority. Lunes is designed to propose work for review; publication on supported channels and any spending require separate explicit human approvals.'],
+-  ['What information does Lunes use for research?', 'The intended research workflow uses brand context and relevant signals from authorized sources. The channels, access permissions and available data depend on the supported connections and their release readiness.'],
+-  ['Can Lunes help me understand marketing performance?', 'The planned performance workflow uses available authorized signals and reviewed insights to help inform the next marketing proposal. Availability depends on supported channels and the product release stage; outcomes are not guaranteed.'],
+-  ['Where can I learn about plans and billing?', 'The dedicated pricing page is where plan details, usage allowances and subscription-related questions will be explained. Commercial terms are still being finalized. Explore pricing ↗'],
++  ['What exactly is Lunes?', 'Lunes is an AI-assisted marketing intelligence workspace that brings brand context, business knowledge, market research, campaign work and reviewed learning into one connected environment.'],
++  ['What is Brand DNA?', 'Brand DNA is the reviewed foundation Lunes uses to understand how your business should look, sound and communicate, including audience, offers, voice, visual direction and brand rules.'],
++  ['What is Business Memory & Intelligence?', 'It is the reusable, reviewed context your business builds over time from relevant documents, feedback, research, performance information and marketing history. It helps future work begin with more context rather than a blank conversation.'],
++  ['What is Market Watch?', 'Market Watch brings relevant competitor activity, market signals and opportunity research into the Lunes workflow so marketing decisions can be considered in the context of what is happening around the brand.'],
++  ['What is AI Discovery & Marketing?', 'It is the part of Lunes focused on how brands are discovered across traditional search and AI-generated answers. It brings concepts such as SEO, AEO, AIO and GEO into a wider marketing workflow.'],
++  ['What do AEO, AIO and GEO mean?', 'They are emerging disciplines around making information understandable and discoverable in answer engines and AI-driven search experiences. Lunes treats them as part of marketing visibility rather than expecting every business owner to become a search specialist.'],
++  ['Is Lunes useful for marketing agencies?', 'Yes. The Lunes model supports agency work across multiple client brands, with each brand maintaining its own context while agency teams work from a shared workspace.'],
++  ['Does Lunes automatically publish campaigns or spend money?', 'No. Marketing work is prepared for human review. Publication and spending require explicit approval before execution.'],
++  ['How is this different from using a general AI assistant?', 'A general assistant starts primarily from the context you give it in that interaction. Lunes is structured around reviewed brand context, reusable business knowledge and a connected marketing workflow.'],
+ ] as const;
+ ---
+ <section id="faq" class="home-faq" data-home-faq aria-labelledby="faq-heading">
+@@ -26,9 +27,9 @@ const questions = [
+       </div>
+     </div>
+     <div class="faq-list">
+-      {questions.map(([question, answer], i) => <details class="faq-question" name="lunes-home-faq">
++      {questions.map(([question, answer]) => <details class="faq-question" name="lunes-home-faq">
+         <summary><span>{question}</span><span class="faq-disclosure" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24"><path d="M5 12h14" /><path class="faq-vertical" d="M12 5v14" /></svg></span></summary>
+-        <div class="faq-answer">{i === 7 ? <p>{answer.replace(' Explore pricing ↗', '')}{' '}<a href="/pricing">Explore pricing <span aria-hidden="true">↗</span></a></p> : <p>{answer}</p>}</div>
++        <div class="faq-answer"><p>{answer}</p></div>
+       </details>)}
+     </div>
+   </div>
+diff --git a/src/components/sections/HowItWorks.astro b/src/components/sections/HowItWorks.astro
+index 6dbc186..c92126b 100644
+--- a/src/components/sections/HowItWorks.astro
++++ b/src/components/sections/HowItWorks.astro
+@@ -5,65 +5,73 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
+ 
+ const journeys = [
+   {
+-    name: 'Establish your brand',
+-    support: 'Give Lunes the context it needs.',
++    name: 'What are people asking?',
++    support: 'Start with the questions behind the search.',
+     steps: [
+       {
+         num: '01',
+-        title: 'Share your business context.',
+-        description: 'Describe your identity, audience, offers and voice.',
++        title: 'Discover the questions',
++        description:
++          'Identify the topics and real-world questions that matter around your products, services and category.',
+       },
+       {
+         num: '02',
+-        title: 'Review your Brand DNA.',
+-        description: 'Refine the proposed brand foundation until it reflects your business.',
++        title: 'Map the intent',
++        description:
++          'See whether people are comparing, researching, deciding or looking for somewhere to buy.',
+       },
+       {
+         num: '03',
+-        title: 'Approve your foundation.',
+-        description: 'Confirm Brand DNA before operational marketing work begins.',
++        title: 'Choose what matters',
++        description:
++          'Focus attention on the questions that are actually relevant to your brand and audience.',
+       },
+     ],
+   },
+   {
+-    name: 'Run a campaign',
+-    support: 'Take an opportunity into action.',
++    name: 'Where do you appear?',
++    support: 'See the answer landscape.',
+     steps: [
+       {
+         num: '01',
+-        title: 'Find a direction.',
+-        description: 'Explore authorized signals and choose an opportunity to pursue.',
++        title: 'Check visibility',
++        description: 'Understand whether your brand appears around the questions that matter.',
+       },
+       {
+         num: '02',
+-        title: 'Plan and create.',
+-        description: 'Prepare a campaign proposal and brand-aware creative for review.',
++        title: 'See who appears instead',
++        description:
++          'Compare the brands, publishers and sources being surfaced around those conversations.',
+       },
+       {
+         num: '03',
+-        title: 'Review and approve.',
+-        description: 'Approve supported publication and any spend separately before execution.',
++        title: 'Understand the story',
++        description:
++          'Look at how the brand is described, where citations come from and where important gaps appear.',
+       },
+     ],
+   },
+   {
+-    name: 'Learn and improve',
+-    support: 'Make the next decision better informed.',
++    name: 'What can you do about it?',
++    support: 'Turn visibility gaps into marketing direction.',
+     steps: [
+       {
+         num: '01',
+-        title: 'Observe performance.',
+-        description: 'Review available performance signals from authorized channels.',
++        title: 'Find the gap',
++        description:
++          'Spot topics, sources or questions where your brand has room to become more useful and visible.',
+       },
+       {
+         num: '02',
+-        title: 'Understand what happened.',
+-        description: 'Consider the results, context and uncertainties before drawing conclusions.',
++        title: 'Shape the response',
++        description:
++          'Connect the opportunity to content, website improvements, campaigns or broader marketing activity.',
+       },
+       {
+         num: '03',
+-        title: 'Shape the next move.',
+-        description: 'Use reviewed insights to guide the next marketing proposal.',
++        title: 'Watch what changes',
++        description:
++          'Track the landscape over time instead of treating visibility as a one-off audit.',
+       },
+     ],
+   },
+@@ -77,14 +85,15 @@ const journeys = [
+ >
+   <div class="how-inner">
+     <header class="how-head">
+-      <p class="how-kicker">How it works</p>
++      <p class="how-kicker">AI DISCOVERY & MARKETING</p>
+       <h2 id="how-heading">
+-        Start with your brand.
+-        <span>Build on every move.</span>
++        When someone asks AI,
++        <span>will your brand be part of the answer?</span>
+       </h2>
+       <p class="how-intro">
+-        From the first understanding of your business to the next marketing decision, see how the pieces work together.
++        Understand how your brand appears across search and AI answers, what shapes that visibility, and where the next opportunity may be.
+       </p>
++      <p class="how-tech">SEO · AEO · AIO · GEO</p>
+     </header>
+ 
+     <p id="how-journey-help" class="sr-only" data-how-help hidden>
+@@ -208,6 +217,16 @@ const journeys = [
+     line-height: 1.55;
+   }
+ 
++  .how-tech {
++    margin: 14px 0 0;
++    color: var(--muted);
++    font-family: var(--ui);
++    font-size: 13px;
++    font-weight: 550;
++    line-height: 1.5;
++    letter-spacing: 0.01em;
++  }
++
+   .how-workflow {
+     display: grid;
+     grid-template-columns: minmax(220px, 0.93fr) minmax(0, 3fr);
+diff --git a/src/components/sections/ProductTabs.astro b/src/components/sections/ProductTabs.astro
+index f334904..53e1ecc 100644
+--- a/src/components/sections/ProductTabs.astro
++++ b/src/components/sections/ProductTabs.astro
+@@ -6,27 +6,31 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
+ const tabs = [
+   {
+     label: 'Brand DNA',
+-    title: 'Start with your business, not a blank prompt.',
++    title: 'Give AI something better than a prompt.',
+     description:
+-      'Define your identity, audience, offers and voice to give future marketing work a consistent foundation.',
++      'Build a reviewed foundation around your business, audience, offers, voice, visual style and brand rules.',
++    tech: 'Identity · Audience · Voice · Visual direction',
+   },
+   {
+-    label: 'Intelligence',
+-    title: 'Discover what deserves your attention.',
++    label: 'Market Watch',
++    title: 'Notice what changed before deciding what to do.',
+     description:
+-      'Explore relevant market and channel signals from authorized sources, with context for your next decision.',
++      'Follow relevant competitor activity, market shifts and emerging opportunities through owner-authorized research.',
++    tech: 'Competitors · Trends · Opportunities · Sources',
+   },
+   {
+     label: 'Campaigns',
+-    title: 'Turn a direction into work you can review.',
++    title: 'Turn an opportunity into something people can see.',
+     description:
+-      'Shape a proposed plan, prepare brand-aware assets and review them before supported publication.',
++      'Shape strategy, messaging and creative work around the brand and the opportunity behind the campaign.',
++    tech: 'Strategy · Messaging · Creative · Review',
+   },
+   {
+     label: 'Performance',
+-    title: 'Make learning part of the next move.',
++    title: 'The campaign ends. The learning shouldn’t.',
+     description:
+-      'Use available performance insights and reviewed context to inform what you try next.',
++      'Bring observed performance back into reviewed business context, so the next decision has more to work with.',
++    tech: 'Performance · Insights · Reviewed learning',
+   },
+ ] as const;
+ ---
+@@ -38,10 +42,10 @@ const tabs = [
+ >
+   <div class="lens-inner">
+     <header class="lens-head">
+-      <p class="lens-kicker">A closer look</p>
++      <p class="lens-kicker">INSIDE LUNES</p>
+       <h2 id="lens-heading">Your marketing, <span>in focus.</span></h2>
+       <p class="lens-intro">
+-        One place to bring brand understanding, marketing decisions and creative work together.
++        Move from brand understanding to market opportunity, campaign creation and performance, without losing the context between them.
+       </p>
+     </header>
+ 
+@@ -93,6 +97,7 @@ const tabs = [
+             <span class="lens-category">{tab.label}</span>
+             <h3>{tab.title}</h3>
+             <p>{tab.description}</p>
++            <p class="lens-tech">{tab.tech}</p>
+           </div>
+         </article>
+       ))}
+@@ -332,6 +337,14 @@ const tabs = [
+     line-height: 1.6;
+   }
+ 
++  .lens-caption .lens-tech {
++    margin-top: 10px;
++    font-size: 13px;
++    font-weight: 550;
++    line-height: 1.5;
++    letter-spacing: 0.01em;
++  }
++
+   .lens-enhanced .lens-category {
+     display: none;
+   }
+diff --git a/src/components/sections/TheShift.astro b/src/components/sections/TheShift.astro
+index ac2757a..acdc408 100644
+--- a/src/components/sections/TheShift.astro
++++ b/src/components/sections/TheShift.astro
+@@ -2,23 +2,24 @@
+ import CapabilityCard from '../ui/CapabilityCard.astro';
+ 
+ const cards = [
+-  { title: 'Understand', description: 'Start with your Brand DNA.' },
+-  { title: 'Discover', description: 'Find opportunities in sources you authorize.' },
+-  { title: 'Create', description: 'Plan and prepare campaigns for your review.' },
+-  { title: 'Learn', description: 'Use available performance insights to guide what’s next.', mascot: true },
++  { title: 'Your brand', description: 'What makes you recognizable should not disappear every time AI starts a new task.' },
++  { title: 'Your market', description: 'Competitors move. Conversations shift. Opportunities rarely announce themselves.' },
++  { title: 'Your discovery', description: 'People no longer find businesses through search results alone.' },
++  { title: 'Your campaigns', description: 'A good idea means more when the thinking behind it carries into the work.', mascot: true },
+ ];
+ ---
+ <section class="shift" id="shift" data-shift aria-labelledby="shift-heading">
+   <div class="shift-inner" id="shift-content">
+-    <p class="shift-eyebrow">The shift</p>
++    <p class="shift-eyebrow">MARKETING HAS MOVED</p>
+     <h2 class="shift-statement" id="shift-heading" data-shift-statement>
+-      <span>Running a business is already a full-time job.</span>
+-      <span>Marketing shouldn’t be another.</span>
+-      <span>Lunes is designed to bring the work together.</span>
+-      <span>You stay in control.</span>
++      <span>Your customers have more ways to choose.</span>
++      <span>Your marketing needs more ways to see.</span>
+     </h2>
++    <p class="shift-intro">
++      Search. AI answers. Competitors. Reviews. Trends. Campaigns. More signals shape a decision now, and most of them live in different places.
++    </p>
+     <div class="shift-sequence" data-shift-sequence>
+-      <p class="shift-sequence-label">A connected marketing loop</p>
++      <p class="shift-sequence-label">Lunes brings the picture together.</p>
+       <ul class="shift-cards" data-shift-cards data-ember-group>
+         {cards.map((card) => (
+           <CapabilityCard title={card.title} description={card.description} mascot={card.mascot} />
+@@ -104,6 +105,15 @@ const cards = [
+     }
+   }
+ 
++  .shift-intro {
++    max-width: 640px;
++    margin: 24px 0 0;
++    color: #E0D2CA;
++    font-family: var(--ui);
++    font-size: 17px;
++    line-height: 1.55;
++  }
++
+   :global(html[data-motion='off']) .shift-statement span {
+     --emphasis: 1 !important;
+     transition: none;
+@@ -170,6 +180,11 @@ const cards = [
+       line-height: 1.23;
+     }
+ 
++    .shift-intro {
++      margin-top: 20px;
++      font-size: 15px;
++    }
++
+     .shift-sequence {
+       margin-top: 95px;
+     }
+diff --git a/src/components/ui/CapabilityCard.astro b/src/components/ui/CapabilityCard.astro
+index 125b9a1..319c358 100644
+--- a/src/components/ui/CapabilityCard.astro
++++ b/src/components/ui/CapabilityCard.astro
+@@ -53,9 +53,9 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
+     isolation: isolate;
+     display: flex;
+     flex-direction: column;
+-    justify-content: center;
++    justify-content: flex-start;
+     min-height: 164px;
+-    padding: 30px 24px 28px;
++    padding: 30px 22px 28px;
+     border: 1px solid #ffffff21;
+     border-radius: 24px;
+     background: linear-gradient(155deg, #ffffff10, #ffffff06);
+diff --git a/src/lib/motion/how-it-works.ts b/src/lib/motion/how-it-works.ts
+index 34d6178..28d7d26 100644
+--- a/src/lib/motion/how-it-works.ts
++++ b/src/lib/motion/how-it-works.ts
+@@ -30,7 +30,7 @@ import {
+   type PlaybackPosition,
+ } from './how-it-works-clock';
+ 
+-const TABLIST_LABEL = 'Marketing journeys';
++const TABLIST_LABEL = 'AI Discovery & Marketing journeys';
+ const FINE_POINTER_QUERY = '(hover: hover) and (pointer: fine)';
+ const MOBILE_QUERY = '(max-width: 640px)';
+ const LAYOUT_QUERY = '(max-width: 1000px)';
+diff --git a/src/lib/navigation/navigation.ts b/src/lib/navigation/navigation.ts
+index 8e2cd6c..2ccc542 100644
+--- a/src/lib/navigation/navigation.ts
++++ b/src/lib/navigation/navigation.ts
+@@ -16,13 +16,6 @@ export const HOME_HREF = '/';
+ 
+ export const PRIMARY_NAVIGATION: readonly NavigationItem[] = [
+   { label: 'Product', state: 'available', href: '/#product' },
+-  {
+-    label: 'How it works',
+-    state: 'pending',
+-    href: null,
+-    plannedHref: '/#workflow',
+-    note: 'Inactive until the workflow section exists.',
+-  },
+   { label: 'Pricing', state: 'available', href: '/pricing' },
+   { label: 'FAQ', state: 'available', href: '/#faq' },
+ ];
+diff --git a/src/pages/index.astro b/src/pages/index.astro
+index 9be7f62..aeef238 100644
+--- a/src/pages/index.astro
++++ b/src/pages/index.astro
+@@ -12,7 +12,7 @@ import HomepageFaq from '../components/sections/HomepageFaq.astro';
+ import FinalCta from '../components/sections/FinalCta.astro';
+ import MascotJourney from '../components/mascot/MascotJourney.astro';
+ ---
+-<BaseLayout title="Lunes — Make them look." noindex>
++<BaseLayout title="Lunes | Make them look." noindex>
+   <SiteHeader slot="header" />
+   <Hero />
+   <TheShift />
+diff --git a/src/pages/pricing.astro b/src/pages/pricing.astro
+index 6c31cc4..20c1345 100644
+--- a/src/pages/pricing.astro
++++ b/src/pages/pricing.astro
+@@ -5,7 +5,7 @@ import SiteFooter from '../components/layout/SiteFooter.astro';
+ import { plans, billingLabels, highlights, comparisonGroups, pricingFaq, PENDING } from '../lib/pricing/data';
+ import '../styles/pricing.scss';
+ ---
+-<BaseLayout title="Lunes — Pricing preview" description="A private preview of proposed Lunes plan and subscription information. Details are pending approval." noindex>
++<BaseLayout title="Lunes | Pricing preview" description="A private preview of proposed Lunes plan and subscription information. Details are pending approval." noindex>
+   <SiteHeader slot="header" />
+   <section id="plans" class="pricing-hero">
+     <div class="pricing-wrap">
+@@ -52,7 +52,7 @@ import '../styles/pricing.scss';
+     </div>
+   </div></section>
+   <section class="faq-section" id="pricing-faq"><div class="pricing-wrap faq-layout">
+-    <div class="faq-head"><div class="pricing-kicker">Pricing FAQ</div><h2 class="pricing-display">A little more <span class="pricing-muted">clarity.</span></h2><p>Questions to resolve about subscriptions, credits, trial access and approvals.</p><span class="subnote">Draft answers — verify before release.</span></div>
++    <div class="faq-head"><div class="pricing-kicker">Pricing FAQ</div><h2 class="pricing-display">A little more <span class="pricing-muted">clarity.</span></h2><p>Questions to resolve about subscriptions, credits, trial access and approvals.</p><span class="subnote">Draft answers. Verify before release.</span></div>
+     <div class="faq-list">{pricingFaq.map(([question, answer], index) => <details open={index === 0}><summary>{question}<span aria-hidden="true" class="plus"></span></summary><p>{answer}</p></details>)}</div>
+   </div></section>
+   <section class="stories" id="customer-stories"><div class="pricing-wrap"><div class="pricing-section-head"><div class="pricing-kicker">Customer stories</div><h2 class="pricing-display">Real experiences. <span class="pricing-muted">Real voices.</span></h2><p>Reserved for verified, permissioned customer feedback. No testimonials or results have been supplied for this concept.</p></div><div class="story-stage"><div class="story-grid">{plans.map((plan) => <article class="story"><div class="quote-space">Approved quotation goes here</div><div><strong>Customer story {plan.number}</strong><small>Identity and consent pending</small></div></article>)}</div></div></div></section>

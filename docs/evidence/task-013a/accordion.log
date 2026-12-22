@@ -1,0 +1,14 @@
+keyboard-before {
+  active: '<summary data-astro-cid-nklnew3l=""><span data-astro-cid-nklnew3l="">Does Lunes automatically publish campaigns or spend money?</span><span class="faq-disclosure" aria-hidden="true" data-astro-cid-nklnew3l=""><svg width="16" height="16" viewBox="0 0 24 24" data-astro-cid-nklnew3l=""><path d="M5 12h14" data-astro-cid-nklnew3l=""></path><path class="faq-vertical" d="M12 5v14" data-astro-cid-nklnew3l=""></path></svg></span></summary>',
+  focus: true,
+  hidden: false
+}
+file:///home/matrix/Documents/lunes-website/docs/evidence/task-013a/cdp.mjs:107
+        throw new Error(
+              ^
+
+Error: evaluate failed: Uncaught "TypeError: Cannot read properties of null (reading 'focus')\n    at <anonymous>:1:45"
+    at Object.evaluate (file:///home/matrix/Documents/lunes-website/docs/evidence/task-013a/cdp.mjs:107:15)
+    at async file:///home/matrix/Documents/lunes-website/docs/evidence/task-013a/regression-accordion.mjs:20:1
+
+Node.js v26.13.0

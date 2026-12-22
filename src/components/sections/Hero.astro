@@ -15,14 +15,14 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
     <div class="hero-announcement">
       <span class="hero-badge">
         <span class="hero-badge-dot" aria-hidden="true"></span>
-        <span class="hero-badge-text">Brand DNA · AI Campaign Strategist</span>
+        <span class="hero-badge-text">BRAND DNA · BUSINESS INTELLIGENCE · AI MARKETING</span>
       </span>
     </div>
 
     <h1 id="hero-title">Make them<br />look<span class="hero-dot">.</span></h1>
 
     <p class="hero-lead">
-      An agentic AI marketing platform designed to understand your brand and turn marketing ideas into action.
+      Lunes brings your brand, business knowledge, market signals and AI-powered marketing into one place, so every move starts with more context.
     </p>
 
     <div class="hero-actions">
@@ -83,18 +83,7 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
     margin-top: calc(-1 * var(--hero-header));
     padding-top: calc(var(--hero-header) + var(--hero));
     padding-bottom: a.fluid(64px, 96px);
-    background: radial-gradient(ellipse at 91% 1%, var(--flare) 0%, var(--hero-mid) 34%, var(--canvas) 76%);
-
-    &::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      pointer-events: none;
-      background: radial-gradient(ellipse at 50% 23%, var(--canvas) 0%, transparent 58%);
-      background: radial-gradient(ellipse at 50% 23%, var(--canvas) 0%, color-mix(in srgb, var(--canvas) 92%, transparent) 23%, transparent 58%);
-      opacity: .87;
-    }
+    background: var(--canvas);
   }
 
   .hero-background {
@@ -104,21 +93,34 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
     overflow: hidden;
     pointer-events: none;
 
-    :global(.hero-canvas) {
+    &::before {
+      content: '';
       position: absolute;
       inset: 0;
+      background: radial-gradient(circle at center, #ac826b 0 1px, transparent 1.5px) 0 0 / 7px 7px;
+      opacity: .185;
+      mask-image: radial-gradient(ellipse 56% 42% at 88% 12%, #000 8%, transparent 100%), radial-gradient(ellipse 35% 52% at 0% 40%, #000 8%, transparent 100%), radial-gradient(ellipse 32% 44% at 100% 61%, #000 8%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 56% 42% at 88% 12%, #000 8%, transparent 100%), radial-gradient(ellipse 35% 52% at 0% 40%, #000 8%, transparent 100%), radial-gradient(ellipse 32% 44% at 100% 61%, #000 8%, transparent 100%);
+    }
+
+    &[data-signal-ready="true"]::before { display: none; }
+
+    :global(.hero-canvas) {
+      position: absolute;
+      top: 0;
+      left: 0;
       display: block;
       width: 100%;
       height: 100%;
       opacity: 0;
       pointer-events: none;
-      mask-image: linear-gradient(#000 0%, #000 72%, transparent 100%);
-      -webkit-mask-image: linear-gradient(#000 0%, #000 72%, transparent 100%);
     }
 
-    :global(.hero-canvas[data-visible="true"]) {
-      opacity: 1;
-    }
+    :global(.hero-canvas[data-visible="true"]) { opacity: 1; }
+  }
+
+  @media (max-width: 640px) {
+    .hero-background::before { background-size: 6px 6px; }
   }
 
   .hero-cursor {

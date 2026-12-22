@@ -1,0 +1,9 @@
+import {writeFileSync} from 'node:fs';import assert from 'node:assert/strict';import {launchChrome,closeChrome,newPage,sleep} from './cdp.mjs';
+await launchChrome(['--ignore-gpu-blocklist','--use-gl=angle','--use-angle=gl','--enable-gpu'],{headless:false});
+const out=[],dir='docs/evidence/task-013a';
+try{const p=await newPage();await p.enableDomains();
+for(const w of [319,390,768,1000,1001,1440,1920])for(const theme of ['light','dark']){
+await p.setViewport(w,w<=820?844:900);const seed=await p.send('Page.addScriptToEvaluateOnNewDocument',{source:`localStorage.setItem('lunes-motion-paused','true');localStorage.setItem('lunes-theme','${theme}')`});await p.navigate(`http://127.0.0.1:4173/?seam=${w}${theme}#next-move`,100);await p.evaluate('document.fonts.ready');await p.evaluate(`document.querySelector('#next-move').scrollIntoView({behavior:'instant'})`);await sleep(80);
+const r=await p.evaluate(`(()=>{const c=document.querySelector('#next-move').getBoundingClientRect(),f=document.querySelector('footer').getBoundingClientRect(),panel=document.querySelector('[data-eclipse-panel]').getBoundingClientRect();return{w:innerWidth,theme:document.documentElement.dataset.theme,gap:f.top-c.bottom,panelBottom:panel.bottom+scrollY,canvas:getComputedStyle(document.querySelector('#next-move')).backgroundColor}})()`);
+assert.ok(Math.abs(r.gap)<=1);const {data}=await p.send('Page.captureScreenshot',{format:'png',clip:{x:0,y:r.panelBottom-4,width:w,height:10,scale:1},captureBeyondViewport:true});r.image=`${dir}/seam-${w}-${theme}.png`;writeFileSync(r.image,Buffer.from(data,'base64'));out.push(r);await p.send('Page.removeScriptToEvaluateOnNewDocument',{identifier:seed.identifier});}
+await p.close();}finally{await closeChrome();writeFileSync(`${dir}/seam-geometry.json`,JSON.stringify(out,null,2))}console.log('PASS',out.length,'seam geometries');

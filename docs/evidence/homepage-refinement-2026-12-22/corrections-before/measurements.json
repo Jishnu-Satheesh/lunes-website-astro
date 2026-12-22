@@ -1,0 +1,62 @@
+{
+  "cards": [
+    {
+      "title": "Your brand",
+      "titleLines": 1,
+      "titleHeight": 38.91,
+      "titleTop": -2314.84,
+      "descTop": -2266.94,
+      "cardWidth": 298,
+      "cardHeight": 212.06,
+      "h3Width": 248,
+      "h3WhiteSpace": "normal"
+    },
+    {
+      "title": "Your market",
+      "titleLines": 1,
+      "titleHeight": 38.91,
+      "titleTop": -2314.84,
+      "descTop": -2266.94,
+      "cardWidth": 298,
+      "cardHeight": 212.06,
+      "h3Width": 248,
+      "h3WhiteSpace": "normal"
+    },
+    {
+      "title": "Your discovery",
+      "titleLines": 1,
+      "titleHeight": 38.91,
+      "titleTop": -2303.97,
+      "descTop": -2256.06,
+      "cardWidth": 298,
+      "cardHeight": 212.06,
+      "h3Width": 248,
+      "h3WhiteSpace": "normal"
+    },
+    {
+      "title": "Your campaigns",
+      "titleLines": 2,
+      "titleHeight": 77.81,
+      "titleTop": -2334.3,
+      "descTop": -2247.48,
+      "cardWidth": 298,
+      "cardHeight": 212.06,
+      "h3Width": 248,
+      "h3WhiteSpace": "normal"
+    }
+  ],
+  "heading": {
+    "text": "Your business knows things.\nYour AI should remember them.",
+    "width": 720,
+    "firstLineWidth": 396.14,
+    "firstLineText": "Your business knows things.",
+    "headingHeight": 277.38,
+    "headWidth": 1240,
+    "introTop": -1647.61
+  },
+  "closing": {
+    "height": 208.03,
+    "top": 5107.61,
+    "text": "Less re-explaining.\nMore context where it counts."
+  }
+}

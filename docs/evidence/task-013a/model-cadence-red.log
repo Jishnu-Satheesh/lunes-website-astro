@@ -1,0 +1,22 @@
+PASS 98 independent model assertions
+PASS total 106 independent assertions including actual adapter clocks
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+10 !== 0
+
+    at file:///home/matrix/Documents/lunes-website/docs/evidence/task-013a/model-tests.mjs:60:96
+    at record (file:///home/matrix/Documents/lunes-website/docs/evidence/task-013a/model-tests.mjs:9:26)
+    at file:///home/matrix/Documents/lunes-website/docs/evidence/task-013a/model-tests.mjs:60:1 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 10,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.13.0
