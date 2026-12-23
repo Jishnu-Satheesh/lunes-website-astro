@@ -1,0 +1,179 @@
+<button
+  type="button"
+  class="back-to-top"
+  aria-label="Back to top"
+  aria-hidden="true"
+  title="Back to top"
+  data-back-to-top
+  data-visible="false"
+  disabled
+  hidden
+>
+  <span class="back-to-top-ring" aria-hidden="true"></span>
+  <span class="back-to-top-face" aria-hidden="true">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+      <path d="m6 11 6-6 6 6M12 5v14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </span>
+</button>
+
+<style>
+  .back-to-top {
+    position: fixed;
+    right: max(clamp(20px, 3vw, 40px), env(safe-area-inset-right));
+    bottom: max(clamp(20px, 3vw, 32px), env(safe-area-inset-bottom));
+    z-index: 19;
+    width: 56px;
+    height: 56px;
+    padding: 0;
+    border: 0;
+    border-radius: var(--button-radius);
+    background: transparent;
+    color: var(--icon-ink);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    transition:
+      opacity var(--speed) var(--ease),
+      transform var(--speed) var(--ease),
+      visibility var(--speed);
+  }
+
+  .back-to-top[data-visible="true"] {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .back-to-top-face {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    border: 1px solid color-mix(in srgb, var(--icon-ink) 18%, var(--icon-bg));
+    border-radius: inherit;
+    background: var(--icon-bg);
+    box-shadow: 0 6px 24px rgb(33 28 27 / .16);
+    transition:
+      background-color var(--speed) var(--ease),
+      box-shadow var(--speed) var(--ease),
+      transform var(--speed) var(--ease);
+  }
+
+  .back-to-top-ring {
+    position: absolute;
+    inset: 0;
+    border: 1px solid var(--brand);
+    border-radius: inherit;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  @media (hover: hover) {
+    .back-to-top:hover .back-to-top-face {
+      background: color-mix(in srgb, var(--icon-bg) 85%, var(--brand));
+      box-shadow: 0 10px 28px rgb(33 28 27 / .2);
+      transform: translateY(-3px);
+    }
+  }
+
+  .back-to-top:active .back-to-top-face {
+    transform: scale(.93);
+    background: color-mix(in srgb, var(--icon-bg) 72%, var(--brand));
+  }
+
+  @media (max-width: 640px) {
+    .back-to-top { width: 48px; height: 48px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .back-to-top, .back-to-top-face { transition: none; transform: none !important; }
+  }
+
+  :global(html[data-motion="off"]) .back-to-top,
+  :global(html[data-motion="off"]) .back-to-top-face,
+  :global(html[data-motion-paused="true"]) .back-to-top,
+  :global(html[data-motion-paused="true"]) .back-to-top-face {
+    transition: none;
+    transform: none !important;
+  }
+</style>
+
+<script>
+  const button = document.querySelector<HTMLButtonElement>('[data-back-to-top]');
+
+  if (button) {
+    const root = document.documentElement;
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    const face = button.querySelector<HTMLElement>('.back-to-top-face')!;
+    const arrow = button.querySelector<SVGElement>('svg')!;
+    const ring = button.querySelector<HTMLElement>('.back-to-top-ring')!;
+    let returning = false;
+    let animations: Animation[] = [];
+
+    const motionAllowed = () => !reducedMotion.matches
+      && root.dataset.motion !== 'off'
+      && root.dataset.motionPaused !== 'true';
+
+    const sync = () => {
+      if (returning && window.scrollY <= 1) {
+        returning = false;
+        // Keep keyboard focus at the destination when the control disappears.
+        if (document.activeElement === button) {
+          document.getElementById('main')?.focus({ preventScroll: true });
+        }
+      }
+
+      const visible = returning || window.scrollY > 320;
+      if (button.dataset.visible !== String(visible)) {
+        button.dataset.visible = String(visible);
+        button.disabled = !visible;
+        button.setAttribute('aria-hidden', String(!visible));
+      }
+    };
+
+    button.addEventListener('click', () => {
+      for (const animation of animations) animation.cancel();
+      animations = [];
+
+      if (motionAllowed() && root.dataset.motion !== 'quiet') {
+        const timing = { duration: 520, easing: 'cubic-bezier(.2, .8, .2, 1)' };
+        animations = [
+          face.animate([
+            { transform: 'scale(.93)' },
+            { transform: 'scale(1.05)', offset: .45 },
+            { transform: 'scale(1)' },
+          ], timing),
+          arrow.animate([
+            { transform: 'translateY(0)' },
+            { transform: 'translateY(-6px)', offset: .4 },
+            { transform: 'translateY(1px)', offset: .75 },
+            { transform: 'translateY(0)' },
+          ], timing),
+          ring.animate([
+            { transform: 'scale(.95)', opacity: .6 },
+            { transform: 'scale(1.5)', opacity: 0 },
+          ], { duration: 600, easing: 'ease-out' }),
+        ];
+      }
+
+      returning = true;
+      // Native scrolling keeps sticky sections and scroll-linked motion aligned.
+      window.scrollTo({ top: 0, behavior: motionAllowed() ? 'smooth' : 'instant' });
+      sync();
+    });
+
+    window.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('scrollend', () => {
+      sync();
+      returning = false;
+      sync();
+    });
+    window.addEventListener('pageshow', sync);
+    button.hidden = false;
+    sync();
+  }
+</script>

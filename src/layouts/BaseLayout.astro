@@ -1,5 +1,6 @@
 ---
 import '../styles/global.scss';
+import BackToTop from '../components/ui/BackToTop.astro';
 
 interface Props {
   title: string;
@@ -36,6 +37,7 @@ const { title, description, lang = 'en', noindex } = Astro.props;
     <slot name="header" />
     <main id="main" tabindex="-1"><slot /></main>
     <slot name="footer" />
+    <BackToTop />
   </body>
 </html>
 
