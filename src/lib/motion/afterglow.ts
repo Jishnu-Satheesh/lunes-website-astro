@@ -1,9 +1,8 @@
 /** SVG Living Horizon. One clock; no landscape canvas or second GPU context. */
 export function initAfterglow(): void {
   const scene = document.querySelector<HTMLElement>('[data-landscape]');
-  const word = document.querySelector<HTMLElement>('[data-afterglow-wordmark]');
   const rider = document.querySelector<HTMLElement>('[data-landscape-rider]');
-  if (!scene || !word || !rider) return;
+  if (!scene || !rider) return;
   const svg = scene.querySelector<SVGSVGElement>('.landscape-back');
   const front = scene.querySelector<SVGSVGElement>('.landscape-front');
   if (!svg || !front) return;
@@ -71,15 +70,7 @@ export function initAfterglow(): void {
     const gx=w*wakeX,gy=sample(1,gx),radius=Math.min(270,w*.27);
     for(const grad of wakeGradients){grad.setAttribute('cx',String(gx));grad.setAttribute('cy',String(gy));grad.setAttribute('r',String(radius));}
   };
-  const measureWord=()=>{
-    const ctx=document.createElement('canvas').getContext('2d');if(!ctx)return;
-    let fs=w*.35;
-    for(let i=0;i<3;i++){ctx.font=`700 ${fs}px MuseoModerno`;if('letterSpacing' in ctx)ctx.letterSpacing=`${-fs*.067}px`;const metric=ctx.measureText('Lunes.');const width=metric.actualBoundingBoxRight+metric.actualBoundingBoxLeft;fs*=w*1.008/Math.max(1,width);}
-    word.style.fontSize=`${fs}px`;
-    ctx.font=`700 ${fs}px MuseoModerno`;if('letterSpacing' in ctx)ctx.letterSpacing=`${-fs*.067}px`;
-    const metric=ctx.measureText('Lunes.');word.style.setProperty('--ink-offset',`${(metric.actualBoundingBoxLeft-w*.0045).toFixed(2)}px`);
-  };
-  const resize=()=>{const rect=scene.getBoundingClientRect();w=rect.width;h=rect.height;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);front.setAttribute('viewBox',`0 0 ${w} ${h}`);measureWord();draw();};
+  const resize=()=>{const rect=scene.getBoundingClientRect();w=rect.width;h=rect.height;svg.setAttribute('viewBox',`0 0 ${w} ${h}`);front.setAttribute('viewBox',`0 0 ${w} ${h}`);draw();};
   const frame=(now:number)=>{
     raf=0;
     if(!eligible()){last=0;return;}
@@ -113,5 +104,5 @@ export function initAfterglow(): void {
   window.addEventListener('pagehide',()=>{if(raf)cancelAnimationFrame(raf);raf=0;last=0;});
   window.addEventListener('pageshow',sync);
   rider.style.left='0px';rider.style.top='0px';
-  document.fonts.ready.then(measureWord);resize();
+  resize();
 }

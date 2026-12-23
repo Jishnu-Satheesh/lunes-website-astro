@@ -1,5 +1,6 @@
 ---
 import ExploreButton from '../ui/ExploreButton.astro';
+import Logo from '../ui/Logo.astro';
 import {
   DESKTOP_NAV_QUERY,
   EXPLORE_CTA,
@@ -19,8 +20,8 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
     data-scroll-exit={SCROLL_EXIT}
     data-desktop-query={DESKTOP_NAV_QUERY}
   >
-    <a class="wordmark" href={HOME_HREF}>
-      Lunes<span class="wordmark-dot" aria-hidden="true">.</span>
+    <a class="wordmark" href={HOME_HREF} aria-label="Lunes home">
+      <Logo decorative />
     </a>
 
     <nav class="site-nav" aria-label="Primary">
@@ -134,7 +135,7 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
       }
 
       .wordmark {
-        font-size: 26px;
+        --logo-width: 128px;
       }
 
       .nav-links {
@@ -148,22 +149,12 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
   }
 
   .wordmark {
+    --logo-width: 144px;
     display: inline-flex;
     align-items: center;
     justify-self: start;
     min-height: 44px;
-    color: var(--ink);
-    font-family: var(--display);
-    font-size: 30px;
-    font-weight: 700;
-    line-height: 1;
-    letter-spacing: -.05em;
     text-decoration: none;
-    white-space: nowrap;
-  }
-
-  .wordmark-dot {
-    color: var(--brand);
   }
 
   .site-nav {
@@ -299,7 +290,7 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
     }
 
     .site-header .wordmark {
-      font-size: 26px;
+      --logo-width: 128px;
     }
 
     .site-nav,

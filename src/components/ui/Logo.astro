@@ -1,0 +1,47 @@
+---
+interface Props {
+  decorative?: boolean;
+}
+
+const { decorative = false } = Astro.props;
+---
+<span class="site-logo" role={decorative ? undefined : 'img'} aria-label={decorative ? undefined : 'Lunes'} aria-hidden={decorative ? 'true' : undefined}>
+  <img class="logo-dark-ink" src="/full_logo_dark.png" width="2172" height="724" alt="" decoding="async" draggable="false" />
+  <img class="logo-light-ink" src="/full_logo_light.png" width="2172" height="724" alt="" decoding="async" draggable="false" />
+</span>
+
+<style>
+  .site-logo {
+    position: relative;
+    display: block;
+    flex: none;
+    width: var(--logo-width, 144px);
+    max-width: 100%;
+    aspect-ratio: 1560 / 450;
+    overflow: hidden;
+  }
+
+  /* Normalize the different transparent margins without changing the artwork. */
+  .site-logo img {
+    position: absolute;
+    display: block;
+    max-width: none;
+    height: auto;
+  }
+
+  .logo-dark-ink {
+    width: calc(2172 / 1560 * 100%);
+    left: calc(-306 / 1560 * 100%);
+    top: calc(-138 / 450 * 100%);
+  }
+
+  .site-logo .logo-light-ink {
+    display: none;
+    width: calc(2172 / 1446 * 100%);
+    left: calc(-356 / 1446 * 100%);
+    top: calc(-146 / 416 * 100%);
+  }
+
+  :global([data-theme="dark"]) .site-logo .logo-dark-ink { display: none; }
+  :global([data-theme="dark"]) .site-logo .logo-light-ink { display: block; }
+</style>
