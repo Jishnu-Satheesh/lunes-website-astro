@@ -1,7 +1,9 @@
 ---
+import { Picture } from 'astro:assets';
 import Button from '../ui/Button.astro';
 import Container from '../ui/Container.astro';
 import { EXPLORE_CTA, SECONDARY_HERO_CTA } from '../../lib/navigation/navigation';
+import productImage from '../../assets/product.png';
 
 const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
 const mascotFallback256 = `${mascotBase}/lunes-fallback-256.png`;
@@ -65,9 +67,18 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
       class="hero-preview-surface"
       id="product"
       data-hero-preview
-      role="img"
-      aria-label="Blank reserved product preview"
-    ></div>
+    >
+      <Picture
+        src={productImage}
+        formats={['avif', 'webp']}
+        quality={82}
+        widths={[640, 1024, 1440, 2000]}
+        sizes="(min-width: 1362px) 1240px, (max-width: 390px) calc(100vw - 40px), calc(91.619vw - 7.314px)"
+        priority
+        alt="Lunes Overview dashboard showing marketing spend, campaign targets, social engagement, Market Watch, AI Discoverability, and pending approvals"
+        class="block h-auto w-full"
+      />
+    </div>
   </Container>
 
 </section>
@@ -238,12 +249,19 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
   }
 
   .hero-preview-surface {
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
     border: 1px solid var(--border);
     border-radius: var(--frame-radius);
     background: var(--surface);
     box-shadow: var(--shadow);
     scroll-margin-top: 96px;
+
+    :global(img) {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
   }
 
   .hero-mascot-anchor {
@@ -351,7 +369,6 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
     }
 
     .hero-preview-surface {
-      aspect-ratio: 4 / 3;
       scroll-margin-top: 80px;
     }
 
