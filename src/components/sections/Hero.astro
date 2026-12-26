@@ -264,6 +264,11 @@ const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
     }
   }
 
+  :global(html[data-theme='dark']) .hero-preview-surface {
+    outline: 1px solid color-mix(in srgb, var(--line) 75%, transparent);
+    outline-offset: 9px;
+  }
+
   .hero-mascot-anchor {
     --mascot-visible-width: 110px;
     position: absolute;

@@ -233,8 +233,9 @@ const tabs = [
   .lens-showcase {
     position: relative;
     isolation: isolate;
-    max-width: 1040px;
-    margin: clamp(106px, 9vw, 140px) auto 0;
+    width: min(1040px, calc((100svh - 344px) / 0.5625));
+    max-width: 100%;
+    margin: 40px auto 0;
   }
 
   .lens-showcase::before {
@@ -264,7 +265,7 @@ const tabs = [
   }
 
   .lens-blank {
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 16 / 9;
     border: 1px solid #D9D2CA;
     border-radius: 19px;
     background: #FDFBF8;
@@ -285,7 +286,7 @@ const tabs = [
     --lens-mascot-width: 110px;
     position: absolute;
     top: calc(-1 * var(--lens-mascot-width) * 0.9782126885656006);
-    right: 30px;
+    right: min(30px, calc(50% - 384px));
     z-index: 2;
     width: var(--lens-mascot-width);
     height: calc(var(--lens-mascot-width) * 0.9782126885656006);
@@ -315,7 +316,7 @@ const tabs = [
     display: grid;
     gap: 18px;
     max-width: 640px;
-    margin: 26px auto 0;
+    margin: 14px auto 0;
     text-align: center;
   }
 
@@ -384,6 +385,18 @@ const tabs = [
     transition: none !important;
   }
 
+  @media (min-width: 641px) and (max-width: 767px) {
+    .lens-showcase {
+      width: min(1040px, calc((100svh - 408px) / 0.5625));
+      margin-top: 112px;
+    }
+
+    .lens-mascot {
+      --lens-mascot-width: 80px;
+      right: 12px;
+    }
+  }
+
   @media (max-width: a.$mobile) {
     .product-lens {
       padding: 76px 20px 88px;
@@ -411,6 +424,7 @@ const tabs = [
     }
 
     .lens-showcase {
+      width: 100%;
       margin-top: 100px;
     }
 

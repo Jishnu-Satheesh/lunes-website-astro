@@ -4,3 +4,4 @@ html:not(.js) .landscape-rider{visibility:visible;top:78%}
 /* Footer takes visual ownership on the homepage once the landscape enters view. */
 body:has([data-hero]):has(.landscape-rider[data-visible='true']) [data-mascot-journey-stage],body:has([data-hero]):has(.landscape-rider[data-visible='true']) [data-feature-grid-mascot-static]{visibility:hidden!important}
 .landscape-rider>.lunes-runtime{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;pointer-events:none!important}
+html[data-theme=dark] .motion-button:focus-visible,html[data-theme=dark] .afterglow a:focus-visible{outline-color:var(--focus)}

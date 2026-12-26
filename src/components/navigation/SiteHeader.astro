@@ -117,7 +117,9 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
       padding var(--glass-speed) var(--ease),
       background-color var(--glass-speed) var(--ease),
       border-color var(--glass-speed) var(--ease),
-      box-shadow var(--glass-speed) var(--ease);
+      box-shadow var(--glass-speed) var(--ease),
+      opacity var(--glass-speed) var(--ease),
+      visibility 0s linear;
 
     &.is-floating {
       max-width: var(--header-float-max);
@@ -145,6 +147,18 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
       .site-nav {
         gap: 12px;
       }
+    }
+
+    &.is-floating.is-footer-hidden,
+    &.is-footer-hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(-12px);
+      transition:
+        opacity var(--glass-speed) var(--ease),
+        transform var(--glass-speed) var(--ease),
+        visibility 0s linear var(--glass-speed);
     }
   }
 
@@ -431,6 +445,46 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
     update();
   }
 
+  function initFooterClearance(header: HTMLElement, onConceal: () => void) {
+    const footerTop = document.querySelector<HTMLElement>('[data-footer-top]');
+    if (!footerTop) return;
+    const footerTopElement = footerTop;
+
+    const slot = header.closest<HTMLElement>('.site-header-slot');
+    let concealed = false;
+    let scheduled = false;
+
+    function apply(next: boolean) {
+      if (next === concealed) return;
+      concealed = next;
+      const hadFocus = next && header.contains(document.activeElement);
+      header.classList.toggle('is-footer-hidden', next);
+      header.toggleAttribute('inert', next);
+      if (!next) return;
+      onConceal();
+      if (hadFocus) {
+        document.getElementById('main')?.focus({ preventScroll: true });
+      }
+    }
+
+    function update() {
+      scheduled = false;
+      const zone = (slot?.getBoundingClientRect().height ?? 0) + 16;
+      apply(footerTopElement.getBoundingClientRect().top <= zone);
+    }
+
+    function schedule() {
+      if (scheduled) return;
+      scheduled = true;
+      requestAnimationFrame(update);
+    }
+
+    update();
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule, { passive: true });
+    window.addEventListener('pageshow', schedule);
+  }
+
   function initHeader(header: HTMLElement) {
     const enter = Number(header.dataset.scrollEnter ?? SCROLL_ENTER);
     const exit = Number(header.dataset.scrollExit ?? SCROLL_EXIT);
@@ -501,6 +555,10 @@ const onPricing = Astro.url.pathname.replace(/\/$/, '') === '/pricing';
     const desktop = window.matchMedia(header.dataset.desktopQuery ?? DESKTOP_NAV_QUERY);
     desktop.addEventListener('change', (event) => {
       if (event.matches && open) setOpen(false);
+    });
+
+    initFooterClearance(header, () => {
+      if (open) setOpen(false);
     });
   }
 
