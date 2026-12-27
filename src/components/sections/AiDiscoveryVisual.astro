@@ -1,0 +1,1556 @@
+---
+interface Props {
+  card: '1.1' | '1.2' | '1.3' | '2.1' | '2.2' | '2.3' | '3.1' | '3.2' | '3.3';
+}
+
+const { card } = Astro.props;
+
+const labels: Record<Props['card'], string> = {
+  '1.1':
+    'Illustrative Asterfold discovery view: a Modular sofas prompt fanning into three buyer questions about small apartments, matte walnut durability, and a storage ottoman.',
+  '1.2':
+    'Illustrative Asterfold intent ladder with four stages, highlighting Comparing: Fabric vs. walnut frames.',
+  '1.3':
+    'Illustrative Asterfold prioritized checklist with two high-fit items—Fits tight studio corners? and Delivery timing & assembly—plus two muted off-category rows and a 2 prioritized label.',
+  '2.1':
+    'Illustrative visibility check for compact modular sofas across Google, ChatGPT, Perplexity, Claude and Grok, showing Listed, Mentioned, Cited and Not cited statuses.',
+  '2.2':
+    'Illustrative citation comparison showing Interior Guide, Competitor A and Design Forum ahead of Asterfold, with a note that third-party sources lead citations.',
+  '2.3':
+    'Illustrative AI answer excerpt for Asterfold highlighting modular studio sizing as accurate and Delivery timing and warranty as a missing detail.',
+  '3.1':
+    'Illustrative gap comparison: buyers ask “Is delivery timing guaranteed?” and Asterfold spots an opportunity because it is not answered on the product page.',
+  '3.2':
+    'Illustrative delivery clarity gap branching into three drafted actions: Website FAQ update for AEO, Landing page section for SEO, and Campaign brief for Campaigns.',
+  '3.3':
+    'Illustrative visibility coverage progress card showing 64% cited answers, average mention #2, and milestones of 18%, 41% and 64% across three months.',
+};
+---
+
+<div class:list={['ad-visual', `ad-card-${card.replace('.', '-')}`]} role="img" aria-label={labels[card]}>
+  <div class="ad-canvas" aria-hidden="true">
+    {
+      card === '1.1' && (
+        <div class="v11">
+          <div class="v11-search">
+            <span>Modular sofas</span>
+            <svg class="v11-lens" viewBox="0 0 20 20" aria-hidden="true">
+              <circle cx="8.7" cy="8.7" r="5.5" />
+              <path d="m13 13 4 4" />
+            </svg>
+          </div>
+          <svg class="v11-fan" viewBox="0 0 100 18" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M50 0C50 10 18 8 18 18" />
+            <path d="M50 0V18" />
+            <path d="M50 0C50 10 82 8 82 18" />
+          </svg>
+          <div class="v11-queries">
+            <div class="v11-q">
+              <i class="ad-dot" />
+              <span>Best modular sofa for small apartments?</span>
+            </div>
+            <div class="v11-q">
+              <i class="ad-dot" />
+              <span>Does matte walnut scratch easily?</span>
+            </div>
+            <div class="v11-q">
+              <i class="ad-dot" />
+              <span>Compact sofa with storage ottoman</span>
+            </div>
+          </div>
+        </div>
+      )
+    }
+
+    {
+      card === '1.2' && (
+        <div class="v12">
+          <div class="v12-row">
+            <i class="v12-node" />
+            <div class="v12-card">
+              <strong>Researching</strong>
+              <span>Small-space layouts</span>
+            </div>
+          </div>
+          <div class="v12-row is-active">
+            <i class="v12-node" />
+            <div class="v12-card">
+              <strong>Comparing</strong>
+              <span>Fabric vs. walnut frames</span>
+            </div>
+          </div>
+          <div class="v12-row">
+            <i class="v12-node" />
+            <div class="v12-card">
+              <strong>Deciding</strong>
+              <span>Delivery &amp; warranty</span>
+            </div>
+          </div>
+          <div class="v12-row">
+            <i class="v12-node" />
+            <div class="v12-card">
+              <strong>Ready to buy</strong>
+              <span>Local showroom pickup</span>
+            </div>
+          </div>
+        </div>
+      )
+    }
+
+    {
+      card === '1.3' && (
+        <div class="v13">
+          <div class="v13-card">
+            <div class="v13-row">
+              <svg class="v13-check" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="9" />
+                <path d="m5.8 10.2 2.8 2.8 5.8-5.9" />
+              </svg>
+              <span class="v13-text">Fits tight studio corners?</span>
+              <span class="v13-fit">High fit</span>
+            </div>
+            <div class="v13-row">
+              <svg class="v13-check" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="9" />
+                <path d="m5.8 10.2 2.8 2.8 5.8-5.9" />
+              </svg>
+              <span class="v13-text">Delivery timing &amp; assembly</span>
+              <span class="v13-fit">High fit</span>
+            </div>
+            <div class="v13-row is-muted">
+              <svg class="v13-empty" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="8.4" />
+              </svg>
+              <span class="v13-text">DIY couch foam repair</span>
+            </div>
+            <div class="v13-row is-muted">
+              <svg class="v13-empty" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="8.4" />
+              </svg>
+              <span class="v13-text">Used sofa resale</span>
+            </div>
+          </div>
+          <span class="v13-foot">
+            <i class="ad-dot" />
+            2 prioritized
+          </span>
+        </div>
+      )
+    }
+
+    {
+      card === '2.1' && (
+        <div class="v21">
+          <div class="v21-card">
+            <div class="v21-head">
+              <span class="v21-label">CHECKED PROMPT</span>
+              <strong>Compact modular sofas</strong>
+            </div>
+            <div class="v21-divider" />
+            <div class="v21-row">
+              <span class="v21-left">
+                <span class="v21-mono">G</span>
+                <span class="v21-name">Google</span>
+              </span>
+              <span class="v21-status v21-status-ink">
+                <i class="ad-dot ad-dot-solid" />
+                Listed
+              </span>
+            </div>
+            <div class="v21-row">
+              <span class="v21-left">
+                <span class="v21-mono">C</span>
+                <span class="v21-name">ChatGPT</span>
+              </span>
+              <span class="v21-status v21-status-peach">
+                <i class="ad-dot" />
+                Mentioned
+              </span>
+            </div>
+            <div class="v21-row">
+              <span class="v21-left">
+                <span class="v21-mono">P</span>
+                <span class="v21-name">Perplexity</span>
+              </span>
+              <span class="v21-status v21-status-peach">
+                <i class="ad-dot" />
+                Cited
+              </span>
+            </div>
+            <div class="v21-row">
+              <span class="v21-left">
+                <span class="v21-mono">Cl</span>
+                <span class="v21-name">Claude</span>
+              </span>
+              <span class="v21-status v21-status-muted">Not cited</span>
+            </div>
+            <div class="v21-row">
+              <span class="v21-left">
+                <span class="v21-mono">G</span>
+                <span class="v21-name">Grok</span>
+              </span>
+              <span class="v21-status v21-status-muted">Not cited</span>
+            </div>
+          </div>
+          <span class="v21-foot">Illustrative check</span>
+        </div>
+      )
+    }
+
+    {
+      card === '2.2' && (
+        <div class="v22">
+          <div class="v22-card">
+            <div class="v22-head">
+              <strong>Sources surfaced</strong>
+              <span class="v22-pill">Illustrative</span>
+            </div>
+            <div class="v22-divider" />
+            <div class="v22-items">
+              <div class="v22-item">
+                <div class="v22-top">
+                  <span class="v22-name">Interior Guide</span>
+                  <span class="v22-type">Publisher</span>
+                </div>
+                <div class="v22-track"><i style="width:82%" /></div>
+              </div>
+              <div class="v22-item">
+                <div class="v22-top">
+                  <span class="v22-name">Competitor A</span>
+                  <span class="v22-type">Brand</span>
+                </div>
+                <div class="v22-track"><i style="width:60%" /></div>
+              </div>
+              <div class="v22-item">
+                <div class="v22-top">
+                  <span class="v22-name">Design Forum</span>
+                  <span class="v22-type">Community</span>
+                </div>
+                <div class="v22-track"><i style="width:48%" /></div>
+              </div>
+              <div class="v22-item">
+                <div class="v22-top">
+                  <span class="v22-name">Asterfold</span>
+                  <span class="v22-type v22-type-accent">Your brand</span>
+                </div>
+                <div class="v22-track"><i class="is-accent" style="width:28%" /></div>
+              </div>
+            </div>
+            <div class="v22-divider v22-divider-foot" />
+            <p class="v22-foot">Third-party sources lead citations</p>
+          </div>
+        </div>
+      )
+    }
+
+    {
+      card === '2.3' && (
+        <div class="v23">
+          <div class="v23-card">
+            <div class="v23-head">
+              <span class="v23-title">
+                <svg class="v23-spark" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 3.8c.5 4.4 2.8 6.7 7.2 7.2-4.4.5-6.7 2.8-7.2 7.2-.5-4.4-2.8-6.7-7.2-7.2 4.4-.5 6.7-2.8 7.2-7.2Z" />
+                </svg>
+                AI answer excerpt
+              </span>
+              <span class="v23-sources">2 sources cited</span>
+            </div>
+            <p class="v23-quote">
+              “…offers <mark class="v23-mark v23-mark-solid">modular studio sizing</mark> in matte walnut.
+              <mark class="v23-mark v23-mark-dashed">Delivery timing and warranty</mark> are unclear.”
+            </p>
+            <div class="v23-divider" />
+            <div class="v23-legend">
+              <span class="v23-leg">
+                <i class="v23-swatch v23-swatch-solid" />
+                Accurate
+              </span>
+              <span class="v23-dot">·</span>
+              <span class="v23-leg">
+                <i class="v23-swatch v23-swatch-dashed" />
+                Missing detail
+              </span>
+            </div>
+          </div>
+        </div>
+      )
+    }
+
+    {
+      card === '3.1' && (
+        <div class="v31">
+          <div class="v31-top">
+            <span class="v31-label">ASKED BY BUYERS</span>
+            <strong>“Is delivery timing guaranteed?”</strong>
+          </div>
+          <svg class="v31-arrow" viewBox="0 0 20 44" aria-hidden="true">
+            <path d="M10 2v38" />
+            <path d="m5.4 33.2 4.6 6.8 4.6-6.8" />
+          </svg>
+          <div class="v31-bottom">
+            <div class="v31-row">
+              <span class="v31-label">GAP SPOTTED</span>
+              <span class="v31-opp">Opportunity</span>
+            </div>
+            <div class="v31-body">
+              <svg class="v31-lens" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="8.7" cy="8.7" r="5.4" />
+                <path d="m13 13 4 4" />
+              </svg>
+              <span>Not answered on product page</span>
+            </div>
+          </div>
+        </div>
+      )
+    }
+
+    {
+      card === '3.2' && (
+        <div class="v32">
+          <div class="v32-pill">
+            <i class="ad-dot" />
+            <span>Delivery clarity gap</span>
+          </div>
+          <div class="v32-body">
+            <svg class="v32-rail" viewBox="0 0 12 40" aria-hidden="true">
+              <path d="M2.7 0V7.6Q2.7 9.8 4.9 9.8H8.6" />
+              <path d="M2.7 9.8V18.6Q2.7 20.8 4.9 20.8H8.6" />
+              <path d="M2.7 20.8V29.6Q2.7 31.8 4.9 31.8H8.6" />
+            </svg>
+            <div class="v32-rows">
+              <div class="v32-row">
+                <span class="v32-name">Website FAQ update</span>
+                <span class="v32-tag">AEO</span>
+              </div>
+              <div class="v32-row">
+                <span class="v32-name">Landing page section</span>
+                <span class="v32-tag">SEO</span>
+              </div>
+              <div class="v32-row is-accent">
+                <span class="v32-name">
+                  <i class="ad-dot" />
+                  Campaign brief
+                </span>
+                <span class="v32-tag v32-tag-cream">Campaigns</span>
+              </div>
+            </div>
+          </div>
+          <p class="v32-foot">Drafted for review</p>
+        </div>
+      )
+    }
+
+    {
+      card === '3.3' && (
+        <div class="v33">
+          <div class="v33-card">
+            <div class="v33-head">
+              <strong>Visibility coverage</strong>
+              <span class="v33-pill">Illustrative</span>
+            </div>
+            <div class="v33-metrics">
+              <div class="v33-metric">
+                <div class="v33-metric-top">
+                  <strong>64%</strong>
+                  <span>↑ from 18%</span>
+                </div>
+                <span class="v33-metric-label">Cited answers</span>
+              </div>
+              <div class="v33-metric">
+                <div class="v33-metric-top">
+                  <strong>#2</strong>
+                  <span>from #9</span>
+                </div>
+                <span class="v33-metric-label">Avg. mention</span>
+              </div>
+            </div>
+            <div class="v33-chart">
+              <svg viewBox="0 0 260 66" aria-hidden="true">
+                <path class="v33-rule" d="M12 60H248" />
+                <path class="v33-curve" d="M43 47C78 44 96 36 130 29C164 22 186 18 217 12" />
+                <circle class="v33-halo" cx="217" cy="12" r="8.4" />
+                <circle class="v33-node" cx="43" cy="47" r="3.7" />
+                <circle class="v33-node" cx="130" cy="29" r="3.7" />
+                <circle class="v33-node" cx="217" cy="12" r="4" />
+              </svg>
+              <div class="v33-axis">
+                <span><small>Month 1</small><strong>18%</strong></span>
+                <span><small>Month 2</small><strong>41%</strong></span>
+                <span><small>Month 3</small><strong>64%</strong></span>
+              </div>
+            </div>
+            <p class="v33-foot">Reviewed monthly</p>
+          </div>
+        </div>
+      )
+    }
+  </div>
+</div>
+
+<style lang="scss">
+  .ad-visual {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    container-type: size;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  .ad-canvas {
+    --u: clamp(1.8px, min(1.28cqw, 1.25cqh), 3.5px);
+    --ad-card: var(--surface);
+    --ad-card-border: color-mix(in srgb, var(--line) 68%, var(--surface));
+    --ad-card-shadow: 0 5px 14px rgb(72 48 33 / 0.09), 0 1px 2px rgb(72 48 33 / 0.05);
+    --ad-ink: var(--ink);
+    --ad-muted: var(--muted);
+    --ad-hairline: color-mix(in srgb, var(--line) 82%, var(--surface));
+    --ad-soft: color-mix(in srgb, var(--stone) 46%, var(--surface));
+    --ad-pill: color-mix(in srgb, var(--stone) 62%, var(--surface));
+    --ad-cream: color-mix(in srgb, var(--hero-mid) 74%, var(--surface));
+    --ad-peach: color-mix(in srgb, var(--flare) 22%, var(--surface));
+    --ad-accent: var(--brand);
+    --ad-accent-text: var(--brand);
+    --ad-accent-soft: color-mix(in srgb, var(--flare) 34%, var(--surface));
+    --ad-halo: color-mix(in srgb, var(--brand) 16%, transparent);
+    --ad-on-accent: var(--surface);
+    --ad-solid-bg: var(--action);
+    --ad-solid-ink: var(--on-action);
+    --ad-track: color-mix(in srgb, var(--stone) 64%, var(--surface));
+    --ad-bar: color-mix(in srgb, var(--muted) 58%, var(--stone));
+    --ad-pill-shadow: 0 2px 7px rgb(45 30 18 / 0.06);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    padding: calc(var(--u) * 4.2) calc(var(--u) * 4.4);
+    color: var(--ad-ink);
+    font-family: var(--ui);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :global(html[data-theme='dark']) .ad-canvas {
+    --ad-card: color-mix(in srgb, var(--surface) 88%, var(--line));
+    --ad-card-border: var(--line);
+    --ad-card-shadow: 0 7px 16px rgb(0 0 0 / 0.28), inset 0 1px 0 rgb(255 255 255 / 0.04);
+    --ad-ink: var(--ink);
+    --ad-muted: var(--muted);
+    --ad-hairline: var(--line);
+    --ad-soft: color-mix(in srgb, var(--line) 32%, var(--surface));
+    --ad-pill: color-mix(in srgb, var(--line) 44%, var(--surface));
+    --ad-cream: color-mix(in srgb, var(--active-bg) 44%, var(--surface));
+    --ad-peach: color-mix(in srgb, var(--brand) 16%, var(--surface));
+    --ad-accent: var(--brand);
+    --ad-accent-text: color-mix(in srgb, var(--brand) 72%, var(--ink));
+    --ad-accent-soft: color-mix(in srgb, var(--brand) 22%, var(--surface));
+    --ad-halo: color-mix(in srgb, var(--brand) 25%, transparent);
+    --ad-on-accent: var(--ink);
+    --ad-solid-bg: var(--action);
+    --ad-solid-ink: var(--on-action);
+    --ad-track: color-mix(in srgb, var(--line) 40%, var(--surface));
+    --ad-bar: color-mix(in srgb, var(--muted) 44%, var(--surface));
+    --ad-pill-shadow: 0 2px 8px rgb(0 0 0 / 0.28);
+  }
+
+  .ad-canvas strong {
+    font-weight: 650;
+  }
+
+  .ad-dot {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 1.75);
+    height: calc(var(--u) * 1.75);
+    border-radius: 50%;
+    background: var(--ad-accent);
+  }
+
+  .ad-dot-solid {
+    background: var(--ad-solid-bg);
+  }
+
+  /* 1.1 — Discover the questions */
+  .v11 {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .v11-search {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 2);
+    padding: calc(var(--u) * 2.8) calc(var(--u) * 3.4);
+    border: 1px solid var(--ad-card-border);
+    border-radius: calc(var(--u) * 4.4);
+    background: var(--ad-card);
+    box-shadow: var(--ad-card-shadow);
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 3.7);
+    font-weight: 650;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+  }
+
+  .v11-lens {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 4.4);
+    height: calc(var(--u) * 4.4);
+    fill: none;
+    stroke: var(--ad-accent);
+    stroke-width: 1.8;
+    stroke-linecap: round;
+  }
+
+  .v11-fan {
+    display: block;
+    width: 100%;
+    height: calc(var(--u) * 5.8);
+    fill: none;
+    stroke: var(--ad-card-border);
+    stroke-width: 1;
+    stroke-linecap: round;
+  }
+
+  .v11-fan path {
+    vector-effect: non-scaling-stroke;
+  }
+
+  .v11-queries {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 2.1);
+    min-width: 0;
+  }
+
+  .v11-q {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 2);
+    min-width: 0;
+    padding: calc(var(--u) * 2.55) calc(var(--u) * 3);
+    border: 1px solid var(--ad-card-border);
+    border-radius: calc(var(--u) * 4.2);
+    background: var(--ad-card);
+    box-shadow: var(--ad-card-shadow);
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 3.05);
+    font-weight: 450;
+    line-height: 1.25;
+    letter-spacing: -0.005em;
+  }
+
+  .v11-q span {
+    min-width: 0;
+  }
+
+  /* 1.2 — Map the intent */
+  .v12 {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 2.2);
+    width: 100%;
+    min-width: 0;
+  }
+
+  .v12::before {
+    content: '';
+    position: absolute;
+    top: calc(var(--u) * 5);
+    bottom: calc(var(--u) * 5);
+    left: calc(var(--u) * 1.6);
+    width: 1px;
+    background: var(--ad-hairline);
+  }
+
+  .v12-row {
+    position: relative;
+    display: grid;
+    grid-template-columns: calc(var(--u) * 3.2) minmax(0, 1fr);
+    align-items: center;
+    gap: calc(var(--u) * 2.3);
+  }
+
+  .v12-node {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: calc(var(--u) * 2.4);
+    height: calc(var(--u) * 2.4);
+    margin-left: calc(var(--u) * 0.4);
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--muted) 58%, var(--ad-track));
+    box-shadow: 0 0 0 calc(var(--u) * 0.7) var(--surface);
+  }
+
+  .v12-card {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 0.9);
+    min-width: 0;
+    padding: calc(var(--u) * 2.5) calc(var(--u) * 3.1);
+    border: 1px solid var(--ad-card-border);
+    border-radius: calc(var(--u) * 3.8);
+    background: var(--ad-card);
+    box-shadow: var(--ad-card-shadow);
+    color: var(--ad-ink);
+  }
+
+  .v12-card strong {
+    font-size: calc(var(--u) * 3.5);
+    font-weight: 650;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+  }
+
+  .v12-card span {
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 3.02);
+    font-weight: 450;
+    line-height: 1.25;
+  }
+
+  .v12-row.is-active .v12-node {
+    background: var(--ad-accent);
+    box-shadow: 0 0 0 calc(var(--u) * 1.2) var(--ad-halo);
+  }
+
+  .v12-row.is-active .v12-card {
+    border-color: transparent;
+    background: var(--ad-solid-bg);
+    box-shadow: 0 7px 18px rgb(33 28 27 / 0.18);
+    color: var(--ad-solid-ink);
+  }
+
+  .v12-row.is-active .v12-card span {
+    color: color-mix(in srgb, var(--ad-solid-ink) 68%, transparent);
+  }
+
+  /* 1.3 — Choose what matters */
+  .v13 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .v13-card {
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid var(--ad-card-border);
+    border-radius: calc(var(--u) * 4.4);
+    background: var(--ad-card);
+    box-shadow: var(--ad-card-shadow);
+  }
+
+  .v13-row {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 2.2);
+    min-width: 0;
+    padding: calc(var(--u) * 2.7) calc(var(--u) * 3.2);
+    border-top: 1px solid var(--ad-hairline);
+  }
+
+  .v13-row:first-child {
+    border-top: 0;
+  }
+
+  .v13-check,
+  .v13-empty {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 3.35);
+    height: calc(var(--u) * 3.35);
+  }
+
+  .v13-check circle {
+    fill: var(--ad-accent);
+  }
+
+  .v13-check path {
+    fill: none;
+    stroke: var(--ad-on-accent);
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .v13-empty {
+    fill: none;
+    stroke: color-mix(in srgb, var(--muted) 46%, var(--ad-track));
+    stroke-width: 1.5;
+  }
+
+  .v13-text {
+    flex: 1;
+    min-width: 0;
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 3.2);
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: -0.005em;
+  }
+
+  .v13-row.is-muted .v13-text {
+    color: var(--ad-muted);
+    font-weight: 450;
+  }
+
+  .v13-fit {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    padding: calc(var(--u) * 1.1) calc(var(--u) * 2.1);
+    border-radius: 999px;
+    background: var(--ad-cream);
+    color: var(--ad-accent-text);
+    font-size: calc(var(--u) * 2.72);
+    font-weight: 550;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .v13-foot {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.5);
+    margin-top: calc(var(--u) * 3.3);
+    padding: calc(var(--u) * 1.35) calc(var(--u) * 3);
+    border: 1px solid var(--ad-card-border);
+    border-radius: 999px;
+    background: var(--ad-card);
+    box-shadow: var(--ad-pill-shadow);
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 3.02);
+    font-weight: 500;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  /* 2.1 — Check visibility */
+  .v21 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .v21-card {
+    width: 100%;
+    padding: calc(var(--u) * 3.2) calc(var(--u) * 3.7) calc(var(--u) * 1.1);
+    border: 1px solid var(--ad-card-border);
+    border-radius: calc(var(--u) * 4.4);
+    background: var(--ad-card);
+    box-shadow: var(--ad-card-shadow);
+  }
+
+  .v21-head {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 1.15);
+    padding-bottom: calc(var(--u) * 2.2);
+  }
+
+  .v21-label {
+    display: block;
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.62);
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .v21-head strong {
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 4.15);
+    font-weight: 650;
+    line-height: 1.12;
+    letter-spacing: -0.022em;
+  }
+
+  .v21-divider {
+    height: 1px;
+    background: var(--ad-hairline);
+  }
+
+  .v21-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 1.8);
+    min-width: 0;
+    padding: calc(var(--u) * 1.85) 0;
+    border-top: 1px solid var(--ad-hairline);
+  }
+
+  .v21-divider + .v21-row {
+    border-top: 0;
+  }
+
+  .v21-left {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.9);
+    min-width: 0;
+  }
+
+  .v21-mono {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: calc(var(--u) * 3.9);
+    height: calc(var(--u) * 3.9);
+    border: 1px solid var(--ad-card-border);
+    border-radius: calc(var(--u) * 1.15);
+    background: var(--ad-pill);
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 2.45);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+
+  .v21-name {
+    min-width: 0;
+    overflow: hidden;
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 3.25);
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.008em;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .v21-status {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.35);
+    flex: none;
+    padding: calc(var(--u) * 1.1) calc(var(--u) * 2.15);
+    border-radius: 999px;
+    font-size: calc(var(--u) * 2.8);
+    font-weight: 500;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .v21-status-ink {
+    background: var(--ad-pill);
+    color: var(--ad-ink);
+  }
+
+  .v21-status-peach {
+    background: var(--ad-peach);
+    color: var(--ad-accent-text);
+  }
+
+  .v21-status-muted {
+    background: var(--ad-pill);
+    color: var(--ad-muted);
+  }
+
+  .v21-foot {
+    display: inline-flex;
+    align-items: center;
+    margin-top: calc(var(--u) * 2.4);
+    padding: calc(var(--u) * 1.15) calc(var(--u) * 2.7);
+    border: 1px solid var(--ad-card-border);
+    border-radius: 999px;
+    background: var(--ad-card);
+    box-shadow: var(--ad-pill-shadow);
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.78);
+    font-weight: 500;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  /* 2.2 — See who appears instead */
+  .v22 {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .v22-card {
+    width: 100%;
+    padding: calc(var(--u) * 3.4) calc(var(--u) * 3.7) calc(var(--u) * 3.1);
+    border: 1px solid var(--ad-card-border);
+    border-radius: calc(var(--u) * 4.6);
+    background: var(--ad-card);
+    box-shadow: var(--ad-card-shadow);
+  }
+
+  .v22-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 1.8);
+  }
+
+  .v22-head strong {
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 3.95);
+    font-weight: 650;
+    line-height: 1.15;
+    letter-spacing: -0.022em;
+    white-space: nowrap;
+  }
+
+  .v22-pill {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    padding: calc(var(--u) * 0.95) calc(var(--u) * 2.1);
+    border-radius: 999px;
+    background: var(--ad-pill);
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.62);
+    font-weight: 500;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .v22-divider {
+    height: 1px;
+    margin-top: calc(var(--u) * 2.6);
+    background: var(--ad-hairline);
+  }
+
+  .v22-items {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 2.45);
+    margin-top: calc(var(--u) * 2.8);
+  }
+
+  .v22-item {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 1.05);
+    min-width: 0;
+  }
+
+  .v22-top {
+    display: flex;
+    align-items: baseline;
+    gap: calc(var(--u) * 1.3);
+    min-width: 0;
+  }
+
+  .v22-name {
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 3.14);
+    font-weight: 550;
+    line-height: 1.2;
+    letter-spacing: -0.008em;
+    white-space: nowrap;
+  }
+
+  .v22-type {
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.64);
+    font-weight: 450;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .v22-type-accent {
+    color: var(--ad-accent-text);
+    font-weight: 550;
+  }
+
+  .v22-item:last-child .v22-name {
+    font-weight: 650;
+  }
+
+  .v22-track {
+    width: 100%;
+    height: calc(var(--u) * 1.55);
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--ad-track);
+  }
+
+  .v22-track i {
+    display: block;
+    height: 100%;
+    border-radius: 999px;
+    background: var(--ad-bar);
+  }
+
+  .v22-track i.is-accent {
+    background: var(--ad-accent);
+  }
+
+  .v22-divider-foot {
+    margin-top: calc(var(--u) * 2.8);
+  }
+
+  .v22-foot {
+    margin: calc(var(--u) * 2.2) 0 0;
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.78);
+    font-weight: 450;
+    line-height: 1.3;
+    text-align: center;
+  }
+
+  /* 2.3 — Understand the story */
+  .v23 {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .v23-card {
+    width: 100%;
+    padding: calc(var(--u) * 3.5) calc(var(--u) * 3.7) calc(var(--u) * 3.1);
+    border: 1px solid var(--ad-card-border);
+    border-radius: calc(var(--u) * 5.2);
+    background: var(--ad-card);
+    box-shadow: var(--ad-card-shadow);
+  }
+
+  .v23-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 1.6);
+  }
+
+  .v23-title {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.4);
+    min-width: 0;
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 3.42);
+    font-weight: 650;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    white-space: nowrap;
+  }
+
+  .v23-spark {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 3.7);
+    height: calc(var(--u) * 3.7);
+    fill: none;
+    stroke: var(--ad-accent);
+    stroke-width: 1.5;
+    stroke-linejoin: round;
+  }
+
+  .v23-sources {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    padding: calc(var(--u) * 1) calc(var(--u) * 2);
+    border-radius: 999px;
+    background: var(--ad-pill);
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 2.62);
+    font-weight: 500;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .v23-quote {
+    margin: calc(var(--u) * 2.8) 0 0;
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 3.28);
+    font-weight: 450;
+    line-height: 1.55;
+    letter-spacing: -0.004em;
+  }
+
+  .v23-mark {
+    padding: calc(var(--u) * 0.15) calc(var(--u) * 0.55);
+    border-radius: calc(var(--u) * 0.7);
+    color: inherit;
+    text-decoration-line: underline;
+    text-decoration-thickness: 1.25px;
+    text-underline-offset: calc(var(--u) * 0.72);
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  .v23-mark-solid {
+    background: var(--ad-soft);
+    text-decoration-style: solid;
+    text-decoration-color: var(--ad-solid-bg);
+  }
+
+  .v23-mark-dashed {
+    background: var(--ad-peach);
+    text-decoration-style: dashed;
+    text-decoration-color: var(--ad-accent);
+  }
+
+  .v23-divider {
+    height: 1px;
+    margin-top: calc(var(--u) * 3.1);
+    background: var(--ad-hairline);
+  }
+
+  .v23-legend {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: calc(var(--u) * 1.7);
+    margin-top: calc(var(--u) * 2.25);
+  }
+
+  .v23-leg {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.15);
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.74);
+    font-weight: 450;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .v23-swatch {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 4.1);
+    height: 0;
+    border-top: 1.35px solid var(--ad-solid-bg);
+  }
+
+  .v23-swatch-dashed {
+    border-top-style: dashed;
+    border-top-color: var(--ad-accent);
+  }
+
+  .v23-dot {
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.74);
+    line-height: 1.2;
+  }
+
+  /* 3.1 — Find the gap */
+  .v31 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .v31-top {
+    width: 100%;
+    padding: calc(var(--u) * 3.1) calc(var(--u) * 3.4) calc(var(--u) * 3.3);
+    border: 1px solid var(--ad-card-border);
+    border-radius: calc(var(--u) * 4.4);
+    background: var(--ad-card);
+    box-shadow: var(--ad-card-shadow);
+  }
+
+  .v31-label {
+    display: block;
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.62);
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .v31-top strong {
+    display: block;
+    margin-top: calc(var(--u) * 1.35);
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 3.68);
+    font-weight: 650;
+    line-height: 1.25;
+    letter-spacing: -0.018em;
+  }
+
+  .v31-arrow {
+    display: block;
+    width: calc(var(--u) * 4);
+    height: calc(var(--u) * 8.8);
+    margin: calc(var(--u) * 0.7) 0;
+    fill: none;
+    stroke: var(--ad-accent);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .v31-bottom {
+    width: 100%;
+    padding: calc(var(--u) * 3.05) calc(var(--u) * 3.4) calc(var(--u) * 3.2);
+    border: 1px solid var(--ad-accent);
+    border-radius: calc(var(--u) * 4.4);
+    background: var(--ad-peach);
+    box-shadow: var(--ad-card-shadow);
+  }
+
+  .v31-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 1.4);
+  }
+
+  .v31-row .v31-label {
+    color: var(--ad-accent-text);
+  }
+
+  .v31-opp {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    padding: calc(var(--u) * 1.05) calc(var(--u) * 2.15);
+    border-radius: 999px;
+    background: var(--ad-solid-bg);
+    color: var(--ad-solid-ink);
+    font-size: calc(var(--u) * 2.72);
+    font-weight: 550;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .v31-body {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.7);
+    margin-top: calc(var(--u) * 2.25);
+    padding-top: calc(var(--u) * 2.25);
+    border-top: 1px solid color-mix(in srgb, var(--ad-accent) 32%, transparent);
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 3.05);
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: -0.005em;
+  }
+
+  .v31-lens {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 3.65);
+    height: calc(var(--u) * 3.65);
+    fill: none;
+    stroke: var(--ad-muted);
+    stroke-width: 1.5;
+    stroke-linecap: round;
+  }
+
+  /* 3.2 — Shape the response */
+  .v32 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .v32-pill {
+    display: inline-flex;
+    align-items: center;
+    align-self: flex-start;
+    gap: calc(var(--u) * 1.7);
+    max-width: 100%;
+    height: calc(var(--u) * 8.5);
+    padding: 0 calc(var(--u) * 3.1);
+    border-radius: 999px;
+    background: var(--ad-solid-bg);
+    box-shadow: 0 6px 15px rgb(33 28 27 / 0.16);
+    color: var(--ad-solid-ink);
+    font-size: calc(var(--u) * 3.42);
+    font-weight: 650;
+    line-height: 1.1;
+    letter-spacing: -0.012em;
+    white-space: nowrap;
+  }
+
+  .v32-body {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+    padding-top: calc(var(--u) * 5.4);
+    padding-left: calc(var(--u) * 8.4);
+  }
+
+  .v32-rail {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    width: calc(var(--u) * 10);
+    height: calc(var(--u) * 36.2);
+    overflow: visible;
+    fill: none;
+    stroke: var(--ad-accent);
+    stroke-width: 1.2px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .v32-rail path {
+    vector-effect: non-scaling-stroke;
+  }
+
+  .v32-rows {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 2.2);
+    min-width: 0;
+  }
+
+  .v32-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 1.5);
+    min-width: 0;
+    height: calc(var(--u) * 8.8);
+    padding: 0 calc(var(--u) * 2.6) 0 calc(var(--u) * 2.8);
+    border: 1px solid var(--ad-card-border);
+    border-radius: calc(var(--u) * 3.2);
+    background: var(--ad-card);
+    box-shadow: var(--ad-card-shadow);
+  }
+
+  .v32-row.is-accent {
+    border-color: var(--ad-accent);
+  }
+
+  .v32-name {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.5);
+    min-width: 0;
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 3.22);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.008em;
+    white-space: nowrap;
+  }
+
+  .v32-tag {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    padding: calc(var(--u) * 1) calc(var(--u) * 2);
+    border-radius: 999px;
+    background: var(--ad-pill);
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.62);
+    font-weight: 550;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .v32-tag-cream {
+    background: var(--ad-cream);
+    color: var(--ad-accent-text);
+  }
+
+  .v32-foot {
+    margin: calc(var(--u) * 3.1) 0 0;
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.74);
+    font-weight: 450;
+    line-height: 1.3;
+    text-align: center;
+  }
+
+  /* 3.3 — Watch what changes */
+  .v33 {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .v33-card {
+    width: 100%;
+    padding: calc(var(--u) * 3.4) calc(var(--u) * 3.7) calc(var(--u) * 3.1);
+    border: 1px solid var(--ad-card-border);
+    border-radius: calc(var(--u) * 4.8);
+    background: var(--ad-card);
+    box-shadow: var(--ad-card-shadow);
+  }
+
+  .v33-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 1.6);
+  }
+
+  .v33-head strong {
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 3.72);
+    font-weight: 650;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+  }
+
+  .v33-pill {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    padding: calc(var(--u) * 0.95) calc(var(--u) * 2.05);
+    border-radius: 999px;
+    background: var(--ad-cream);
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.62);
+    font-weight: 500;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .v33-metrics {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: calc(var(--u) * 2.5);
+    padding-bottom: calc(var(--u) * 2.5);
+    border-bottom: 1px solid var(--ad-hairline);
+  }
+
+  .v33-metric {
+    min-width: 0;
+    padding-right: calc(var(--u) * 1.5);
+  }
+
+  .v33-metric + .v33-metric {
+    padding-right: 0;
+    padding-left: calc(var(--u) * 2.6);
+    border-left: 1px solid var(--ad-hairline);
+  }
+
+  .v33-metric-top {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: calc(var(--u) * 1.1);
+  }
+
+  .v33-metric-top strong {
+    color: var(--ad-ink);
+    font-size: calc(var(--u) * 6.1);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.035em;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .v33-metric-top span {
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.58);
+    font-weight: 450;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .v33-metric-label {
+    display: block;
+    margin-top: calc(var(--u) * 1.05);
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.74);
+    font-weight: 450;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .v33-chart {
+    margin-top: calc(var(--u) * 2.2);
+  }
+
+  .v33-chart svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .v33-rule {
+    fill: none;
+    stroke: var(--ad-hairline);
+    stroke-width: 1.2px;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .v33-curve {
+    fill: none;
+    stroke: var(--ad-accent);
+    stroke-width: 2.1px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+  }
+
+  .v33-halo {
+    fill: var(--ad-halo);
+  }
+
+  .v33-node {
+    fill: var(--ad-accent);
+  }
+
+  .v33-axis {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: calc(var(--u) * 1.25);
+  }
+
+  .v33-axis span {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: calc(var(--u) * 0.55);
+    min-width: 0;
+    color: var(--ad-ink);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .v33-axis small {
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.58);
+    font-weight: 450;
+    line-height: 1.2;
+  }
+
+  .v33-axis strong {
+    font-size: calc(var(--u) * 3.12);
+    font-weight: 650;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+
+  .v33-foot {
+    margin: calc(var(--u) * 2.35) 0 0;
+    color: var(--ad-muted);
+    font-size: calc(var(--u) * 2.74);
+    font-weight: 450;
+    line-height: 1.3;
+    text-align: center;
+  }
+</style>
