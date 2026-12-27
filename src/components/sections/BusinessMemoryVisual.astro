@@ -1,0 +1,1152 @@
+---
+interface Props {
+  card: '01' | '02' | '03' | '04' | '05' | '06';
+}
+
+const { card } = Astro.props;
+
+const labels: Record<Props['card'], string> = {
+  '01':
+    'Illustrative Asterfold brand DNA card showing palette swatches, clean sans typography, brand tags, a v1 version tab and an owner-approved Brand DNA v2 footer.',
+  '02':
+    'Illustrative Asterfold business knowledge view: three checked documents—Modular Catalog.pdf, Materials & Sizes.pdf and Showroom FAQ—converging on an indexed specs summary with Solid walnut and 210 cm frame chips.',
+  '03':
+    'Illustrative customer signals notes: a Need card asking “Fits tight studio corners?”, an Objection card asking “Is delivery timing guaranteed?”, and a Language card reading “Love the matte walnut finish.”, grouped from reviewed notes.',
+  '04':
+    'Illustrative performance context card for Weekend inquiries with a rising coral sparkline from Mon to Sat–Sun, linked to a Nov sales sheet CSV noting Studio sofa asked about 2× more on weekends.',
+  '05':
+    'Illustrative research memory card labeled Observation · Market Watch with the headline “Compact living sets paired with storage ottomans”, linked to Competitor archive reviewed 18 Dec and saved to memory.',
+  '06':
+    'Illustrative marketing history timeline: Completed Autumn Studio Launch accepted with in-room scenes earning stronger saves, followed by the Next brief Compact Living v2 carrying one reviewed learning forward.',
+};
+---
+
+<div class:list={['bm-visual', `bm-card-${card}`]} role="img" aria-label={labels[card]}>
+  <div class="bm-stage" aria-hidden="true">
+    {
+      card === '01' && (
+        <div class="dna-wrap">
+          <div class="dna-ghost">
+            <span class="dna-tab" aria-hidden="true">v1</span>
+          </div>
+          <div class="dna-card">
+            <div class="dna-head">
+              <div class="dna-brand">
+                <svg class="dna-mark" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M8.1 2.8h6.1L8.3 19h-6l5.8-16.2Z" fill="currentColor" />
+                  <rect x="15.3" y="12.6" width="6.3" height="6.4" rx="0.9" fill="currentColor" />
+                </svg>
+                <strong>Asterfold</strong>
+              </div>
+              <span class="dna-pill" aria-hidden="true">
+                <i class="dot" aria-hidden="true" />
+                Verified
+              </span>
+            </div>
+            <div class="dna-divider" />
+            <div class="dna-strip">
+              <div>
+                <span class="dna-label" aria-hidden="true">PALETTE</span>
+                <div class="dna-swatches">
+                  <i class="swatch swatch-ink" aria-hidden="true" />
+                  <i class="swatch swatch-walnut" aria-hidden="true" />
+                  <i class="swatch swatch-sand" aria-hidden="true" />
+                  <i class="swatch swatch-coral" aria-hidden="true" />
+                </div>
+              </div>
+              <div class="dna-type">
+                <span class="dna-label" aria-hidden="true">TYPE</span>
+                <span class="dna-aa" aria-hidden="true">Aa</span>
+                <span class="dna-caption" aria-hidden="true">Clean sans</span>
+              </div>
+            </div>
+            <div class="dna-tags">
+              <span class="dna-tag" aria-hidden="true">Small-space homes</span>
+              <span class="dna-tag" aria-hidden="true">Calm, direct</span>
+            </div>
+            <div class="dna-foot">
+              <svg class="check-svg" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="10" />
+                <path d="m5.6 10.2 2.9 2.9 6-6.2" />
+              </svg>
+              <span aria-hidden="true">Brand DNA v2 · Owner approved</span>
+            </div>
+          </div>
+        </div>
+      )
+    }
+
+    {
+      card === '02' && (
+        <div class="know-wrap">
+          <div class="know-rows">
+            <div class="know-row">
+              <svg class="doc-svg" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M5.2 2.7h6.1L16 7.3v9a1.2 1.2 0 0 1-1.2 1.2H5.2A1.2 1.2 0 0 1 4 16.3V3.9a1.2 1.2 0 0 1 1.2-1.2Z" />
+                <path d="M11.2 2.9v4.6H16" />
+              </svg>
+              <span class="know-file" aria-hidden="true">Modular Catalog.pdf</span>
+              <svg class="check-svg" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="10" />
+                <path d="m5.6 10.2 2.9 2.9 6-6.2" />
+              </svg>
+            </div>
+            <div class="know-row">
+              <svg class="doc-svg" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M5.2 2.7h6.1L16 7.3v9a1.2 1.2 0 0 1-1.2 1.2H5.2A1.2 1.2 0 0 1 4 16.3V3.9a1.2 1.2 0 0 1 1.2-1.2Z" />
+                <path d="M11.2 2.9v4.6H16" />
+              </svg>
+              <span class="know-file" aria-hidden="true">Materials &amp; Sizes.pdf</span>
+              <svg class="check-svg" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="10" />
+                <path d="m5.6 10.2 2.9 2.9 6-6.2" />
+              </svg>
+            </div>
+            <div class="know-row">
+              <svg class="doc-svg" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M5.2 2.7h6.1L16 7.3v9a1.2 1.2 0 0 1-1.2 1.2H5.2A1.2 1.2 0 0 1 4 16.3V3.9a1.2 1.2 0 0 1 1.2-1.2Z" />
+                <path d="M11.2 2.9v4.6H16" />
+              </svg>
+              <span class="know-file" aria-hidden="true">Showroom FAQ</span>
+              <svg class="check-svg" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="10" />
+                <path d="m5.6 10.2 2.9 2.9 6-6.2" />
+              </svg>
+            </div>
+          </div>
+          <svg class="know-connector" viewBox="0 0 100 24" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M25 0C25 15 50 10 50 24" />
+            <path d="M50 0V24" />
+            <path d="M75 0C75 15 50 10 50 24" />
+          </svg>
+          <div class="know-summary">
+            <i class="know-node" aria-hidden="true" />
+            <strong>Specs &amp; policies indexed</strong>
+            <div class="know-chips">
+              <span class="know-chip" aria-hidden="true">Solid walnut</span>
+              <span class="know-chip" aria-hidden="true">210 cm frame</span>
+            </div>
+          </div>
+        </div>
+      )
+    }
+
+    {
+      card === '03' && (
+        <div class="sig-wrap">
+          <div class="sig-stack">
+            <div class="sig-card sig-left">
+              <span class="sig-pill sig-pill-ink" aria-hidden="true">Need</span>
+              <p>Fits tight studio corners?</p>
+            </div>
+            <div class="sig-card sig-right">
+              <span class="sig-pill sig-pill-line" aria-hidden="true">Objection</span>
+              <p>Is delivery timing guaranteed?</p>
+            </div>
+            <div class="sig-card sig-left">
+              <span class="sig-pill sig-pill-stone" aria-hidden="true">Language</span>
+              <p>Love the matte walnut finish.</p>
+            </div>
+          </div>
+          <span class="sig-foot" aria-hidden="true">
+            <i class="dot" aria-hidden="true" />
+            Grouped from reviewed notes
+          </span>
+        </div>
+      )
+    }
+
+    {
+      card === '04' && (
+        <div class="perf-card">
+          <div class="perf-top">
+            <div class="perf-head">
+              <strong>Weekend inquiries</strong>
+              <span class="perf-pill" aria-hidden="true">
+                <i class="dot" aria-hidden="true" />
+                Evidence
+              </span>
+            </div>
+            <svg class="perf-chart" viewBox="0 0 280 90" aria-hidden="true">
+              <path class="perf-base" d="M4 64C40 58 70 42 108 42C145 42 172 54 202 54C230 54 248 46 264 38" />
+              <path class="perf-line" d="M4 50C28 56 46 68 82 68C122 68 148 46 186 32C216 22 244 18 264 14" />
+              <circle class="perf-halo" cx="264" cy="14" r="10.8" />
+              <circle class="perf-dot" cx="264" cy="14" r="6.2" />
+            </svg>
+            <div class="perf-axis">
+              <span aria-hidden="true">Mon</span>
+              <span aria-hidden="true">Sat–Sun</span>
+            </div>
+          </div>
+          <div class="perf-bottom">
+            <div class="perf-meta">
+              <svg class="doc-svg" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M5.2 2.7h6.1L16 7.3v9a1.2 1.2 0 0 1-1.2 1.2H5.2A1.2 1.2 0 0 1 4 16.3V3.9a1.2 1.2 0 0 1 1.2-1.2Z" />
+                <path d="M11.2 2.9v4.6H16" />
+              </svg>
+              <span aria-hidden="true">Nov sales sheet · CSV</span>
+            </div>
+            <p class="perf-note">Studio sofa asked about 2× more on weekends</p>
+          </div>
+        </div>
+      )
+    }
+
+    {
+      card === '05' && (
+        <div class="res-wrap">
+          <div class="res-outer">
+            <div class="res-card">
+              <span class="res-label" aria-hidden="true">OBSERVATION · MARKET WATCH</span>
+              <strong class="res-title">
+                Compact living sets paired<br />with storage ottomans
+              </strong>
+              <div class="res-divider" />
+              <div class="res-meta">
+                <svg class="link-svg" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M8.4 11.6a3.1 3.1 0 0 0 4.4 0l2-2a3.1 3.1 0 0 0-4.4-4.4l-1 1" />
+                  <path d="M11.6 8.4a3.1 3.1 0 0 0-4.4 0l-2 2a3.1 3.1 0 0 0 4.4 4.4l1-1" />
+                </svg>
+                <span aria-hidden="true">Competitor archive · Reviewed 18 Dec</span>
+              </div>
+            </div>
+          </div>
+          <span class="res-foot" aria-hidden="true">
+            <i class="dot" aria-hidden="true" />
+            Saved to memory
+          </span>
+        </div>
+      )
+    }
+
+    {
+      card === '06' && (
+        <div class="hist-wrap">
+          <div class="hist-card hist-top">
+            <div class="hist-row">
+              <span class="hist-pill hist-pill-stone" aria-hidden="true">Completed</span>
+              <span class="hist-pill hist-pill-cream" aria-hidden="true">
+                <svg class="check-svg" viewBox="0 0 20 20" aria-hidden="true">
+                  <circle cx="10" cy="10" r="10" />
+                  <path d="m5.6 10.2 2.9 2.9 6-6.2" />
+                </svg>
+                Accepted
+              </span>
+            </div>
+            <strong class="hist-title">Autumn Studio Launch</strong>
+            <p class="hist-copy">In-room scenes earned stronger saves</p>
+          </div>
+          <div class="hist-link" aria-hidden="true">
+            <svg viewBox="0 0 20 11" aria-hidden="true">
+              <path d="M3 2.5 10 9 17 2.5" />
+            </svg>
+          </div>
+          <div class="hist-card hist-bottom">
+            <span class="hist-pill hist-pill-ink" aria-hidden="true">Next brief</span>
+            <strong class="hist-title hist-title-lg">Compact Living v2</strong>
+            <span class="hist-pill hist-pill-peach" aria-hidden="true">
+              <i class="dot" aria-hidden="true" />
+              1 reviewed learning carried forward
+            </span>
+          </div>
+        </div>
+      )
+    }
+  </div>
+</div>
+
+<style lang="scss">
+  .bm-visual {
+    --bm-card: var(--surface);
+    --bm-card-border: color-mix(in srgb, var(--line) 65%, var(--surface));
+    --bm-card-shadow: 0 8px 20px rgb(72 48 33 / 0.1), 0 1px 2px rgb(72 48 33 / 0.05);
+    --bm-ink: var(--ink);
+    --bm-muted: var(--muted);
+    --bm-soft-line: color-mix(in srgb, var(--line) 86%, transparent);
+    --bm-soft-bg: color-mix(in srgb, var(--stone) 50%, var(--surface));
+    --bm-pill-bg: color-mix(in srgb, var(--stone) 64%, var(--surface));
+    --bm-cream-pill: color-mix(in srgb, var(--hero-mid) 68%, var(--surface));
+    --bm-accent: var(--brand);
+    --bm-accent-soft: color-mix(in srgb, var(--flare) 36%, var(--surface));
+    --bm-halo: color-mix(in srgb, var(--brand) 16%, transparent);
+    --bm-on-brand: var(--surface);
+    --bm-action-bg: var(--action);
+    --bm-action-ink: var(--on-action);
+    --bm-strong-bg: var(--action);
+    --bm-strong-ink: var(--on-action);
+    --bm-strong-chip-bg: color-mix(in srgb, var(--action) 72%, var(--muted));
+    --bm-strong-chip-ink: var(--on-action);
+    --bm-strong-border: transparent;
+    --bm-strong-shadow: 0 10px 22px rgb(33 28 27 / 0.16);
+    --bm-emphasis-border: var(--ink);
+    --bm-frame-border: var(--line);
+    --bm-frame-bg: color-mix(in srgb, var(--surface) 42%, transparent);
+    --bm-swatch-ring: color-mix(in srgb, var(--ink) 14%, transparent);
+    --bm-swatch-ink: #222120;
+    --bm-swatch-walnut: #705343;
+    --bm-swatch-sand: #dcd1c6;
+    --bm-swatch-coral: var(--brand);
+    --bm-spark-base: var(--line);
+    --bm-node-ring: var(--surface);
+    --bm-ghost-border: color-mix(in srgb, var(--surface) 72%, transparent);
+    --bm-ghost-bg: linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--surface) 88%, transparent),
+      color-mix(in srgb, var(--hero-mid) 55%, transparent)
+    );
+    --bm-ghost-tab-bg: color-mix(in srgb, var(--surface) 86%, transparent);
+    --bm-connector: color-mix(in srgb, var(--muted) 34%, transparent);
+    --u: clamp(2.7px, 0.86cqw, 3.1px);
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    container-type: inline-size;
+    color: var(--bm-ink);
+    font-family: var(--ui);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+    pointer-events: none;
+    user-select: none;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :global(html[data-theme='dark']) .bm-visual {
+    --bm-card: var(--surface);
+    --bm-card-border: var(--line);
+    --bm-card-shadow: 0 10px 22px rgb(0 0 0 / 0.3), 0 1px 0 rgb(255 255 255 / 0.04) inset;
+    --bm-ink: var(--ink);
+    --bm-muted: var(--muted);
+    --bm-soft-line: var(--line);
+    --bm-soft-bg: var(--stone);
+    --bm-pill-bg: color-mix(in srgb, var(--line) 42%, var(--surface));
+    --bm-cream-pill: color-mix(in srgb, var(--active-bg) 42%, var(--surface));
+    --bm-accent: var(--brand);
+    --bm-accent-soft: color-mix(in srgb, var(--brand) 22%, var(--surface));
+    --bm-halo: color-mix(in srgb, var(--brand) 25%, transparent);
+    --bm-on-brand: var(--ink);
+    --bm-action-bg: var(--action);
+    --bm-action-ink: var(--on-action);
+    --bm-strong-bg: var(--action);
+    --bm-strong-ink: var(--on-action);
+    --bm-strong-chip-bg: var(--surface);
+    --bm-strong-chip-ink: var(--ink);
+    --bm-strong-border: var(--border);
+    --bm-strong-shadow: 0 10px 24px rgb(0 0 0 / 0.35);
+    --bm-emphasis-border: var(--ink);
+    --bm-frame-border: var(--line);
+    --bm-frame-bg: color-mix(in srgb, var(--ink) 5%, transparent);
+    --bm-swatch-ring: color-mix(in srgb, var(--ink) 34%, transparent);
+    --bm-spark-base: color-mix(in srgb, var(--muted) 40%, var(--surface));
+    --bm-node-ring: var(--surface);
+    --bm-ghost-border: color-mix(in srgb, var(--ink) 16%, transparent);
+    --bm-ghost-bg: linear-gradient(
+      180deg,
+      color-mix(in srgb, var(--ink) 12%, transparent),
+      color-mix(in srgb, var(--ink) 4%, transparent)
+    );
+    --bm-ghost-tab-bg: color-mix(in srgb, var(--ink) 14%, transparent);
+    --bm-connector: color-mix(in srgb, var(--muted) 34%, transparent);
+  }
+
+  .bm-stage {
+    position: absolute;
+    inset: 18.5% 7.8% 17.2%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .dot {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 1.15);
+    height: calc(var(--u) * 1.15);
+    border-radius: 50%;
+    background: var(--bm-accent);
+  }
+
+  .check-svg {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 4.2);
+    height: calc(var(--u) * 4.2);
+  }
+
+  .check-svg circle {
+    fill: var(--bm-accent);
+  }
+
+  .check-svg path {
+    fill: none;
+    stroke: var(--bm-on-brand);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .doc-svg {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 4.8);
+    height: calc(var(--u) * 4.8);
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.45;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  /* 01 — Brand DNA */
+  .dna-wrap {
+    position: relative;
+    width: 100%;
+    margin-top: calc(var(--u) * 3.6);
+  }
+
+  .dna-ghost {
+    position: absolute;
+    top: calc(var(--u) * -3.2);
+    left: calc(var(--u) * 0.9);
+    right: calc(var(--u) * 0.4);
+    height: calc(var(--u) * 10);
+    border: 1px solid var(--bm-ghost-border);
+    border-bottom: 0;
+    border-radius: calc(var(--u) * 5) calc(var(--u) * 5) 0 0;
+    background: var(--bm-ghost-bg);
+  }
+
+  .dna-tab {
+    position: absolute;
+    right: calc(var(--u) * 2.4);
+    bottom: calc(100% - 1px);
+    display: grid;
+    place-items: center;
+    min-width: calc(var(--u) * 11);
+    height: calc(var(--u) * 4.4);
+    padding: 0 calc(var(--u) * 2.4);
+    border: 1px solid var(--bm-ghost-border);
+    border-bottom: 0;
+    border-radius: calc(var(--u) * 2.4) calc(var(--u) * 2.4) 0 0;
+    background: var(--bm-ghost-tab-bg);
+    color: var(--bm-ink);
+    font-size: calc(var(--u) * 3.15);
+    font-weight: 550;
+    line-height: 1;
+  }
+
+  .dna-card {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--bm-card-border);
+    border-radius: calc(var(--u) * 5.6);
+    background: var(--bm-card);
+    box-shadow: var(--bm-card-shadow);
+  }
+
+  .dna-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 2);
+    padding: calc(var(--u) * 4.4) calc(var(--u) * 4.6) 0;
+  }
+
+  .dna-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 2);
+    min-width: 0;
+    color: var(--bm-ink);
+  }
+
+  .dna-mark {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 6.6);
+    height: calc(var(--u) * 6.6);
+  }
+
+  .dna-brand strong {
+    font-size: calc(var(--u) * 5.35);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.028em;
+  }
+
+  .dna-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.3);
+    flex: none;
+    padding: calc(var(--u) * 1.45) calc(var(--u) * 2.45);
+    border-radius: 999px;
+    background: var(--bm-cream-pill);
+    box-shadow: 0 1px 2px rgb(45 30 18 / 0.05), 0 2px 6px rgb(45 30 18 / 0.06);
+    color: var(--bm-ink);
+    font-size: calc(var(--u) * 3.25);
+    font-weight: 500;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .dna-divider {
+    height: 1px;
+    margin: calc(var(--u) * 3.2) calc(var(--u) * 4.6) 0;
+    background: var(--bm-soft-line);
+  }
+
+  .dna-strip {
+    display: grid;
+    grid-template-columns: minmax(0, 1.22fr) minmax(0, 0.78fr);
+    gap: calc(var(--u) * 4.4);
+    align-items: start;
+    padding: calc(var(--u) * 4) calc(var(--u) * 4.6) 0;
+  }
+
+  .dna-label {
+    display: block;
+    color: var(--bm-muted);
+    font-size: calc(var(--u) * 2.85);
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: 0.085em;
+    text-transform: uppercase;
+  }
+
+  .dna-swatches {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 2);
+    margin-top: calc(var(--u) * 3.2);
+  }
+
+  .swatch {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 8.2);
+    height: calc(var(--u) * 8.2);
+    border-radius: 50%;
+    box-shadow: inset 0 0 0 1px var(--bm-swatch-ring), 0 1px 2px rgb(34 33 32 / 0.12);
+  }
+
+  .swatch-ink {
+    background: var(--bm-swatch-ink);
+  }
+
+  .swatch-walnut {
+    background: var(--bm-swatch-walnut);
+  }
+
+  .swatch-sand {
+    background: var(--bm-swatch-sand);
+  }
+
+  .swatch-coral {
+    background: var(--bm-swatch-coral);
+  }
+
+  .dna-type {
+    min-width: 0;
+  }
+
+  .dna-aa {
+    display: block;
+    margin-top: calc(var(--u) * 0.7);
+    color: var(--bm-ink);
+    font-size: calc(var(--u) * 11.2);
+    font-weight: 520;
+    line-height: 0.98;
+    letter-spacing: -0.025em;
+  }
+
+  .dna-caption {
+    display: block;
+    margin-top: calc(var(--u) * 0.7);
+    color: var(--bm-muted);
+    font-size: calc(var(--u) * 3.1);
+    font-weight: 450;
+    line-height: 1.25;
+    white-space: nowrap;
+  }
+
+  .dna-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: calc(var(--u) * 1.6);
+    padding: calc(var(--u) * 4.1) calc(var(--u) * 4.6) calc(var(--u) * 4.2);
+  }
+
+  .dna-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: calc(var(--u) * 1.3) calc(var(--u) * 2.45);
+    border-radius: 999px;
+    background: var(--bm-pill-bg);
+    color: var(--bm-ink);
+    font-size: calc(var(--u) * 3.05);
+    font-weight: 450;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .dna-foot {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.9);
+    padding: calc(var(--u) * 3.1) calc(var(--u) * 4.6);
+    background: var(--bm-soft-bg);
+    color: var(--bm-ink);
+    font-size: calc(var(--u) * 3.2);
+    font-weight: 500;
+    line-height: 1.25;
+  }
+
+  .dna-foot .check-svg {
+    width: calc(var(--u) * 4.15);
+    height: calc(var(--u) * 4.15);
+  }
+
+  /* 02 — Business Knowledge */
+  .know-wrap {
+    width: 100%;
+  }
+
+  .know-rows {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 1.75);
+  }
+
+  .know-row {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 2.5);
+    padding: calc(var(--u) * 3.05) calc(var(--u) * 3.6);
+    border: 1px solid var(--bm-card-border);
+    border-radius: calc(var(--u) * 3.6);
+    background: var(--bm-card);
+    box-shadow: var(--bm-card-shadow);
+    color: var(--bm-ink);
+  }
+
+  .know-row .doc-svg {
+    width: calc(var(--u) * 4.9);
+    height: calc(var(--u) * 4.9);
+  }
+
+  .know-file {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: calc(var(--u) * 3.8);
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: -0.008em;
+  }
+
+  .know-row .check-svg {
+    width: calc(var(--u) * 4.5);
+    height: calc(var(--u) * 4.5);
+    margin-left: auto;
+  }
+
+  .know-connector {
+    display: block;
+    width: 100%;
+    height: calc(var(--u) * 7.2);
+    fill: none;
+    stroke: var(--bm-connector);
+    stroke-width: 1;
+    stroke-linecap: round;
+  }
+
+  .know-connector path {
+    vector-effect: non-scaling-stroke;
+  }
+
+  .know-summary {
+    position: relative;
+    width: 74%;
+    margin: 0 auto;
+    padding: calc(var(--u) * 3.8) calc(var(--u) * 3.2) calc(var(--u) * 3.5);
+    border: 1px solid var(--bm-strong-border);
+    border-radius: calc(var(--u) * 5.1);
+    background: var(--bm-strong-bg);
+    box-shadow: var(--bm-strong-shadow);
+    color: var(--bm-strong-ink);
+    text-align: center;
+  }
+
+  .know-node {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: calc(var(--u) * 4.5);
+    height: calc(var(--u) * 4.5);
+    transform: translate(-50%, -50%);
+    border: calc(var(--u) * 0.8) solid var(--bm-node-ring);
+    border-radius: 50%;
+    background: var(--bm-accent);
+    box-shadow: 0 1px 3px rgb(0 0 0 / 0.18);
+  }
+
+  .know-summary strong {
+    display: block;
+    font-size: calc(var(--u) * 4.2);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    white-space: nowrap;
+  }
+
+  .know-chips {
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: calc(var(--u) * 1.7);
+    margin-top: calc(var(--u) * 2.5);
+  }
+
+  .know-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: calc(var(--u) * 1.25) calc(var(--u) * 2.5);
+    border-radius: 999px;
+    background: var(--bm-strong-chip-bg);
+    color: var(--bm-strong-chip-ink);
+    font-size: calc(var(--u) * 3.2);
+    font-weight: 450;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  /* 03 — Customer Signals */
+  .sig-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .sig-stack {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 2.9);
+    width: 100%;
+  }
+
+  .sig-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: calc(var(--u) * 1.9);
+    width: 88.5%;
+    padding: calc(var(--u) * 3.1) calc(var(--u) * 3.7) calc(var(--u) * 3.35);
+    border: 1px solid var(--bm-card-border);
+    border-radius: calc(var(--u) * 4.8);
+    background: var(--bm-card);
+    box-shadow: var(--bm-card-shadow);
+  }
+
+  .sig-left {
+    align-self: flex-start;
+  }
+
+  .sig-right {
+    margin-left: 6.8%;
+  }
+
+  .sig-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: calc(var(--u) * 1.05) calc(var(--u) * 2.55);
+    border-radius: 999px;
+    font-size: calc(var(--u) * 3.2);
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .sig-pill-ink {
+    background: var(--bm-action-bg);
+    color: var(--bm-action-ink);
+  }
+
+  .sig-pill-line {
+    padding: calc(var(--u) * 0.9) calc(var(--u) * 2.45);
+    border: 1px solid var(--bm-accent);
+    background: var(--bm-cream-pill);
+    color: var(--bm-ink);
+  }
+
+  .sig-pill-stone {
+    background: var(--bm-pill-bg);
+    color: var(--bm-ink);
+  }
+
+  .sig-card p {
+    margin: 0;
+    color: var(--bm-ink);
+    font-size: calc(var(--u) * 3.85);
+    font-weight: 450;
+    line-height: 1.28;
+    letter-spacing: -0.008em;
+  }
+
+  .sig-foot {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.45);
+    margin-top: calc(var(--u) * 3.4);
+    padding: calc(var(--u) * 1.35) calc(var(--u) * 3.1);
+    border: 1px solid var(--bm-card-border);
+    border-radius: 999px;
+    background: var(--bm-soft-bg);
+    box-shadow: 0 2px 7px rgb(45 30 18 / 0.06);
+    color: var(--bm-ink);
+    font-size: calc(var(--u) * 3.2);
+    font-weight: 450;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  /* 04 — Performance Context */
+  .perf-card {
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid var(--bm-card-border);
+    border-radius: calc(var(--u) * 5.6);
+    background: var(--bm-card);
+    box-shadow: var(--bm-card-shadow);
+  }
+
+  .perf-top {
+    padding: calc(var(--u) * 4.2) calc(var(--u) * 4.4) calc(var(--u) * 3.1);
+  }
+
+  .perf-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 2);
+  }
+
+  .perf-head strong {
+    font-size: calc(var(--u) * 4.45);
+    font-weight: 650;
+    line-height: 1.15;
+    letter-spacing: -0.022em;
+    white-space: nowrap;
+  }
+
+  .perf-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.3);
+    flex: none;
+    padding: calc(var(--u) * 1.35) calc(var(--u) * 2.4);
+    border-radius: 999px;
+    background: var(--bm-cream-pill);
+    box-shadow: 0 1px 2px rgb(45 30 18 / 0.04);
+    color: var(--bm-ink);
+    font-size: calc(var(--u) * 3.15);
+    font-weight: 450;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .perf-chart {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: calc(var(--u) * 2.6);
+    overflow: visible;
+  }
+
+  .perf-base {
+    fill: none;
+    stroke: var(--bm-spark-base);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+  }
+
+  .perf-line {
+    fill: none;
+    stroke: var(--bm-accent);
+    stroke-width: 2.9;
+    stroke-linecap: round;
+  }
+
+  .perf-halo {
+    fill: var(--bm-halo);
+  }
+
+  .perf-dot {
+    fill: var(--bm-accent);
+  }
+
+  .perf-axis {
+    display: flex;
+    justify-content: space-between;
+    margin-top: calc(var(--u) * 1.2);
+    color: var(--bm-muted);
+    font-size: calc(var(--u) * 3.1);
+    font-weight: 450;
+    line-height: 1.25;
+  }
+
+  .perf-bottom {
+    padding: calc(var(--u) * 3.1) calc(var(--u) * 4.4) calc(var(--u) * 3.5);
+    border-top: 1px solid var(--bm-soft-line);
+    background: var(--bm-soft-bg);
+  }
+
+  .perf-meta {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.9);
+    color: var(--bm-muted);
+    font-size: calc(var(--u) * 3.15);
+    font-weight: 450;
+    line-height: 1.25;
+    white-space: nowrap;
+  }
+
+  .perf-meta .doc-svg {
+    width: calc(var(--u) * 4.3);
+    height: calc(var(--u) * 4.3);
+  }
+
+  .perf-note {
+    margin: calc(var(--u) * 1.8) 0 0;
+    color: var(--bm-ink);
+    font-size: calc(var(--u) * 3.55);
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+
+  /* 05 — Research Memory */
+  .res-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+
+  .res-outer {
+    width: 100%;
+    padding: calc(var(--u) * 4.4);
+    border: 1px solid var(--bm-frame-border);
+    border-radius: calc(var(--u) * 6.4);
+    background: var(--bm-frame-bg);
+  }
+
+  .res-card {
+    padding: calc(var(--u) * 4.4) calc(var(--u) * 4.5) calc(var(--u) * 3.8);
+    border: 1px solid var(--bm-card-border);
+    border-radius: calc(var(--u) * 4.2);
+    background: var(--bm-card);
+    box-shadow: var(--bm-card-shadow);
+  }
+
+  .res-label {
+    display: block;
+    color: var(--bm-muted);
+    font-size: calc(var(--u) * 3);
+    font-weight: 550;
+    line-height: 1.25;
+    letter-spacing: 0.075em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .res-title {
+    display: block;
+    margin-top: calc(var(--u) * 2.3);
+    color: var(--bm-ink);
+    font-size: calc(var(--u) * 5.1);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+  }
+
+  .res-divider {
+    height: 1px;
+    margin: calc(var(--u) * 3.6) 0 calc(var(--u) * 3.2);
+    background: var(--bm-soft-line);
+  }
+
+  .res-meta {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.9);
+    color: var(--bm-muted);
+    font-size: calc(var(--u) * 3.05);
+    font-weight: 450;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+
+  .link-svg {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 4.3);
+    height: calc(var(--u) * 4.3);
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.55;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .res-foot {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.45);
+    margin-top: calc(var(--u) * 3.5);
+    padding: calc(var(--u) * 1.4) calc(var(--u) * 3.1);
+    border: 1px solid var(--bm-card-border);
+    border-radius: 999px;
+    background: var(--bm-soft-bg);
+    box-shadow: 0 2px 7px rgb(45 30 18 / 0.06);
+    color: var(--bm-ink);
+    font-size: calc(var(--u) * 3.15);
+    font-weight: 450;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  /* 06 — Marketing History */
+  .hist-wrap {
+    width: 100%;
+  }
+
+  .hist-card {
+    width: 100%;
+    border-radius: calc(var(--u) * 4.6);
+    background: var(--bm-card);
+    box-shadow: var(--bm-card-shadow);
+  }
+
+  .hist-top {
+    padding: calc(var(--u) * 3.8) calc(var(--u) * 4.1) calc(var(--u) * 4);
+    border: 1px solid var(--bm-card-border);
+  }
+
+  .hist-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 2);
+    margin-bottom: calc(var(--u) * 3);
+  }
+
+  .hist-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.25);
+    border-radius: 999px;
+    font-size: calc(var(--u) * 3.2);
+    font-weight: 450;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .hist-pill-stone {
+    padding: calc(var(--u) * 1.1) calc(var(--u) * 2.55);
+    background: var(--bm-pill-bg);
+    color: var(--bm-ink);
+  }
+
+  .hist-pill-cream {
+    padding: calc(var(--u) * 0.95) calc(var(--u) * 2.35) calc(var(--u) * 0.95) calc(var(--u) * 1.35);
+    background: var(--bm-cream-pill);
+    box-shadow: 0 1px 2px rgb(45 30 18 / 0.04);
+    color: var(--bm-ink);
+  }
+
+  .hist-pill-cream .check-svg {
+    width: calc(var(--u) * 3.85);
+    height: calc(var(--u) * 3.85);
+  }
+
+  .hist-title {
+    display: block;
+    color: var(--bm-ink);
+    font-size: calc(var(--u) * 4.45);
+    font-weight: 650;
+    line-height: 1.2;
+    letter-spacing: -0.022em;
+  }
+
+  .hist-title-lg {
+    margin-top: calc(var(--u) * 2.7);
+    font-size: calc(var(--u) * 4.95);
+    font-weight: 700;
+    letter-spacing: -0.026em;
+  }
+
+  .hist-copy {
+    margin: calc(var(--u) * 1.3) 0 0;
+    color: var(--bm-muted);
+    font-size: calc(var(--u) * 3.45);
+    font-weight: 450;
+    line-height: 1.35;
+  }
+
+  .hist-link {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    height: calc(var(--u) * 5.8);
+  }
+
+  .hist-link::before {
+    content: '';
+    width: 1.5px;
+    height: 100%;
+    border-radius: 2px;
+    background: var(--bm-accent);
+  }
+
+  .hist-link svg {
+    position: absolute;
+    left: 50%;
+    bottom: calc(var(--u) * -0.2);
+    width: calc(var(--u) * 4.6);
+    height: calc(var(--u) * 2.6);
+    transform: translateX(-50%);
+    overflow: visible;
+    fill: none;
+    stroke: var(--bm-accent);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .hist-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: calc(var(--u) * 3.7) calc(var(--u) * 4.1) calc(var(--u) * 4);
+    border: 1.5px solid var(--bm-emphasis-border);
+  }
+
+  .hist-pill-ink {
+    padding: calc(var(--u) * 1.15) calc(var(--u) * 2.7);
+    background: var(--bm-action-bg);
+    color: var(--bm-action-ink);
+    font-weight: 500;
+  }
+
+  .hist-pill-peach {
+    margin-top: calc(var(--u) * 2.3);
+    padding: calc(var(--u) * 1.1) calc(var(--u) * 2.45);
+    background: var(--bm-accent-soft);
+    color: var(--bm-ink);
+  }
+</style>

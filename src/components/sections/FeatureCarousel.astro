@@ -1,4 +1,6 @@
 ---
+import BusinessMemoryVisual from './BusinessMemoryVisual.astro';
+
 const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
 const mascotFallback256 = `${mascotBase}/lunes-fallback-256.png`;
 const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
@@ -125,11 +127,9 @@ const cards = [
       <ol class="rail" data-gallery-rail tabindex="0" aria-label="Business Memory & Intelligence capabilities">
         {cards.map((card, index) => (
           <li class="feature" data-gallery-card aria-label={`${index + 1} of ${cards.length}`}>
-            <div
-              class={`demo tone-${card.tone}`}
-              role="img"
-              aria-label="Blank product demonstration surface"
-            ></div>
+            <div class={`demo tone-${card.tone}`}>
+              <BusinessMemoryVisual card={card.number} />
+            </div>
             <div class="feature-caption">
               <span class="number">{card.number}</span>
               <div>
