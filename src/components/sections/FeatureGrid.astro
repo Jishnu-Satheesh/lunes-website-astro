@@ -1,5 +1,9 @@
 ---
 import { EMBER_TILE_STAGGER } from '../../lib/motion/ember-grid';
+import BuiltIntoLunesVisual from './BuiltIntoLunesVisual.astro';
+
+/* Maps each live Bento slot to its static illustrative vignette. */
+const visualCards = ['01', '04', '02', '03', '05'] as const;
 
 const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
 const mascotFallback256 = `${mascotBase}/lunes-fallback-256.png`;
@@ -78,9 +82,9 @@ const features = [
                 ))}
               </div>
             </div>
-            <!-- Reusable blank demonstration boundary until authentic UI is approved. -->
-            <div class="feature-visual" aria-hidden="true">
-              <div class="feature-blank"></div>
+            <!-- Static illustrative micro-UI vignette inside the existing visual slot. -->
+            <div class="feature-visual">
+              <BuiltIntoLunesVisual card={visualCards[index]} />
             </div>
             <div class="feature-copy">
               <span class="feature-number" aria-hidden="true">{feature.number}</span>
@@ -259,14 +263,6 @@ const features = [
   .feature-3 .feature-visual {
     min-height: 370px;
     padding: 18px;
-  }
-
-  .feature-blank {
-    flex: 1;
-    min-height: 0;
-    border: 1px solid var(--grid-edge);
-    border-radius: 10px;
-    background: var(--grid-blank);
   }
 
   .feature-copy {

@@ -1,0 +1,1190 @@
+---
+import AsterfoldPosterArt from './AsterfoldPosterArt.astro';
+
+interface Props {
+  card: '01' | '02' | '03' | '04' | '05';
+}
+
+const { card } = Astro.props;
+
+const labels: Record<Props['card'], string> = {
+  '01':
+    'Illustrative Asterfold source trace linking the proposed Compact studio angle opportunity to the observed Competitor archive source captured 18 Dec.',
+  '02':
+    'Illustrative Asterfold review card showing Draft v2 with a modular sofa poster, separate Request revision and Approve post controls for Facebook and Instagram, and an independent pending $250 ad spend cap requiring owner authorization.',
+  '03':
+    'Illustrative campaign brief handoff: a Campaign brief with walnut, sand and coral swatches and messaging rules linked to an Asterfold poster reading Built for compact rooms, Matte walnut.',
+  '04':
+    'Illustrative agency workspace brand switcher listing Asterfold as active on DNA v2, Studio Verve on DNA v1 and Northbeam Café as a draft, with the owner role isolated at the organization level.',
+  '05':
+    'Illustrative closed-loop feedback cycle: Campaign 01 with the learning In-room saves higher is Accepted and reviewed, carrying one learning applied into Campaign 02.',
+};
+---
+
+<div class:list={['bi-visual', `bi-card-${card}`]} role="img" aria-label={labels[card]}>
+  <div class="bi-stage" aria-hidden="true">
+    {
+      card === '01' && (
+        <div class="bi01">
+          <div class="bi01-node bi01-left">
+            <span class="bi01-pill">
+              <i class="bi-dot" />
+              Proposed
+            </span>
+            <strong class="bi01-title">Compact studio angle</strong>
+            <span class="bi01-meta">Opportunity</span>
+          </div>
+          <svg class="bi01-connector bi01-connector-h" viewBox="0 0 24 12" aria-hidden="true">
+            <circle cx="2.6" cy="6" r="2.4" />
+            <path d="M5 6H21" />
+            <path d="M17 2.4L21.6 6L17 9.6" />
+          </svg>
+          <svg class="bi01-connector bi01-connector-v" viewBox="0 0 16 26" aria-hidden="true">
+            <circle cx="8" cy="3" r="2.2" />
+            <path d="M8 5.5V21" />
+            <path d="M3.7 16.4L8 21.8L12.3 16.4" />
+          </svg>
+          <div class="bi01-node bi01-right">
+            <span class="bi01-eyebrow">OBSERVED · SOURCE</span>
+            <strong class="bi01-source">Competitor archive</strong>
+            <span class="bi01-captured">
+              <svg class="bi01-clock" viewBox="0 0 16 16" aria-hidden="true">
+                <circle cx="8" cy="8" r="5.7" />
+                <path d="M8 4.8V8.2L10.3 9.5" />
+              </svg>
+              Captured 18 Dec
+            </span>
+          </div>
+        </div>
+      )
+    }
+
+    {
+      card === '02' && (
+        <div class="bi02-card">
+          <div class="bi02-head">
+            <div class="bi02-draft">
+              <svg class="bi-mark" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M8.6 3.2h6.5L8.9 20.8H2.4L8.6 3.2Z" fill="currentColor" />
+              </svg>
+              <strong>Asterfold · Draft v2</strong>
+            </div>
+            <span class="bi02-review">
+              <i class="bi-dot" />
+              In review
+            </span>
+          </div>
+          <div class="bi02-poster">
+            <AsterfoldPosterArt />
+            <span class="bi02-poster-title">Built for compact rooms</span>
+          </div>
+          <span class="bi02-caption">Proposed by Lunes</span>
+          <div class="bi-divider bi02-divider" />
+          <div class="bi02-publish">
+            <div class="bi02-publish-copy">
+              <strong>Creative &amp; publish</strong>
+              <span>Facebook · Instagram</span>
+            </div>
+            <div class="bi02-actions">
+              <span class="bi02-btn bi02-btn-ghost">Request revision</span>
+              <span class="bi02-btn bi02-btn-solid">Approve post</span>
+            </div>
+          </div>
+          <div class="bi-divider bi02-divider" />
+          <div class="bi02-spend">
+            <div class="bi02-spend-copy">
+              <strong>Ad spend</strong>
+              <span>$250 cap · Owner authorization</span>
+            </div>
+            <span class="bi02-pending">Pending</span>
+          </div>
+        </div>
+      )
+    }
+
+    {
+      card === '03' && (
+        <div class="bi03">
+          <div class="bi03-brief">
+            <strong class="bi03-heading">Campaign brief</strong>
+            <div class="bi03-swatches">
+              <i class="bi-swatch bi-swatch-walnut" />
+              <i class="bi-swatch bi-swatch-sand" />
+              <i class="bi-swatch bi-swatch-coral" />
+            </div>
+            <div class="bi-divider bi03-divider" />
+            <div class="bi03-rules">
+              <span>Small-space homes</span>
+              <span>Angle: Tight corners</span>
+              <span>Tone: Calm, direct</span>
+            </div>
+          </div>
+          <svg class="bi03-connector" viewBox="0 0 24 12" aria-hidden="true">
+            <circle cx="2.6" cy="6" r="2.4" />
+            <path d="M5 6H21" />
+            <path d="M17 2.4L21.6 6L17 9.6" />
+          </svg>
+          <div class="bi03-poster">
+            <svg class="bi-mark bi03-mark" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M8.6 3.2h6.5L8.9 20.8H2.4L8.6 3.2Z" fill="currentColor" />
+            </svg>
+            <div class="bi03-art">
+              <AsterfoldPosterArt />
+            </div>
+            <strong class="bi03-title">Built for compact rooms</strong>
+            <span class="bi03-foot">Matte walnut</span>
+          </div>
+        </div>
+      )
+    }
+
+    {
+      card === '04' && (
+        <div class="bi04-panel">
+          <div class="bi04-head">
+            <strong>Agency workspace</strong>
+            <span class="bi04-count">3 brands</span>
+          </div>
+          <div class="bi-divider" />
+          <div class="bi04-rows">
+            <div class="bi04-row is-active">
+              <span class="bi04-brand">
+                <span class="bi04-avatar bi04-avatar-a">A</span>
+                <span class="bi04-brand-copy">
+                  <strong>Asterfold</strong>
+                  <span>Active · DNA v2</span>
+                </span>
+              </span>
+              <svg class="bi-check" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="10" />
+                <path d="m5.6 10.2 2.9 2.9 6-6.2" />
+              </svg>
+            </div>
+            <div class="bi04-row">
+              <span class="bi04-brand">
+                <span class="bi04-avatar bi04-avatar-s">S</span>
+                <span class="bi04-brand-copy">
+                  <strong>Studio Verve</strong>
+                  <span>DNA v1</span>
+                </span>
+              </span>
+            </div>
+            <div class="bi04-row">
+              <span class="bi04-brand">
+                <span class="bi04-avatar bi04-avatar-n">N</span>
+                <span class="bi04-brand-copy">
+                  <strong>Northbeam Café</strong>
+                  <span>Draft</span>
+                </span>
+              </span>
+            </div>
+          </div>
+          <div class="bi04-foot">
+            <strong>You · Owner</strong>
+            <span>Isolated context</span>
+          </div>
+        </div>
+      )
+    }
+
+    {
+      card === '05' && (
+        <div class="bi05">
+          <div class="bi05-flow">
+            <div class="bi05-card bi05-card-left">
+              <strong>Campaign 01</strong>
+              <span>In-room saves higher</span>
+            </div>
+            <div class="bi05-middle">
+              <svg class="bi05-arrow" viewBox="0 0 20 8" aria-hidden="true">
+                <path d="M1 4H16" />
+                <path d="M12.4 1L16 4L12.4 7" />
+              </svg>
+              <div class="bi05-accepted">
+                <svg class="bi-check" viewBox="0 0 20 20" aria-hidden="true">
+                  <circle cx="10" cy="10" r="10" />
+                  <path d="m5.6 10.2 2.9 2.9 6-6.2" />
+                </svg>
+                <span class="bi05-accepted-copy">
+                  <strong>Accepted</strong>
+                  <span>Reviewed</span>
+                </span>
+              </div>
+              <svg class="bi05-arrow" viewBox="0 0 20 8" aria-hidden="true">
+                <path d="M1 4H16" />
+                <path d="M12.4 1L16 4L12.4 7" />
+              </svg>
+            </div>
+            <div class="bi05-card bi05-card-right">
+              <strong>Campaign 02</strong>
+              <span class="bi05-learning">
+                <i class="bi-dot" />
+                1 learning applied
+              </span>
+            </div>
+          </div>
+          <svg class="bi05-return" viewBox="0 0 300 34" aria-hidden="true">
+            <path d="M250.5 1C250.5 33 49.5 33 49.5 1" />
+            <path d="M43.9 7.4L49.5 1L55.1 7.4" />
+          </svg>
+        </div>
+      )
+    }
+  </div>
+</div>
+
+<style lang="scss">
+  .bi-visual {
+    --bi-card: var(--surface);
+    --bi-card-border: color-mix(in srgb, var(--line) 68%, var(--surface));
+    --bi-shadow: 0 8px 20px rgb(72 48 33 / 0.1), 0 1px 2px rgb(72 48 33 / 0.05);
+    --bi-ink: var(--ink);
+    --bi-muted: var(--muted);
+    --bi-hairline: color-mix(in srgb, var(--line) 82%, var(--surface));
+    --bi-soft: color-mix(in srgb, var(--stone) 46%, var(--surface));
+    --bi-pill: color-mix(in srgb, var(--stone) 62%, var(--surface));
+    --bi-cream: color-mix(in srgb, var(--hero-mid) 74%, var(--surface));
+    --bi-peach: color-mix(in srgb, var(--flare) 24%, var(--surface));
+    --bi-spend-bg: color-mix(in srgb, var(--flare) 18%, var(--surface));
+    --bi-spend-border: color-mix(in srgb, var(--brand) 22%, var(--line));
+    --bi-active-bg: color-mix(in srgb, var(--flare) 22%, var(--surface));
+    --bi-frost-bg: color-mix(in srgb, var(--surface) 78%, transparent);
+    --bi-accent: var(--brand);
+    --bi-accent-text: var(--brand);
+    --bi-on-accent: var(--surface);
+    --bi-action-bg: var(--action);
+    --bi-action-ink: var(--on-action);
+    --bi-emphasis-border: var(--ink);
+    --bi-art-frame: color-mix(in srgb, var(--line) 72%, transparent);
+    --bi-swatch-walnut: #705343;
+    --bi-swatch-sand: #dcd1c6;
+    --bi-swatch-coral: var(--brand);
+    --bi-swatch-ring: color-mix(in srgb, var(--ink) 14%, transparent);
+    --bi-pill-shadow: 0 2px 7px rgb(45 30 18 / 0.06);
+    --u: clamp(2.35px, 0.9cqw, 3px);
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    container-type: size;
+    color: var(--bi-ink);
+    font-family: var(--ui);
+    font-variant-numeric: tabular-nums;
+    line-height: 1.2;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :global(html[data-theme='dark']) .bi-visual {
+    --bi-card: var(--surface);
+    --bi-card-border: var(--line);
+    --bi-shadow: 0 10px 22px rgb(0 0 0 / 0.34), inset 0 1px 0 rgb(255 255 255 / 0.04);
+    --bi-hairline: var(--line);
+    --bi-soft: color-mix(in srgb, var(--line) 32%, var(--surface));
+    --bi-pill: color-mix(in srgb, var(--line) 44%, var(--surface));
+    --bi-cream: color-mix(in srgb, var(--active-bg) 46%, var(--surface));
+    --bi-peach: color-mix(in srgb, var(--brand) 20%, var(--surface));
+    --bi-spend-bg: color-mix(in srgb, var(--brand) 14%, var(--surface));
+    --bi-spend-border: color-mix(in srgb, var(--brand) 42%, var(--line));
+    --bi-active-bg: color-mix(in srgb, var(--active-bg) 56%, var(--surface));
+    --bi-frost-bg: color-mix(in srgb, var(--surface) 78%, transparent);
+    --bi-accent-text: color-mix(in srgb, var(--brand) 72%, var(--ink));
+    --bi-on-accent: var(--ink);
+    --bi-art-frame: color-mix(in srgb, var(--ink) 22%, transparent);
+    --bi-swatch-ring: color-mix(in srgb, var(--ink) 34%, transparent);
+    --bi-pill-shadow: 0 2px 8px rgb(0 0 0 / 0.28);
+  }
+
+  .bi-card-02 { --u: clamp(2.3px, min(0.88cqw, 0.62cqh), 3px); }
+  .bi-card-03 { --u: clamp(2.1px, min(0.88cqw, 1.65cqh), 2.95px); }
+  .bi-card-04 { --u: clamp(2.2px, min(0.94cqw, 1.8cqh), 3px); }
+
+  .bi-stage {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    min-height: 0;
+    padding: calc(var(--u) * 4.5) calc(var(--u) * 5);
+  }
+
+  .bi-card-01 .bi-stage { padding: calc(var(--u) * 3) calc(var(--u) * 5); }
+  .bi-card-02 .bi-stage { padding: calc(var(--u) * 4) calc(var(--u) * 4); }
+  .bi-card-03 .bi-stage { padding: calc(var(--u) * 1.8) calc(var(--u) * 2.6); }
+  .bi-card-04 .bi-stage { padding: calc(var(--u) * 2) calc(var(--u) * 3); }
+  .bi-card-05 .bi-stage { padding: calc(var(--u) * 2.5) calc(var(--u) * 4.5); }
+
+  .bi-dot {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 1.25);
+    height: calc(var(--u) * 1.25);
+    border-radius: 50%;
+    background: var(--bi-accent);
+  }
+
+  .bi-check {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 3.8);
+    height: calc(var(--u) * 3.8);
+  }
+
+  .bi-check circle { fill: var(--bi-accent); }
+
+  .bi-check path {
+    fill: none;
+    stroke: var(--bi-on-accent);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .bi-mark {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 4.4);
+    height: calc(var(--u) * 4.4);
+    color: var(--bi-ink);
+  }
+
+  .bi-divider {
+    flex: none;
+    height: 1px;
+    background: var(--bi-hairline);
+  }
+
+  /* 01 — Source trace */
+  .bi01 {
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) auto minmax(0, 1fr);
+    align-items: center;
+    column-gap: 0;
+    width: 100%;
+  }
+
+  .bi01-node { min-width: 0; border-radius: calc(var(--u) * 4.4); }
+
+  .bi01-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: calc(var(--u) * 2.7) calc(var(--u) * 3.3);
+    border: 1px solid var(--bi-card-border);
+    background: var(--bi-card);
+    box-shadow: var(--bi-shadow);
+  }
+
+  .bi01-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.1);
+    padding: calc(var(--u) * 0.95) calc(var(--u) * 2.1);
+    border-radius: 999px;
+    background: var(--bi-cream);
+    box-shadow: var(--bi-pill-shadow);
+    color: var(--bi-ink);
+    font-size: calc(var(--u) * 2.85);
+    font-weight: 500;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+
+  .bi01-title {
+    display: block;
+    margin-top: calc(var(--u) * 1.9);
+    color: var(--bi-ink);
+    font-size: calc(var(--u) * 4.05);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+    white-space: nowrap;
+  }
+
+  .bi01-meta {
+    display: block;
+    margin-top: calc(var(--u) * 0.9);
+    color: var(--bi-muted);
+    font-size: calc(var(--u) * 3.1);
+    font-weight: 450;
+    line-height: 1.2;
+  }
+
+  .bi01-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: calc(var(--u) * 2.7) calc(var(--u) * 3.2);
+    border: 1px solid var(--bi-card-border);
+    background: var(--bi-frost-bg);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    box-shadow: var(--bi-shadow);
+  }
+
+  .bi01-eyebrow {
+    display: block;
+    color: var(--bi-muted);
+    font-size: calc(var(--u) * 2.45);
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .bi01-source {
+    display: block;
+    margin-top: calc(var(--u) * 1.35);
+    color: var(--bi-ink);
+    font-size: calc(var(--u) * 3.85);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+  }
+
+  .bi01-captured {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1);
+    margin-top: calc(var(--u) * 1.1);
+    color: var(--bi-muted);
+    font-size: calc(var(--u) * 2.95);
+    font-weight: 450;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .bi01-clock {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 3.4);
+    height: calc(var(--u) * 3.4);
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .bi01-connector {
+    display: block;
+    flex: none;
+    overflow: visible;
+    fill: none;
+    stroke: var(--bi-accent);
+    stroke-width: 1.4px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .bi01-connector-h {
+    width: calc(var(--u) * 9);
+    height: auto;
+    margin: 0 calc(var(--u) * -0.8) 0 calc(var(--u) * -1);
+  }
+
+  .bi01-connector-v {
+    display: none;
+    width: calc(var(--u) * 3.2);
+    height: auto;
+    margin: calc(var(--u) * 0.5) 0;
+  }
+
+  .bi01-connector circle { fill: var(--bi-accent); stroke: none; }
+  .bi01-connector path { vector-effect: non-scaling-stroke; }
+
+  @media (max-width: 420px) {
+    .bi01 {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .bi01-left { width: 82%; }
+    .bi01-right { width: 88%; }
+    .bi01-connector-h { display: none; }
+    .bi01-connector-v { display: block; }
+  }
+  /* 02 — Review, revise, approve */
+  .bi02-card {
+    width: 100%;
+    max-width: calc(var(--u) * 98);
+    padding: calc(var(--u) * 3.4) calc(var(--u) * 3.4) calc(var(--u) * 3.6);
+    border: 1px solid var(--bi-card-border);
+    border-radius: calc(var(--u) * 6.4);
+    background: var(--bi-card);
+    box-shadow: var(--bi-shadow);
+  }
+
+  .bi02-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 2);
+  }
+
+  .bi02-draft {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.5);
+    min-width: 0;
+    color: var(--bi-ink);
+  }
+
+  .bi02-draft .bi-mark {
+    width: calc(var(--u) * 4.3);
+    height: calc(var(--u) * 4.3);
+  }
+
+  .bi02-draft strong {
+    font-size: calc(var(--u) * 4.1);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+  }
+
+  .bi02-review {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    gap: calc(var(--u) * 1.15);
+    padding: calc(var(--u) * 1.05) calc(var(--u) * 2.1);
+    border-radius: 999px;
+    background: var(--bi-cream);
+    box-shadow: var(--bi-pill-shadow);
+    color: var(--bi-ink);
+    font-size: calc(var(--u) * 2.95);
+    font-weight: 500;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+
+  .bi02-poster {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    margin-top: calc(var(--u) * 2.6);
+    overflow: hidden;
+    border: 1px solid var(--bi-art-frame);
+    border-radius: calc(var(--u) * 3.4);
+    background: #efe2d3;
+  }
+
+  .bi02-poster-title {
+    position: absolute;
+    left: calc(var(--u) * 2.4);
+    bottom: calc(var(--u) * 2.1);
+    color: #222120;
+    font-size: calc(var(--u) * 3.35);
+    font-weight: 650;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    white-space: nowrap;
+  }
+
+  .bi02-caption {
+    display: block;
+    margin-top: calc(var(--u) * 2);
+    color: var(--bi-muted);
+    font-size: calc(var(--u) * 3.05);
+    font-weight: 450;
+    line-height: 1.2;
+  }
+
+  .bi02-divider { margin: calc(var(--u) * 3.2) 0; }
+
+  .bi02-publish {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 1.5);
+  }
+
+  .bi02-publish-copy,
+  .bi02-spend-copy {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 0.5);
+    min-width: 0;
+  }
+
+  .bi02-publish-copy strong,
+  .bi02-spend-copy strong {
+    color: var(--bi-ink);
+    font-size: calc(var(--u) * 3.65);
+    font-weight: 650;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    white-space: nowrap;
+  }
+
+  .bi02-publish-copy span,
+  .bi02-spend-copy span {
+    color: var(--bi-muted);
+    font-size: calc(var(--u) * 2.85);
+    font-weight: 450;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .bi02-actions {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.6);
+    flex: none;
+  }
+
+  .bi02-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: calc(var(--u) * 6.7);
+    padding: 0 calc(var(--u) * 2.2);
+    border-radius: calc(var(--u) * 1.9);
+    font-size: calc(var(--u) * 2.85);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.005em;
+    white-space: nowrap;
+  }
+
+  .bi02-btn-ghost {
+    border: 1px solid var(--bi-card-border);
+    background: var(--bi-card);
+    color: var(--bi-ink);
+  }
+
+  .bi02-btn-solid {
+    border: 1px solid transparent;
+    background: var(--bi-action-bg);
+    box-shadow: 0 2px 6px rgb(33 28 27 / 0.16);
+    color: var(--bi-action-ink);
+  }
+
+  .bi02-spend {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 2);
+    padding: calc(var(--u) * 2.5) calc(var(--u) * 2.8);
+    border: 1px solid var(--bi-spend-border);
+    border-radius: calc(var(--u) * 3.2);
+    background: var(--bi-spend-bg);
+  }
+
+  .bi02-pending {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    padding: calc(var(--u) * 1.1) calc(var(--u) * 2.2);
+    border: 1px solid var(--bi-accent);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--bi-accent-text);
+    font-size: calc(var(--u) * 2.9);
+    font-weight: 600;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+
+  @container (max-height: 340px) {
+    .bi-card-02 .bi-stage {
+      --u: clamp(2.15px, 0.69cqw, 2.45px);
+      padding: calc(var(--u) * 2.4) calc(var(--u) * 2.2);
+    }
+
+    .bi-card-02 .bi02-card {
+      max-width: min(92%, calc(var(--u) * 120));
+      padding: calc(var(--u) * 2.7) calc(var(--u) * 2.9) calc(var(--u) * 3);
+      border-radius: calc(var(--u) * 5.2);
+    }
+
+    .bi-card-02 .bi02-poster {
+      width: 48%;
+      margin: calc(var(--u) * 1.7) auto 0;
+    }
+
+    .bi-card-02 .bi02-poster-title {
+      left: calc(var(--u) * 1.8);
+      bottom: calc(var(--u) * 1.4);
+      font-size: max(7px, calc(var(--u) * 3));
+    }
+
+    .bi-card-02 .bi02-caption {
+      margin-top: calc(var(--u) * 1.4);
+      text-align: center;
+    }
+
+    .bi-card-02 .bi02-divider { margin: calc(var(--u) * 2) 0; }
+
+    .bi-card-02 .bi02-btn {
+      height: max(18px, calc(var(--u) * 7.2));
+      padding: 0 max(7px, calc(var(--u) * 2.3));
+      font-size: max(7px, calc(var(--u) * 2.8));
+    }
+
+    .bi-card-02 .bi02-publish-copy strong,
+    .bi-card-02 .bi02-spend-copy strong {
+      font-size: max(8.5px, calc(var(--u) * 3.7));
+    }
+
+    .bi-card-02 .bi02-publish-copy span,
+    .bi-card-02 .bi02-spend-copy span {
+      font-size: max(7px, calc(var(--u) * 2.85));
+    }
+
+    .bi-card-02 .bi02-review { font-size: max(7px, calc(var(--u) * 2.95)); }
+
+    .bi-card-02 .bi02-spend {
+      padding: calc(var(--u) * 1.8) calc(var(--u) * 2.1);
+    }
+
+    .bi-card-02 .bi02-pending {
+      padding: calc(var(--u) * 0.9) calc(var(--u) * 1.9);
+      font-size: max(7px, calc(var(--u) * 2.9));
+    }
+  }
+  /* 03 — Strategy handoff */
+  .bi03 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+  }
+
+  .bi03-brief {
+    flex: 1 1 0;
+    max-width: 54%;
+    min-width: 0;
+    padding: calc(var(--u) * 2.9) calc(var(--u) * 3.1);
+    border: 1px solid var(--bi-card-border);
+    border-radius: calc(var(--u) * 3.8);
+    background: var(--bi-card);
+    box-shadow: var(--bi-shadow);
+  }
+
+  .bi03-heading {
+    display: block;
+    color: var(--bi-ink);
+    font-size: calc(var(--u) * 4.55);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+  }
+
+  .bi03-swatches {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--u) * 2.1);
+    margin-top: calc(var(--u) * 2.1);
+  }
+
+  .bi-swatch {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 5.35);
+    height: calc(var(--u) * 5.35);
+    border-radius: 50%;
+    box-shadow: inset 0 0 0 1px var(--bi-swatch-ring), 0 1px 2px rgb(34 33 32 / 0.12);
+  }
+
+  .bi-swatch-walnut { background: var(--bi-swatch-walnut); }
+  .bi-swatch-sand { background: var(--bi-swatch-sand); }
+  .bi-swatch-coral { background: var(--bi-swatch-coral); }
+
+  .bi03-divider { margin: calc(var(--u) * 2.3) 0; }
+
+  .bi03-rules {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 1.35);
+    color: var(--bi-ink);
+    font-size: calc(var(--u) * 3.65);
+    font-weight: 450;
+    line-height: 1.22;
+    letter-spacing: -0.005em;
+  }
+
+  .bi03-rules span { white-space: nowrap; }
+
+  .bi03-connector {
+    flex: none;
+    width: calc(var(--u) * 9);
+    height: auto;
+    margin: 0 calc(var(--u) * -0.3) 0 calc(var(--u) * -1);
+    overflow: visible;
+    fill: none;
+    stroke: var(--bi-accent);
+    stroke-width: 1.4px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .bi03-connector circle { fill: var(--bi-accent); stroke: none; }
+  .bi03-connector path { vector-effect: non-scaling-stroke; }
+
+  .bi03-poster {
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 100%;
+    aspect-ratio: 4 / 5;
+    min-height: 0;
+    padding: calc(var(--u) * 2.1) calc(var(--u) * 2.25);
+    overflow: hidden;
+    border: 1px solid var(--bi-card-border);
+    border-radius: calc(var(--u) * 3.8);
+    background: var(--bi-card);
+    box-shadow: var(--bi-shadow);
+  }
+
+  .bi03-mark {
+    width: calc(var(--u) * 3.3);
+    height: calc(var(--u) * 3.3);
+    color: var(--bi-ink);
+  }
+
+  .bi03-art {
+    flex: none;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    margin: auto 0;
+    overflow: hidden;
+    border: 1px solid var(--bi-art-frame);
+    border-radius: calc(var(--u) * 1.9);
+    background: #efe2d3;
+  }
+
+  .bi03-title {
+    display: block;
+    color: var(--bi-ink);
+    font-size: calc(var(--u) * 3.2);
+    font-weight: 700;
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+  }
+
+  .bi03-foot {
+    display: block;
+    margin-top: calc(var(--u) * 0.7);
+    color: var(--bi-muted);
+    font-size: calc(var(--u) * 2.75);
+    font-weight: 450;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  /* 04 — Agency workspace */
+  .bi04-panel {
+    width: 94%;
+    max-width: calc(var(--u) * 126);
+    overflow: hidden;
+    border: 1px solid var(--bi-card-border);
+    border-radius: calc(var(--u) * 5.4);
+    background: var(--bi-card);
+    box-shadow: var(--bi-shadow);
+  }
+
+  .bi04-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 1.5);
+    padding: calc(var(--u) * 2.1) calc(var(--u) * 3);
+  }
+
+  .bi04-head strong {
+    color: var(--bi-ink);
+    font-size: calc(var(--u) * 3.85);
+    font-weight: 650;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    white-space: nowrap;
+  }
+
+  .bi04-count {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    padding: calc(var(--u) * 0.8) calc(var(--u) * 2);
+    border-radius: 999px;
+    background: var(--bi-pill);
+    color: var(--bi-muted);
+    font-size: calc(var(--u) * 2.75);
+    font-weight: 500;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+
+  .bi04-rows {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 0.25);
+    padding: calc(var(--u) * 1.2) calc(var(--u) * 1.8) calc(var(--u) * 1.4);
+  }
+
+  .bi04-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 1.4);
+    min-width: 0;
+    padding: calc(var(--u) * 1.05) calc(var(--u) * 1.6);
+    border-radius: calc(var(--u) * 3);
+  }
+
+  .bi04-row.is-active { background: var(--bi-active-bg); }
+
+  .bi04-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 1.6);
+    min-width: 0;
+  }
+
+  .bi04-avatar {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: calc(var(--u) * 4.7);
+    height: calc(var(--u) * 4.7);
+    font-size: calc(var(--u) * 2.4);
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .bi04-avatar-a {
+    background: var(--bi-action-bg);
+    color: var(--bi-action-ink);
+    clip-path: polygon(16% 0, 100% 0, 84% 100%, 0 100%);
+  }
+
+  .bi04-avatar-s {
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--bi-muted) 68%, var(--bi-ink));
+    color: var(--bi-card);
+  }
+
+  .bi04-avatar-n {
+    border: 1px solid var(--bi-card-border);
+    border-radius: calc(var(--u) * 1.3);
+    background: var(--bi-soft);
+    color: var(--bi-ink);
+  }
+
+  .bi04-brand-copy {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 0.25);
+    min-width: 0;
+  }
+
+  .bi04-brand-copy strong {
+    color: var(--bi-ink);
+    font-size: calc(var(--u) * 3.45);
+    font-weight: 650;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+
+  .bi04-brand-copy span {
+    color: var(--bi-muted);
+    font-size: calc(var(--u) * 2.85);
+    font-weight: 450;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .bi04-row .bi-check {
+    width: calc(var(--u) * 3.7);
+    height: calc(var(--u) * 3.7);
+  }
+
+  .bi04-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: calc(var(--u) * 1.5);
+    padding: calc(var(--u) * 1.9) calc(var(--u) * 3);
+    border-top: 1px solid var(--bi-hairline);
+    background: var(--bi-soft);
+  }
+
+  .bi04-foot strong {
+    color: var(--bi-ink);
+    font-size: calc(var(--u) * 3.15);
+    font-weight: 650;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  .bi04-foot span {
+    color: var(--bi-muted);
+    font-size: calc(var(--u) * 3);
+    font-weight: 450;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+  /* 05 — Closed-loop learning */
+  .bi05 {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .bi05-flow {
+    display: grid;
+    grid-template-columns: 33% minmax(0, 1fr) 33%;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .bi05-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: calc(var(--u) * 0.7);
+    min-width: 0;
+    padding: calc(var(--u) * 2.4) calc(var(--u) * 2.3);
+    border: 1px solid var(--bi-card-border);
+    border-radius: calc(var(--u) * 3.8);
+    background: var(--bi-card);
+    box-shadow: var(--bi-shadow);
+  }
+
+  .bi05-card strong {
+    color: var(--bi-ink);
+    font-size: calc(var(--u) * 3.55);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    white-space: nowrap;
+  }
+
+  .bi05-card-left > span {
+    color: var(--bi-muted);
+    font-size: calc(var(--u) * 2.75);
+    font-weight: 450;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .bi05-card-right {
+    padding-right: calc(var(--u) * 2);
+    padding-left: calc(var(--u) * 2);
+    border-width: 1.5px;
+    border-color: var(--bi-emphasis-border);
+  }
+
+  .bi05-learning {
+    display: inline-flex;
+    align-items: center;
+    gap: calc(var(--u) * 0.75);
+    max-width: 100%;
+    padding: calc(var(--u) * 0.75) calc(var(--u) * 1.4);
+    border-radius: 999px;
+    background: var(--bi-peach);
+    color: var(--bi-ink);
+    font-size: calc(var(--u) * 2.35);
+    font-weight: 500;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+
+  .bi05-learning .bi-dot {
+    width: calc(var(--u) * 1.05);
+    height: calc(var(--u) * 1.05);
+  }
+
+  .bi05-middle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: calc(var(--u) * 0.9);
+    min-width: 0;
+  }
+
+  .bi05-arrow {
+    display: block;
+    flex: none;
+    width: calc(var(--u) * 4.6);
+    height: auto;
+    fill: none;
+    stroke: var(--bi-accent);
+    stroke-width: 1.4px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .bi05-arrow path { vector-effect: non-scaling-stroke; }
+
+  .bi05-accepted {
+    display: inline-flex;
+    align-items: center;
+    flex: none;
+    gap: calc(var(--u) * 1.1);
+    padding: calc(var(--u) * 1.4) calc(var(--u) * 2.1) calc(var(--u) * 1.4) calc(var(--u) * 1.5);
+    border: 1px solid var(--bi-hairline);
+    border-radius: 999px;
+    background: var(--bi-cream);
+    box-shadow: var(--bi-pill-shadow);
+  }
+
+  .bi05-accepted .bi-check {
+    width: calc(var(--u) * 3.7);
+    height: calc(var(--u) * 3.7);
+  }
+
+  .bi05-accepted-copy {
+    display: flex;
+    flex-direction: column;
+    gap: calc(var(--u) * 0.15);
+  }
+
+  .bi05-accepted-copy strong {
+    color: var(--bi-ink);
+    font-size: calc(var(--u) * 3.35);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+
+  .bi05-accepted-copy span {
+    color: var(--bi-muted);
+    font-size: calc(var(--u) * 2.55);
+    font-weight: 450;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+
+  .bi05-return {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: calc(var(--u) * -0.4);
+    overflow: visible;
+    fill: none;
+    stroke: var(--bi-accent);
+    stroke-width: 1.4px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .bi05-return path { vector-effect: non-scaling-stroke; }
+</style>
