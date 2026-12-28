@@ -1,4 +1,7 @@
 ---
+import { Picture } from 'astro:assets';
+import brandOverviewImage from '../../assets/brand_overview.png';
+
 const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
 const mascotFallback256 = `${mascotBase}/lunes-fallback-256.png`;
 const mascotFallback512 = `${mascotBase}/lunes-fallback-512.png`;
@@ -64,7 +67,7 @@ const tabs = [
       ))}
     </div>
 
-    <div class="lens-showcase" data-lens-showcase aria-hidden="true">
+    <div class="lens-showcase" data-lens-showcase>
       <div class="lens-mascot" data-lens-anchor data-lens-mascot-state="static" aria-hidden="true">
         <img
           class="lens-mascot-static"
@@ -79,9 +82,24 @@ const tabs = [
           draggable="false"
         />
       </div>
-      <!-- Reusable product surface boundary: decorative blank until authentic UI is available. -->
-      <div class="lens-shell" data-lens-shell aria-hidden="true">
-        <div class="lens-blank" data-lens-surface></div>
+      <!-- Reusable product surface boundary: Brand DNA shows the Asterfold overview; other tabs keep the blank surface. -->
+      <div class="lens-shell" data-lens-shell>
+        <div class="lens-blank" data-lens-surface>
+          <div class="lens-brand-shot">
+            <Picture
+              src={brandOverviewImage}
+              formats={['avif', 'webp']}
+              quality={82}
+              widths={[640, 1024, 1440, 2048]}
+              sizes="(max-width: 640px) calc(100vw - 56px), (max-width: 1128px) calc(100vw - 60px), 1018px"
+              width={2304}
+              height={1728}
+              loading="lazy"
+              decoding="async"
+              alt="Lunes Brand DNA overview for Asterfold showing brand name, logo, typography, color swatches, values, aesthetic, tone, business overview, and model preferences"
+            />
+          </div>
+        </div>
       </div>
     </div>
 
@@ -265,10 +283,34 @@ const tabs = [
   }
 
   .lens-blank {
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
     border: 1px solid #D9D2CA;
     border-radius: 19px;
     background: #FDFBF8;
+  }
+
+  .lens-brand-shot {
+    width: 100%;
+    height: 100%;
+    background: #F5F4F0;
+
+    :global(picture) {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    :global(img) {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  }
+
+  .lens-enhanced[data-lens-selected]:not([data-lens-selected='0']) .lens-brand-shot {
+    display: none;
   }
 
   :global(html[data-theme='dark']) .lens-shell {
