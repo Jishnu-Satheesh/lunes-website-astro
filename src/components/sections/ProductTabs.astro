@@ -1,6 +1,7 @@
 ---
 import { Picture } from 'astro:assets';
 import brandOverviewImage from '../../assets/brand_overview.png';
+import marketWatchImage from '../../assets/market_watch.png';
 
 const mascotBase = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/mascot`;
 const mascotFallback256 = `${mascotBase}/lunes-fallback-256.png`;
@@ -82,7 +83,7 @@ const tabs = [
           draggable="false"
         />
       </div>
-      <!-- Reusable product surface boundary: Brand DNA shows the Asterfold overview; other tabs keep the blank surface. -->
+      <!-- Reusable product surface boundary: Brand DNA and Market Watch show their Asterfold product surfaces; other tabs keep the blank surface. -->
       <div class="lens-shell" data-lens-shell>
         <div class="lens-blank" data-lens-surface>
           <div class="lens-brand-shot">
@@ -97,6 +98,21 @@ const tabs = [
               loading="lazy"
               decoding="async"
               alt="Lunes Brand DNA overview for Asterfold showing brand name, logo, typography, color swatches, values, aesthetic, tone, business overview, and model preferences"
+            />
+          </div>
+          <div class="lens-market-shot">
+            <Picture
+              src={marketWatchImage}
+              formats={['avif', 'webp']}
+              quality={82}
+              widths={[640, 1024, 1440, 2000]}
+              sizes="(max-width: 640px) calc(100vw - 56px), (max-width: 1128px) calc(100vw - 60px), 1018px"
+              width={2400}
+              height={1800}
+              loading="lazy"
+              decoding="async"
+              alt="Lunes Market Watch dashboard preview for Asterfold showing ad launches, proven winners, Ask Lunes assistant, competitors tracked, ad formats, top competitors table, weekly changes, winning creatives, and weekly insight"
+              class="block h-auto w-full"
             />
           </div>
         </div>
@@ -283,6 +299,7 @@ const tabs = [
   }
 
   .lens-blank {
+    position: relative;
     aspect-ratio: 4 / 3;
     overflow: hidden;
     border: 1px solid #D9D2CA;
@@ -290,10 +307,23 @@ const tabs = [
     background: #FDFBF8;
   }
 
-  .lens-brand-shot {
+  .lens-brand-shot,
+  .lens-market-shot {
+    position: absolute;
+    inset: 0;
     width: 100%;
     height: 100%;
     background: #F5F4F0;
+    transition:
+      opacity 420ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      transform 560ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      visibility 0s linear;
+  }
+
+  .lens-brand-shot {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
 
     :global(picture) {
       display: block;
@@ -310,7 +340,44 @@ const tabs = [
   }
 
   .lens-enhanced[data-lens-selected]:not([data-lens-selected='0']) .lens-brand-shot {
-    display: none;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition:
+      opacity 420ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      transform 560ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      visibility 0s linear 420ms;
+  }
+
+  .lens-market-shot {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition:
+      opacity 420ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      transform 560ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      visibility 0s linear 420ms;
+
+    :global(picture) {
+      display: block;
+      width: 100%;
+    }
+
+    :global(img) {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  .lens-enhanced[data-lens-selected='1'] .lens-market-shot {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition:
+      opacity 420ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      transform 560ms cubic-bezier(0.2, 0.8, 0.2, 1),
+      visibility 0s linear;
   }
 
   :global(html[data-theme='dark']) .lens-shell {
@@ -413,17 +480,25 @@ const tabs = [
 
   @media (prefers-reduced-motion: reduce) {
     .lens-pill,
-    .lens-tab {
+    .lens-tab,
+    .lens-brand-shot,
+    .lens-market-shot {
       transition: none !important;
     }
   }
 
   :global(html[data-motion='off']) .lens-pill,
   :global(html[data-motion='off']) .lens-tab,
+  :global(html[data-motion='off']) .lens-brand-shot,
+  :global(html[data-motion='off']) .lens-market-shot,
   :global(html[data-motion='reduced']) .lens-pill,
   :global(html[data-motion='reduced']) .lens-tab,
+  :global(html[data-motion='reduced']) .lens-brand-shot,
+  :global(html[data-motion='reduced']) .lens-market-shot,
   :global(html[data-motion-paused='true']) .lens-pill,
-  :global(html[data-motion-paused='true']) .lens-tab {
+  :global(html[data-motion-paused='true']) .lens-tab,
+  :global(html[data-motion-paused='true']) .lens-brand-shot,
+  :global(html[data-motion-paused='true']) .lens-market-shot {
     transition: none !important;
   }
 
