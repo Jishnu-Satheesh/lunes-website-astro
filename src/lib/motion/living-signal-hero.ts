@@ -64,7 +64,10 @@ export class LivingSignalHero {
       }
       this.active = active;
       if (visible) field.render();
-      const backend = field.backend === 'canvas2d' && state.motionMode === 'quiet' ? 'static' : field.backend;
+      const backend =
+        (field.backend === 'canvas2d' || field.backend === 'webgl') && state.motionMode === 'quiet'
+          ? 'static'
+          : field.backend;
       if (backend !== this.reported) {
         // Update before notifying: setRendererBackend immediately republishes this snapshot.
         this.reported = backend; this.onBackend(backend);
