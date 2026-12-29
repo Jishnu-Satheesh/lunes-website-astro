@@ -3,10 +3,10 @@
  *
  * Owns the single Liquid Selection authority for the Product Lens section:
  *   - progressive enhancement: native buttons stay hidden without JS and all
- *     four panels remain visible/readable in the initial HTML;
+ *     panels remain visible/readable in the initial HTML;
  *   - ARIA tablist/tab/tabpanel wiring with roving tabindex, unique IDs,
  *     hidden inactive panels and auto-activation keyboard navigation
- *     (ArrowLeft/Right/Home/End plus Up/Down in the two-row mobile layout);
+ *     (ArrowLeft/Right/Home/End plus Up/Down in the mobile layout);
  *   - measured pill geometry relative to the bordered tab track (includes the
  *     track borders) with X/Y transforms, retargeting from the current
  *     presentation, instant initial/font/resize/breakpoint alignment, and no
