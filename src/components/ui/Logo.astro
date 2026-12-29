@@ -1,4 +1,8 @@
 ---
+import { Picture } from 'astro:assets';
+import logoDark from '../../assets/full_logo_dark.png';
+import logoLight from '../../assets/full_logo_light.png';
+
 interface Props {
   decorative?: boolean;
 }
@@ -6,8 +10,34 @@ interface Props {
 const { decorative = false } = Astro.props;
 ---
 <span class="site-logo" role={decorative ? undefined : 'img'} aria-label={decorative ? undefined : 'Lunes'} aria-hidden={decorative ? 'true' : undefined}>
-  <img class="logo-dark-ink" src="/full_logo_dark.png" width="2172" height="724" alt="" decoding="async" draggable="false" />
-  <img class="logo-light-ink" src="/full_logo_light.png" width="2172" height="724" alt="" decoding="async" draggable="false" />
+  <Picture
+    class="logo-dark-ink"
+    src={logoDark}
+    formats={['avif', 'webp']}
+    quality={90}
+    widths={[256, 384, 512]}
+    sizes="(max-width: 640px) 192px, 216px"
+    width={2172}
+    height={724}
+    loading="lazy"
+    decoding="async"
+    alt=""
+    draggable="false"
+  />
+  <Picture
+    class="logo-light-ink"
+    src={logoLight}
+    formats={['avif', 'webp']}
+    quality={90}
+    widths={[256, 384, 512]}
+    sizes="(max-width: 640px) 192px, 216px"
+    width={2172}
+    height={724}
+    loading="lazy"
+    decoding="async"
+    alt=""
+    draggable="false"
+  />
 </span>
 
 <style>
@@ -22,6 +52,10 @@ const { decorative = false } = Astro.props;
   }
 
   /* Normalize the different transparent margins without changing the artwork. */
+  .site-logo :global(picture) {
+    display: contents;
+  }
+
   .site-logo img {
     position: absolute;
     display: block;
